@@ -1,3 +1,28 @@
+# KnoxLore v11 — editorial depth release
+
+Prepared December 20, 2026. This version was deployed to Cloudflare Pages production and verified at https://knoxlore.com on December 20, 2026.
+
+## v11 changes
+
+- All 306 topics have written article bodies. Converted 36 formerly bare notes into original articles, individually expanded 62 existing articles, and added contextual reading links to every article page.
+- 79,179 article-body words and 50 longer features (500+ words). The thematic context is separate from the body-word count. Many profiles remain brief and need further archive research; the release does not claim every article is a complete definitive history.
+- 30 editorial reading guides, with every topic assigned to exactly one primary guide and further related stories selected for each article.
+- Expanded the seven category pages, 13 decade introductions, eight regional collections and nine special collections. Updated list pages, homepage, latest stories, methodology and article navigation.
+- 414 HTML pages, 219 credited images and 175 existing video concepts. Improved source links and corrected several topic dates and names.
+- Offline checks passed for all internal references, sitemap, article coverage, guide membership, search data and existing image metadata. External image delivery and real-browser rendering were not tested in this release.
+
+## Navigation and image reliability update
+
+Five primary navigation choices; topic and experience menus preserve access to the full archive. Preview photos link to the full source and license record via an information button; gallery and story images retain full attribution. Wikimedia thumbnails use supported widths and retry the original file if the thumbnail fails. External source availability is not guaranteed.
+
+## Build and deployment
+
+Run `python build.py`, then `python validate_v11.py`. Run `python export_v11.py` to regenerate the editorial CSV exports. The exports compare with the adjacent v10 baseline when it exists; for standalone future use, treat the included exported revision report as the historical snapshot.
+
+Deploy the **contents of site/** as the web root on Cloudflare Pages. Preserve the existing public URLs. Use the site-only ZIP for a direct upload. The full project ZIP includes editorial files and generator scripts. See the legacy notes below for project history; do not treat old deployment or article-count claims as current.
+
+---
+
 # KnoxLore v4
 
 Deployed and verified at https://knoxlore.com on 2026-12-20.
@@ -54,3 +79,24 @@ Rebuild using `python build.py` from the full project root. Deploy the **content
 - New stories (12, all with articles and sources): east-towne-mall, west-town-mall, whittle-springs, knoxville-giants, shields-watkins-field, regas-restaurant, tellico-dam-snail-darter, wrol-tv-1953, knoxville-journal-rivalry, womens-basketball-hof, blizzard-1993, dollywood-origins.
 - Exports: editorial/KnoxLore-v8-Master-Topics.csv, KnoxLore-v8-Video-Queue.csv (83 concepts).
 - Not done yet: images for the new stories, 300+ topic target, new experiences, SEO title trimming. See report.
+
+## v10 archive expansion and editorial redesign (2026-12-20)
+
+Built against the GitHub main snapshot at commit `f0ec577716cf15a4a81e547ab36ae646204020e0` (Claude's latest observed version). This is an offline release candidate; GitHub main and KnoxLore.com have not been changed.
+
+- 306 topics (+82), 270 developed article bodies (+82), 50 features of 500+ words, 67,722 body words.
+- 219 individually credited image, illustration and map records (+118); new source-record and license links were researched. They are remotely hosted; delivery and all historical credit details must still be verified before publishing or separate media reuse.
+- 175 short-video concepts (+92) and 39 proposed editorial assignments across thirteen weeks. No posts were scheduled or published.
+- 13 decade-specific collections from the 1900s through 2020s, with /decades/ index, archive decade filters, homepage nostalgia links, improved regional coverage, source-context crosslinks, and gallery reuse-status filtering. Dates are catalogued historical anchors; an image can depict a later period and should be checked against its caption.
+- Versioned typography, color, layout, gallery and reading-interface refinements in style-v10.css, app-v10.js and explore-v10.js; old asset versions remain available to preserve compatibility. No accounts/backend or new tracking.
+- 383 static HTML pages and 23,305 internal references checked; no missing targets, duplicate IDs, metadata mismatches or missing sitemap paths in the offline validator. Node syntax checks passed. Actual browser rendering and external image delivery could not be tested because the local Chromium binary is unavailable and internet access is restricted.
+
+### Claude/GitHub handoff
+
+1. Compare the repository's current HEAD with the base commit above. Do not overwrite newer work.
+2. Create a feature branch from current main, merge the v10 source changes using a diff (never copy a stale site tree over newer source without reviewing).
+3. Run `python build.py`, `python validate_v10.py`, `node --check site/assets/app-v10.js` and `node --check site/assets/explore-v10.js`. To regenerate CSV exports run `python export_v10.py`.
+4. Preview the generated site over HTTP using `python -m http.server 8000 --directory site`. Inspect homepage at desktop and phone widths; test /archive/ decade filter, /gallery/ license filter, article save/read/clipboard controls, /decades/ and representative detail pages; check every new image's rendering and original source rights. Check links that depend on live services, too.
+5. Review the diff and publish through the existing Cloudflare setup only after preview approval. Deploy the contents of `site/`, not the repository root. Preserve the prior deployment as rollback.
+
+Historical CSVs are retained as earlier checkpoints; the v10 CSVs are the current exports. The working v10 TSV/JSON research files record editorial additions; the generated site draws on topics.tsv, articles/, images.json, and the photo association TSVs. The final count distinguishes 36 remaining research notes from 270 actual article bodies.

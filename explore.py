@@ -43,7 +43,7 @@ def credits(k):
   if needle in l:lic=f' · <a href="https://creativecommons.org/licenses/{path}/">License</a>'
  return f'<a href="{href}">{E(a)} · {E(l)}</a>{lic}'
 def image_tag(k,cls=''):
- u,a,_,_=image_data(k);return f'<img class="{cls}" src="{u}" alt="{E(a)}" loading="lazy" decoding="async">'
+ u,a,_,_=image_data(k);return f'<img class="{cls}" src="{u}" data-original="{original_url(u)}" alt="{E(a,quote=True)}" loading="lazy" decoding="async">'
 comparisons=''
 for i,(title,a,b,desc,k) in enumerate(pairs):
  comparisons+=f'<section class="section comparison"><h2>{E(title)}</h2><div class="compare-frame" data-compare>{image_tag(b,"compare-after")}<div class="compare-before">{image_tag(a)}</div><span class="compare-tag left">Earlier</span><span class="compare-tag right">Later</span><span class="compare-line" aria-hidden="true"></span></div><label for="compare-{i}">Reveal earlier image</label><input id="compare-{i}" type="range" min="0" max="100" value="50" data-compare-range><div class="credit-pair"><small>{credits(a)}</small><small>{credits(b)}</small></div><p>{E(desc)}</p>{storylink(k)}</section>'
@@ -102,7 +102,7 @@ for i,(name,desc,slugs) in enumerate(streets):
  st+=f'<section class="section" data-street="{i}"><h2>{E(name)}</h2><p>{E(desc)}</p>{grid([by[k] for k in slugs])}</section>'
 explore_page('streets','Historical street explorer','Follow relationships between streets, buildings and the stories that shaped each corridor.',st)
 neighborhoods=[('West Knoxville',['bearden','sequoyah-hills','westwood','crescent-bend','bleak-house','western-plaza-lore','lakeshore-hospital-history']),('North Knoxville',['fountain-city','old-north','fourth-gill','emory-place','sharps-ridge','brookside-mills','knoxville-general-hospital','rankin-restaurant']),('Northwest Knoxville',['mechanicsville','lonsdale','beaumont','knox-college']),('South Knoxville',['vestal','kerns','marble','fort-dickerson','island-home','ijams','neubert-springs','marble-springs']),('East Knoxville',['park-city','burlington','mabry-house','beck','chilhowee','howell-nurseries','george-barber','knoxville-zoo-origins','colored-high-school']),('Downtown',['old-city','market','gay-street','fouche-block'])]
-explore_page('neighborhoods','Knoxville neighborhood histories','Explore local identities through research notes and articles; groupings are broad, not legal boundaries.', ''.join(f'<section class="section"><h2>{E(name)}</h2>{grid([by[k] for k in slugs])}</section>' for name,slugs in neighborhoods))
+explore_page('neighborhoods','Knoxville neighborhood histories','Explore local identities through historical articles. Groupings are broad, not legal boundaries; residents’ private property must be respected.', ''.join(f'<section class="section"><h2>{E(name)}</h2>{grid([by[k] for k in slugs])}</section>' for name,slugs in neighborhoods))
 theme_collections=[
  ('unsolved','Unsolved Knoxville',['manning','quarry-case','brown-case','fox-case','sanderson-case','missing']),
  ('after-dark','Knoxville after dark',['courthouse-spirit','mabry-apparition','bijou','presbyterian-ghost','baker-peters']),
@@ -113,8 +113,20 @@ theme_collections=[
  ('appalachian-lore','Appalachian lore',['spearfinger','wampus','apple-devil','wildman','white-mule']),
  ('vintage','Vintage Knoxville',['queen-theatre','riviera','sw-cafeteria','chilhowee','market','staubs','imperial-hotel']),
  ('historic-homes','Historic homes',['blount','ramsey','mabry-house','westwood','crescent-bend','bleak-house','james-white'])]
+theme_context={
+ 'unsolved':("Some questions can be addressed through historical research, such as the subjects of Leola Manning's recording. Others belong to official law-enforcement investigations. This collection explicitly distinguishes those purposes: read the historical profiles and consult official agencies for case updates. It does not invite private investigation.",'case-records'),
+ 'after-dark':("The recurring stories of unusual experiences at Knoxville buildings are part of the city's oral history. Start with each property's verifiable architecture and social history, then consider whether the alleged event is supported by independent records. The evidence labels refer to the central claim, not every variation of the tale.",'folklore'),
+ 'beneath':("The underground landscape includes documented street-grade changes, waterways and geological cavities, each with a separate origin. An old photograph cannot establish a continuous tunnel network. Read the actual records and maps; no entry directions to sensitive infrastructure or caves are provided.",'hidden-city'),
+ 'dark-history':("Knoxville's history includes racial injustice, loss of homes and unequal treatment alongside major public tragedies. These accounts concern real people and historical consequences rather than sensationalized events. Read them alongside the civic institutions and community leaders that preserved the record.",'difficult-history'),
+ 'forgotten-towns':("The region's changing landscape includes displaced communities, wartime settlements and proposed places that were never built. The distinction between these categories matters: a former community had residents with memories, while an unrealized plan records the ambitions of its era.",'secret-city'),
+ 'never-was':("Architectural plans and proposals record possibilities, not necessarily completed projects. Some ventures constructed facilities but never achieved their intended purpose; others remained ideas. Dated records tell us what actually existed.",'downtown-buildings'),
+ 'appalachian-lore':("Creature narratives, traditional stories and local legends circulate through Appalachia in different forms. Preserve the cultural context, distinguish Cherokee traditions from later retellings, and avoid treating a regional story as evidence of a particular Knoxville sighting.",'folklore'),
+ 'vintage':("The theaters, market buildings and restaurants of earlier Knoxville help reconstruct the routines of residents. Many have closed, changed names or been replaced. Compare source dates and image captions to understand which version of a place you are reading about.",'nostalgia'),
+ 'historic-homes':("These surviving or reconstructed properties span different eras of local domestic architecture. Their collections and structures reveal the lives of the people who occupied them and the resources on which households depended. Historic status is not a guarantee of access.",'historic-architecture')
+}
 for slug,title,slugs in theme_collections:
- explore_page(slug,title,'A curated collection of sourced articles and research notes. Evidence labels apply to each story.',grid([by[k] for k in slugs],featured=True))
+ desc,g=theme_context[slug]
+ explore_page(slug,title,desc,'<p><a href="'+guide_url(g)+'">Read the wider historical guide →</a></p>'+grid([by[k] for k in slugs],featured=True))
 # Museum: browsable evidence carousel alternative, not invented exhibits.
 museum='<section class="section"><h2>Browse the archive by object</h2><div class="map-controls"><label for="museumfilter">Object type</label><select id="museumfilter"><option value="">All objects</option><option>Photograph</option><option>Map or illustration</option><option>Architectural drawing</option></select></div><div class="gallery-grid">'
 for k in list(images)+list(more_images):
