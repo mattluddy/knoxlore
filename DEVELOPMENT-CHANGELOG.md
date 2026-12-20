@@ -16,7 +16,7 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 
 **Verified:** build, export, validate_phase1 and validate_v11 report 0 errors (414 pages, 29,710 internal references); qa/browser_smoke.py 0 issues. Word-count figures in the QA files were not regenerated after the Sevierville rewrite.
 
-**Still open in the source audit:** 14 other 404/403/503 entries in editorial/source-audit-phase1.json were not re-checked this pass; the 13 pre-update HEAD 503s and 48 HEAD 403s are probably bot blocks, not dead links.
+**Still open in the source audit:** only 37 of the 595 audited URLs got a targeted GET check. The initial HEAD pass reported 30 x 404, 48 x 403, 13 x 503, 13 unverified, 1 x 502 and 1 x 405; most of those were never re-tested with GET, and many 403/503 are probably bot blocks. Re-test them (GET with a normal user agent, then a real browser) before changing any citation.
 
 ## 2026-12-20 (evening) — Phase 1 integration (Claude)
 **Done**
