@@ -243,3 +243,5 @@ header .primary-nav{border:0;padding:0;align-items:center;justify-content:flex-e
  .nav-panel{min-width:174px}
 }
 @media(max-width:390px){header .primary-nav{gap:6px}.primary-nav>a,.primary-nav summary{font-size:11px}.nav-menu summary{gap:3px}}
+
+.footbrand .footnetwork{margin-top:16px;font-size:13px;line-height:1.85}.footbrand .footnetwork a{color:#e6c790;text-decoration:underline;text-underline-offset:3px}.footbrand .footnetwork a:hover{color:#fff}
