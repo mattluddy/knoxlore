@@ -2,6 +2,22 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-20 (late evening) — Source repair pass 1 (Claude)
+**Finding:** the audit's "404" label was wrong for 8 knoxvilletn.gov URLs. A direct re-check returned HTTP 403 (the server blocks automated requests) and the pages appear in search results, so they were reclassified as unverified, not dead (editorial/source-audit-confirmed.json, with a `note`). This removes a misleading "Not reachable at last check" badge from those stories. They are still not confirmed live from a browser; recheck by hand.
+
+**Replaced or removed (consistently 404 on re-check)**
+- newfound-gap: removed nps.gov/articles/what-we-do.htm (500 error, and a road-rehabilitation page, not a history source). The two remaining NPS sources carry the article. Rejected NPS "Highways in Harmony" as a substitute because the fetched page does not mention the road.
+- norris-dam-park: luc.edu essay -> Tennessee Encyclopedia, Norris Dam State Park (confirms TVA/NPS/CCC demonstration park, CCC camp 1934, state purchase 1953).
+- laurel-theatre: laureltheater.org/about -> East Tennessee Community Design Center project page (1898 church, 1982 fire).
+- townsend, little-river-railroad: dead Townsend plan PDF -> Tennessee History for Kids, Little River Lumber Company (Townsend, 1901-1939 logging, railroad).
+- sevierville: dead walking-tour PDF -> Tennessee Encyclopedia, Isaac Dockery (bricks for the 1896 courthouse); added the National Register courthouse record and the Sevierville Commercial Historic District nomination. Article rewritten from those sources only (courthouse dates 1895/1896 noted as a source discrepancy); length roughly doubled.
+- annies-lucilles, ella-gurus: dead Knoxville History Project slug -> KHP Old City venues page (?p=58403); added KHP 2024 Old City article (Annie's opened 1983) and KHP 2019 article (Ella Guru's).
+- colored-high-school: added KHP Colored High School postcard page (built 1915 on Payne Avenue). womens-basketball-hof: added wbhof.com about page. The AOL links remain flagged: they return 404 to automated requests though search results list them; check by hand.
+
+**Verified:** build, export, validate_phase1 and validate_v11 report 0 errors (414 pages, 29,710 internal references); qa/browser_smoke.py 0 issues. Word-count figures in the QA files were not regenerated after the Sevierville rewrite.
+
+**Still open in the source audit:** 14 other 404/403/503 entries in editorial/source-audit-phase1.json were not re-checked this pass; the 13 pre-update HEAD 503s and 48 HEAD 403s are probably bot blocks, not dead links.
+
 ## 2026-12-20 (evening) — Phase 1 integration (Claude)
 **Done**
 - Compared the Phase 1 checkpoint ZIP with GitHub main (7a19ed0). The checkpoint was a superset: it already contained main's newest change (NOL Media Group + KnoxBeat footer), so nothing newer on main was overwritten.
