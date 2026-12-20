@@ -1,3 +1,13 @@
+# KnoxLore — Phase 1 quality release
+
+## Phase 1 quality update
+
+- All 219 cataloged archive images are now served from local optimized WebP files. Every file has a verified Wikimedia source record, original artist/license data and a documented format/size conversion in `editorial/local-images.json`. Original source links remain in credits. The full archive is 25.4 MiB; images load lazily except the homepage hero.
+- Simplified homepage, more readable mobile article typography, clear sources links, keyboard focus and reduced-motion styles, and image width/height attributes.
+- Page-specific Open Graph and Twitter metadata and an archive image for social previews; story-specific imagery when available. Social platform rendering is not yet verified.
+- Expanded 13 previously short stories, including three new 500+ word features. Audited 595 distinct pre-update source URLs and performed focused GET rechecks. Archive records that are not reachable at the latest check are labeled; denials and timeouts are not classified as dead.
+- Site remains static and does not add accounts or tracking. Tests are reported in the phase-one QA file.
+
 # KnoxLore v11 — editorial depth release
 
 Prepared December 20, 2026. This version was deployed to Cloudflare Pages production and verified at https://knoxlore.com on December 20, 2026.
