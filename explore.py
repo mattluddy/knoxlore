@@ -1,0 +1,163 @@
+# Additional public experiences. Executed by build.py before sitemap generation.
+def storylink(k):
+ return f'<a href="/stories/{k}/">{E(by[k]["title"])}</a>'
+def shell(title,desc,body):
+ return f'<div class="shell"><div class="pagehead"><h1>{E(title)}</h1><p>{E(desc)}</p></div>{body}</div>'
+def explore_page(slug,title,desc,body):
+ page('/'+slug+'/',title+' | Knoxville',desc,shell(title,desc,body))
+def link_card(url,title,desc,label='Explore'):
+ return f'<a class="explore-card" href="{url}"><h3>{E(title)}</h3><p>{E(desc)}</p><span>{E(label)} ↗</span></a>'
+experiences=[
+ ('discovery','Find your next story','Choose an interest and discover an archive entry.'),
+ ('latest','New in the archive','See the latest researched stories.'),
+ ('gallery','Historic photo archive','Search credited photographs and maps by collection or caption.'),
+ ('lists','Historical lists','Follow curated reading guides to forgotten places, people and lore.'),
+ ('then-now','Then & Now','Compare historic and later images of the same area.'),
+ ('time-machine','Map time machine','Move between historic city views and insurance-map editions.'),
+ ('mystery-files','Mystery Files','Separate documented evidence from stories and unanswered questions.'),
+ ('lore-map','Mystery & lost places map','Discover public historical landmarks associated with the archive.'),
+ ('walks','Historical walking tours','Self-guided walks with progress and optional location check.'),
+ ('streets','Street explorer','Read the history of major streets and the places along them.'),
+ ('museum','Virtual museum','Browse credited maps, photographs, and original source records.'),
+ ('today','This Day in History','Find sourced local anniversaries and a daily archive discovery.'),
+ ('neighborhoods','Neighborhood histories','Explore Knoxville beyond downtown.'),
+ ('east-tennessee','East Tennessee','Discover regional towns, mountain communities and lost places.'),
+ ('photo-lab','Photo lab','Inspect historical images and adjust display contrast and tone.'),
+ ('quiz','Knoxville history quiz','Test your knowledge and discover the stories behind each answer.'),
+ ('community','Community archives','Prepare memories, photo leads, and requests for future research.'),
+ ('field-journal','Your field journal','Track saved discoveries and visited landmarks on this device.'),
+ ('listen','Listen to KnoxLore','Listen to selected articles with your device’s speech engine.'),
+ ('reconstructions','Reading lost landscapes','Compare documented before-and-after views without inventing historical images.'),
+ ('collections','Special story collections','Browse themed history, lost towns, folklore, and vintage Knoxville.'),
+ ('support','Support KnoxLore','Learn about potential future partnerships and sponsorships.')
+]
+explore_page('explore','Discover Knoxville','An interactive research library and field guide for exploring local history.', '<div class="experience-grid">'+''.join(link_card('/'+s+'/',t,d) for s,t,d in experiences)+'</div>')
+pairs=[('Market Square','market1941','market2022','The Market House stood in the square before its demolition in 1960. These different viewpoints show the change in use; they are not precisely aligned.','market'),
+ ('Market Square before the second Market House','market1889','market2022','The earlier Market House was replaced before the later building disappeared. The comparison shows the same public square from different viewpoints.','market'),
+ ('Gay Street river crossing','gay-bridge','gaybridge2010','The 1886 illustration shows an earlier bridge; the 2010 photograph documents a later crossing and skyline. The illustration is not a photograph.','gay-bridge'),
+ ('Blount Mansion','blount','blount2019','The 1934 architectural survey documents the building plan; a later photograph shows its exterior. These are different types of evidence.','blount')]
+def credits(k):
+ u,a,l,href=image_data(k)
+ lic=''
+ for needle,path in [('CC BY-SA 2.0','by-sa/2.0'),('CC BY-SA 4.0','by-sa/4.0'),('CC BY 3.0','by/3.0')]:
+  if needle in l:lic=f' · <a href="https://creativecommons.org/licenses/{path}/">License</a>'
+ return f'<a href="{href}">{E(a)} · {E(l)}</a>{lic}'
+def image_tag(k,cls=''):
+ u,a,_,_=image_data(k);return f'<img class="{cls}" src="{u}" alt="{E(a)}" loading="lazy" decoding="async">'
+comparisons=''
+for i,(title,a,b,desc,k) in enumerate(pairs):
+ comparisons+=f'<section class="section comparison"><h2>{E(title)}</h2><div class="compare-frame" data-compare>{image_tag(b,"compare-after")}<div class="compare-before">{image_tag(a)}</div><span class="compare-tag left">Earlier</span><span class="compare-tag right">Later</span><span class="compare-line" aria-hidden="true"></span></div><label for="compare-{i}">Reveal earlier image</label><input id="compare-{i}" type="range" min="0" max="100" value="50" data-compare-range><div class="credit-pair"><small>{credits(a)}</small><small>{credits(b)}</small></div><p>{E(desc)}</p>{storylink(k)}</section>'
+explore_page('then-now','Then & Now','Drag the slider over each pair. Later photographs are dated, not represented as present-day views; different camera positions are not geometrically aligned.',comparisons)
+years=[('1871','map1871','Bird’s-eye rendering of the expanding city.'),('1886','map1886','A later illustration records a changing streetscape.')]
+explore_page('time-machine','Knoxville map time machine','Explore two historic bird’s-eye illustrations and original Sanborn insurance atlases. They are not georeferenced overlays.', '<section class="panel"><label for="mapyear">Map year: <output id="mapyearlabel">1871</output></label><input type="range" id="mapyear" min="0" max="1" value="0" step="1"><div class="historic-map-view">'+''.join(f'<figure data-map-year="{i}"'+(' hidden' if i else '')+f'>{image_tag(k)}<figcaption>{E(desc)} · {credits(k)} <a href="{image_data(k)[0]}" target="_blank" rel="noopener">Open larger map</a></figcaption></figure>' for i,(y,k,desc) in enumerate(years))+'</div></section><section class="section"><h2>Original Sanborn atlas sheets</h2><div class="experience-grid">'+''.join(link_card(u,y+' Knoxville',d,'Open Library of Congress') for y,u,d in [('1884','https://www.loc.gov/item/sanborn08331_001/','13 sheets from December 1884.'),('1890','https://www.loc.gov/resource/g3964km.g3964km_g083311890/?st=gallery','March 1890 edition.'),('1903','https://www.loc.gov/resource/g3964km.g3964km_g083311903/?st=gallery','1903 insurance-map edition.')])+'</div><p>Atlases are public domain; Library of Congress, Geography and Map Division, Sanborn Maps Collection.</p></section>')
+cases=[
+ ('courthouse-spirit','Old newspaper reporting documents that the tale circulated.','The cause of the reported ringing is not established.','Locate matching original newspaper pages and corroborating records.'),
+ ('tunnels','Historic street-level changes and underground building spaces are documented.','A citywide connected secret network is unproven.','Compare dated engineering plans, property surveys and restricted archival records; do not enter hidden areas.'),
+ ('cavetts','The settlement and conflict are historically recorded.','The precise station site is contested.','Compare early land and treaty-era documentary sources; no private location is mapped.'),
+ ('gallows','Historical records and local accounts connect the area with executions.','Later retellings vary in detail and location.','Compare contemporary newspaper references and period maps.'),
+ ('mabry-apparition','The house and family history can be independently sourced.','A reported apparition is testimony, not proof of supernatural activity.','Trace the earliest version of the account and its provenance.'),
+ ('clifftop-park','A historical account notes landscape work in 1893.','The park proposal and its exact location remain uncertain.','Seek correspondence, drawings and municipal documents.'),
+ ('conjure','The story can be investigated in documentary and cultural context.','Later retellings may blur evidence and tradition.','Compare archival reporting and relevant cultural history.')]
+case_html=''
+for k,known,uncertain,nextstep in cases:
+ case_html+=f'<article class="panel case"><div>{badge(by[k])}<h2>{storylink(k)}</h2></div><div class="evidence-cols"><div><h3>What is supported</h3><p>{E(known)}</p></div><div><h3>What remains unresolved</h3><p>{E(uncertain)}</p></div><div><h3>Research next</h3><p>{E(nextstep)}</p></div></div></article>'
+explore_page('mystery-files','Mystery Files','Investigative reading guides: documented records, uncertainty, and responsible next steps. No amateur crime investigation or trespass.',case_html+'<section class="section"><h2>Unsolved cases and public appeals</h2><p>Victim-centered records only. Contact the relevant investigating agency with genuine information, not KnoxLore.</p>'+grid([by[k] for k in ['manning','quarry-case','brown-case','fox-case','sanderson-case','missing']])+'</section>')
+# Dedicated map: only public historic places, not private / crime / cave locations.
+pinlookup={k:(lat,lng) for k,lat,lng in pins}
+pinlookup['blount']=(35.961111,-83.915278)
+lorepins=[
+ ('bijou','Ghost story','Public theater; access subject to operator.'),
+ ('mabry-house','Ghost story','Public museum; check admission.'),
+ ('market','Lost landmark','Former Market House area; public plaza.'),
+ ('gay-street','Hidden history','General Gay Street corridor; no underground access implied.'),
+ ('sunsphere','Lost fairgrounds','World’s Fair landmark; public park area.')]
+lp=[dict(slug=k,title=by[k]['title'],lat=pinlookup[k][0],lng=pinlookup[k][1],kind=typ,note=note) for k,typ,note in lorepins]
+(SITE/'assets'/'lore-pins-v4.json').write_text(json.dumps(lp))
+leaflet='<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>'
+page('/lore-map/','Knoxville mystery and lost places map','Public historical places associated with legends and bygone landmarks.',shell('Mystery & lost places map','Only approximate public landmark locations are shown. A ghost-story marker indicates folklore, not a supernatural finding.', '<div class="map-controls"><label for="lorefilter">Show</label><select id="lorefilter"><option value="">All locations</option><option>Ghost story</option><option>Lost landmark</option><option>Hidden history</option><option>Lost fairgrounds</option></select></div><div id="lore-map" class="explore-map" aria-label="Public landmark map"></div><p id="lorestatus" aria-live="polite">If maps are unavailable, use the list below.</p><div class="grid">'+''.join(f'<article class="card"><span class="eyebrow">{E(typ)}</span><h3>{storylink(k)}</h3><p>{E(note)}</p></article>' for k,typ,note in lorepins)+'</div>'),extra=leaflet)
+walks=[
+ ('founders','Knoxville’s founding landscape','Start with the town’s earliest institutions; return to the public plaza.',['james-white','blount','market']),
+ ('gay-culture','Gay Street arts & commerce','Follow public downtown sidewalks and visit the cultural institutions in your own time.',['bijou','tennessee-theatre','mcclung','market']),
+ ('rail-city','Railroad and downtown heritage','From the station area toward the downtown commercial district.',['southern-station','gay-street','market']),
+ ('memory','Cemeteries and remembrance','Two adjacent cemeteries, each with a distinct role in Knoxville’s history.',['old-gray','national-cemetery']),
+ ('fair','From fairgrounds to public park','Explore the Sunsphere and read the wider fair story.',['sunsphere'])]
+walk_html='<p class="notice">These are suggested landmark sequences, not verified turn-by-turn or accessibility routes. Check sidewalk closures, hours, admission, cemetery rules and crossing conditions. GPS is optional and approximate; location stays on your device, and never triggers automatic check-ins.</p>'
+for w,name,desc,stops in walks:
+ walk_html+=f'<section class="panel walk" data-walk="{w}"><h2>{E(name)}</h2><p>{E(desc)}</p><progress value="0" max="{len(stops)}" aria-label="Tour progress"></progress> <span data-walk-progress aria-live="polite">0 / {len(stops)} visited</span><ol class="walk-stops">'
+ for k in stops:
+  lat,lng=pinlookup[k]
+  mapurl=f'https://www.openstreetmap.org/?mlat={lat}&mlon={lng}#map=18/{lat}/{lng}'
+  walk_html+=f'<li><div><h3>{storylink(k)}</h3><p>{E(by[k]["summary"])}</p><a href="{mapurl}" target="_blank" rel="noopener">View approximate location</a></div><label class="visit-check"><input type="checkbox" data-visit="{k}"> Mark visited</label><button class="btn alt proximity" data-lat="{lat}" data-lng="{lng}" type="button">Check distance</button><span class="small" aria-live="polite" data-proximity-status></span></li>'
+ walk_html+='</ol></section>'
+walk_html+='<p>For additional professionally researched tours, see <a href="https://knoxvillehistoryproject.org/self-guided-walking-tours/">Knoxville History Project</a> and <a href="https://www.knoxheritage.org/education/tours/">Knox Heritage</a>.</p>'
+explore_page('walks','Historical walking tours','Five suggested public-landmark walks and a device-local field journal.',walk_html)
+streets=[
+ ('Gay Street','The commercial and cultural spine of downtown.',['gay-street','great-fire','bijou','tennessee-theatre','queen-theatre','sw-cafeteria','farragut-hotel','courthouse-spirit']),
+ ('Market Street & Market Square','A gathering space, food market and civic center.',['market','sit-ins','fouche-block']),
+ ('Kingston Pike','A historic westward corridor of estates and neighborhoods.',['bearden','westwood','crescent-bend','bleak-house','sequoyah-hills']),
+ ('Broadway & North Knoxville','Neighborhood growth and memory.',['emory-place','old-gray','national-cemetery','old-north','fountain-city']),
+ ('South Knoxville & the river','Crossings, industry and the communities south of downtown.',['henley-bridge','gay-bridge','vestal','marble','kerns','fort-dickerson'])]
+st='<label for="streetselect">Choose a street or corridor</label><select id="streetselect"><option value="">All corridors</option>'+''.join(f'<option value="{i}">{E(x[0])}</option>' for i,x in enumerate(streets))+'</select>'
+for i,(name,desc,slugs) in enumerate(streets):
+ st+=f'<section class="section" data-street="{i}"><h2>{E(name)}</h2><p>{E(desc)}</p>{grid([by[k] for k in slugs])}</section>'
+explore_page('streets','Historical street explorer','Follow relationships between streets, buildings and the stories that shaped each corridor.',st)
+neighborhoods=[('West Knoxville',['bearden','sequoyah-hills','westwood','crescent-bend','bleak-house','western-plaza-lore','lakeshore-hospital-history']),('North Knoxville',['fountain-city','old-north','fourth-gill','emory-place','sharps-ridge','brookside-mills','knoxville-general-hospital','rankin-restaurant']),('Northwest Knoxville',['mechanicsville','lonsdale','beaumont','knox-college']),('South Knoxville',['vestal','kerns','marble','fort-dickerson','island-home','ijams','neubert-springs','marble-springs']),('East Knoxville',['park-city','burlington','mabry-house','beck','chilhowee','howell-nurseries','george-barber','knoxville-zoo-origins','colored-high-school']),('Downtown',['old-city','market','gay-street','fouche-block'])]
+explore_page('neighborhoods','Knoxville neighborhood histories','Explore local identities through research notes and articles; groupings are broad, not legal boundaries.', ''.join(f'<section class="section"><h2>{E(name)}</h2>{grid([by[k] for k in slugs])}</section>' for name,slugs in neighborhoods))
+theme_collections=[
+ ('unsolved','Unsolved Knoxville',['manning','quarry-case','brown-case','fox-case','sanderson-case','missing']),
+ ('after-dark','Knoxville after dark',['courthouse-spirit','mabry-apparition','bijou','presbyterian-ghost','baker-peters']),
+ ('beneath','Beneath Knoxville',['gay-street','tunnels','caves','first-creek','sanborn']),
+ ('dark-history','Knoxville’s difficult history',['great-fire','riot','urb-renewal','scarboro','mabry-feud']),
+ ('forgotten-towns','Forgotten towns',['wheat','robertsville','elza','new-bethel','new-hope','happy-valley','morganton','elkmont','palmyra-plan']),
+ ('never-was','Knoxville that never was',['fouche-block','wnox-auditorium','clifftop-park','sharps-ridge']),
+ ('appalachian-lore','Appalachian lore',['spearfinger','wampus','apple-devil','wildman','white-mule']),
+ ('vintage','Vintage Knoxville',['queen-theatre','riviera','sw-cafeteria','chilhowee','market','staubs','imperial-hotel']),
+ ('historic-homes','Historic homes',['blount','ramsey','mabry-house','westwood','crescent-bend','bleak-house','james-white'])]
+for slug,title,slugs in theme_collections:
+ explore_page(slug,title,'A curated collection of sourced articles and research notes. Evidence labels apply to each story.',grid([by[k] for k in slugs],featured=True))
+# Museum: browsable evidence carousel alternative, not invented exhibits.
+museum='<section class="section"><h2>Browse the archive by object</h2><div class="map-controls"><label for="museumfilter">Object type</label><select id="museumfilter"><option value="">All objects</option><option>Photograph</option><option>Map or illustration</option><option>Architectural drawing</option></select></div><div class="gallery-grid">'
+for k in list(images)+list(more_images):
+ typ=photo_kind(k)
+ museum+=f'<article class="gallery-item" data-object="{E(typ)}">{photo(k)}<p class="small">{typ}</p>'+ (storylink(photo_related(k)) if photo_related(k) in by else '')+'</article>'
+museum+='</div></section><section class="section"><h2>Original document collections</h2><div class="experience-grid">'+''.join(link_card(u,n,'Browse records and collection descriptions.','Open source') for n,u in sources)+'</div></section>'
+explore_page('museum','KnoxLore virtual museum','An online exhibit of archival photographs, maps and architectural drawings; no physical collection is implied.',museum)
+anniversaries=[
+ ('03-19',1949,'Oak Ridge opens to the public','elza','https://www.nps.gov/places/elza-gate.htm'),
+ ('04-08',1897,'The Great Fire reshapes downtown','great-fire','https://www.knoxvilletn.gov/486/History-of-Fire-Department'),
+ ('05-01',1982,'The World’s Fair opens','worlds-fair','https://www.knoxvilletn.gov/1162/1982-Worlds-Fair'),
+ ('05-18',1933,'TVA Act becomes law','tva','https://www.tva.com/About-TVA/Our-History/The-1930s'),
+ ('06-01',1796,'Tennessee enters the Union','capital','https://www.senate.gov/states/TN/timeline.htm'),
+ ('07-06',1914,'Queen Theatre opens','queen-theatre','https://knoxvillehistoryproject.org/2025/08/12/ghost-walking-the-streets-of-knoxville-early-movie-theaters/'),
+ ('08-23',1961,'Civic Auditorium and Coliseum opens','civic-coliseum','https://knoxvillehistoryproject.org/knoxville-civic-auditorium-and-coliseum/'),
+ ('09-03',1863,'Union forces enter Knoxville','fort-sanders','https://www.nps.gov/cane/knoxville-campaign.htm'),
+ ('10-01',1928,'Tennessee Theatre opens','tennessee-theatre','https://www.tennesseetheatre.com/about-us'),
+ ('10-01',1933,'Construction of Norris Dam begins','norris','https://www.tva.com/about-tva/our-history/built-for-the-people/norris-dam-no-flood-of-worry'),
+ ('10-31',1982,'World’s Fair closes','worlds-fair','https://www.knoxvilletn.gov/1162/1982-Worlds-Fair'),
+ ('12-01',1942,'Displacement order affects Wheat','wheat','https://www.nps.gov/places/oak-ridge-wayside-the-community-known-as-wheat.htm')]
+explore_page('today','This Day in Knoxville History','Dates below have source support. If no anniversary is verified for today, enjoy a featured story without implying it happened on this date.', '<div class="panel"><h2 id="today-title">Today’s archive discovery</h2><p id="today-msg">Select a date below to explore verified anniversaries.</p><div id="daily-card"></div><label for="anniversarydate">Browse by date</label><input type="date" id="anniversarydate"></div><section class="section"><h2>Verified anniversary calendar</h2><div class="timeline">'+''.join(f'<article class="event" data-anniversary="{date}"><time>{date} · {y}</time><h3>{E(title)}</h3><p>{storylink(k)} · <a href="{u}">Date source</a></p></article>' for date,y,title,k,u in anniversaries)+'</div></section><div id="daily-pool" hidden>'+''.join(f'<div>{card(t)}</div>' for t in T if t['confidence']=='Documented')+'</div>')
+quiz=[
+ ('Which Knoxville building served as the territorial governor’s residence?',['Blount Mansion','Tennessee Theatre','Sunsphere'],0,'blount'),
+ ('In which year did Knoxville host the World’s Fair?',['1976','1982','1992'],1,'worlds-fair'),
+ ('What industry helped Knoxville earn the nickname Marble City?',['Textiles','Paper','Stone quarrying and fabrication'],2,'marble'),
+ ('Which event helped create the Secret City?',['Manhattan Project','World’s Fair','Civil War'],0,'oak-ridge'),
+ ('Which building once occupied Market Square?',['National Capitol','Market House','WNOX auditorium'],1,'market'),
+ ('Which theater opened on October 1, 1928?',['Queen Theatre','Tennessee Theatre','Riviera'],1,'tennessee-theatre'),
+ ('Which local neighborhood developed around a lumber company?',['Vestal','Sequoyah Hills','Old City'],0,'vestal'),
+ ('Was a citywide secret tunnel network conclusively documented?',['Yes','No, the evidence remains incomplete','Every tunnel is open to the public'],1,'tunnels'),
+ ('Which river is crossed by Henley Bridge?',['Mississippi','Cumberland','Tennessee'],2,'henley-bridge'),
+ ('Which artist used a studio at Historic Westwood?',['Adelia Armstrong Lutz','Beauford Delaney','Nikki Giovanni'],0,'adelia-lutz')]
+qhtml='<form id="historyquiz">'
+for i,(q,opts,ans,k) in enumerate(quiz):
+ qhtml+=f'<fieldset class="panel quiz-question" data-answer="{ans}"><legend>{E(q)}</legend>'+''.join(f'<label><input type="radio" name="q{i}" value="{j}" required> {E(opt)}</label>' for j,opt in enumerate(opts))+f'<p class="quiz-explain" hidden>Answer: {E(opts[ans])}. Read {storylink(k)}.</p></fieldset>'
+qhtml+='<button class="btn" type="submit">Check answers</button> <button class="btn alt" type="reset">Start over</button><p id="quiz-result" role="status"></p></form>'
+explore_page('quiz','Knoxville history quiz','Ten questions from the research archive. Explore the source-linked explanations after checking your answers.',qhtml)
+explore_page('field-journal','Your field journal','Track discoveries on this device; no account, cloud sync or location history is collected.', '<div class="stat-grid"><div class="panel"><h2 id="journal-visited">0</h2><p>Landmarks marked visited</p></div><div class="panel"><h2 id="journal-saved">0</h2><p>Saved stories</p></div><div class="panel"><h2 id="journal-badge">New explorer</h2><p>Milestone</p></div></div><div id="journal-list" class="grid"></div><p><a class="btn" href="/walks/">Explore walks</a> <a class="btn alt" href="/saved/">Saved stories</a></p><button class="btn alt" type="button" id="exportjournal">Export journal</button>')
+explore_page('community','Community archives','Help preserve local memories and identify unknown photographs. This is a private preparation tool, not a public submission service.', '''<div class="notice">No inbox or upload service is connected. Drafts are saved only on your device or downloaded. Do not include confidential information, details about minors, crime tips, or photographs you do not have permission to share.</div><form id="communityform" class="panel formgrid"><label>Type of contribution<select name="type"><option>Family or personal memory</option><option>Historical photograph identification</option><option>Research request</option><option>Correction</option><option>Local folklore</option></select></label><label>Subject<input name="subject" required maxlength="150"></label><label>Memory, question or details<textarea name="details" rows="6" required maxlength="7000"></textarea></label><label>Approximate date and place (public locations only)<input name="dateplace" maxlength="200"></label><label>Source links or provenance<textarea name="source" rows="3"></textarea></label><label>Choose a photograph to preview locally (optional)<input type="file" accept="image/*" id="communityphoto"></label><img id="communitypreview" alt="Private local photo preview" hidden><label class="visit-check"><input type="checkbox" name="permission" required> I have permission to use the material and understand nothing is submitted.</label><div><button type="submit" class="btn">Download contribution draft</button> <button type="button" id="savecommunity" class="btn alt">Save text on this device</button></div><p id="community-status" role="status"></p></form><p><a href="/submit/">Basic tip draft</a> · <a href="/sources/">Research sources</a></p>''')
+lab='<section class="panel"><label for="labphoto">Choose an archival photograph</label><select id="labphoto">'+''.join(f'<option value="{i}">{E(image_data(k)[1])}</option>' for i,k in enumerate(['market1889','market1941','streetcars','great-fire','fort-sanders','courthouse-current']))+'</select><div class="lab-image">'+''.join(f'<figure data-lab-photo="{i}"'+(' hidden' if i else '')+f'>{image_tag(k)}<figcaption>{credits(k)}</figcaption></figure>' for i,k in enumerate(['market1889','market1941','streetcars','great-fire','fort-sanders','courthouse-current']))+'</div><div class="lab-controls"><label>Contrast <input type="range" min="50" max="170" value="100" id="contrast"></label><label>Brightness <input type="range" min="65" max="145" value="100" id="brightness"></label><label>Warm tone <input type="range" min="0" max="100" value="0" id="sepia"></label><button class="btn alt" id="resetlab" type="button">Restore original view</button></div></section><p>These are temporary display adjustments, not AI restoration or historical colorization. The original file is unchanged; adjusted colors are not evidence.</p>'
+explore_page('photo-lab','Historical photograph lab','Inspect a selected photograph by adjusting display contrast, brightness and warmth.',lab)
+listen_slugs=['james-white','worlds-fair','great-fire','courthouse-spirit','market','marble','gay-street','oak-ridge','bearden','robertsville']
+listenhtml='<div class="notice">Uses the device’s built-in text-to-speech when available. No recorded voiceover or uploaded audio. Voice availability depends on your browser.</div><div class="panel"><label for="listenstory">Choose a story</label><select id="listenstory">'+''.join(f'<option value="{k}">{E(by[k]["title"])}</option>' for k in listen_slugs)+'</select><label for="speechrate">Speed</label><select id="speechrate"><option value=".85">Slower</option><option value="1" selected>Normal</option><option value="1.2">Faster</option></select><div class="actions"><button type="button" class="btn" id="playstory">Read aloud</button><button type="button" class="btn alt" id="pausestory">Pause / resume</button><button type="button" class="btn alt" id="stopstory">Stop</button></div><p id="speechstatus" role="status"></p></div><div id="listen-text">'+''.join(f'<section class="section" data-listen="{k}"'+(' hidden' if i else '')+f'><h2>{storylink(k)}</h2><p>{E(by[k]["summary"])}</p><div class="speech-body">'+''.join(f'<p>{E(p.removeprefix("## "))}</p>' for p in (ED/'articles'/f'{k}.txt').read_text().strip().split('\n\n'))+'</div></section>' for i,k in enumerate(listen_slugs))+'</div>'
+explore_page('listen','Listen to KnoxLore','Read or listen to ten existing sourced stories using your browser’s speech functionality.',listenhtml)
+explore_page('reconstructions','Reading lost landscapes','Source-based visual interpretation, not fabricated archival photography or a claim of exact architectural reconstruction.', '<section class="section"><h2>Market Square before and after</h2><div class="credit-pair">'+photo('market1889')+photo('market2022')+'</div><div class="panel"><h3>What changed?</h3><div class="diagram-pair"><div><strong>Historic square</strong><div class="diagram-street">Public square<div class="diagram-house">Market House</div></div></div><div><strong>Later square</strong><div class="diagram-street">Open pedestrian gathering space</div></div></div><p class="small">Original conceptual diagram, not to scale; it shows a shift in use, not a surveyed building footprint. Source: <a href="https://knoxvillehistoryproject.org/downtown-market-square/">Knoxville History Project</a>.</p></div></section><section class="section"><h2>Early river crossings</h2><div class="credit-pair">'+photo('gay-bridge')+photo('gaybridge2010')+'</div><p>Compare the bridge shown in the 1886 illustration with a 2010 view of the later bridge. Exact architectural reconstructions require additional engineering drawings.</p>'+storylink('gay-bridge')+'</section>')
+explore_page('support','Support KnoxLore','An independent local-history project. Partnerships will be considered without compromising editorial independence.', '<div class="panel"><h2>Potential partnerships</h2><p>Local museums, historical organizations, independent booksellers, preservation groups and guided-tour providers may be natural partners. No affiliation, paid placement or endorsement is claimed.</p><h2>Future ways to support the archive</h2><p>Prints, guidebooks, optional memberships and clearly labeled sponsorships may be offered in the future. No shop, paid subscription, affiliate tracking, payment mechanism or booking service is active.</p><a class="btn" href="/community/">Prepare a partnership or research idea</a></div>')
