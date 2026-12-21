@@ -17,6 +17,21 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 **Not tested**
 - qa/browser_smoke.py: Playwright is not installed in this environment.
 
+## 2026-12-21 (part 10) — 22 new stories from newly mined sources (Claude, cloud session)
+
+**Done**
+- Three research agents mined the Knoxville History Project, the Tennessee Encyclopedia, Volopedia, Knox Planning, NPGallery, the East Tennessee Historical Society, the Atomic Heritage Foundation, NPS History, the Knoxville Museum of Art and Historic Old City Knoxville for subjects KnoxLore did not cover. 22 new stories added (338 total): ut-creamery, pryor-brown-garage, kings-alley, boyd-memorial-arch, ben-hur-avenue, swan-silvertones, jacob-building-rock, happy-holler, lindbergh-forest, campbells-station-battle, tellico-blockhouse, summer-school-of-the-south, lenoir-cotton-mill, christmas-stump, knoxville-museum-of-art, alexander-guest-house, chapel-on-the-hill, k-25, x-10-graphite-reactor, oak-ridge-checking-stations, oscar-blevins-farmstead, old-city-saloon-era.
+- Two agents wrote Happy Holler and two wrote the Knoxville Museum of Art; each pair was merged by hand. Conflicts between sources are stated in the text (e.g. Happy Holler's name: bootlegging per the nomination vs. its entertainment per KHP; the museum campaign: $9.5M per the encyclopedia vs. $11M per the museum).
+- Each new story added to a reading guide; 42 source labels added.
+- Merged first with the other Claude session's ten new stories (fdd46d3); no overlapping subjects.
+- Candidate subjects found but not yet written are listed in the agents' reports (KHP: Hattie Love, the Damascus Nine, Sultana memorial, first breweries; TE: Museum of Appalachia, Archie Campbell, Knoxville Iron Co. v. Harbison; NPS: Freels Cabin, other Big South Fork farmsteads).
+
+**Verified (actually run)**
+- Quotes checked against fetched source text (remaining flags were mis-paired quote marks, checked by eye); build, export, both validators, seo_audit, browser_smoke (33 checks, 0 issues), node --check.
+
+**Not reachable**
+- knoxtntoday.com and communitydc.org (proxy), sah-archipedia.org and torchbearer.utk.edu (site 403), web.archive.org (connections dropped).
+
 ## 2026-12-21 (part 9) — Tip form connected to Cloudflare (Claude, cloud session)
 
 **Done**
