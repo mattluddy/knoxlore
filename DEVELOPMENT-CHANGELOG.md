@@ -2,6 +2,10 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-20 (night, part 2) — Women's Basketball Hall of Fame expanded (Claude)
+- Added "The building" and "Pat Summitt and the hall's purpose" from the Tennessee Encyclopedia entry and the hall's own site. Deliberately left out hours, prices and visitor statistics (they change). The encyclopedia page does not state the founding date or first inductees; the existing inductee claim still rests on the Elmira College and earlier sources.
+- Titles added for both URLs in editorial/source-titles.json.
+
 ## 2026-12-20 (night) — Ella Guru's and Annie's/Lucille's expanded (Claude)
 - Re-fetched the three Knoxville History Project pages before writing. Added only what they state: Ella Guru's room size and named performers (Project's list, flagged as unverified per-date), Garth Brooks July 2, 1989 ($8, not a sellout; the "added to a songwriters' showcase" detail is a reader comment and labelled so), Melting Pot successor, Capps manager vs booker discrepancy noted; Annie's coal-storage-shack origin, Black Sheep Cafe competition, Old City preservation framing.
 - Removed two sentences I had drafted that the sources did not support (rail-yard generalization, Big Ears link). Never add context from memory.
