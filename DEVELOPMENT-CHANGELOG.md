@@ -2,6 +2,11 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-20 (night, part 8) — Phase 2: /lore-map/ fallback (Claude)
+- Same fix as /map/: hides the empty map box when Leaflet is unavailable and reports tile failures (site/assets/explore-v10.js, edited directly; build.py does not regenerate it). Tested with unpkg.com blocked at 390 and 1440px: map hidden, message shown, 5 list cards, no JS errors. Tile-error path and normal rendering untested (sandbox cannot reach OSM/unpkg).
+- Caveat: the JS filename was not bumped, so visitors with a cached copy may see the old behavior until their cache refreshes.
+- Phase 2 still open: story trails, richer then-and-now.
+
 ## 2026-12-20 (night, part 7) — Phase 2 planning docs (Claude)
 - Added docs/SUBMISSION-WORKFLOW.md and docs/NEWSLETTER-PLAN.md. Both are PROPOSALS awaiting Matt's decisions; no code, form, tracking or data collection was added. /submit/ remains a local draft download.
 - Phase 2 still open: story trails, richer then-and-now, /lore-map/ fallback (same pattern as /map/ in explore.py).
