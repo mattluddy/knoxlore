@@ -2,6 +2,10 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-20 (night, part 7) — Phase 2 planning docs (Claude)
+- Added docs/SUBMISSION-WORKFLOW.md and docs/NEWSLETTER-PLAN.md. Both are PROPOSALS awaiting Matt's decisions; no code, form, tracking or data collection was added. /submit/ remains a local draft download.
+- Phase 2 still open: story trails, richer then-and-now, /lore-map/ fallback (same pattern as /map/ in explore.py).
+
 ## 2026-12-20 (night, part 6) — Phase 2: search relevance (Claude)
 - /archive/ search now ranks matches when a query is present and the sort is "Editorial order": title word match first, then summary/card text, then full-text-only hits. Other sort choices are unchanged; clearing the query restores editorial order. Edited site/assets/app-v11.js directly (build.py does not generate it; verified a rebuild keeps the edit).
 - Tested in headless Chrome: "market", "jazz", "kress building" return title matches first and in non-increasing score order; nonsense query returns 0; clearing returns all 306; no JS errors; smoke test 0 issues.
