@@ -1,5 +1,5 @@
 {
- "method": "GET with a browser user agent, following redirects, 30s timeout, 2026-12-21. 404/410 results were re-requested after a pause and kept only if they failed twice. 403 responses from hmdb.org, knoxvilletn.gov, loc.gov and tva.com are bot-check pages, not dead links. 'not checked' URLs are on hosts this audit environment could not reach.",
+ "method": "GET with a browser user agent, following redirects, 30s timeout, 2026-12-21. 404/410 results were re-requested after a pause and kept only if they failed twice. 403 responses from hmdb.org, knoxvilletn.gov, loc.gov and tva.com are bot-check pages, not dead links. 'not checked' URLs are on hosts this audit environment could not reach. Some hosts (tennesseeencyclopedia.net) reject a full browser user-agent string from this environment; those were rechecked with \"Mozilla/5.0\".",
  "results": [
   {
    "url": "https://10tv.com/article/news/local/50-years-of-rocky-top-fun-for-songwriters-family/51-464731186",
@@ -15,15 +15,15 @@
   },
   {
    "url": "https://ahf.nuclearmuseum.org/ahf/profile/ed-westcott/",
-   "status": 0,
+   "status": 200,
    "final": "https://ahf.nuclearmuseum.org/ahf/profile/ed-westcott/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://ahf.nuclearmuseum.org/voices/location/jackson-square/",
-   "status": 0,
+   "status": 200,
    "final": "https://ahf.nuclearmuseum.org/voices/location/jackson-square/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://ahgp.org/tn/knox/people/bios-c.html",
@@ -51,33 +51,33 @@
   },
   {
    "url": "https://archive.knoxplanning.org/about/annual/FY%201959-1960.pdf",
-   "status": 0,
+   "status": 200,
    "final": "https://archive.knoxplanning.org/about/annual/FY%201959-1960.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://archive.knoxplanning.org/historic/Knoxv_fp_2006.pdf",
-   "status": 0,
+   "status": 200,
    "final": "https://archive.knoxplanning.org/historic/Knoxv_fp_2006.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://archive.knoxplanning.org/historic/Knoxville%20Historic%20Resources%20Survey%20Update.pdf",
-   "status": 0,
+   "status": 200,
    "final": "https://archive.knoxplanning.org/historic/Knoxville%20Historic%20Resources%20Survey%20Update.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://archive.knoxplanning.org/plans/dguides/mechanicsville.pdf",
-   "status": 0,
+   "status": 200,
    "final": "https://archive.knoxplanning.org/plans/dguides/mechanicsville.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://archive.knoxplanning.org/plans/smallarea/vestal_2010.pdf",
-   "status": 0,
+   "status": 200,
    "final": "https://archive.knoxplanning.org/plans/smallarea/vestal_2010.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://archivesfoundation.org/newsletter/trinity/",
@@ -147,21 +147,21 @@
   },
   {
    "url": "https://communitydc.org/project/lakeshore-park-trails/",
-   "status": 0,
+   "status": 403,
    "final": "https://communitydc.org/project/lakeshore-park-trails/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://communitydc.org/project/laurel-theatre/",
-   "status": 0,
+   "status": 403,
    "final": "https://communitydc.org/project/laurel-theatre/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://communitydc.org/project/third-creek-greenway/",
-   "status": 0,
+   "status": 403,
    "final": "https://communitydc.org/project/third-creek-greenway/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://comptroller.tn.gov/content/dam/cot/la/advanced-search/2023/city/1735-2023-c-kingston-rpt-cpa191-12-26-23.pdf",
@@ -201,21 +201,21 @@
   },
   {
    "url": "https://digitalcollections.lib.utk.edu/concern/images/02f90783-065c-4004-9b8e-fa7ffc34941e?locale=zh",
-   "status": 0,
+   "status": 403,
    "final": "https://digital.lib.utk.edu/concern/images/02f90783-065c-4004-9b8e-fa7ffc34941e?locale=zh",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://digitalcollections.lib.utk.edu/concern/images/c3fb28b5-7cbc-4dfb-9c92-32c5116efac7?locale=en",
-   "status": 0,
+   "status": 403,
    "final": "https://digital.lib.utk.edu/concern/images/c3fb28b5-7cbc-4dfb-9c92-32c5116efac7?locale=en",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://digitalcollections.lib.utk.edu/concern/images/fc48185d-ad3a-4b09-9438-c2017c31e849?locale=fr",
-   "status": 0,
+   "status": 403,
    "final": "https://digital.lib.utk.edu/concern/images/fc48185d-ad3a-4b09-9438-c2017c31e849?locale=fr",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://digitaltennessee.tnsos.gov/historicresorts/index.9.html",
@@ -465,45 +465,45 @@
   },
   {
    "url": "https://home.nps.gov/cuga/learn/news/cumberland-gap-highway-tunnel-celebrates-15th-anniversary.htm",
-   "status": 0,
+   "status": 500,
    "final": "https://home.nps.gov/cuga/learn/news/cumberland-gap-highway-tunnel-celebrates-15th-anniversary.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck)"
   },
   {
    "url": "https://home.nps.gov/places/caldwell-place.htm",
-   "status": 0,
+   "status": 500,
    "final": "https://home.nps.gov/places/caldwell-place.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://home.nps.gov/places/kern-s-bakery.htm",
-   "status": 0,
+   "status": 500,
    "final": "https://home.nps.gov/places/kern-s-bakery.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://home.nps.gov/places/mingus-mill.htm",
-   "status": 0,
+   "status": 500,
    "final": "https://home.nps.gov/places/mingus-mill.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://home.nps.gov/places/mountain-farm-museum.htm",
-   "status": 0,
+   "status": 500,
    "final": "https://home.nps.gov/places/mountain-farm-museum.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck)"
   },
   {
    "url": "https://home.nps.gov/places/oak-ridge-wayside-the-origins-of-robertsville.htm",
-   "status": 0,
+   "status": 500,
    "final": "https://home.nps.gov/places/oak-ridge-wayside-the-origins-of-robertsville.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck)"
   },
   {
    "url": "https://home.nps.gov/places/sequoyah-birthplace-museum.htm",
-   "status": 0,
+   "status": 500,
    "final": "https://home.nps.gov/places/sequoyah-birthplace-museum.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck)"
   },
   {
    "url": "https://homelands.utk.edu/the-mound/",
@@ -567,21 +567,21 @@
   },
   {
    "url": "https://knoxart.org/educator-resources/",
-   "status": 0,
+   "status": 200,
    "final": "https://knoxart.org/educator-resources/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://knoxart.org/event/joseph-delaney-on-the-move/",
-   "status": 0,
+   "status": 200,
    "final": "https://knoxart.org/event/joseph-delaney-on-the-move/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://knoxart.org/wp-content/uploads/2023/10/Canvas-Summer-2019.pdf",
-   "status": 0,
+   "status": 200,
    "final": "https://knoxart.org/wp-content/uploads/2023/10/Canvas-Summer-2019.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://knoxbijou.com/plan-your-visit/faqs/",
@@ -591,33 +591,33 @@
   },
   {
    "url": "https://knoxplanning.org/resources/historic/guidelines/city/Market%20Square.pdf",
-   "status": 0,
+   "status": 200,
    "final": "https://knoxplanning.org/resources/historic/guidelines/city/Market%20Square.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://knoxsheriff.org/cold-case-homicide-james-floyd-fox-sr/",
-   "status": 0,
+   "status": 200,
    "final": "https://knoxsheriff.org/cold-case-homicide-james-floyd-fox-sr/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://knoxsheriff.org/investigations-cold-case-homicides/",
-   "status": 0,
+   "status": 200,
    "final": "https://knoxsheriff.org/investigations-cold-case-homicides/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://knoxsheriff.org/major-crimes/",
-   "status": 0,
+   "status": 200,
    "final": "https://knoxsheriff.org/major-crimes/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://knoxsheriff.org/news-room-alerts/",
-   "status": 0,
+   "status": 200,
    "final": "https://knoxsheriff.org/news-room-alerts/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://knoxtntoday.com/?p=53765",
@@ -1437,27 +1437,27 @@
   },
   {
    "url": "https://knoxvilletn.gov/UserFiles/Servers/Server_109478/File/Neighborhoods/News/Advisory-2015-07-28.pdf",
-   "status": 0,
-   "final": "https://knoxvilletn.gov/UserFiles/Servers/Server_109478/File/Neighborhoods/News/Advisory-2015-07-28.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 403,
+   "final": "https://www.knoxvilletn.gov/UserFiles/Servers/Server_109478/File/Neighborhoods/News/Advisory-2015-07-28.pdf",
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://knoxvilletn.gov/archived_news_stories/2007/scripps_set_to_expand_headquarters",
-   "status": 0,
-   "final": "https://knoxvilletn.gov/archived_news_stories/2007/scripps_set_to_expand_headquarters",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 403,
+   "final": "https://www.knoxvilletn.gov/archived_news_stories/2007/scripps_set_to_expand_headquarters",
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://knoxvilletn.gov/archived_news_stories/2008/city_dedicates_regas_square",
-   "status": 0,
-   "final": "https://knoxvilletn.gov/archived_news_stories/2008/city_dedicates_regas_square",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 403,
+   "final": "https://www.knoxvilletn.gov/archived_news_stories/2008/city_dedicates_regas_square",
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://knoxvilletn.gov/government/mayors_office/black_history/noted_knoxvillians___connections",
-   "status": 0,
-   "final": "https://knoxvilletn.gov/government/mayors_office/black_history/noted_knoxvillians___connections",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 403,
+   "final": "https://www.knoxvilletn.gov/government/mayors_office/black_history/noted_knoxvillians___connections",
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://knoxvilletnpolice.gov/2024/11/detectives-seeking-witnesses-info-regarding-unsolved-murder-of-brian-sanderson/",
@@ -1715,37 +1715,42 @@
    "url": "https://npshistory.com/publications/grsm/hrs-v1.pdf",
    "status": 0,
    "final": "https://npshistory.com/publications/grsm/hrs-v1.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "not checked: host not reachable from audit environment",
+   "note": "status 000: npshistory.com redirects to www.npshistory.com, which the audit environment cannot reach"
   },
   {
    "url": "https://npshistory.com/publications/grsm/nr-little-greenbrier-school.pdf",
    "status": 0,
    "final": "https://npshistory.com/publications/grsm/nr-little-greenbrier-school.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "not checked: host not reachable from audit environment",
+   "note": "status 000: npshistory.com redirects to www.npshistory.com, which the audit environment cannot reach"
   },
   {
    "url": "https://npshistory.com/publications/grsm/nr-oconaluftee-rs.pdf",
    "status": 0,
    "final": "https://npshistory.com/publications/grsm/nr-oconaluftee-rs.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "not checked: host not reachable from audit environment",
+   "note": "status 000: npshistory.com redirects to www.npshistory.com, which the audit environment cannot reach"
   },
   {
    "url": "https://npshistory.com/publications/landscapes/hsi-procedures-guide-2025.pdf",
    "status": 0,
    "final": "https://npshistory.com/publications/landscapes/hsi-procedures-guide-2025.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "not checked: host not reachable from audit environment",
+   "note": "status 000: npshistory.com redirects to www.npshistory.com, which the audit environment cannot reach"
   },
   {
    "url": "https://npshistory.com/publications/mission66/baker-2011.pdf",
    "status": 0,
    "final": "https://npshistory.com/publications/mission66/baker-2011.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "not checked: host not reachable from audit environment",
+   "note": "status 000: npshistory.com redirects to www.npshistory.com, which the audit environment cannot reach"
   },
   {
    "url": "https://oldcityknoxville.org/history/",
-   "status": 0,
+   "status": 200,
    "final": "https://oldcityknoxville.org/history/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://oliversmithrealty.com/wp-content/uploads/2019/01/Kress-Building-Marketing-Package-1.pdf",
@@ -1779,33 +1784,33 @@
   },
   {
    "url": "https://sah-archipedia.org/buildings/NC-01-075-0014",
-   "status": 0,
+   "status": 200,
    "final": "https://sah-archipedia.org/buildings/NC-01-075-0014",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://sah-archipedia.org/buildings/TN-01-019-0012",
-   "status": 0,
+   "status": 200,
    "final": "https://sah-archipedia.org/buildings/TN-01-019-0012",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://sah-archipedia.org/buildings/TN-01-093-0016",
-   "status": 0,
+   "status": 200,
    "final": "https://sah-archipedia.org/buildings/TN-01-093-0016",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://scout.lib.utk.edu/repositories/2/archival_objects/154410",
-   "status": 0,
+   "status": 403,
    "final": "https://scout.lib.utk.edu/repositories/2/archival_objects/154410",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://scout.lib.utk.edu/repositories/2/resources/3544",
-   "status": 0,
+   "status": 403,
    "final": "https://scout.lib.utk.edu/repositories/2/resources/3544",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://sequoyahhills.org/about-neighborhood",
@@ -1845,327 +1850,327 @@
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=1096",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=1096",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/knoxville-journal/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=1184",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=1184",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/marble-springs/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=1195",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=1195",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/maryville-college/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=1217",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=1217",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/walter-mcghee/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=1371",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=1371",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/norris-dam-state-park/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=1567",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=1567",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/john-sevier/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=1699",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=1699",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/tennessee-cable-television-networks/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=1854",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=1854",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/orton-caswell-walker/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=1877",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=1877",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/watauga-association/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=1900",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=1900",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/hugh-lawson-white/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=1938",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=1938",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/womens-basketball-hall-of-fame/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=298",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=298",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/anderson-county/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=477",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=477",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/cades-cove/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=504",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=504",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/charles-warner-cansler/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=521",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=521",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/carter-mansion/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=593",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=593",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/clinton-desegregation-crisis/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=637",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=637",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/cove-lake-state-park/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/?p=707",
-   "status": 0,
-   "final": "https://tennesseeencyclopedia.net/?p=707",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://tennesseeencyclopedia.net/entries/isaac-dockery/",
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/alcoa-inc/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/alcoa-inc/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/appalachian-express-of-1910/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/appalachian-express-of-1910/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/baker-and-murray-architects/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/baker-and-murray-architects/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/blount-mansion/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/blount-mansion/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/capital-cities/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/capital-cities/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/charles-warner-cansler/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/charles-warner-cansler/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/clarence-brown/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/clarence-brown/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/cormac-mccarthy/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/cormac-mccarthy/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/fort-james-white/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/fort-james-white/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/fort-loudoun/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/fort-loudoun/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/gruetli/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/gruetli/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/james-white/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/james-white/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/jonesborough/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/jonesborough/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/knox-county/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/knox-county/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/knoxville-college/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/knoxville-college/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/knoxville-gazette/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/knoxville-gazette/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/knoxville-riot-of-1919/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/knoxville-riot-of-1919/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/knoxville/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/knoxville/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/loudon-county/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/loudon-county/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/mabry-hazen-house/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/mabry-hazen-house/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/norris-dam/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/norris-dam/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/norris-freeway/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/norris-freeway/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/norris/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/norris/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/overhill-cherokees/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/overhill-cherokees/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/peter-staub/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/peter-staub/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/publishing/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/publishing/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/roy-c-acuff/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/roy-c-acuff/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/rugby/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/rugby/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/sevier-county/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/sevier-county/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/swiss-settlers-knoxville/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/swiss-settlers-knoxville/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/tennessee-valley-authority/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/tennessee-valley-authority/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/the-scopes-trial/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/the-scopes-trial/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/thomas-hope/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/thomas-hope/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/university-of-tennessee/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/university-of-tennessee/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/westcott-james-edward-ed/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/westcott-james-edward-ed/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseeencyclopedia.net/entries/wnox/",
-   "status": 0,
+   "status": 200,
    "final": "https://tennesseeencyclopedia.net/entries/wnox/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://tennesseegenealogy.org/blount/brief-history-of-maryville-college/",
@@ -2199,69 +2204,69 @@
   },
   {
    "url": "https://torchbearer.utk.edu/2019/08/10-historic-buildings/",
-   "status": 0,
+   "status": 403,
    "final": "https://torchbearer.utk.edu/2019/08/10-historic-buildings/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://torchbearer.utk.edu/2019/09/trailblazer/",
-   "status": 0,
+   "status": 403,
    "final": "https://torchbearer.utk.edu/2019/09/trailblazer/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://torchbearer.utk.edu/2021/10/campus-icons",
-   "status": 0,
+   "status": 403,
    "final": "https://torchbearer.utk.edu/2021/10/campus-icons",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://trace.tennessee.edu/entities/publication/6d73fecd-d2a7-461f-b1ce-c405ba36c308",
-   "status": 0,
+   "status": 200,
    "final": "https://trace.tennessee.edu/entities/publication/6d73fecd-d2a7-461f-b1ce-c405ba36c308",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://trace.tennessee.edu/utk_gradthes/2669",
-   "status": 0,
-   "final": "https://trace.tennessee.edu/utk_gradthes/2669",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://trace.tennessee.edu/entities/publication/c89d7df8-548d-44ed-a106-0c8d051b7e77",
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://trace.tennessee.edu/utk_gradthes/60",
-   "status": 0,
-   "final": "https://trace.tennessee.edu/utk_gradthes/60",
-   "checked": "not checked: host not reachable from audit environment"
+   "status": 200,
+   "final": "https://trace.tennessee.edu/entities/publication/c8c756a6-ab74-40cf-84e5-e82d3cebcd87",
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://utsports.com/facilities/thompson-boling-arena-at-food-city-center/7",
-   "status": 0,
+   "status": 403,
    "final": "https://utsports.com/facilities/thompson-boling-arena-at-food-city-center/7",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://utsports.com/news/2010/11/12/Neyland_Statue_Dedicated_at_Stadium",
-   "status": 0,
+   "status": 403,
    "final": "https://utsports.com/news/2010/11/12/Neyland_Statue_Dedicated_at_Stadium",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://utsports.com/news/2012/3/28/Neyland_50_Facts_on_50th_Anniversary",
-   "status": 0,
+   "status": 403,
    "final": "https://utsports.com/news/2012/3/28/Neyland_50_Facts_on_50th_Anniversary",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://utsports.com/news/2013/9/24/a_legend_hits_92.aspx",
-   "status": 0,
+   "status": 403,
    "final": "https://utsports.com/news/2013/9/24/a_legend_hits_92.aspx",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://utsports.com/sports/womens-basketball/roster/coaches/pat-summitt/540",
-   "status": 0,
+   "status": 403,
    "final": "https://utsports.com/sports/womens-basketball/roster/coaches/pat-summitt/540",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://vimeo.com/153024382",
@@ -2583,21 +2588,21 @@
   },
   {
    "url": "https://www.easttnhistory.org/a-memorial-to-dr-bob-booker/",
-   "status": 0,
+   "status": 200,
    "final": "https://www.easttnhistory.org/a-memorial-to-dr-bob-booker/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.easttnhistory.org/wp-content/uploads/2025/02/A-Perfect-Mania.pdf",
-   "status": 0,
+   "status": 200,
    "final": "https://www.easttnhistory.org/wp-content/uploads/2025/02/A-Perfect-Mania.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.easttnhistory.org/wp-content/uploads/2026/04/Beneath-the-Gilding-William-Hardy.pdf",
-   "status": 0,
+   "status": 200,
    "final": "https://www.easttnhistory.org/wp-content/uploads/2026/04/Beneath-the-Gilding-William-Hardy.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.ebsco.com/research-starters/law/tennessee-valley-authority-v-hill",
@@ -2793,9 +2798,9 @@
   },
   {
    "url": "https://www.knoxfocus.com/archives/this-weeks-focus/fountain-city-staple-louis-restaurant-drive-celebrating-60th-year/",
-   "status": 0,
+   "status": 200,
    "final": "https://www.knoxfocus.com/archives/this-weeks-focus/fountain-city-staple-louis-restaurant-drive-celebrating-60th-year/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.knoxgarden.org/about",
@@ -3027,27 +3032,27 @@
   },
   {
    "url": "https://www.ncpedia.org/biography/kephart-horace-sowers",
-   "status": 0,
+   "status": 403,
    "final": "https://www.ncpedia.org/biography/kephart-horace-sowers",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.ncpedia.org/biography/masa-george",
-   "status": 0,
+   "status": 403,
    "final": "https://www.ncpedia.org/biography/masa-george",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.ncpedia.org/biography/white-hugh-lawson",
-   "status": 0,
+   "status": 403,
    "final": "https://www.ncpedia.org/biography/white-hugh-lawson",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.ncpedia.org/fontana-dam",
-   "status": 0,
+   "status": 403,
    "final": "https://www.ncpedia.org/fontana-dam",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.nga.org/governor/john-sevier/",
@@ -3071,7 +3076,8 @@
    "url": "https://www.nps.gov/grsm/historyculture/stories.htm",
    "status": 0,
    "final": "https://home.nps.gov/grsm/learn/historyculture/stories.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "not checked: host not reachable from audit environment",
+   "note": "status 000: timeout/connection error"
   },
   {
    "url": "https://www.nps.gov/grsm/historyculture/timeline.htm",
@@ -3081,9 +3087,9 @@
   },
   {
    "url": "https://www.nps.gov/grsm/learn/historyculture/biographies.htm",
-   "status": 0,
+   "status": 500,
    "final": "https://www.nps.gov/grsm/learn/historyculture/biographies.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://www.nps.gov/grsm/learn/historyculture/cades-cove-history.htm",
@@ -3107,7 +3113,8 @@
    "url": "https://www.nps.gov/grsm/planyourvisit/elkmont.htm",
    "status": 0,
    "final": "https://www.nps.gov/grsm/planyourvisit/elkmont.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "not checked: host not reachable from audit environment",
+   "note": "status 000: timeout/connection error"
   },
   {
    "url": "https://www.nps.gov/mapr/about-oak-ridge.htm",
@@ -3123,9 +3130,9 @@
   },
   {
    "url": "https://www.nps.gov/mapr/learn/historyculture/oakridge-displacement.htm",
-   "status": 0,
+   "status": 500,
    "final": "https://www.nps.gov/mapr/learn/historyculture/oakridge-displacement.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck)"
   },
   {
    "url": "https://www.nps.gov/mapr/learn/news/atomic-integration-photo-exhibit-on-african-american-life-during-manhattan-project-opens-feb-8.htm",
@@ -3195,9 +3202,9 @@
   },
   {
    "url": "https://www.nps.gov/places/happy-valley.htm",
-   "status": 0,
+   "status": 500,
    "final": "https://www.nps.gov/places/happy-valley.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://www.nps.gov/places/john-oliver-place.htm",
@@ -3239,7 +3246,8 @@
    "url": "https://www.nps.gov/places/oak-ridge-wayside-grove-center.htm",
    "status": 0,
    "final": "https://www.nps.gov/places/oak-ridge-wayside-grove-center.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "not checked: host not reachable from audit environment",
+   "note": "status 000: timeout/connection error"
   },
   {
    "url": "https://www.nps.gov/places/oak-ridge-wayside-happy-valley.htm",
@@ -3273,9 +3281,9 @@
   },
   {
    "url": "https://www.nps.gov/places/the-train-wye.htm",
-   "status": 0,
+   "status": 500,
    "final": "https://www.nps.gov/places/the-train-wye.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (sequential recheck, simple user agent)"
   },
   {
    "url": "https://www.nps.gov/places/why-preserve-daisy-town.htm",
@@ -3291,15 +3299,15 @@
   },
   {
    "url": "https://www.npshistory.com/publications/cuga/index.htm",
-   "status": 0,
+   "status": 200,
    "final": "https://www.npshistory.com/publications/cuga/index.htm",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.npshistory.com/publications/grsm/cla-newfound-gap-rd.pdf",
-   "status": 0,
+   "status": 200,
    "final": "https://www.npshistory.com/publications/grsm/cla-newfound-gap-rd.pdf",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.npshistory.com/publications/grsm/nr-roaring-fork-hd.pdf",
@@ -3657,27 +3665,27 @@
   },
   {
    "url": "https://www.wvlt.tv/2021/07/12/architect-old-citys-renaissance-makes-her-return-knoxville/?outputType=amp",
-   "status": 0,
+   "status": 200,
    "final": "https://www.wvlt.tv/2021/07/12/architect-old-citys-renaissance-makes-her-return-knoxville/?outputType=amp",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.wvlt.tv/2024/01/02/knoxvilles-longs-drug-store-close-after-67-years/",
-   "status": 0,
+   "status": 200,
    "final": "https://www.wvlt.tv/2024/01/02/knoxvilles-longs-drug-store-close-after-67-years/",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.wvlt.tv/content/news/Knoxville-opens-new-waterfront-park-401636146.html",
-   "status": 0,
+   "status": 200,
    "final": "https://www.wvlt.tv/content/news/Knoxville-opens-new-waterfront-park-401636146.html",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.wvlt.tv/content/news/Last-Kays-Ice-Cream-closes-in-South-Knoxville-466856833.html",
-   "status": 0,
+   "status": 200,
    "final": "https://www.wvlt.tv/content/news/Last-Kays-Ice-Cream-closes-in-South-Knoxville-466856833.html",
-   "checked": "not checked: host not reachable from audit environment"
+   "checked": "GET 2026-12-21 (after host allowlist update)"
   },
   {
    "url": "https://www.yahoo.com/news/slideshows/weigels-years-200918306.html",
