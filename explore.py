@@ -74,7 +74,7 @@ lorepins=[
  ('sunsphere','Lost fairgrounds','World’s Fair landmark; public park area.')]
 lp=[dict(slug=k,title=by[k]['title'],lat=pinlookup[k][0],lng=pinlookup[k][1],kind=typ,note=note) for k,typ,note in lorepins]
 (SITE/'assets'/'lore-pins-v4.json').write_text(json.dumps(lp))
-leaflet='<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>'
+leaflet='<link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css"><script src="/assets/vendor/leaflet/leaflet.js" defer></script>'
 page('/lore-map/','Knoxville mystery and lost places map','Public historical places associated with legends and bygone landmarks.',shell('Mystery & lost places map','Only approximate public landmark locations are shown. A ghost-story marker indicates folklore, not a supernatural finding.', '<div class="map-controls"><label for="lorefilter">Show</label><select id="lorefilter"><option value="">All locations</option><option>Ghost story</option><option>Lost landmark</option><option>Hidden history</option><option>Lost fairgrounds</option></select></div><div id="lore-map" class="explore-map" aria-label="Public landmark map"></div><p id="lorestatus" aria-live="polite">If maps are unavailable, use the list below.</p><div class="grid">'+''.join(f'<article class="card"><span class="eyebrow">{E(typ)}</span><h3>{storylink(k)}</h3><p>{E(note)}</p></article>' for k,typ,note in lorepins)+'</div>'),extra=leaflet)
 walks=[
  ('founders','Knoxville’s founding landscape','Start with the town’s earliest institutions; return to the public plaza.',['james-white','blount','market']),
