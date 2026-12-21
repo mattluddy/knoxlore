@@ -2,6 +2,39 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 4) — Every image clickable; 24 more articles expanded (Claude, cloud session)
+
+- Images, per Matt's direction:
+  - Images in articles and on gallery, museum, decade, time-machine and photo-lab pages open the full-size original in an in-page viewer (a dialog with Close, Escape, a backdrop click and an "Open original file" link). Without JavaScript the link opens the original file. If the original cannot load, the viewer falls back to the local copy.
+  - Preview images that stand for an article (story cards on the home page, archive and related lists; the home feature band; reading guides; reading lists) link to that article. Decade tiles link to their decade page.
+  - The home hero map opens the full 1871 map.
+  - The drag-to-compare sliders on /then-now/ are left unlinked so dragging still works.
+  - The code lives in photo(..., href=...) in build.py and image_tag(..., full=True) in explore.py, with a lightbox block at the end of site/assets/app-v11.js and .photo-link/.lightbox styles in style-v11.css. Cache-busters were bumped to phase1d.
+  - Tested in Chromium: no unlinked images on any page except the sliders and an empty upload preview on /community/. The viewer opens, closes and returns focus. axe WCAG A/AA reports 0 violations, including with the viewer open.
+- Rewrote 24 short articles from their cited sources:
+  - cormac, cumberland-creature, palmyra-plan, national-cemetery, mcclung, dempster.
+  - queen-theatre, old-city, crescent-bend, fouche-block, treaty, blairs-ferry.
+  - norris-dam, silent-film-knoxville, urb-renewal, barber-mcmurry, george-barber, caswell-baseball.
+  - neubert-springs, gordons-town-house, laura-cansler, sevier-county-origins, alcoa-industry, hoskins-library.
+  - Quotes were checked against the fetched sources.
+- Conflicts stated in the text rather than resolved:
+  - mcclung: the collection was established in 1919 or 1921; topics.tsv still says 1921.
+  - cormac: when McCarthy moved to El Paso.
+  - crescent-bend: built 1832 or 1834; the 27828 vs 2728 Kingston Pike address; museum since 1977 vs "most of the last 60 years".
+  - laura-cansler: who the first school served; her age at marriage.
+  - caswell-baseball: Satchel Paige.
+  - barber-mcmurry: Hoskins Library 1930 vs 1931.
+- Corrections:
+  - urb-renewal: the Delaney and Giovanni family homes were lost to urban renewal, not surviving.
+  - silent-film-knoxville: Aunt Sally Visits Knoxville was not described as promotional.
+  - norris-dam: Albert Kahn's actual role.
+  - gordons-town-house: what convinced Neely.
+  - neubert-springs: the gazebo is made of "twisted roots". The article is shorter because its only source is a caption.
+- Citations:
+  - annies-lucilles and ella-gurus gained two reachable KHP sources (When Downtown Was Dead; the Knoxville Music Guide) alongside the now-private KHP post, which stays flagged.
+  - Note: the Tennessee Encyclopedia URL for Barber & McMurry uses the slug "baker-and-murray-architects" but serves the right entry.
+- Checks: build, export, validate_phase1 and validate_v11 (0 errors), seo_audit (no issues), browser_smoke (33 checks, 0 issues), node --check.
+
 ## 2026-12-21 (part 3) — 24 more articles expanded, 267 source labels (Claude, cloud session)
 
 - Rewrote 24 short articles from their cited sources only: louis-drive-in, oak-ridge-jackson-square, market-square-mall, kay-ice-cream, brown-case, fox-case, missing, knauffl, vestal, beaumont, gallows-reanimation, caves, cavetts, ramsey, joseph-delaney, old-north, conjure, catherine-wiley, mabry-feud, blue-cat, fourth-gill, riot, haley, manning.

@@ -47,7 +47,7 @@ tiles=[]
 for d,(name,desc) in decade_titles.items():
  ts=decade_items[d]; key=decade_visual(d)
  if not ts:continue
- visual=photo(key) if key else ''
+ visual=photo(key,href=decade_link(d)) if key else ''
  tiles.append(f'<article class="decade-tile">{visual}<div class="decade-tile-copy"><span class="decade-year">{d}s</span><h2><a href="{decade_link(d)}">{E(name)}</a></h2><p>{E(desc)}</p><a class="decade-open" href="{decade_link(d)}">Explore {len(ts)} stories →</a></div></article>')
 body='<div class="shell"><div class="decade-banner"><p class="eyebrow">Knoxville through time</p><h1>Find the Knoxville<br><em>you remember.</em></h1><p>Browse the archive by decade — from historic photographs and city landmarks to diners, malls, music venues and neighborhood memories.</p><a class="btn" href="/timeline/">See the full timeline ↗</a></div><div class="section"><p class="small">Stories appear in the decade of their catalogued anchor date, which may be an opening, construction, closure or other documented event. Photographs may show the same place in a later period; check each caption.</p><div class="decade-grid">'+''.join(tiles)+'</div></div><section class="section"><div class="sectionhead"><h2>Before 1900</h2><a href="/timeline/">All historical dates ↗</a></div>'+grid([by[k] for k in ['james-white','map1871','great-fire']],featured=True)+'</section></div>'
 page('/decades/','Knoxville by decade','Explore Knoxville and East Tennessee history by decade, from the 1900s through recent years.',body)

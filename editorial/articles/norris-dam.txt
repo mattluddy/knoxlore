@@ -1,11 +1,25 @@
-Norris Dam is the foundational engineering project of the Tennessee Valley Authority, built on the Clinch River beginning in 1933 and completed in 1936. It was named for United States Senator George Norris, a strong supporter of public power and broader regional development. Federal proposals for a dam at Cove Creek preceded TVA itself.
+Norris Dam was the first hydroelectric project of the Tennessee Valley Authority. According to the Tennessee Encyclopedia, work began in October 1933 and was finished in March 1936, on the Clinch River in Anderson County. The dam was named for Senator George Norris of Nebraska, whom the encyclopedia describes as a progressive Republican who "for eleven years had kept alive a vision of public power in the Tennessee Valley." That persistence paid off during the first hundred days of the Roosevelt administration, when Congress created the TVA.
 
-## Design and the New Deal
+## A dam planned before TVA
 
-The dam was intended as part of a coordinated system for power generation, flood management and regional development. Architectural planning involved Roland Wank; industrial architect Albert Kahn also played a role in the design's development. Its form reflects the modern industrial and public architecture associated with the New Deal.
+The encyclopedia notes that the dam's engineering predates the TVA. In 1927 the Bureau of Reclamation drew plans for a dam at Cove Creek on the Clinch River, which would make the government-owned Wilson Dam at Muscle Shoals, Alabama, further downstream on the Tennessee River, more efficient. When the TVA was created, it inherited both Wilson Dam and the site drawings for Cove Creek Dam, as Norris was then called. Congress also told the agency to begin construction as soon as possible to relieve unemployment in the region.
+
+The Tennessee Encyclopedia describes the finished structure as a straight concrete gravity-type dam, 1,860 feet long, 265 feet high and 208 feet thick at the base. Two 50,000-kilowatt generators sit in a powerhouse on the right side of the dam face. Construction cost about $36 million, including the purchase of reservoir lands.
+
+## Roland Wank and a modern look
+
+The encyclopedia credits the dam's appearance to Roland Wank (1898-1970), a Hungarian-born architect and the TVA's first chief architect. Wank thought the Bureau of Reclamation's design looked unimaginative and heavy. He proposed recasting the dam's elements as sculpture, so that the powerhouse and spillway face formed one composition. Applied ornament gave way to careful massing, well-proportioned window openings and the texture left in the concrete by the formwork boards. The engineers were not pleased with his result.
+
+The industrial architect Albert Kahn was asked to choose between the original design and Wank's proposal. According to the encyclopedia, Kahn voted for Wank's scheme and the TVA Board upheld that choice. That decision set the TVA on a course of modern design that would mark all of the authority's projects through the end of the 1950s.
+
+At Wank's insistence, the landscaping, approach road and overlooks were carefully studied, and visitors were invited into the powerhouse, where a reception room held displays and staff explained how the dam worked. The encyclopedia says the inscription "Built for the People of the United States" is set prominently inside this and all other TVA projects.
+
+## The town of Norris
+
+A separate Tennessee Encyclopedia entry describes the town of Norris, built by TVA in 1933 to house the dam's construction workers and now a historic district on the National Register of Historic Places. TVA board chairman Arthur E. Morgan insisted that its houses resemble the region's vernacular architecture, and every home was wired for electric heat. The encyclopedia calls Norris the first self-contained town in the United States to use Ebenezer Howard's greenbelt principles. After World War II, Congress demanded that the town support itself or be sold, and on June 15, 1948, it was sold at public auction for $2.1 million.
 
 ## A landscape transformed
 
-The reservoir and new infrastructure required far more than concrete and machinery. Families and communities were displaced as the project acquired land and transformed the valley. The planned town of Norris, constructed to house workers, represents another part of this history. The changes were both material and social, and their benefits and costs were not distributed evenly.
+The reservoir also meant moving people off the land it flooded. The Tennessee Encyclopedia does not describe that process itself, but it lists a book-length study of it as suggested reading: Michael J. McDonald and John Muldowny's TVA and the Dispossessed: The Resettlement of Population in the Norris Dam Area (1982).
 
-Today the dam, reservoir, town and state park provide different ways to study the legacy. TVA facilities and restricted areas should be viewed only from designated public locations.
+Today the dam, the reservoir and the town offer different ways to study this legacy. TVA facilities and restricted areas should be viewed only from designated public locations.

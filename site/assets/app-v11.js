@@ -80,3 +80,26 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')menus.filter(m=>m.op
 const choose=$('#choose-story'),interest=$('#story-interest'),output=$('#discovery-result');
 if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=>{let candidates=$$('[data-discovery-item]').filter(x=>(!interest.value||x.dataset.discoveryItem===interest.value)&&(!$('#discover-unread')?.checked||!completed.has(x.dataset.slug)));if(candidates.length>1)candidates=candidates.filter(x=>x.dataset.slug!==previous);output.replaceChildren();if(!candidates.length){output.textContent='No unread stories match. Try another subject or include stories already read.';return}const item=candidates[Math.floor(Math.random()*candidates.length)];previous=item.dataset.slug;output.append(item.firstElementChild.cloneNode(true));output.querySelector('h3 a')?.focus()})}
 })();
+(()=>{
+ // Full-size image viewer for photos linked with data-lightbox. Without JS (or with a modifier key) the link opens the original file.
+ if(typeof HTMLDialogElement!=='function')return;
+ document.addEventListener('click',e=>{
+  const a=e.target.closest&&e.target.closest('a[data-lightbox]');
+  if(!a||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  e.preventDefault();
+  const thumb=a.querySelector('img'),d=document.createElement('dialog');d.className='lightbox';d.setAttribute('aria-label','Full-size image');
+  const img=document.createElement('img');img.alt=thumb?thumb.alt:'';
+  const status=document.createElement('p');status.className='lightbox-status';status.textContent='Loading full-size image…';
+  const bar=document.createElement('div');bar.className='lightbox-bar';
+  const open=document.createElement('a');open.href=a.href;open.textContent='Open original file ↗';open.target='_blank';open.rel='noopener';
+  const close=document.createElement('button');close.type='button';close.className='lightbox-close';close.textContent='Close';
+  bar.append(open,close);d.append(status,bar);document.body.append(d);
+  img.onload=()=>{status.replaceWith(img)};
+  img.onerror=()=>{if(thumb&&img.src!==thumb.currentSrc){img.src=thumb.currentSrc}else{status.textContent='The full-size image could not be loaded.'}};
+  img.src=a.href;
+  close.onclick=()=>d.close();
+  d.addEventListener('click',ev=>{if(ev.target===d)d.close()});
+  d.addEventListener('close',()=>{d.remove();a.focus()});
+  d.showModal();close.focus();
+ });
+})();
