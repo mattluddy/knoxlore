@@ -2,6 +2,17 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 — Accessibility and Lighthouse pass (Claude, cloud session)
+- Ran axe-core (WCAG 2.0/2.1 A and AA rules) on 27 page types at 390px and 1440px: 0 violations. axe was sanity-checked against a page with planted errors. Its "could not determine" contrast items were the homepage hero (text over a gradient); measured from screenshots with the text hidden, the weakest hero text is about 8:1.
+- Ran Lighthouse (mobile, local server) on /, /archive/, /stories/kress-building/, /guides/, /map/. Fixed what it found:
+  - Heading order: 23 listing pages jumped from h1 to h3 card titles. build.py page() now inserts a visually hidden h2 (Stories / Events / Reading guides / Experiences) before the first list when that happens; /discovery/ gets "Your next story". No page now skips a heading level.
+  - Touch targets: story table-of-contents links were 16px tall; now at least 24px (appended to style-v11.css).
+  - Homepage LCP 4.0s -> 2.4s: added site/assets/photos/map1871-640.webp (81 KB, downscaled from the 960px local copy) and a srcset on the hero; recorded as a variant in editorial/local-images.json.
+  - CSS cache-buster bumped to ?v=phase1c.
+- Result: accessibility 100 on all four re-tested pages; performance 98-100. /map/ scored 92 here only because this sandbox blocks unpkg/OSM (console errors and a layout shift when the map box is hidden); not re-tested with the network.
+- Verified: build, export, validate_phase1, validate_v11 0 errors; seo_audit clean; browser_smoke 33 checks 0 issues; node --check on all JS.
+- NOT tested: real phones, Safari/Firefox, screen readers, the live site (knoxlore.com not reachable from this sandbox).
+
 ## 2026-12-20 (night, part 13) — Morristown, Greeneville, Newport expanded (Claude)
 - Each expanded only from its linked web source (Downtown Morristown page; American Battlefield Trust page; City of Newport history page), attributed in the text. PDFs (NPS reports, National Register nominations) were NOT read, so their claims in the older paragraphs are unchanged and unverified by me.
 - Newport: the city page contradicts itself (established 1893 vs header "Founded in 1903"; Cocke County 1783 vs the article's 1797 from the General Assembly). The article reports the conflict and states 1797 only as the existing claim; verify against the legislative record.

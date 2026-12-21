@@ -10,7 +10,16 @@
     "source": "https://commons.wikimedia.org/wiki/File:1-birds-eye-view-knoxville-1871-tn1.jpg",
     "remote": "https://upload.wikimedia.org/wikipedia/commons/c/ce/1-birds-eye-view-knoxville-1871-tn1.jpg",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/1-birds-eye-view-knoxville-1871-tn1.jpg/960px-1-birds-eye-view-knoxville-1871-tn1.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/map1871-640.webp",
+        "width": 640,
+        "height": 511,
+        "bytes": 81656,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   },
   "map1886": {
     "path": "/assets/photos/map1886.webp",
