@@ -341,3 +341,13 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 - Footer links to NOL Media Group (nolmg.com) and KnoxBeat (knoxbeat.com).
 - No invented history, quotes, photos or citations. No live email, tracking, payments or backend without Matt's approval.
 - Workflow: edit editorial/ and generator scripts, never hand-edit site/; run build, export, both validators, qa/browser_smoke.py; commit; Cloudflare Pages deploys site/ from main. Roll back by reverting the merge commit.
+
+## 2026-12-21 (part 15) — overnight content push
+
+- Home page subject and decade tiles now carry credited photo backgrounds.
+- 65 new stories across seven rounds (Knoxville History Project, Tennessee Encyclopedia, NPS/National Register sources); site now 451 stories.
+- About 100 short articles expanded from their cited sources plus new ones; source conflicts stated in text (e.g. Kuwohi tower 1955/1959, convict-lease end 1895/1896, Pizza Palace 1960/1961).
+- Ed Westcott story rewritten from three sources; Howell Nurseries set to 44 acres per the garden; Emory Place postmaster named James J. Ashe (Matt's call).
+- Civic Coliseum wording changed to KHP's exact phrase ("without regard to social segregation").
+- Stories drafted with Wikipedia as a source were re-sourced or dropped; relative source URLs in eight Tennessee Encyclopedia stories fixed.
+- Wikimedia Commons lead photos added for further stories.
