@@ -2,6 +2,18 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 13) — 38 Library of Congress lead photos (Claude, cloud session)
+
+**Done**
+- tile.loc.gov added to the research environment (swapped for the redundant npshistory.com) so Library of Congress images can be downloaded.
+- Two agents searched the Library of Congress for the 244 stories with no lead photo that were not already queued for Commons. 46 candidates staged; 8 dropped on review (treaty duplicate of james-white, unreadable fort-dickerson map, blue-cat and knoxville-department-stores not the subject, coal-creek-war 1910 child-labour photo, jackson-sevier-feud monument, cracked jonesborough panorama, robert-neyland stadium). 38 added.
+- Only items whose LoC record says "No known restrictions on publication" or public domain (Highsmith, Detroit Publishing, FSA/OWI incl. TVA, HABS/HAER, NCLC/Hine, Bain, Margolies, Sanborn). Rights wording recorded in staging; credits link to the LoC item page; license_url points to https://www.loc.gov/legal/.
+- images.json first field for these is "LoC <item id>" (not a Commons file); local-images.json carries path, credit, source and remote URL.
+- Built and committed from a separate worktree so the still-running Commons photo agent's uncommitted edits were not included.
+
+**Verified (actually run)**
+- Every photo checked by eye on a contact sheet; build, export, both validators, seo_audit, browser_smoke (33 checks, 0 issues, served from the worktree), node --check.
+
 ## 2026-12-21 (part 12) — 24 more new stories, third round (Claude, cloud session)
 
 **Done**
