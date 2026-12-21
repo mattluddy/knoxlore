@@ -104,10 +104,10 @@ def page(path,title,desc,body,extra='',schema=None):
   _m=re.search(r'/assets/photos/([^"\'/]+)\.webp',body)
   if _m:image_key=next((k for k,v in local_images.items() if v.get('path')=='/assets/photos/'+_m.group(1)+'.webp'),None)
  share=local_images.get(image_key) if image_key else None
- shareimg=D+share['path'] if share else D+'/assets/share-card.png'
+ shareimg=D+share['path'] if share else D+'/assets/share-card.jpg'
  sharealt=image_data(image_key)[1] if share else 'KnoxLore: Knoxville history, legends and mysteries'
  share_tags=f'<meta property="og:image" content="{E(shareimg,quote=True)}"><meta property="og:image:alt" content="{E(sharealt,quote=True)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title,quote=True)}"><meta name="twitter:description" content="{E(desc,quote=True)}"><meta name="twitter:image" content="{E(shareimg,quote=True)}"><meta name="twitter:image:alt" content="{E(sharealt,quote=True)}">'
- share_tags+=(f'<meta property="og:image:width" content="{share["width"]}"><meta property="og:image:height" content="{share["height"]}"><meta property="og:image:type" content="image/webp">' if share else '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png">')
+ share_tags+=(f'<meta property="og:image:width" content="{share["width"]}"><meta property="og:image:height" content="{share["height"]}"><meta property="og:image:type" content="image/webp">' if share else '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg">')
  if schema and schema.get('@type')=='Article':
   if image_key:schema['image']=[shareimg]
   schema['description']=desc
