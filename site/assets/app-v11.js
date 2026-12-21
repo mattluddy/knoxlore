@@ -14,12 +14,13 @@ function filter(){
   const y=year(card),len=+card.dataset.length,e=era?.value;
   const hay=normalize(card.textContent+(full?.checked&&index?' '+(index[card.dataset.slug]||''):''));
   const show=words.every(w=>hay.includes(w))&&(!c?.value||card.dataset.confidence===c.value)&&(!s?.value||card.dataset.category===s.value)&&(!e||(e==='unknown'?y===null:y!==null&&(e.startsWith('d')?y>=+e.slice(1)&&y<+e.slice(1)+10:y>=+e&&y<+e+100)))&&(!depth?.value||(depth.value==='feature'?len>=500:depth.value==='article'?len>0&&len<500:!len))&&(!unread?.checked||!completed.has(card.dataset.slug))&&(!photo?.checked||card.dataset.photo==='1');
+  if(show&&words.length){const t=normalize(card.querySelector('h3')?.textContent||''),tw=t.split(/[^a-z0-9]+/);let sc=0;for(const w of words){if(t.includes(w))sc+=10;if(tw.includes(w))sc+=3;if(t.startsWith(w))sc+=2;if(!t.includes(w)&&normalize(card.textContent).includes(w))sc+=4;else if(!t.includes(w))sc+=1}card.dataset.score=String(sc)}else delete card.dataset.score;
   card.hidden=!show;n+=Number(show);
   card.dataset.readItem=String(completed.has(card.dataset.slug))
  }
  if(count)count.textContent=n+' '+(n===1?'story':'stories')+' found'+(full?.checked&&!index?' · article text loading or unavailable':'');
  if($('#no-results'))$('#no-results').hidden=Boolean(n);
- if(sort&&cards.length){const list=original.slice();switch(sort.value){case'alpha':list.sort((a,b)=>a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent));break;case'old':list.sort((a,b)=>(year(a)??9999)-(year(b)??9999));break;case'new':list.sort((a,b)=>(year(b)??-1)-(year(a)??-1));break;case'long':list.sort((a,b)=>+b.dataset.length-+a.dataset.length);break;case'latest':list.reverse();break}for(const card of list)card.parentElement.appendChild(card)}
+ if(sort&&cards.length){const list=original.slice();switch(sort.value){case'alpha':list.sort((a,b)=>a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent));break;case'old':list.sort((a,b)=>(year(a)??9999)-(year(b)??9999));break;case'new':list.sort((a,b)=>(year(b)??-1)-(year(a)??-1));break;case'long':list.sort((a,b)=>+b.dataset.length-+a.dataset.length);break;case'latest':list.reverse();break;default:if(words.length)list.sort((a,b)=>(+b.dataset.score||0)-(+a.dataset.score||0))}for(const card of list)card.parentElement.appendChild(card)}
 }
 async function update(){if(full?.checked&&!index){if(!loading){loading=fetch('/assets/search-index-v11.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>index=data).catch(()=>null)}filter();await loading}filter()}
 const params=new URLSearchParams(location.search);
