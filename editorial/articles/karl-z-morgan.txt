@@ -14,7 +14,17 @@ A profile from the Atomic Heritage Foundation, adapted from Morgan's oral histor
 
 According to the profile, Morgan joined the health physics group at the University of Chicago in 1943 as part of the Manhattan Project. The group studied the effects of radiation on the body and developed new ways of measuring radiation, and it moved to Oak Ridge the following year to help set up a radiation safety program at the new facility. There, the profile says, Morgan was responsible for worker safety and set up programs and tools to limit radiation exposure. The profile's text dates his directorship from 1944 to 1972, matching the encyclopedia, though its timeline lists 1943 as the starting year.
 
-The profile also states that Morgan oversaw some human experiments to determine the effects of plutonium radiation on the body. It gives no further detail, and neither does the encyclopedia entry used here.
+The profile also states that Morgan oversaw some human experiments to determine the effects of plutonium radiation on the body. Neither source gives further detail.
+
+## The team that moved to Oak Ridge
+
+A 2017 Atomic Heritage Foundation article on health physics and nuclear medicine in the Manhattan Project explains where the field's name came from. It says a group was formed at the University of Chicago under Ernest Wollan, a cosmic ray physicist, to study radiation and protect coworkers from it, and that the term "health physics" arose partly from the project's secrecy and partly because it was mostly physicists working on problems of health.
+
+According to the same article, Wollan's team, which included Parker, Morgan, Carl Gamertsfelder and Jim Hart, then moved to Oak Ridge. The rest of the team set up a radiation safety program that emphasized film badges and "a system of behavior to help decrease risk." Morgan began small studies of the effects of plutonium, then known only in microscopic quantities. Parker, Gamertsfelder and Hart left for Hanford in 1944, while Morgan stayed.
+
+## Remembered by a trainee
+
+An Atomic Heritage Foundation oral history with Louis Turner offers a glimpse of Morgan. Turner recalls being sent to Oak Ridge to learn to be "a health instrument person," and meeting Morgan there. He names Parker and Morgan as "the leading exponents" of work permits and radiation tolerances.
 
 ## A later critic
 
