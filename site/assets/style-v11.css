@@ -337,3 +337,10 @@ header .brand small{display:block;position:static;float:none;margin:9px 0 0;padd
 .card>.yearplate b{font-size:clamp(2.6rem,4vw,3.6rem);text-shadow:0 2px 12px #0006}
 .card>.photo img,.card>.yearplate{height:150px}
 @media(max-width:650px){.card>.photo img,.card>.yearplate{height:140px}}
+.nostalgia-grid>a[style],.categorygrid a[style]{position:relative;isolation:isolate;background:#1e352d;color:#fff8e7;overflow:hidden}
+.nostalgia-grid>a[style]::before,.categorygrid a[style]::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--bg) center/cover;filter:sepia(.25) saturate(.8);transition:transform .4s}
+.nostalgia-grid>a[style]::after,.categorygrid a[style]::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#13261f40 0%,#13261fd9 80%)}
+.nostalgia-grid>a[style]:hover::before,.categorygrid a[style]:hover::before{transform:scale(1.05)}
+.categorygrid a[style]{justify-content:flex-end;display:flex;flex-direction:column}
+.categorygrid a[style] strong,.categorygrid a[style] span,.categorygrid a[style] .arrow{color:#fff8e7}
+@media(prefers-reduced-motion:reduce){.nostalgia-grid>a::before,.categorygrid a::before{transition:none}}
