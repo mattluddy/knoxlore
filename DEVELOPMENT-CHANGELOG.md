@@ -2,6 +2,15 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-20 (night, part 11) — SEO and performance pass (Claude)
+- Added qa/seo_audit.py (static audit of site/: titles, descriptions, canonical, h1 count, OG tags, image alt/dimensions/lazy loading, duplicates, sitemap coverage). Baseline: all 414 pages already had titles, descriptions, canonical, one h1, OG tags and sitemap entries, no duplicate titles or descriptions. Found 40 titles over 70 chars and 45 meta descriptions over 170.
+- build.py now clips only the <title>, meta description and og:description (titles over 70 chars drop the " | KnoxLore" suffix, then clip at a word boundary; descriptions clip to 160 with an ellipsis). On-page text and JSON-LD keep the full wording. After the change the audit reports no issues.
+- Validated all 414 JSON-LD blocks parse and have @type.
+- Added site/_headers (written by build.py): nosniff, strict-origin-when-cross-origin referrer policy, Permissions-Policy (geolocation self only, for the optional walks GPS), 7-day cache on /assets/photos/*. No CSP (Leaflet loads from unpkg.com). JS/CSS caching left at the platform default because some files are edited in place without renaming.
+- Removed 11 unreferenced old assets (style-v5/v7/v8/v9/v10, app-v4/v7/v10, explore-v5, map-v3, search-index-v7). search-index-v10.json kept (still referenced somewhere in the repo's python).
+- Homepage weight checked locally: about 820 KB of images, hero uses fetchpriority=high, below-fold images lazy, CSS 38 KB, JS 8 KB.
+- NOT tested: Lighthouse / real Core Web Vitals, whether Cloudflare Pages serves the _headers rules as written (verify with curl -I after deploy), Google Search Console or rich-result validation, mobile network speed.
+
 ## 2026-12-20 (night, part 10) — Phase 2: reading-list trails on story pages (Claude)
 - Story pages that belong to a curated reading list (116 of 306) now show "Continue this reading list": list title, position (story N of M), and previous/next story links; up to two lists per story. Implemented as a post-step at the end of lists.py (lists are defined after story pages are written); idempotent per build; styles appended to site/assets/style-v11.css.
 - Tested: rebuild, validate_phase1 and validate_v11 0 errors (internal links valid), smoke test 0 issues, desktop 1200 and phone 390 render with no overflow, links checked on /stories/staubs/.
