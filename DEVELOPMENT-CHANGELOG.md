@@ -2,6 +2,16 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 11) — 24 more new stories (Claude, cloud session)
+
+**Done**
+- Second research round from leads found in part 10. 24 new stories (362 total): hattie-love, arbeely-family, sultana-monument, first-breweries, ymca-spy, flatt-scruggs-wrol, jesse-owens-bandleader, bicentennial-park, knoxville-iron-company-v-harbison, museum-of-appalachia, archie-campbell, johnson-bible-college, fort-southwest-point, hopecote, village-of-concord, gobblers-knob, freels-cabin, luther-brannon-house, george-jones-memorial-church, y-12-beta-3, knoxville-bicycle-boom, john-litton-farmsteads, avent-cabin, carter-shields-cabin.
+- Notes: the YMCA spy arrest was 1944 (the KHP URL's 2015 is the publication date). Bicentennial Park leaves out a later owner's criminal case entirely. Sultana death tolls are given as the source's range, not one figure. Source conflicts are stated in the text.
+- Skipped as out of scope or duplicates: Tennessee Knitting Mills (Columbia), Arrowmont (covered by pi-beta-phi-settlement-school), Battle of Knoxville (fort-sanders), 1919 riot (riot), Scenic Drive (sequoyah-hills).
+
+**Verified (actually run)**
+- Quote check against fetched sources (remaining flags were mis-paired quote marks); build, export, both validators, seo_audit, browser_smoke (33 checks, 0 issues), node --check.
+
 ## 2026-12-21 (part 10) — Ten new stories (Claude, cloud session)
 
 **Done**
