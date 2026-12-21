@@ -127,10 +127,14 @@ for cat,p in paths.items():
  ts=[t for t in T if t['section']==cat]
  page('/'+p+'/',f'{cat} in Knoxville',f'Explore sourced {cat.lower()} stories, places and historical records from Knoxville and East Tennessee.',f'<div class="shell"><div class="pagehead"><div class="eyebrow">Explore the archive</div><h1>{E(cat)}</h1><p>{len(ts)} stories from Knoxville and the surrounding region.</p>{category_intro(cat)}</div>{filters(ts,False)}</div>')
 labels={'Documented':'The central historical claim is supported by the linked sources. Unanswered questions and interpretations remain separate.','Disputed':'Sources support aspects of this subject, but the specific location, interpretation or account remains uncertain.','Legend/Unverified':'The existence of a story or tradition is not evidence that the purported supernatural event, creature or hidden feature is real.'}
+source_titles=json.loads((ED/'source-titles.json').read_text()) if (ED/'source-titles.json').exists() else {}
 def source_item(u):
  host=urlparse(u).netloc.replace('www.','');name=urlparse(u).path.strip('/').split('/')[-1]
  label=re.sub(r'[-_]+',' ',name).removesuffix('.pdf')[:95]
  if not label or re.fullmatch(r'[0-9a-f -]{16,}',label,re.I):label='Original record'
+ if u.split('#')[0] in source_titles:
+  dead=source_status.get(u.split('#')[0]) in (404,410)
+  return f'<li><a href="{E(u,quote=True)}">{E(source_titles[u.split(chr(35))[0]])}</a>'+(' <span class="source-alert">Not reachable at last check</span>' if dead else '')+'</li>'
  dead=source_status.get(u.split('#')[0]) in (404,410)
  return f'<li><a href="{E(u,quote=True)}">{E(host)} — {E(label)}</a>'+ (' <span class="source-alert">Not reachable at last check</span>' if dead else '')+'</li>'
 source_status={}
