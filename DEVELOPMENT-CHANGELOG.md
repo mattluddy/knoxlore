@@ -2,6 +2,21 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 10) — Ten new stories (Claude, cloud session)
+
+**Done**
+- Matt asked for the ten strongest missing stories to be written, then said to add them on a branch for his review. New slugs: kid-curry, mountain-dew, lady-in-white, lost-in-the-smokies, jackson-sevier-feud, knoxville-girl, gem-theatre-vine, hank-williams-last-night, butcher-bank-collapse, strong-hall-ghost (rows appended to editorial/topics.tsv, bodies in editorial/articles/).
+- Each is about 690 words, written only from sources that were opened and read; conflicts between sources are stated in the text. Open checks: Kid Curry officers' fate (1901 vs 1914; check 1901 papers); Gem Theatre address, move and demolition dates; first "Knoxville Girl" record year; Hartman building still standing (undated KHP page); C.H. Butcher Jr. sentence length.
+- Reading guides: each new slug added to one guide (city-events, industry, folklore x2, case-records, founding-statehood, recorded-music x2, difficult-history, fairs).
+- guides.py and discovery.py now use len(T) instead of a hardcoded 306.
+- export_v11.py also refreshed one Photo-Credits caption (ayres-hall) to match current image metadata.
+
+**Verified (actually run)**
+- build.py, export_v11.py, validate_phase1.py, validate_v11.py (0 errors; 316 topics, 424 pages), qa/seo_audit.py (0 issues, all pages in sitemap), node --check on site/assets/*.js.
+
+**Not tested**
+- qa/browser_smoke.py: Playwright is not installed in this environment.
+
 ## 2026-12-21 (part 9) — Tip form connected to Cloudflare (Claude, cloud session)
 
 **Done**

@@ -18,7 +18,7 @@ def editorial_connections(k,rel):
 def guide_list(gs):
  return '<div class="guide-grid">'+''.join(f'<article class="guide-tile"><h3><a href="{guide_url(slug)}">{E(title)}</a></h3><p>{E(desc)}</p><a class="guide-open" href="{guide_url(slug)}">Read {len(keys)} connected stories →</a></article>' for title,slug,desc,keys in gs)+'</div>'
 def render_guides():
- body='<div class="shell"><div class="pagehead"><h1>Historical reading guides</h1><p>Follow connected stories through Knoxville and East Tennessee. These editorial guides bring together all 306 entries by subject, crossing the archive’s categories and decades.</p></div>'+guide_list(reading_guides)+'</div>'
+ body='<div class="shell"><div class="pagehead"><h1>Historical reading guides</h1><p>Follow connected stories through Knoxville and East Tennessee. These editorial guides bring together all '+str(len(T))+' entries by subject, crossing the archive’s categories and decades.</p></div>'+guide_list(reading_guides)+'</div>'
  page('/guides/','Knoxville historical reading guides','Curated reading guides connecting every story in the Knoxville and East Tennessee archive.',body)
  for title,slug,desc,keys in reading_guides:
   ts=[by[k] for k in keys]
