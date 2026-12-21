@@ -23,10 +23,14 @@ for f in SITE.rglob('*.html'):
  d=Doc();d.feed(f.read_text());docs[f.resolve()]=d
  for k,v in Counter(d.ids).items():
   if v>1:errors.append(f'{f}: duplicate id {k}')
+ if f.name=='404.html':
+  if 'name="robots" content="noindex"' not in f.read_text():errors.append('404.html: missing noindex')
+  continue
  if len(d.canon)!=1:errors.append(f'{f}: invalid canonical')
 def canonical_path(f):
  return '/'+str(f.relative_to(SITE)).removesuffix('index.html')
-expected={canonical_path(f) for f in docs}
+expected={canonical_path(f) for f in docs if f.name!='404.html'}
+if not (SITE/'404.html').exists():errors.append('missing 404.html')
 sitemap=ET.parse(SITE/'sitemap.xml')
 urls=[urlparse(x.text).path for x in sitemap.iter() if x.tag.endswith('loc')]
 if set(urls)!=expected or len(urls)!=len(expected):errors.append(f'Sitemap discrepancy: {set(urls)^expected}')

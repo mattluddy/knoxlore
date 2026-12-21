@@ -1,5 +1,15 @@
-A 1939 photograph preserved by the National Archives records the buildings and terrain of Morganton, a former river port west of Greenback. Commissioned by the Tennessee Valley Authority, the image offers a view of a settlement that later disappeared beneath Tellico Reservoir.
+Morganton was a river town on the Little Tennessee River in Loudon County that no longer exists above water. Two 1939 photographs taken by the Tennessee Valley Authority, now held by the National Archives and reproduced on Wikimedia Commons, are among the surviving records of the place before Tellico Reservoir covered it.
 
-## A photograph before the reservoir
+## What the archival records say
 
-The image predates the reservoir by several decades. Its original archival identifier, 281093, makes it possible to trace the record rather than rely on unidentified photographs shared online. A second cataloged TVA view is associated with identifier 280847. The photograph's date should not be confused with the date of inundation, which took place around 1979–1980. Morganton's history belongs to the broader story of river commerce, public infrastructure and the communities displaced by reservoir projects. Its former site is not an invitation to dive, trespass or disturb archaeological remains.
+The National Archives catalog record for one image, titled "Morganton Village," describes Morganton as "a 19th-century port on the Little Tennessee River in Loudon County west of Greenback." The record dates the photograph to 1939 and credits the Tennessee Valley Authority, with the agency's Information Office as the record creator. It is cataloged under National Archives Identifier 281093, within Record Group 142, the records of the Tennessee Valley Authority, in a series called the Kodak Negative File. The record gives the holding office as NARA's Southeast Region in Atlanta.
+
+A second 1939 TVA view, a small GIF uploaded to Wikimedia Commons in 2010, carries the archival identifier 280847 and the original title "Panorama of town, 1939." Its description says the town was "photographed in 1939 by the Tennessee Valley Authority as part of the Fort Loudoun Dam project," and that Morganton was "once located on the banks of the Little Tennessee River just west of modern Greenback."
+
+## When the town went under
+
+The two descriptions do not agree on the date of inundation. The National Archives record says the community "was submerged by Tellico Reservoir beginning in 1980." The description on the second image says Morganton "was submerged by the waters Tellico Lake in 1979." This article does not choose between them; the photographs themselves were made some four decades earlier, and their 1939 date should not be confused with the date the water rose.
+
+## Using the photographs
+
+Because both images carry National Archives identifiers, a reader can trace them back to their catalog records rather than relying on unlabeled copies circulating online. The records identify the images by title and date but do not describe their contents in detail, so anything beyond that should come from looking at the photographs themselves. Morganton's story belongs to the broader history of river commerce, public works and the communities displaced by reservoir projects. Its former site is not an invitation to dive, trespass or disturb archaeological remains.

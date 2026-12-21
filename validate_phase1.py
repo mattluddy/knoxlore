@@ -20,6 +20,7 @@ for key,r in images.items():
  if not p.read_bytes().startswith(b'RIFF') or p.read_bytes()[8:12]!=b'WEBP':errors.append(f'Invalid WebP {key}')
  if not r['source'] or not r['license'] or (r['license'].startswith('CC BY') and (not r['artist'] or not r['license_url'])):errors.append(f'Invalid credit {key}')
 for f in SITE.rglob('*.html'):
+ if f.name=='404.html': continue  # not-found page: noindex, no canonical/og:url by design (checked in validate_v11)
  d=Doc();d.feed(f.read_text());stats['pages']+=1
  if d.h1!=1:errors.append(f'{f.relative_to(SITE)}: {d.h1} H1 elements')
  for k in ('description','og:title','og:description','og:url','og:type','og:image','og:image:alt','og:image:width','og:image:height','twitter:card','twitter:image'):

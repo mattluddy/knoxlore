@@ -175,5 +175,20 @@
   "url": "https://www.weigels.com/dairy/",
   "status": 206,
   "final": "https://www.weigels.com/dairy/"
+ },
+ {
+  "url": "https://knoxvillehistoryproject.org/?p=58403",
+  "status": 404,
+  "note": "404 on two GET checks 2026-12-21; the WordPress API reports page 58403 exists but is no longer public (401). No public replacement found covering the same Old City venue list; claims kept as read by the earlier session."
+ },
+ {
+  "url": "https://www.tn.gov/content/dam/tn/historicalcommission/national-register-general/recent-national-register-listing-page/2023-national-register-listings/emory-place-historic-district/recently-listed-page_emory-place-historic-district_nomination.pdf",
+  "status": 404,
+  "note": "404 on two GET checks 2026-12-21; the Historical Commission appears to have moved its recent-listings PDFs. Look for the Emory Place Historic District nomination on NPGallery or the THC site."
+ },
+ {
+  "url": "https://www.tn.gov/historicalcommission/about-us/the-courier/summer-2025/dam.html",
+  "status": 404,
+  "note": "404 on two GET checks 2026-12-21; Courier issue page moved or removed."
  }
 ]

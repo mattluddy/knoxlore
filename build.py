@@ -223,6 +223,16 @@ exec((ROOT/'decades.py').read_text(),globals())
 render_guides()
 (SITE/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+xml(u)+'</loc></url>' for u in urls)+'</urlset>')
 (SITE/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://knoxlore.com/sitemap.xml\n')
+
+# 404 page: Cloudflare Pages serves 404.html with a 404 status. Without it, unknown URLs return the homepage with 200.
+_nf_body='<div class="shell"><div class="pagehead"><p class="eyebrow">Page not found</p><h1>This page isn\u2019t in the archive</h1><p>The address may be mistyped, or the page may have moved. Try searching the archive, or start from one of these.</p></div><p><a class="btn" href="/archive/">Search the archive</a> <a class="btn alt" href="/">Home</a> <a class="btn alt" href="/guides/">Reading guides</a></p><section class="section"><h2>Featured stories</h2>'+grid(featured,featured=True)+'</section></div>'
+page('/__not-found/','Page not found','This page is not in the KnoxLore archive.',_nf_body)
+urls.pop()
+_nf=SITE/'__not-found'/'index.html'
+_html=_nf.read_text()
+_html=re.sub(r'<link rel="canonical" href="[^"]*">','<meta name="robots" content="noindex">',_html)
+_html=re.sub(r'<meta property="og:url" content="[^"]*">','',_html).replace('https://knoxlore.com/__not-found/','https://knoxlore.com/')
+(SITE/'404.html').write_text(_html);_nf.unlink();_nf.parent.rmdir()
 (SITE/'_headers').write_text('''/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

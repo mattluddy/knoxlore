@@ -2,6 +2,22 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 2) — Live-site check, 404 page, link recheck, 24 articles expanded (Claude, cloud session)
+- Network: this session moved to a "KnoxLore research" cloud environment that can reach knoxlore.com, Wikimedia and the 18 most-cited source hosts (KHP, Tennessee Encyclopedia, NPS/NPGallery, Volopedia, TVA, LOC, tn.gov, Knox TN Today, Visit Knoxville, UT digital collections, Wikipedia, hmdb, city site). Other hosts (e.g. www.npshistory.com, knoxfocus, church/business sites) are still unreachable.
+- Live site: 30 sampled pages plus CSS/JS/sitemap/robots on knoxlore.com are byte-identical to main. _headers rules verified live with curl -I (nosniff, referrer policy, permissions policy, 7-day photo cache).
+- Found and fixed: there was no 404.html, so Cloudflare Pages served the homepage with HTTP 200 for every unknown URL (soft 404s). build.py now writes site/404.html (noindex, no canonical/og:url, links to search, home, guides and featured stories). Validators skip it for canonical/OG checks; validate_v11 checks it exists and is noindex. NOT yet verified live (needs a deploy).
+- Source recheck: all 615 cited URLs; 313 reachable hosts were GET-checked (266 OK, 39 bot-check 403s from hmdb/knoxvilletn/loc/tva, 3 nps.gov 500s, 2 rate-limited, 3 confirmed 404). Full results: editorial/source-audit-phase2.json. The 3 confirmed 404s were added to source-audit-confirmed.json (so story pages show "Not reachable at last check"): KHP ?p=58403 (page now private per the WordPress API; used by annies-lucilles and ella-gurus; no public replacement found), the THC Emory Place nomination PDF (first-christian-church), and a THC Courier page (norris-dam-park). 302 URLs on unreachable hosts remain unchecked.
+- Articles expanded strictly from their cited sources (quotes machine-checked against the fetched text): marshal-carlos, tyson-house, pigeon-forge-old-mill, roaring-fork (by me); tyson-park, giffin-pool, north-hills, custom-house, belcaro, morganton, fort-loudoun, snowball-riot, park-city, wnox-auditorium, sharps-ridge, immmaculate, fire-memorial, iron-foundry, kerns, bleak-house, lonsdale, paper-box, tennessee-valley-fair, vendome (by four helper agents, each reviewed).
+- Corrections found while reading sources:
+  - tyson-house: architect is George F. Barber (both the NR nomination and Volopedia), not Charles I. Barber; summary fixed.
+  - belcaro: the house was demolished in March 1996 (Knox TN Today, Tumblin 2017); title changed from "Tuscan-inspired" to "an Italianate villa on Black Oak Ridge" (source wording); summary updated.
+  - giffin-pool: the 1944/1965 dates came from a reader comment, not the oral history; now marked unverified, summary updated.
+  - snowball-riot: the "third death" is not supported by the source (death certificate gives other causes).
+  - sharps-ridge, paper-box, wnox-auditorium, kerns, park-city, north-hills, fort-loudoun: smaller corrections listed in the commit; source conflicts are stated in the articles, not resolved by guessing.
+- topics.tsv: added the nomination PDFs actually used for kerns, north-hills, park-city and the Lonsdale driving-tour PDF; paper-box summary no longer overstates a radio connection. Readable titles added to editorial/source-titles.json.
+- Verified: build, export, validate_phase1, validate_v11 0 errors; seo_audit clean; browser_smoke 0 issues; node --check OK.
+- Still short (under ~230 words): about 140 articles. Many cite hosts this environment cannot reach.
+
 ## 2026-12-21 — Accessibility and Lighthouse pass (Claude, cloud session)
 - Ran axe-core (WCAG 2.0/2.1 A and AA rules) on 27 page types at 390px and 1440px: 0 violations. axe was sanity-checked against a page with planted errors. Its "could not determine" contrast items were the homepage hero (text over a gradient); measured from screenshots with the text hidden, the weakest hero text is about 8:1.
 - Ran Lighthouse (mobile, local server) on /, /archive/, /stories/kress-building/, /guides/, /map/. Fixed what it found:
