@@ -35,7 +35,10 @@ explore_page('explore','Discover Knoxville','An interactive research library and
 pairs=[('Market Square before the second Market House','market1889','market2022','The earlier Market House was replaced before the later building disappeared. The comparison shows the same public square from different viewpoints.','market'),
  ('Market Square','market1941','market2022','The Market House stood in the square before its demolition in 1960. These different viewpoints show the change in use; they are not precisely aligned.','market'),
  ('Gay Street river crossing','gay-bridge','gaybridge2010','The 1886 illustration shows an earlier bridge; the 2010 photograph documents a later crossing and skyline. The illustration is not a photograph.','gay-bridge'),
- ('Blount Mansion','blount','blount2019','The 1934 architectural survey documents the building plan; a later photograph shows its exterior. These are different types of evidence.','blount')]
+ ('Blount Mansion','blount','blount2019','The 1934 architectural survey documents the building plan; a later photograph shows its exterior. These are different types of evidence.','blount'),
+ ('Post Office and Custom House','mcclung','custom-house','The same building photographed around 1900–1906 and in 2010, from similar corner angles. The street, utility poles and surrounding skyline changed around it.','custom-house'),
+ ('Andrew Johnson Hotel','andrew-johnson','v10-photo-032','The hotel tower seen from the south around 1941 and in 2010. The viewpoints differ: the earlier photograph looks up past houses on the hillside below the hotel.','andrew-johnson'),
+ ('Norris Dam','norris-dam','v10-photo-081','A construction photograph from about 1933–1936 and a later view of the finished dam. The two photographs show different parts of the dam and are not aligned; the date of the later photograph is not recorded.','norris-dam')]
 def credits(k):
  u,a,l,href=image_data(k)
  return f'<a href="{E(href,quote=True)}">{E(a)} · {E(l)}</a>'+license_details(k,l)

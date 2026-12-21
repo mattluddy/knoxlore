@@ -2,6 +2,19 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 7) — Then/now additions (Claude, cloud session)
+
+- /then-now/ now shows the 1889 Market Square comparison first (Matt's request).
+- Added three comparisons built from photos already on the site:
+  - Post Office and Custom House: c. 1900–1906 and 2010, nearly the same corner view.
+  - Andrew Johnson Hotel: from the south, c. 1941 and 2010.
+  - Norris Dam: construction in the 1930s and the finished dam; the caption says these are different parts of the dam and are not aligned.
+- Each pair was checked visually and shows the same structure. Captions use only what the image records state.
+- Considered and not added:
+  - Fort Loudoun: the 1765 map detail is too small for a slider.
+  - Courthouse engravings: no record shows they are the same site.
+  - Gay Street views: no matching modern view.
+
 ## 2026-12-21 (part 6) — Last reachable short articles expanded (Claude, cloud session)
 
 - Rewrote these articles from their sources: western-plaza-lore, overhill-towns, early-knoxville-baseball, presbyterian-ghost, adelia-lutz, knoxville-department-stores.
