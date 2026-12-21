@@ -3803,5 +3803,83 @@
     "remote": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Oak-ridge-george-jones-tn1.jpg",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Oak-ridge-george-jones-tn1.jpg/960px-Oak-ridge-george-jones-tn1.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "oak-ridge-checking-stations": {
+    "path": "/assets/photos/oak-ridge-checking-stations.webp",
+    "width": 960,
+    "height": 733,
+    "bytes": 104378,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ed Westcott / US Department of Energy",
+    "source": "https://commons.wikimedia.org/wiki/File:1946-Solway-Gate-MPs-on-duty-Oak-Ridge.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/26/1946-Solway-Gate-MPs-on-duty-Oak-Ridge.jpg",
+    "thumbnail": "",
+    "modifications": "Resized and converted to WebP"
+  },
+  "y-12-beta-3": {
+    "path": "/assets/photos/y-12-beta-3.webp",
+    "width": 960,
+    "height": 761,
+    "bytes": 130038,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ed Westcott / Manhattan Engineer District (US Army)",
+    "source": "https://commons.wikimedia.org/wiki/File:Y12_Calutron_Operators.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/47/Y12_Calutron_Operators.jpg",
+    "thumbnail": "",
+    "modifications": "Resized and converted to WebP"
+  },
+  "oak-ridge-jackson-square": {
+    "path": "/assets/photos/oak-ridge-jackson-square.webp",
+    "width": 960,
+    "height": 717,
+    "bytes": 91808,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ed Westcott / US Department of Energy",
+    "source": "https://commons.wikimedia.org/wiki/File:Jackson_Square_Shopping_Center_Townsite.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Jackson_Square_Shopping_Center_Townsite.jpg",
+    "thumbnail": "",
+    "modifications": "Resized and converted to WebP"
+  },
+  "alexander-guest-house": {
+    "path": "/assets/photos/alexander-guest-house.webp",
+    "width": 960,
+    "height": 752,
+    "bytes": 114938,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ed Westcott / US Department of Energy",
+    "source": "https://commons.wikimedia.org/wiki/File:Oak_Ridge_Guest_House_(_Alexander_Inn)_1945_Oak_Ridge_(17055626122).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Oak_Ridge_Guest_House_%28_Alexander_Inn%29_1945_Oak_Ridge_%2817055626122%29.jpg",
+    "thumbnail": "",
+    "modifications": "Resized and converted to WebP"
+  },
+  "chapel-on-the-hill": {
+    "path": "/assets/photos/chapel-on-the-hill.webp",
+    "width": 960,
+    "height": 1239,
+    "bytes": 236748,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ed Westcott / US Department of Energy",
+    "source": "https://commons.wikimedia.org/wiki/File:Chapel_On_The_Hill_Oak_Ridge_(8337232481).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/32/Chapel_On_The_Hill_Oak_Ridge_%288337232481%29.jpg",
+    "thumbnail": "",
+    "modifications": "Resized and converted to WebP"
+  },
+  "oak-ridge-laboratory": {
+    "path": "/assets/photos/oak-ridge-laboratory.webp",
+    "width": 960,
+    "height": 715,
+    "bytes": 118812,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ed Westcott / US Department of Energy",
+    "source": "https://commons.wikimedia.org/wiki/File:Sale_of_First_Radioisotope_Clinton_Laboratory_1946_Oak_Ridge_(17423241078).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sale_of_First_Radioisotope_Clinton_Laboratory_1946_Oak_Ridge_%2817423241078%29.jpg",
+    "thumbnail": "",
+    "modifications": "Resized and converted to WebP"
   }
 }
