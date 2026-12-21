@@ -2,6 +2,11 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-20 (night, part 12) — Douglas Dam and Jonesborough expanded (Claude)
+- Douglas Dam (about 127 to 366 words) from TVA's own page: dates, dimensions, reservoir figures, purposes, recreation. TVA gives two capacity figures (111 MW and 182 MW summer) on one page without explanation; the article states both and does not choose. Settlement and displacement history is flagged as still needing local records.
+- Jonesborough (about 120 to about 430 words) from the Tennessee Encyclopedia entry: charter, naming, State of Franklin years, incorporation, county seat, historic district buildings, storytelling festival. Facts are attributed to the encyclopedia; State of Franklin dates flagged for specialist verification.
+- Readable source titles added. Still short: morristown, greeneville, newport, foothills-parkway, gatlinburg-spaceneedle, marshal-carlos, roaring-fork, chandlers-deli, holy-ghost-church, louis-drive-in, tyson-house, eugenia-williams-house and others.
+
 ## 2026-12-20 (night, part 11) — SEO and performance pass (Claude)
 - Added qa/seo_audit.py (static audit of site/: titles, descriptions, canonical, h1 count, OG tags, image alt/dimensions/lazy loading, duplicates, sitemap coverage). Baseline: all 414 pages already had titles, descriptions, canonical, one h1, OG tags and sitemap entries, no duplicate titles or descriptions. Found 40 titles over 70 chars and 45 meta descriptions over 170.
 - build.py now clips only the <title>, meta description and og:description (titles over 70 chars drop the " | KnoxLore" suffix, then clip at a word boundary; descriptions clip to 160 with an ellipsis). On-page text and JSON-LD keep the full wording. After the change the audit reports no issues.
