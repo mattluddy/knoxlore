@@ -8,6 +8,10 @@ The Atomic Heritage Foundation says the reactor cost $27 million to build and op
 
 The nomination describes the reactor itself: a structure 38 feet wide, 47 feet deep and 32 feet high, with a 24-foot cube of graphite at its center, encased in seven feet of concrete. Its loading face was pierced by 1,248 fuel channels. Workers stood on a loading elevator to reach them, and the cooling air was expelled through a 200-foot stack.
 
+## Measuring the graphite
+
+Another oral history in the Atomic Heritage Foundation's collection, with the physicist Warren Nyer, describes the work that went into the reactor before it ran. Nyer said he went to Oak Ridge in May 1943 with a crew "measuring the nuclear properties of the graphite" used to build X-10, determining its quality "as far as neutrons were concerned." He recalled that the reactor was usually called the Clinton Pile, that X-10 "was its designation at the time," and that the site was run jointly by DuPont and the University of Chicago, though he worked for Clinton Laboratories. Part of the reactor's design, he said, was done at Oak Ridge, and he credited Eugene Wigner with saying that Al Weinberg was "really the one who designed that."
+
 ## A peacetime laboratory
 
 As military demands slackened, the nomination says, more and more of the reactor's time went to research. In 1946 X-10 became the first reactor to produce radioisotopes for medical therapy; the first shipment, of carbon-14, went to the Barnard Free Skin and Cancer Hospital in St. Louis on August 2. Researchers also used special tunnels in the reactor to irradiate soybeans, popcorn and peanut seeds for mutation studies, and irradiated piston rings and cylinder liners for wear studies.
