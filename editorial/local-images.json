@@ -2854,5 +2854,18 @@
     "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Little-greenbrier-school1.jpg",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Little-greenbrier-school1.jpg/960px-Little-greenbrier-school1.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "ayres-hall": {
+    "path": "/assets/photos/ayres-hall.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 230290,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "w_lemay",
+    "source": "https://commons.wikimedia.org/wiki/File:Ayres_Hall,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ayres_Hall%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ayres_Hall%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg/960px-Ayres_Hall%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   }
 }
