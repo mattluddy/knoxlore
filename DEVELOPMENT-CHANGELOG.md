@@ -2,6 +2,33 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 5) — 24 more articles expanded (Claude, cloud session)
+
+- Rewrote from their cited sources only; quotes checked against the fetched text:
+  - stick-mcghee, henley-bridge, perkins-hall, bob-booker, swiss-knoxville, knoxville-freshet.
+  - dugout-doug, rugby, charles-dabney, crooked-street, hodges-library, ayres-hall.
+  - imperial-hotel, signor-grimaldi, sterchi-furniture, clarence-brown, norris, andrew-johnson.
+  - lizzie-french, vagabondia, white-lily-factory, bearden, lakeshore-hospital-history, speedway.
+- Corrections:
+  - charles-dabney: the source names no painter or 1919 date for the portrait; the Lloyd Branson attribution was removed.
+  - signor-grimaldi: it was the son's father who claimed kinship with the clown.
+  - bob-booker: no source describes his book as about 1919; that description was removed.
+  - stick-mcghee: an unsourced 1942 enlistment year was dropped.
+  - dugout-doug: the 1962 Twist event was a near riot, not a promotion.
+  - vagabondia: Vagabondia was a house and a book, and the novel is described by Burnett's son as drawn from Knoxville.
+- Conflicts stated in the text, not resolved:
+  - imperial-hotel: the fire was in 1916 or 1917.
+  - sterchi-furniture: founders and Emporium dates.
+  - andrew-johnson: the Mid-Day Merry-Go-Round began in 1935 or 1936.
+  - hodges-library: 1967 or 1969.
+  - knoxville-freshet: the bridge location.
+  - lakeshore-hospital-history: donated or sold, 1874.
+  - lizzie-french: by 1880 or in the 1880s.
+  - bearden: who named Erin.
+  - bob-booker: five or six books.
+- One source for stick-mcghee (VisitKnoxville) returns 403 to automated checks.
+- Checks: build, export, validate_phase1 and validate_v11 (0 errors), seo_audit (no issues), browser_smoke (33 checks, 0 issues).
+
 ## 2026-12-21 (part 4) — Every image clickable; 24 more articles expanded (Claude, cloud session)
 
 - Images, per Matt's direction:
