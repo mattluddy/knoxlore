@@ -32,8 +32,8 @@ experiences=[
  ('support','Support KnoxLore','Learn about potential future partnerships and sponsorships.')
 ]
 explore_page('explore','Discover Knoxville','An interactive research library and field guide for exploring local history.', '<div class="experience-grid">'+''.join(link_card('/'+s+'/',t,d) for s,t,d in experiences)+'</div>')
-pairs=[('Market Square','market1941','market2022','The Market House stood in the square before its demolition in 1960. These different viewpoints show the change in use; they are not precisely aligned.','market'),
- ('Market Square before the second Market House','market1889','market2022','The earlier Market House was replaced before the later building disappeared. The comparison shows the same public square from different viewpoints.','market'),
+pairs=[('Market Square before the second Market House','market1889','market2022','The earlier Market House was replaced before the later building disappeared. The comparison shows the same public square from different viewpoints.','market'),
+ ('Market Square','market1941','market2022','The Market House stood in the square before its demolition in 1960. These different viewpoints show the change in use; they are not precisely aligned.','market'),
  ('Gay Street river crossing','gay-bridge','gaybridge2010','The 1886 illustration shows an earlier bridge; the 2010 photograph documents a later crossing and skyline. The illustration is not a photograph.','gay-bridge'),
  ('Blount Mansion','blount','blount2019','The 1934 architectural survey documents the building plan; a later photograph shows its exterior. These are different types of evidence.','blount')]
 def credits(k):
