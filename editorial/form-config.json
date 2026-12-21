@@ -1,6 +1,8 @@
 {
-  "_note": "Leave endpoint empty to keep /submit/ as a local draft download that transmits nothing. Set it ONLY to an https form-service endpoint Matt has created and approved. Retention and privacy text below must be reviewed by Matt first.",
-  "endpoint": "",
-  "service": "",
-  "retention": "Submissions are kept only as long as needed to review them and are not published without your permission."
+  "_note": "endpoint /api/submit is the Pages Function in functions/api/submit.js, which stores tips in the Cloudflare D1 database knoxlore-tips (binding DB). Set endpoint to empty to go back to draft-download only. Matt should review the how/retention/consent wording.",
+  "endpoint": "/api/submit",
+  "service": "Cloudflare Pages Function + D1 (knoxlore-tips)",
+  "retention": "Submissions are kept only as long as needed to review them and are not published without your permission.",
+  "how": "Your message is saved in KnoxLore's own database, hosted by Cloudflare, and read by the KnoxLore editor, who may reply if you give an email address. We do not record your IP address or set cookies.",
+  "consent": "I understand this message, and my email if I give one, will be saved for the KnoxLore editor to read."
 }

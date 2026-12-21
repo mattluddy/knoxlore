@@ -2,6 +2,29 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 9) — Tip form connected to Cloudflare (Claude, cloud session)
+
+**Done**
+- Matt asked for the Cloudflare setup. Created D1 database `knoxlore-tips` (id d698ca9b-fd0c-4af9-8758-4af0191b3134) with table `tips` (id, received_at, type, subject, details, sources, reply_email, status, notes) and bound it as `DB` to the knoxlore Pages project (production and preview). KnoxBeat and other projects untouched.
+- `functions/api/submit.js`: POST-only Pages Function. Honeypot, field length limits, allowed-origin check, site-wide cap of 60 per hour. Stores only the typed fields; no IP, cookie or user agent.
+- `editorial/form-config.json`: endpoint `/api/submit`; new `how`, `retention` and `consent` wording (build.py now reads them and accepts `/api/` endpoints). Matt should review that wording.
+- Reading tips: Cloudflare dashboard → Storage & Databases → D1 → knoxlore-tips → Console, e.g. `SELECT * FROM tips WHERE status='new' ORDER BY id DESC;`
+
+**Verified (actually run)**
+- `wrangler pages dev` locally with a local D1: valid post stored; bad origin 403; honeypot quietly dropped; missing details 400; bad email 400; unknown type stored as "Historical record"; GET /api/submit 404. Browser test of the real /submit/ form showed the thank-you message.
+- Build, export, both validators, seo_audit, browser_smoke (33 checks, 0 issues).
+
+**Not tested**
+- The production endpoint until after deploy; no email notification is sent for new tips.
+
+## 2026-12-21 (part 8) — Section and archive cards redesigned (Claude, cloud session)
+
+**Done**
+- Every card now has a visual header: the story photo, or a photo whose related story it is, else a section-tinted "year plate" over a crop of the 1871 map. Summaries clamp at three lines; the whole card is clickable; credit button stays above the card link.
+
+**Verified (actually run)**
+- axe WCAG A/AA at 390 and 1440 px on /, /people/, /archive/, /history/, a story page, /lists/, /latest/: 0 violations.
+
 ## 2026-12-21 (part 7) — Then/now additions (Claude, cloud session)
 
 - /then-now/ now shows the 1889 Market Square comparison first (Matt's request).
