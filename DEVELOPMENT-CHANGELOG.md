@@ -2,6 +2,20 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 16) — Launch update (Claude, cloud session)
+
+**Done**
+- Stories grew from 578 to 680: new rounds from Tennessee Encyclopedia, Knoxville History Project and UT TRACE theses (handle + PDF bitstream cited; labels "University of Tennessee TRACE — Author, thesis (year)").
+- Expanded about 55 short stories (under 300 words) with new sources; no Wikipedia. About 40 remain short where no solid source was reachable (crime/missing cases, living businesses, blocked sites such as obergatlinburg.com, wdvx.com, knoxvilletn.gov).
+- Launch fixes in build.py: og:image uses the story's own photo or the first page photo, else /assets/share-card.jpg (1200x630); every <title> ends "| KnoxLore"; asset tags ?v=launch1/launch2; Leaflet self-hosted at /assets/vendor/leaflet/ (build.py, explore.py); site/_redirects sends /stories and /stories/ to /archive/; compact mobile header (CSS appended to style-v11.css).
+- Title-cased 197 auto-generated source labels.
+
+**Verified (actually run)**
+- Launch audit (Playwright, desktop + iPhone 13): 732 internal links OK, no broken images, no missing alt, no console errors except blocked map tiles, no overflow. Map loads Leaflet locally with 17 markers. Every publish ran build, export, both validators, seo_audit and browser_smoke with 0 issues. Matt confirmed the live 404 page works.
+
+**Open**
+- saved/ page is about 1.1 MB HTML (images already lazy). search-index-v11.json about 2 MB. Old v10 assets still in /assets/.
+
 ## 2026-12-21 (part 14) — Wikimedia Commons photos so far (Claude, cloud session)
 
 **Done**
