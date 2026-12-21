@@ -46,7 +46,21 @@ renderSaved();renderRead();
 $$('.share-btn').forEach(btn=>btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href.split('#')[0]);btn.textContent='Link copied'}catch{btn.textContent='Copy the address from your browser'}}));
 const body=$('[data-story-body]');
 if(body){const bar=document.createElement('div');bar.className='reading-progress';bar.setAttribute('aria-hidden','true');document.body.append(bar);let scheduled=false;const update=()=>{const rect=body.getBoundingClientRect(),viewport=window.innerHeight;const pct=Math.min(100,Math.max(0,(viewport*.7-rect.top)/Math.max(1,rect.height)*100));bar.style.width=pct+'%';scheduled=false};addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(update)}},{passive:true});update()}
-const form=$('#tipform');if(form)form.addEventListener('submit',e=>{e.preventDefault();const out=Array.from(new FormData(form).entries()).map(([k,v])=>k+': '+v).join('\n\n');const url=URL.createObjectURL(new Blob([out],{type:'text/plain'}));const a=document.createElement('a');a.href=url;a.download='knoxlore-tip-draft.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('#formstatus').textContent='Your draft was downloaded to your device. Nothing was sent or stored by KnoxLore.'});
+const form=$('#tipform');
+if(form){
+ const draft=()=>{const out=Array.from(new FormData(form).entries()).filter(([k])=>k!=='_gotcha').map(([k,v])=>k+': '+v).join('\n\n');const url=URL.createObjectURL(new Blob([out],{type:'text/plain'}));const a=document.createElement('a');a.href=url;a.download='knoxlore-tip-draft.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('#formstatus').textContent='Your draft was downloaded to your device. Nothing was sent or stored by KnoxLore.'};
+ const ep=form.dataset.endpoint;
+ form.addEventListener('submit',async e=>{e.preventDefault();
+  if(!ep){draft();return}
+  const status=$('#formstatus'),btn=form.querySelector('[data-mode=send]');
+  if(form.querySelector('[name=_gotcha]')?.value){status.textContent='Thank you.';return}
+  if(btn)btn.disabled=true;status.textContent='Sending...';
+  try{const r=await fetch(ep,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});if(!r.ok)throw Error();form.reset();status.textContent='Thank you. Your message was sent to the KnoxLore editor. Nothing is published without review.'}
+  catch{status.textContent='Sorry, that could not be sent. Please try again later, or download a draft and keep it.'}
+  finally{if(btn)btn.disabled=false}
+ });
+ $('#draftdl')?.addEventListener('click',()=>{if(form.reportValidity())draft()});
+}
 function fallback(img){
   if(!img.dataset.retried&&img.dataset.original&&img.dataset.original!==img.getAttribute('src')){
     img.dataset.retried='true';img.src=img.dataset.original;return;

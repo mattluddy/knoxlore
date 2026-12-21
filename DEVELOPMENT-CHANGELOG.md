@@ -2,6 +2,12 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-20 (night, part 9) — Phase 2: form-service submission (Claude)
+- Matt chose a form service. Added editorial/form-config.json (endpoint empty) and build.py/app-v11.js support. Empty endpoint: /submit/ output is byte-identical to before (verified with git diff). With an https endpoint: Send button, optional reply email, required consent checkbox, honeypot, privacy notice, and a "download a draft instead" button.
+- Tested in headless Chrome: default mode downloads a draft and sends no requests; with a fake endpoint intercepted (https://forms.example.test, never contacted), consent is required, one POST is made, the honeypot suppresses sending, no JS errors. Config was restored to empty afterward.
+- NOT done: choosing a service, real endpoint, real end-to-end submission, privacy/retention wording sign-off by Matt, service-specific field names or CORS behavior. The site is NOT collecting anything yet.
+- Phase 2 still open: story trails, richer then-and-now.
+
 ## 2026-12-20 (night, part 8) — Phase 2: /lore-map/ fallback (Claude)
 - Same fix as /map/: hides the empty map box when Leaflet is unavailable and reports tile failures (site/assets/explore-v10.js, edited directly; build.py does not regenerate it). Tested with unpkg.com blocked at 390 and 1440px: map hidden, message shown, 5 list cards, no JS errors. Tile-error path and normal rendering untested (sandbox cannot reach OSM/unpkg).
 - Caveat: the JS filename was not bumped, so visitors with a cached copy may see the old behavior until their cache refreshes.

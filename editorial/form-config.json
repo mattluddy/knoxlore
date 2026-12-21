@@ -1,0 +1,6 @@
+{
+  "_note": "Leave endpoint empty to keep /submit/ as a local draft download that transmits nothing. Set it ONLY to an https form-service endpoint Matt has created and approved. Retention and privacy text below must be reviewed by Matt first.",
+  "endpoint": "",
+  "service": "",
+  "retention": "Submissions are kept only as long as needed to review them and are not published without your permission."
+}
