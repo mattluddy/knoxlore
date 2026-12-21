@@ -345,9 +345,10 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 ## 2026-12-21 (part 15) — overnight content push
 
 - Home page subject and decade tiles now carry credited photo backgrounds.
-- 65 new stories across seven rounds (Knoxville History Project, Tennessee Encyclopedia, NPS/National Register sources); site now 451 stories.
+- 140 new stories across fourteen rounds (Knoxville History Project, Tennessee Encyclopedia, NPS/National Register sources); site now 526 stories.
 - About 100 short articles expanded from their cited sources plus new ones; source conflicts stated in text (e.g. Kuwohi tower 1955/1959, convict-lease end 1895/1896, Pizza Palace 1960/1961).
 - Ed Westcott story rewritten from three sources; Howell Nurseries set to 44 acres per the garden; Emory Place postmaster named James J. Ashe (Matt's call).
 - Civic Coliseum wording changed to KHP's exact phrase ("without regard to social segregation").
 - Stories drafted with Wikipedia as a source were re-sourced or dropped; relative source URLs in eight Tennessee Encyclopedia stories fixed.
 - Wikimedia Commons lead photos added for further stories.
+- Six Ed Westcott public-domain wartime Oak Ridge photos added (Wikimedia Commons, PD federal work).
