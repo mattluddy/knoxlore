@@ -3881,5 +3881,83 @@
     "remote": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sale_of_First_Radioisotope_Clinton_Laboratory_1946_Oak_Ridge_%2817423241078%29.jpg",
     "thumbnail": "",
     "modifications": "Resized and converted to WebP"
+  },
+  "greeneville": {
+    "path": "/assets/photos/greeneville.webp",
+    "width": 534,
+    "height": 420,
+    "bytes": 24794,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Gottscho, Samuel H. (Samuel Herman), 1875-1971",
+    "source": "https://www.loc.gov/item/2018732399/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a28000/5a28100/5a28182r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a28000/5a28100/5a28182r.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "cable-mill": {
+    "path": "/assets/photos/cable-mill.webp",
+    "width": 960,
+    "height": 694,
+    "bytes": 130076,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Historic American Buildings Survey",
+    "source": "https://www.loc.gov/item/tn0272/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0200/tn0272/photos/153667pv.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0200/tn0272/photos/153668pv.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "barbara-blount-hall": {
+    "path": "/assets/photos/barbara-blount-hall.webp",
+    "width": 960,
+    "height": 755,
+    "bytes": 116852,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016803205/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10882v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10882v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "science-hall-ut": {
+    "path": "/assets/photos/science-hall-ut.webp",
+    "width": 960,
+    "height": 753,
+    "bytes": 161804,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016803206/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10883v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10883v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "bud-ogle-place": {
+    "path": "/assets/photos/bud-ogle-place.webp",
+    "width": 960,
+    "height": 564,
+    "bytes": 225544,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-",
+    "source": "https://www.loc.gov/item/2021756605/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68384v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68384v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "big-ridge-state-park": {
+    "path": "/assets/photos/big-ridge-state-park.webp",
+    "width": 960,
+    "height": 767,
+    "bytes": 230284,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "U.S. Farm Security Administration/Office of War Information",
+    "source": "https://www.loc.gov/item/2017871876/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00600/8e00666v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00600/8e00666v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   }
 }
