@@ -2,6 +2,10 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-20 (night, part 3) — Header logo/tagline overlap (Claude)
+- Reported by Matt: "Knoxville, Tennessee" overlapped the KnoxLore wordmark. Measured with Playwright: at 820px and wider the tagline sat beside/under the wordmark's box. Fixed with an override appended to site/assets/style-v11.css (style-v11.css is a tracked hand-maintained asset, not generated) so the tagline always stacks under the logo; cache-buster bumped to ?v=phase1b in build.py.
+- Verified at 390, 820, 1040 and 1440px: no overlap; viewed crops at 390 and 1040. qa/browser_smoke.py 0 issues. Not tested on real devices or other browsers (Safari, Firefox).
+
 ## 2026-12-20 (night, part 2) — Women's Basketball Hall of Fame expanded (Claude)
 - Added "The building" and "Pat Summitt and the hall's purpose" from the Tennessee Encyclopedia entry and the hall's own site. Deliberately left out hours, prices and visitor statistics (they change). The encyclopedia page does not state the founding date or first inductees; the existing inductee claim still rests on the Elmira College and earlier sources.
 - Titles added for both URLs in editorial/source-titles.json.

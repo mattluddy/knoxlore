@@ -300,3 +300,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
  .sectionhead>a{display:inline-block;margin-top:8px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Header logo: keep the tagline stacked under the wordmark so it never overlaps it */
+header .brand{display:inline-block;line-height:1}
+header .brand small{display:block;position:static;float:none;margin:9px 0 0;padding:0;white-space:nowrap;line-height:1.3}
