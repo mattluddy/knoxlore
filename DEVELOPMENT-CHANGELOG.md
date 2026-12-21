@@ -2,6 +2,15 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 14) — Wikimedia Commons photos so far (Claude, cloud session)
+
+**Done**
+- Published the Commons photo agent's work to date (it is still running): 22 lead photos incl. South College, Hodges Library, Watts Bar, Cherokee, Douglas and Fontana dams, Clingmans Dome, Newfound Gap, Mingus Mill, Mabry-Hazen House, Bleak House, Crescent Bend, Immaculate Conception, First Christian Church, Fort Dickerson, K-25 (Ed Westcott, public domain).
+- Six stories had both a Commons and a Library of Congress photo. Kept LoC for tennessee-theatre (marquee) and ijams (quarry); Commons for henley-bridge, cumberland-gap, kingston (courthouse) and norris-dam-park. The LoC Fort Southwest Point photo moved to the new fort-southwest-point story.
+
+**Verified (actually run)**
+- Every photo checked by eye; CC entries all have artist and license URL; no missing or orphan photo files; build, export, both validators, seo_audit, browser_smoke (33 checks, 0 issues), node --check.
+
 ## 2026-12-21 (part 13) — 38 Library of Congress lead photos (Claude, cloud session)
 
 **Done**

@@ -758,12 +758,92 @@
     "w": 3860,
     "license": "CC BY-SA 2.0"
   },
+  "South_College_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg": {
+    "w": 3762,
+    "license": "CC BY-SA 2.0"
+  },
+  "Watts_Bar_Dam_(9258202492).jpg": {
+    "w": 3216,
+    "license": "CC BY 2.0"
+  },
+  "Clingmans_Dome_observation_tower_TN2.jpg": {
+    "w": 5308,
+    "license": "CC BY-SA 4.0"
+  },
+  "HodgesLibraryUTKSoutheast.jpg": {
+    "w": 5712,
+    "license": "CC BY-SA 4.0"
+  },
+  "Fontana_Dam_NC1.jpg": {
+    "w": 5288,
+    "license": "CC BY-SA 4.0"
+  },
+  "Cherokeedam-tn-2018.jpg": {
+    "w": 4031,
+    "license": "CC BY-SA 4.0"
+  },
+  "Mingus_Mill_P9090794.jpg": {
+    "w": 3072,
+    "license": "CC BY-SA 4.0"
+  },
+  "Douglas_Dam_-_French_Broad_River,_Sevier_County,_Tennessee_-_October_19,_2014.jpg": {
+    "w": 4907,
+    "license": "CC BY 4.0"
+  },
+  "Newfound_Gap_-_October_2023_-_Sarah_Stierch_03.jpg": {
+    "w": 4032,
+    "license": "CC BY 4.0"
+  },
+  "Henley_Street_Bridge_2025a.jpg": {
+    "w": 6240,
+    "license": "CC BY-SA 4.0"
+  },
+  "Mabry-hazen-house-tn1.jpg": {
+    "w": 3630,
+    "license": "CC BY 3.0"
+  },
+  "Fort-dickerson-knoxville-tn1.jpg": {
+    "w": 3421,
+    "license": "CC BY 3.0"
+  },
+  "Mead's_Quarry_at_Ijams_Nature_Center_from_Tharp_Trace.JPG": {
+    "w": 2592,
+    "license": "CC BY-SA 3.0"
+  },
+  "NORTHWEST_SIDE_-_Roane_County_Courthouse,_Public_Square_(119_Court_Street),_Kingston,_Roane_County,_TN_HABS_TENN,73-KINGS,1-2.tif": {
+    "w": 5000,
+    "license": "Public domain"
+  },
+  "2017-06-12_15_37_51_View_of_Cumberland_Gap_on_the_border_of_Kentucky_and_Virginia_from_the_town_of_Cumberland_Gap_in_Claiborne_County,_Tennessee.jpg": {
+    "w": 3264,
+    "license": "CC BY-SA 4.0"
+  },
+  "Bleak-house-knoxville-tn1.jpg": {
+    "w": 3840,
+    "license": "CC BY 3.0"
+  },
+  "Crescent-bend-knoxville-tn1.jpg": {
+    "w": 2901,
+    "license": "CC BY 3.0"
+  },
+  "Rustic-cabins-norris-tn1.jpg": {
+    "w": 1989,
+    "license": "CC BY 3.0"
+  },
+  "Immaculate_Conception_Catholic_Church_(Knoxville,_Tennessee)_-_exterior.jpg": {
+    "w": 3000,
+    "license": "CC BY-SA 4.0"
+  },
+  "Tennessee-theatre-entrance-knoxville-tn1.jpg": {
+    "w": 3617,
+    "license": "CC BY 3.0"
+  },
+  "First-christian-church-knox-tn1.jpg": {
+    "w": 3643,
+    "license": "CC BY 3.0"
+  },
   "LoC_2021756660": {
     "w": 1024,
-    "license": "No known restrictions"
-  },
-  "LoC_2021756682": {
-    "w": 634,
     "license": "No known restrictions"
   },
   "LoC_2016803202": {
@@ -774,20 +854,12 @@
     "w": 1024,
     "license": "No known restrictions"
   },
-  "LoC_2021756687": {
-    "w": 1024,
-    "license": "No known restrictions"
-  },
   "LoC_2021756646": {
     "w": 1024,
     "license": "No known restrictions"
   },
   "LoC_2021756693": {
     "w": 683,
-    "license": "No known restrictions"
-  },
-  "LoC_2021756669": {
-    "w": 1024,
     "license": "No known restrictions"
   },
   "LoC_2021756656": {
@@ -846,14 +918,6 @@
     "w": 1024,
     "license": "Public domain"
   },
-  "LoC_2020722329": {
-    "w": 1024,
-    "license": "No known restrictions"
-  },
-  "LoC_2021756737": {
-    "w": 1024,
-    "license": "No known restrictions"
-  },
   "LoC_2021756597": {
     "w": 1024,
     "license": "No known restrictions"
@@ -890,10 +954,6 @@
     "w": 1024,
     "license": "No known restrictions"
   },
-  "LoC_2017877302": {
-    "w": 1024,
-    "license": "Public domain"
-  },
   "LoC_tn0282": {
     "w": 1024,
     "license": "Public domain"
@@ -904,6 +964,18 @@
   },
   "LoC_2004672056": {
     "w": 829,
+    "license": "No known restrictions"
+  },
+  "K-25_aerial_view.jpg": {
+    "w": 1200,
+    "license": "Public domain"
+  },
+  "LoC_2021756682": {
+    "w": 634,
+    "license": "No known restrictions"
+  },
+  "LoC_2021756669": {
+    "w": 1024,
     "license": "No known restrictions"
   }
 }
