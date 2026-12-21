@@ -2,6 +2,11 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-20 (night, part 4) — Petro / World's Fair snacks expanded (Claude)
+- Expanded petro-worlds-fair from the UPI 1982 report only (what a Petro was, creators, the Skinny Dipper). No prices (the article gives none). Added a readable source title.
+- Douglas Dam (127 words) is the next candidate; the TVA page fetch was blocked by a pending permission request in this session, so it was NOT expanded. Retry fetching https://www.tva.com/energy/our-power-system/hydroelectric/douglas and add only stated facts (dates, dimensions, capacity).
+- Other articles under about 130 words: jonesborough, gatlinburg-spaceneedle, marshal-carlos, roaring-fork, morristown, newport, chandlers-deli, greeneville, foothills-parkway, holy-ghost-church, louis-drive-in, tyson-house, eugenia-williams-house.
+
 ## 2026-12-20 (night, part 3) — Header logo/tagline overlap (Claude)
 - Reported by Matt: "Knoxville, Tennessee" overlapped the KnoxLore wordmark. Measured with Playwright: at 820px and wider the tagline sat beside/under the wordmark's box. Fixed with an override appended to site/assets/style-v11.css (style-v11.css is a tracked hand-maintained asset, not generated) so the tagline always stacks under the logo; cache-buster bumped to ?v=phase1b in build.py.
 - Verified at 390, 820, 1040 and 1440px: no overlap; viewed crops at 390 and 1040. qa/browser_smoke.py 0 issues. Not tested on real devices or other browsers (Safari, Firefox).
