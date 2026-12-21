@@ -2,6 +2,11 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-20 (night, part 10) — Phase 2: reading-list trails on story pages (Claude)
+- Story pages that belong to a curated reading list (116 of 306) now show "Continue this reading list": list title, position (story N of M), and previous/next story links; up to two lists per story. Implemented as a post-step at the end of lists.py (lists are defined after story pages are written); idempotent per build; styles appended to site/assets/style-v11.css.
+- Tested: rebuild, validate_phase1 and validate_v11 0 errors (internal links valid), smoke test 0 issues, desktop 1200 and phone 390 render with no overflow, links checked on /stories/staubs/.
+- Not done: trails for the other 190 stories (they are in no list; guides cover them), then-and-now (still 2 Market Square pairs; adding pairs needs verified public-domain/open-license same-location photos with credits recorded in editorial/local-images.json, and the sandbox cannot download from Wikimedia Commons).
+
 ## 2026-12-20 (night, part 9) — Phase 2: form-service submission (Claude)
 - Matt chose a form service. Added editorial/form-config.json (endpoint empty) and build.py/app-v11.js support. Empty endpoint: /submit/ output is byte-identical to before (verified with git diff). With an https endpoint: Send button, optional reply email, required consent checkbox, honeypot, privacy notice, and a "download a draft instead" button.
 - Tested in headless Chrome: default mode downloads a draft and sends no requests; with a fake endpoint intercepted (https://forms.example.test, never contacted), consent is required, one POST is made, the honeypot suppresses sending, no JS errors. Config was restored to empty afterward.

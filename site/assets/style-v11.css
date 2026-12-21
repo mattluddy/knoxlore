@@ -304,3 +304,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 /* Header logo: keep the tagline stacked under the wordmark so it never overlaps it */
 header .brand{display:inline-block;line-height:1}
 header .brand small{display:block;position:static;float:none;margin:9px 0 0;padding:0;white-space:nowrap;line-height:1.3}
+
+/* Reading-list trail on story pages */
+.trail-item{border:1px solid var(--line);background:var(--white);padding:14px 18px;margin:0 0 12px}
+.trail-title{margin:0 0 8px;font-weight:700;font-size:.95rem}
+.trail-links{margin:0;display:flex;gap:10px 28px;flex-wrap:wrap;justify-content:space-between;font-size:.92rem}
+.trail-links a:only-child[rel=next]{margin-left:auto}

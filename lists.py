@@ -41,3 +41,22 @@ for slug,title,desc,items in lists:
  guide_ids=list(dict.fromkeys(guide_for[k][1] for k,_ in items))[:3]
  body='<p><a href="/lists/">← All reading lists</a></p><div class="reading-list">'+rows+'</div><section class="section"><h2>Read the wider historical context</h2>'+guide_list([g for g in reading_guides if g[1] in guide_ids])+'<p><a href="/lists/">Browse all reading lists ↗</a></p></section>'
  page('/lists/'+slug+'/',title+' — Knoxville',desc,shell(title,desc,body),schema={'@context':'https://schema.org','@type':'ItemList','name':title,'description':desc,'itemListElement':[{'@type':'ListItem','position':i,'url':D+'/stories/'+k+'/','name':by[k]['title']} for i,(k,n) in enumerate(items,1)]})
+
+# Reading-list trail navigation on story pages: membership, previous and next within each list.
+_trail={}
+for _slug,_title,_desc,_items in lists:
+ for _i,(_k,_note) in enumerate(_items):
+  _trail.setdefault(_k,[]).append((_slug,_title,_i,[x for x,_ in _items]))
+for _k,_memb in _trail.items():
+ _p=SITE/'stories'/_k/'index.html'
+ if not _p.exists(): continue
+ _h=_p.read_text()
+ _m='<section class="section" id="story-sources">'
+ if _m not in _h or 'class="section trail"' in _h: continue
+ _blocks=''
+ for _slug,_title,_i,_keys in _memb[:2]:
+  _nav=''
+  if _i>0: _nav+=f'<a rel="prev" href="/stories/{_keys[_i-1]}/">← Previous: {E(by[_keys[_i-1]]["title"])}</a>'
+  if _i<len(_keys)-1: _nav+=f'<a rel="next" href="/stories/{_keys[_i+1]}/">Next: {E(by[_keys[_i+1]]["title"])} →</a>'
+  _blocks+=f'<div class="trail-item"><p class="trail-title"><a href="/lists/{_slug}/">{E(_title)}</a> · story {_i+1} of {len(_keys)}</p><p class="trail-links">{_nav}</p></div>'
+ _p.write_text(_h.replace(_m,'<section class="section trail" aria-label="Reading list"><h2>Continue this reading list</h2>'+_blocks+'</section>'+_m,1))
