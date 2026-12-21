@@ -315,3 +315,25 @@ header .brand small{display:block;position:static;float:none;margin:9px 0 0;padd
 .toc ol li{margin:2px 0}.toc ol a{display:inline-block;padding:4px 0;min-height:24px}
 .photo-link{display:block;color:inherit}.photo-link img{transition:opacity .15s}.photo-link:hover img{opacity:.9}.photo-full{cursor:zoom-in}.photo-full:focus-visible{outline:3px solid #c68b3a;outline-offset:2px}
 .lightbox{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh;overflow:visible}.lightbox::backdrop{background:#0b1510e6}.lightbox img{max-width:94vw;max-height:84vh;width:auto;height:auto;margin:auto;background:#e8e1d3;box-shadow:0 20px 60px #000a}.lightbox-bar{display:flex;justify-content:space-between;align-items:center;gap:14px;color:#efe7d4;font-size:13px;padding:10px 2px 0;max-width:94vw}.lightbox-bar a{color:#e5c38f}.lightbox-close{background:#e3ba7e;color:#1c3028;border:0;border-radius:3px;padding:8px 14px;font-weight:700}.lightbox-status{color:#efe7d4;font-size:14px;padding:30px}
+/* Story cards: picture strip on every card, tinted plates when no photo, shorter summaries, whole card clickable */
+.card{--pad:23px;padding:var(--pad);position:relative}.article .grid .card{--pad:15px}
+.card>.photo,.card>.yearplate{margin:calc(-1*var(--pad)) calc(-1*var(--pad)) 16px}
+.card>.photo img{height:170px}.card>.yearplate{height:170px;text-decoration:none}
+.article .grid .card>.photo img,.article .grid .card>.yearplate{height:120px}
+.yearplate.tone-history{background:linear-gradient(140deg,#3b5d48,#1c392e)}
+.yearplate.tone-lost{background:linear-gradient(140deg,#6e4a33,#3a2519)}
+.yearplate.tone-people{background:linear-gradient(140deg,#3d5868,#1f3340)}
+.yearplate.tone-places{background:linear-gradient(140deg,#5b6537,#2f381c)}
+.yearplate.tone-mysteries{background:linear-gradient(140deg,#5a4163,#2d1f35)}
+.yearplate.no-year b{font-size:clamp(1.9rem,3vw,2.5rem);letter-spacing:-.03em}
+.card p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.card .photo-info{z-index:2}
+.card:focus-within{box-shadow:0 0 0 3px #c68b3a}
+@media(max-width:650px){.card{--pad:20px}.card>.photo img,.card>.yearplate{height:160px}}
+/* Plates: a tinted crop of the 1871 bird's-eye map, a different crop per story */
+.card>.yearplate{--tone:#1c392e;background-image:linear-gradient(140deg,color-mix(in srgb,var(--tone) 72%,transparent),var(--tone) 88%),url(/assets/photos/map1871-640.webp);background-size:100% 100%,420%;background-repeat:no-repeat;justify-content:flex-end;padding:18px var(--pad)}
+.card>.yearplate.tone-history{--tone:#1f3d30}.card>.yearplate.tone-lost{--tone:#45291a}.card>.yearplate.tone-people{--tone:#1f3442}.card>.yearplate.tone-places{--tone:#323c1d}.card>.yearplate.tone-mysteries{--tone:#311f3a}
+.card>.yearplate b{font-size:clamp(2.6rem,4vw,3.6rem);text-shadow:0 2px 12px #0006}
+.card>.photo img,.card>.yearplate{height:150px}
+@media(max-width:650px){.card>.photo img,.card>.yearplate{height:140px}}
