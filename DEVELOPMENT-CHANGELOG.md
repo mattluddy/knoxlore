@@ -2,6 +2,16 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 12) — 24 more new stories, third round (Claude, cloud session)
+
+**Done**
+- 24 new stories (386 total). Smokies (NPS cultural landscape inventories and National Register forms): cable-mill, dan-lawson-place, henry-whitehead-place, elijah-oliver-place, tipton-oliver-place, cades-cove-churches, twin-creeks-voorheis-estate, last-buildings-sugarlands-greenbrier. Knoxville: lone-tree-saloon, downtown-bowling-alleys, city-stables-and-hack-cabs, magnolia-avenue, hobos-on-the-strip, fairmont-emoriland, scenic-drive-blows-ferry, isaac-gammon. Oak Ridge and Big South Fork: jb-jones-house, woodland-scarboro-historic-district, lora-blevins-farmstead, no-business-creek, charit-creek-lodge, hicks-family-ballad-singers, free-state-of-scott, black-history-upper-cumberland-plateau.
+- Restraint notes: the Tackett graves at Charit Creek are told only as a story told; the No Business and Scott County killings are told in brief without naming suspects; Hobo's leaves out drug and personal remarks; possibly living private people are not named.
+- Source conflicts are stated in the text (e.g. who built the Lora Blevins farmstead; Whitehead's front-section date and logs; Voorheis donation year and acreage).
+
+**Verified (actually run)**
+- Quote check (remaining flags were OCR typos such as "Soott" and mis-paired quote marks); build, export, both validators, seo_audit, browser_smoke (33 checks, 0 issues), node --check.
+
 ## 2026-12-21 (part 11) — 24 more new stories (Claude, cloud session)
 
 **Done**
