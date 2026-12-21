@@ -344,3 +344,5 @@ header .brand small{display:block;position:static;float:none;margin:9px 0 0;padd
 .categorygrid a[style]{justify-content:flex-end;display:flex;flex-direction:column}
 .categorygrid a[style] strong,.categorygrid a[style] span,.categorygrid a[style] .arrow{color:#fff8e7}
 @media(prefers-reduced-motion:reduce){.nostalgia-grid>a::before,.categorygrid a::before{transition:none}}
+
+@media(max-width:650px){header .mast{padding:12px 0 0;gap:0}header .brand{font-size:30px}header .brand small{margin-top:5px}header nav.primary-nav{padding:9px 0 10px;margin-top:10px}}
