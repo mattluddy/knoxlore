@@ -2,6 +2,15 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 6) — Last reachable short articles expanded (Claude, cloud session)
+
+- Rewrote these articles from their sources: western-plaza-lore, overhill-towns, early-knoxville-baseball, presbyterian-ghost, adelia-lutz, knoxville-department-stores.
+- baker-peters is unchanged; its only source (VisitKnoxville) returns 403.
+- presbyterian-ghost: corrected to the library's account that the original accounts named no specific ghost. Laura Still's "till daylight" variant is noted.
+- early-knoxville-baseball: the first game is dated May 4 (Hardy, citing the Whig) and May 8, 1867 (the KHP caption). Both dates are given.
+- Every short article whose sources this environment can read has now been expanded. The remaining short articles cite hosts that block automated access (visitknoxville.com, knoxvilletn.gov, hmdb.org, loc.gov, tva.com) or that could not be reached.
+- Checks: build, export, both validators (0 errors), seo_audit (no issues), browser_smoke (33 checks, 0 issues).
+
 ## 2026-12-21 (part 5) — 24 more articles expanded (Claude, cloud session)
 
 - Rewrote from their cited sources only; quotes checked against the fetched text:
