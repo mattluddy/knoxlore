@@ -2,6 +2,13 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-20 (night) — Ella Guru's and Annie's/Lucille's expanded (Claude)
+- Re-fetched the three Knoxville History Project pages before writing. Added only what they state: Ella Guru's room size and named performers (Project's list, flagged as unverified per-date), Garth Brooks July 2, 1989 ($8, not a sellout; the "added to a songwriters' showcase" detail is a reader comment and labelled so), Melting Pot successor, Capps manager vs booker discrepancy noted; Annie's coal-storage-shack origin, Black Sheep Cafe competition, Old City preservation framing.
+- Removed two sentences I had drafted that the sources did not support (rail-yard generalization, Big Ears link). Never add context from memory.
+- Added readable titles for the three KHP URLs in editorial/source-titles.json.
+- Validators 0 errors; qa/browser_smoke.py 0 issues. Not run: external link re-check of these pages (WebFetch returns stored copies).
+- Still short: womens-basketball-hof (has sources but needs a verified pass), plus others under about 250 words.
+
 ## 2026-12-20 (late evening, part 2) — Source labels and Townsend (Claude)
 - Added editorial/source-titles.json: verified human-readable titles for newly added sources whose URLs (e.g. ?p=707) produce the generic label "Original record". build.py uses it when present. Only add a title after actually reading the page.
 - Expanded the Townsend article (about 130 to about 380 words) using only Tennessee History for Kids and Smoky Mountains tourism history plus the existing museum source; closing section lists what archival evidence is still needed.
