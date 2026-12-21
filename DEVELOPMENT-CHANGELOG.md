@@ -2,6 +2,23 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 3) — 24 more articles expanded, 267 source labels (Claude, cloud session)
+
+- Rewrote 24 short articles from their cited sources only: louis-drive-in, oak-ridge-jackson-square, market-square-mall, kay-ice-cream, brown-case, fox-case, missing, knauffl, vestal, beaumont, gallows-reanimation, caves, cavetts, ramsey, joseph-delaney, old-north, conjure, catherine-wiley, mabry-feud, blue-cat, fourth-gill, riot, haley, manning.
+- Every direct quotation was checked against the fetched source text. The Market Square quotes come from a scanned 1960 MPC report, so they were checked by reading the page images.
+- Corrections made along the way:
+  - mabry-feud: Swan was Mabry's brother-in-law and partner, not a "business associate".
+  - blue-cat: Annie's opened in a railroad coal-storage shack.
+  - fox-case: the KCSO profile has no contact appeal, so the article no longer refers to one.
+  - haley: dropped an unsourced claim that his work popularized genealogy.
+  - fourth-gill: dropped unsourced architecture dating.
+- Conflicts between sources are reported side by side and attributed, not resolved:
+  - riot: Tennessee Encyclopedia vs. Knoxville History Project on deaths in 1919.
+  - catherine-wiley: Knoxville Museum of Art vs. KHP on her illness.
+- Crime and missing-person articles leave out home addresses, graphic details and unnamed suspects.
+- Added 267 readable source labels to editorial/source-titles.json. They come from each page's own title tag or a PDF cover, reformatted as "Publisher — Title". Bot-check and error pages were excluded.
+- Checks: build, export, validate_phase1 and validate_v11 (0 errors), seo_audit (no issues), browser_smoke (33 checks, 0 issues), node --check.
+
 ## 2026-12-21 (part 2) — Live-site check, 404 page, link recheck, 24 articles expanded (Claude, cloud session)
 - Network: this session moved to a "KnoxLore research" cloud environment that can reach knoxlore.com, Wikimedia and the 18 most-cited source hosts (KHP, Tennessee Encyclopedia, NPS/NPGallery, Volopedia, TVA, LOC, tn.gov, Knox TN Today, Visit Knoxville, UT digital collections, Wikipedia, hmdb, city site). Other hosts (e.g. www.npshistory.com, knoxfocus, church/business sites) are still unreachable.
 - Live site: 30 sampled pages plus CSS/JS/sitemap/robots on knoxlore.com are byte-identical to main. _headers rules verified live with curl -I (nosniff, referrer policy, permissions policy, 7-day photo cache).
