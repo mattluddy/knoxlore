@@ -2,6 +2,12 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-20 (night, part 13) — Morristown, Greeneville, Newport expanded (Claude)
+- Each expanded only from its linked web source (Downtown Morristown page; American Battlefield Trust page; City of Newport history page), attributed in the text. PDFs (NPS reports, National Register nominations) were NOT read, so their claims in the older paragraphs are unchanged and unverified by me.
+- Newport: the city page contradicts itself (established 1893 vs header "Founded in 1903"; Cocke County 1783 vs the article's 1797 from the General Assembly). The article reports the conflict and states 1797 only as the existing claim; verify against the legislative record.
+- Morristown: the page does not give a founding date or use the name Skymart; the article says so. Dollar figures are the page's, unadjusted.
+- Greeneville: includes Johnson's enslavement of five people and emancipation dates as stated by the American Battlefield Trust; a second source (NPS) should be added when readable.
+
 ## 2026-12-20 (night, part 12) — Douglas Dam and Jonesborough expanded (Claude)
 - Douglas Dam (about 127 to 366 words) from TVA's own page: dates, dimensions, reservoir figures, purposes, recreation. TVA gives two capacity figures (111 MW and 182 MW summer) on one page without explanation; the article states both and does not choose. Settlement and displacement history is flagged as still needing local records.
 - Jonesborough (about 120 to about 430 words) from the Tennessee Encyclopedia entry: charter, naming, State of Franklin years, incorporation, county seat, historic district buildings, storytelling festival. Facts are attributed to the encyclopedia; State of Franklin dates flagged for specialist verification.

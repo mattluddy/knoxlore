@@ -1,3 +1,15 @@
 Cocke County was established by the Tennessee General Assembly in 1797. Newport’s city history describes the development of its present downtown as the railroad was built alongside the Pigeon River. Its growth illustrates how transportation could redirect commerce within an existing county rather than simply adding another route to the old settlement.
 
 The river and railroad are therefore useful organizing features when examining historical maps of Newport. They affected the location of businesses and shaped the movement of goods and passengers. National Register documentation for the courthouse adds another perspective on the growth of government within the railway town. The combination of natural geography, transportation and county administration makes Newport a useful comparison with other East Tennessee centers, such as Morristown and Kingston.
+
+## Old Town and the present downtown
+
+The City of Newport's history page says the first town was laid out in 1799 on a site now called Old Town, and that John Gilliland donated fifty acres for the present-day town. It says Newport was chosen as the first county seat and credits Peter Fine's ferry across the river near Newport as an important reason. The current downtown, it says, was established when the railroad was built alongside the Pigeon River, making it the center of commerce and development.
+
+## Dates that do not agree
+
+The city's page is internally inconsistent. It says the City of Newport was established in 1893 but carries a header reading "Founded in 1903," and it places the creation of Cocke County in 1783, two years before the town was laid out in 1799, which does not add up. This article's opening uses 1797 for the county, from the Tennessee General Assembly, and the city page's dates should not be repeated without checking them against the legislative record and the courthouse's National Register documentation.
+
+## People and buildings
+
+The page says John Gilliland and Peter Fine were both active in organizing the State of Franklin, were Revolutionary War soldiers, and lived in Newport until they died. It also says a hotel run by a Mr. Milligan was the largest building in the first town.
