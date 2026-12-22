@@ -2,7 +2,7 @@
 Updated December 21, 2026. Read this first, then the newest entries in DEVELOPMENT-CHANGELOG.md, which records what each session did and did not test. Work from the latest GitHub main in mattluddy/knoxlore; Cloudflare Pages deploys site/ from main. Never overwrite newer work with an old ZIP.
 
 ## Workflow and rules
-- Edit editorial/ and the generator scripts (build.py and the modules it execs: guides, explore, lists, regions, discovery, decades). Do not hand-edit generated HTML in site/. Hand-maintained assets: site/assets/style-v11.css, app-v11.js, explore-v10.js.
+- Edit editorial/ and the generator scripts (build.py and the modules it execs: guides, explore, lists, regions, discovery, decades). Do not hand-edit generated HTML in site/. Hand-maintained assets: site/assets/style-v11.css, app-v11.js, explore-v10.js. Part 17 of the changelog (header search, story layout, dark theme, paging) is the latest; keep dark-theme overrides in step when adding colors.
 - After changes run: python build.py, python export_v11.py, python validate_phase1.py, python validate_v11.py, python qa/seo_audit.py, python qa/browser_smoke.py (serve with python -m http.server 8000 --directory site), node --check on site/assets/*.js.
 - Commit to a branch; Matt reviews before merging to main (merging deploys to production).
 - No invented history, quotes, photos or citations. Add only facts the cited source states; attribute them; flag conflicts between sources. Keep documented history separate from folklore.
