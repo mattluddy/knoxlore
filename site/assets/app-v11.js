@@ -136,14 +136,27 @@ if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=
  const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
  const norm=x=>String(x).toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[\u2019']/g,'');
  let data=null;
- const load=()=>data||(data=fetch('/assets/quick-index.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(rows=>rows.map(([slug,title,section,year,evidence,minutes,image,summary])=>({slug,title,section,year,evidence,minutes,image,summary,nt:norm(title),all:norm([title,section,year,summary].join(' '))}))).catch(e=>{data=null;throw e}));
+ const load=()=>data||(data=fetch('/assets/quick-index.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(rows=>rows.map(([slug,title,section,year,evidence,minutes,image,summary,names])=>({slug,title,section,year,evidence,minutes,image,summary,names:names?names.split('|'):[],nt:norm(title),all:norm([title,section,year,summary,names||''].join(' '))}))).catch(e=>{data=null;throw e}));
  const href=x=>'/stories/'+x.slug+'/';
  const thumb=x=>{const t=el('span','thumb');if(x.image){const i=el('img');i.src=x.image;i.alt='';i.loading='lazy';i.onerror=()=>{i.remove();t.textContent=x.year||'KL'};t.append(i)}else t.textContent=x.year||'KL';return t};
  function row(x){const a=el('a','result');a.href=href(x);const body=el('span','result-body');body.append(el('strong','',x.title),el('small','',[x.section,x.year,x.minutes+' min'].filter(Boolean).join(' \u00b7 ')),el('span','result-summary',x.summary));a.append(thumb(x),body);return a}
 
  /* Site search: header button, "/" or Ctrl/Cmd+K. Without JavaScript the button is a plain link to the archive. */
  let dialog=null;
- function score(x,words){let n=0;for(const w of words){if(!x.all.includes(w))return 0;n+=x.nt.startsWith(w)?12:x.nt.split(/[^a-z0-9]+/).includes(w)?10:x.nt.includes(w)?6:1}if(n&&words.length>1&&x.nt.startsWith(words.join(' ')))n+=15;return n}
+ function score(x,words){
+  let n=0;const title=x.nt.split(/[^a-z0-9]+/),q=words.join(' ');
+  for(const raw of words){let w=raw;if(!x.all.includes(w)){w=raw.length>4&&raw.endsWith('s')?raw.slice(0,-1):'';if(!w||!x.all.includes(w))return 0}
+   n+=x.nt.startsWith(w)?12:title.includes(w)?10:x.nt.includes(w)?6:1}
+  if(words.length>1&&x.nt.startsWith(q))n+=15;
+  if(x.names.includes(q))n+=60;else if(q.length>2&&x.names.some(m=>m.startsWith(q)))n+=20;
+  return n}
+ /* Words inside the articles, fetched only when titles and summaries find little. */
+ let terms=null;
+ const loadTerms=()=>terms||(terms=fetch('/assets/terms.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).catch(e=>{terms=null;throw e}));
+ async function inside(rows,words,skip){
+  const t=await loadTerms(),sum=new Map();let used=0;
+  for(const w of words){const v=t[w]||t[w.replace(/s$/,'')];if(!v)continue;used++;for(let i=0;i<v.length;i+=2){const c=sum.get(v[i])||[0,0];c[0]++;c[1]+=v[i+1];sum.set(v[i],c)}}
+  return [...sum].filter(([i,c])=>c[0]===used&&(used>1||c[1]>1||words.length===1)&&!skip.has(rows[i].slug)).sort((a,b)=>b[1][1]-a[1][1]).slice(0,6).map(([i])=>rows[i])}
  /* Typo tolerance: used only when nothing matches, against words that appear in story titles. */
  function distance(a,b,max){if(Math.abs(a.length-b.length)>max)return max+1;let two=null,prev=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const cur=[i];let best=i;for(let j=1;j<=b.length;j++){let v=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));if(two&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,two[j-2]+1);cur[j]=v;best=Math.min(best,v)}if(best>max)return max+1;two=prev;prev=cur}return prev[b.length]}
  let vocab=null;
@@ -164,17 +177,19 @@ if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=
   const input=$('#site-q',dialog),out=$('.search-results',dialog),status=$('.search-status',dialog);
   let corrected='';
   dialog.querySelector('form').addEventListener('submit',e=>{if(!corrected)return;e.preventDefault();location.href=corrected});
+  let turn=0;
   async function run(){
-   corrected='';
+   const mine=++turn;corrected='';
    let rows;try{rows=await load()}catch{status.textContent='Search could not load. Press Enter to search the archive instead.';return}
-   const words=norm(input.value).trim().split(/\s+/).filter(Boolean);out.replaceChildren();
+   if(mine!==turn)return;const words=norm(input.value).trim().split(/\s+/).filter(Boolean);out.replaceChildren();
    if(!words.length){status.textContent='Popular searches';const chips=el('div','chips');for(const t of ['Gay Street','World\u2019s Fair','Oak Ridge','Smokies','ghost','Market Square','Civil War','railroad']){const b=el('button','chip',t);b.type='button';b.onclick=()=>{input.value=t;run();input.focus()};chips.append(b)}out.append(chips);return}
    const find=ws=>rows.map(x=>[score(x,ws),x]).filter(h=>h[0]).sort((a,b)=>b[0]-a[0]||a[1].title.localeCompare(b[1].title));
    let hits=find(words),shown=input.value.trim(),fixed='';
-   if(!hits.length){const guess=correct(rows,words);if(guess.join(' ')!==words.join(' ')){const again=find(guess);if(again.length){hits=again;shown=fixed=guess.join(' ')}}}
+   if(!hits.length&&!(await loadTerms().then(t=>words.every(w=>t[w]||t[w.replace(/s$/,'')]),()=>false))){const guess=correct(rows,words);if(guess.join(' ')!==words.join(' ')){const again=find(guess);if(again.length){hits=again;shown=fixed=guess.join(' ')}}}
    const total=hits.length+(hits.length===1?' story':' stories');
    status.textContent=fixed?total+' for \u201c'+fixed+'\u201d (nothing matched \u201c'+input.value.trim()+'\u201d)':hits.length?total:'No titles or summaries match.';
    hits.slice(0,12).forEach(h=>out.append(row(h[1])));
+   if(!fixed&&hits.length<4&&words.some(w=>w.length>2)){const slot=el('div');out.append(slot);inside(rows,words,new Set(hits.map(h=>h[1].slug))).then(more=>{if(mine!==turn||!more.length)return;if(!hits.length)status.textContent=more.length+(more.length===1?' story mentions it':' stories mention it');slot.append(el('p','search-inside','Mentioned inside'));more.forEach(x=>slot.append(row(x)))}).catch(()=>{})}
    const all=el('a','search-all',hits.length>12?'See all results in the archive \u2192':'Search the full article text in the archive \u2192');all.href='/archive/?q='+encodeURIComponent(shown)+(hits.length>12?'':'&fulltext=1');if(fixed)corrected=all.href;out.append(all);out.scrollTop=0
   }
   input.addEventListener('input',run);

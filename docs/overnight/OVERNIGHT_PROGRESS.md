@@ -4,3 +4,10 @@
 - 00:53 Cloudflare email set up for knoxlore.com (details in docs/SUBMISSION-WORKFLOW.md). KnoxBeat's settings were read for reference, not changed.
 - 00:55 Seven agents started: six on stories, one on photographs.
 - 01:00 Form delivery code, 15 mocked tests passing; homepage, typography, trust pages, headers. 38 pages at 7 widths: no overflow, no script or security-policy errors.
+
+## 01:05 to 01:22
+- 91 stories expanded by 10% or more so far; 437,676 to 467,000+ words.
+- 1,600+ links between stories added inside article text.
+- Search: "worlds fair", "gay st", "trains", "oakridge" and "market house fire" now find the right story; article words are searched when titles find little.
+- Story-page layout shift 0.045 to 0. Lighthouse mobile (local): home 99, story 100, timeline 100, archive 99; other categories 100.
+- Timeline reserves the right height for each decade, so the scrollbar no longer jumps.

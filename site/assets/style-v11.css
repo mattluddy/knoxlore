@@ -757,3 +757,4 @@ main{padding-bottom:24px}.shell>.section:last-child{padding-bottom:40px}
 .linkbtn{min-height:32px}
 .reading-list article{background:none;border:0;border-top:1px solid var(--rule);border-radius:0;box-shadow:none;padding:26px 0}.reading-list .list-number{font:400 1.7rem/1 var(--serif);color:var(--rust);margin:0 0 8px;letter-spacing:0}
 .reading-list article .list-number{font-size:1.7rem;line-height:1}
+.search-inside{font-weight:600;font-size:.86rem;color:var(--muted);margin:16px 0 4px}

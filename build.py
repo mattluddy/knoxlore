@@ -1,4 +1,4 @@
-import csv, html, json, re, pathlib, collections, datetime, hashlib, math
+import unicodedata,collections,csv, html, json, re, pathlib, collections, datetime, hashlib, math
 from urllib.parse import quote
 from urllib.parse import urlparse
 from xml.sax.saxutils import escape as xml
@@ -256,7 +256,20 @@ for t in T:
 def _quick(t):
  k=t['slug']; vis=card_visual(t); m=re.search(r'<img src="([^"]+)"',vis)
  return [k,t['title'],t['section'],t['year'],t['confidence'],max(1,math.ceil(length(t)/200)),html.unescape(m.group(1)) if m else '',t['summary']]
-(SITE/'assets'/'quick-index.json').write_text(json.dumps([_quick(t) for t in T],ensure_ascii=False,separators=(',',':')))
+# Search names: the phrases that link to a story, plus editorial/search-aliases.tsv.
+def _norm(x): return re.sub(r"[\u0300-\u036f'’]",'',unicodedata.normalize('NFKD',x.lower()))
+_names={}
+for _p,_s in _AUTO.items(): _names.setdefault(_s,[]).append(_norm(_p))
+for _l in (ED/'search-aliases.tsv').read_text().split('\n'):
+ if '|' in _l:
+  _s,_p=_l.split('|'); assert _s in by,_s; _names.setdefault(_s,[]).extend(_norm(x) for x in _p.split(';'))
+# Words used inside articles, loaded only when titles and summaries give few results.
+_terms={}
+for _i,t in enumerate(T):
+ _c=collections.Counter(re.findall(r'[a-z0-9]{3,}',_norm((ED/'articles'/(t['slug']+'.txt')).read_text())))
+ for _w,_n in _c.items(): _terms.setdefault(_w,[]).append((_n,_i))
+(SITE/'assets'/'terms.json').write_text(json.dumps({w:[x for n,i in sorted(v,key=lambda z:-z[0])[:12] for x in (i,n)] for w,v in sorted(_terms.items()) if len(v)<=90 and not (len(v)==1 and v[0][0]==1)},separators=(',',':')))
+(SITE/'assets'/'quick-index.json').write_text(json.dumps([_quick(t)+['|'.join(dict.fromkeys(_names.get(t['slug'],[])))] for t in T],ensure_ascii=False,separators=(',',':')))
 events=sorted([t for t in T if re.match(r'^\d{4}',t['year'])],key=lambda t:int(t['year'][:4]))
 def _timeline():
  groups={}

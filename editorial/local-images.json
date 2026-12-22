@@ -3959,5 +3959,172 @@
     "remote": "https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00600/8e00666v.jpg",
     "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00600/8e00666v.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "horace-maynard": {
+    "path": "/assets/photos/horace-maynard.webp",
+    "width": 666,
+    "height": 963,
+    "bytes": 17636,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Vannerson, Julian, 1827-, photographer",
+    "source": "https://www.loc.gov/item/2010649369/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/26700/26769v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/26700/26769v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/horace-maynard-640.webp",
+        "width": 640,
+        "height": 925,
+        "bytes": 15584,
+        "modifications": "Downscaled from the 666px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "felix-zollicoffer": {
+    "path": "/assets/photos/felix-zollicoffer.webp",
+    "width": 668,
+    "height": 963,
+    "bytes": 17746,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Vannerson, Julian, 1827-, photographer",
+    "source": "https://www.loc.gov/item/2010649375/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/26700/26775v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/26700/26775v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/felix-zollicoffer-640.webp",
+        "width": 640,
+        "height": 923,
+        "bytes": 15526,
+        "modifications": "Downscaled from the 668px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lawrence-tyson-general": {
+    "path": "/assets/photos/lawrence-tyson-general.webp",
+    "width": 891,
+    "height": 653,
+    "bytes": 32124,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "National Photo Company",
+    "source": "https://www.loc.gov/item/2016850663/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/npcc/27300/27329v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/npcc/27300/27329v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lawrence-tyson-general-640.webp",
+        "width": 640,
+        "height": 469,
+        "bytes": 20454,
+        "modifications": "Downscaled from the 891px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "philander-claxton": {
+    "path": "/assets/photos/philander-claxton.webp",
+    "width": 719,
+    "height": 963,
+    "bytes": 33218,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Harris & Ewing, photographer",
+    "source": "https://www.loc.gov/item/2016866005/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/hec/05100/05170v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/hec/05100/05170v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/philander-claxton-640.webp",
+        "width": 640,
+        "height": 857,
+        "bytes": 27686,
+        "modifications": "Downscaled from the 719px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "patricia-neal": {
+    "path": "/assets/photos/patricia-neal.webp",
+    "width": 465,
+    "height": 640,
+    "bytes": 23812,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Van Vechten, Carl, 1880-1964, photographer",
+    "source": "https://www.loc.gov/item/2004663397/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/van/5a52000/5a52400/5a52475r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/van/5a52000/5a52400/5a52475r.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "harcourt-morgan": {
+    "path": "/assets/photos/harcourt-morgan.webp",
+    "width": 686,
+    "height": 860,
+    "bytes": 50222,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Tennessee Valley Authority / U.S. Office of War Information",
+    "source": "https://www.loc.gov/item/2017871891/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00600/8e00693v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00600/8e00693v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/harcourt-morgan-640.webp",
+        "width": 640,
+        "height": 802,
+        "bytes": 42746,
+        "modifications": "Downscaled from the 686px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "william-hastie": {
+    "path": "/assets/photos/william-hastie.webp",
+    "width": 816,
+    "height": 839,
+    "bytes": 99248,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Collins, Marjory, 1912-1985, photographer",
+    "source": "https://www.loc.gov/item/2017829814/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d20000/8d20400/8d20415v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d20000/8d20400/8d20415v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/william-hastie-640.webp",
+        "width": 640,
+        "height": 658,
+        "bytes": 56534,
+        "modifications": "Downscaled from the 816px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "david-farragut-stoney-point": {
+    "path": "/assets/photos/david-farragut-stoney-point.webp",
+    "width": 784,
+    "height": 963,
+    "bytes": 111002,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Unattributed; Library of Congress Civil War Photographs",
+    "source": "https://www.loc.gov/item/2018667264/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cwpbh/03100/03121v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cwpbh/03100/03121v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/david-farragut-stoney-point-640.webp",
+        "width": 640,
+        "height": 786,
+        "bytes": 65780,
+        "modifications": "Downscaled from the 784px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }
