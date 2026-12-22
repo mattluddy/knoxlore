@@ -195,3 +195,14 @@ if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=
  top.onclick=()=>{scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});$('.brand')?.focus({preventScroll:true})};
  addEventListener('scroll',()=>{top.hidden=scrollY<innerHeight*1.5},{passive:true});
 })();
+(()=>{
+ 'use strict';
+ // Keep the contents box collapsed where it sits above the story, open where it sits beside it.
+ const toc=document.querySelector('.article-side .toc');
+ if(toc){const wide=matchMedia('(min-width:1021px)');const sync=()=>{toc.open=wide.matches};sync();wide.addEventListener('change',sync);toc.addEventListener('click',e=>{if(!wide.matches&&e.target.closest('a'))toc.open=false})}
+ // Highlight the decade currently on screen in the timeline.
+ const bar=document.querySelector('.jumpbar');
+ if(bar){const links=Array.from(bar.querySelectorAll('a')),groups=links.map(a=>document.getElementById(a.hash.slice(1)));let queued=false,last=null;
+  const mark=()=>{queued=false;let i=0;groups.forEach((g,n)=>{if(g&&g.getBoundingClientRect().top<140)i=n});if(links[i]===last)return;last?.removeAttribute('aria-current');last=links[i];last.setAttribute('aria-current','true');bar.scrollTo({left:last.offsetLeft-bar.clientWidth/2+last.offsetWidth/2})};
+  addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(mark)}},{passive:true});mark()}
+})();

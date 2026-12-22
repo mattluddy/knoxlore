@@ -456,3 +456,18 @@ nav.pager a{white-space:normal;min-width:0;color:var(--ink);font-size:1rem;font-
 nav.jumpbar{flex-wrap:nowrap;border-top:0;padding:10px 0;gap:6px}
 nav.jumpbar a{color:var(--green);font-size:.8rem}
 nav.jumpbar a:hover{color:var(--forest)}
+/* Phones and tablets: title, then a collapsed contents box, then the story. */
+@media(max-width:1020px){
+ .article.story .article-layout{display:flex;flex-direction:column;gap:0}
+ .article.story .article-side{display:contents}
+ .article.story .article-head{order:0}
+ .article.story .article-side .toc{order:1;margin:0 0 16px}
+ .article.story .article-main{order:2;min-width:0;width:100%}
+ .article.story .article-side .sidecard{order:3;margin-top:16px}
+}
+.article-side .toc summary{min-height:28px}
+.nav-panel{animation:knox-in .16s var(--ease)}
+.jumpbar a[aria-current]{background:var(--forest);border-color:var(--forest);color:#fffdf5}
+.article.story .article-layout{align-items:stretch}@media(min-width:1021px){.article.story .article-layout{align-items:start}}
+/* The mobile nav row must not clip the Topics/Explore dropdowns. */
+header nav.primary-nav{overflow:visible;flex-wrap:wrap}
