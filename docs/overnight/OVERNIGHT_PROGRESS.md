@@ -18,3 +18,10 @@
 - Short history of Knoxville and a common-questions page (24 answers). Checking the drafts against our own stories corrected five claims before publication.
 - Market Square and Underground Gay Street fully rewritten.
 - Eleven feature pages re-curated from the whole archive (for example Forgotten towns 9 to 26 stories, Vintage 7 to 35); walks went from five thin ones to seven.
+
+## 03:55 to 04:03
+- 749 stories now (38 new); 202 grown by 10% or more. Seventeen new Knox County, Blount County and regional stories integrated and proofread.
+- Thirty reading guides retitled where vague and rewritten; four new reading lists (women, music, Civil War, Black Knoxville); East Tennessee page re-curated from about 80 to 147 stories.
+- "Cite this story" on every story page.
+- Bugs found by testing and fixed: Mystery Files was unreadable in dark mode; the archive scored 88 on mobile (now 100); story pages shifted slightly while loading (now 0).
+- Forms retested end to end against fakes, success and failure paths. Axe: 0 violations in light, dark and phone.
