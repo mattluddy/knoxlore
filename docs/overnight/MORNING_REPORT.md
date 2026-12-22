@@ -3,7 +3,7 @@
 **Status: finished on the branch, not live.** knoxlore.com still shows last night's version. Merging `claude/bold-cori-cis7wt` into `main` publishes everything here in about two minutes.
 
 ## 1. Executive summary
-KnoxLore went from an archive of short research notes toward a publication people can read for pleasure. 486 of the 711 existing stories were mostly rewritten, 38 new stories were added, and the text grew from 437,676 to 559,865 words. The site has a new design, a rebuilt story map, a short history of the city, revised reading guides, and forms built to email you once deployed. No page was removed and no address changed.
+KnoxLore went from an archive of short research notes toward a publication people can read for pleasure. 486 of the 711 existing stories were mostly rewritten, 38 new stories were added, and the text grew from 437,676 to 560,039 words. The site has a new design, a rebuilt story map, a short history of the city, revised reading guides, and forms built to email you once deployed. No page was removed and no address changed.
 
 ## 2. Most impressive improvements
 - The writing. Read these first: `/stories/great-fire/`, `/stories/james-agee/`, `/stories/theotis/`, `/stories/mabry-feud/`, `/stories/conjure/`, `/stories/gay-bridge/`, `/stories/riot/`.
@@ -35,13 +35,13 @@ Search opens anywhere with `/` and understands other names ("worlds fair", "gay 
 | | Before | After |
 |---|---|---|
 | Stories | 711 | 749 |
-| Words | 437,676 | 559,865 |
+| Words | 437,676 | 560,039 |
 | Median story | 641 | 687 |
 | Under 300 words | 17 | 5 |
-| Under 500 words | 78 | 39 |
+| Under 500 words | 78 | 37 |
 | Pages on the site | 819 | 868 |
 
-**168 stories are shorter than they were, by 15,139 words in all.** That is mostly repetition and "according to" phrasing coming out, but some detail went too, chiefly in the rewrites after about 5:15. You asked for expansion, so check that trade. Every earlier version is in git. Still under 600 words: 183 of 749, down from 228 of 711.
+**168 stories are shorter than they were, by 14,979 words in all.** That is mostly repetition and "according to" phrasing coming out, but some detail went too, chiefly in the rewrites after about 5:15. You asked for expansion, so check that trade. Every earlier version is in git. Still under 600 words: 183 of 749, down from 228 of 711.
 
 ## 8. Images
 Credited local images went from 304 to 377. All have a source, license and credit recorded in `MEDIA_SOURCES.md`. No AI images are used. Smaller versions are served to phones.

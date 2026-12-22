@@ -65,5 +65,5 @@
 ## 05:46-06:20 ET
 - Rewrote the first breweries, South Haven, the Chapman Highway Holiday Inn, Mardi Gras, Western Plaza, the WNOX auditorium, Karl Z. Morgan and the Alumni Memorial Building.
 - Checked about 1,500 quotations by script. Corrected the King story, which quoted a paraphrase as his words. Untraced ones are in `DEFERRED_TASKS.md`.
-- Final checks: link crawl of 868 pages and 91,379 internal links, none broken; axe clean in three layouts; forms tested against mock and failing servers; Lighthouse rerun. Figures are in `MORNING_REPORT.md`.
+- Final checks: link crawl of 868 pages and 91,386 internal links, none broken; axe clean in three layouts; forms tested against mock and failing servers; Lighthouse rerun. Figures are in `MORNING_REPORT.md`.
 
