@@ -4988,5 +4988,137 @@
         "modifications": "Downscaled from the 737px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "trotter-family-collection": {
+    "path": "/assets/photos/trotter-family-collection.webp",
+    "width": 1024,
+    "height": 662,
+    "bytes": 201556,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756543/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68322v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68322v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/trotter-family-collection-640.webp",
+        "width": 640,
+        "height": 414,
+        "bytes": 74160,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "postwar-knoxville-1865-1870": {
+    "path": "/assets/photos/postwar-knoxville-1865-1870.webp",
+    "width": 1280,
+    "height": 1023,
+    "bytes": 252770,
+    "license": "Public domain",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Ruger, A.; Merchant's Lithographing Company",
+    "source": "https://www.loc.gov/item/73694529/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396:g3964:g3964k:pm008990/full/pct:25/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396:g3964:g3964k:pm008990/full/pct:25/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/postwar-knoxville-1865-1870-640.webp",
+        "width": 640,
+        "height": 512,
+        "bytes": 70526,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "knoxville-boosters-1887": {
+    "path": "/assets/photos/knoxville-boosters-1887.webp",
+    "width": 1280,
+    "height": 900,
+    "bytes": 226102,
+    "license": "Public domain",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Wellge, H. (Henry); Beck & Pauli; Norris, Wellge & Co",
+    "source": "https://www.loc.gov/item/75696581/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396:g3964:g3964k:pm009000/full/pct:25/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396:g3964:g3964k:pm009000/full/pct:25/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-boosters-1887-640.webp",
+        "width": 640,
+        "height": 450,
+        "bytes": 58398,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "east-tennessee-bridge-burning-1861": {
+    "path": "/assets/photos/east-tennessee-bridge-burning-1861.webp",
+    "width": 963,
+    "height": 929,
+    "bytes": 183008,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Barnard, George N., 1819-1902, photographer",
+    "source": "https://www.loc.gov/item/2018666967/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cwpb/02100/02145v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cwpb/02100/02145v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/east-tennessee-bridge-burning-1861-640.webp",
+        "width": 640,
+        "height": 617,
+        "bytes": 85942,
+        "modifications": "Downscaled from the 963px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "happy-holler": {
+    "path": "/assets/photos/happy-holler.webp",
+    "width": 998,
+    "height": 713,
+    "bytes": 61704,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Hine, Lewis Wickes, 1874-1940, photographer",
+    "source": "https://www.loc.gov/item/2018676192/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/nclc/02000/02026v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/nclc/02000/02026v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/happy-holler-640.webp",
+        "width": 640,
+        "height": 457,
+        "bytes": 33300,
+        "modifications": "Downscaled from the 998px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "paul-adams-smoky-jack": {
+    "path": "/assets/photos/paul-adams-smoky-jack.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 269620,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756562/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68341v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68341v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/paul-adams-smoky-jack-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 92430,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }

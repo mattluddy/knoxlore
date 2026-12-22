@@ -777,3 +777,4 @@ main{padding-bottom:24px}.shell>.section:last-child{padding-bottom:40px}
 :root[data-theme=dark] .evidence-cols>div{background:var(--white);border-left-color:var(--gold)}
 /* The full archive lists every story; let the browser skip cards that are off screen. */
 #no-results~.grid>.card:nth-child(n+13){content-visibility:auto;contain-intrinsic-size:auto 260px}
+.map-controls-one{grid-template-columns:minmax(0,280px)}.map-controls-one>div:first-child{grid-column:auto}#lore-map{background:#dfdfd0}
