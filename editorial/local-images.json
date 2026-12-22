@@ -4258,5 +4258,106 @@
         "modifications": "Downscaled from the 749px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "dolly-parton-knoxville": {
+    "path": "/assets/photos/dolly-parton-knoxville.webp",
+    "width": 1024,
+    "height": 852,
+    "bytes": 218418,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756536/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68315v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68315v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/dolly-parton-knoxville-640.webp",
+        "width": 640,
+        "height": 532,
+        "bytes": 81414,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "copper-basin-ducktown": {
+    "path": "/assets/photos/copper-basin-ducktown.webp",
+    "width": 808,
+    "height": 850,
+    "bytes": 91910,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Wolcott, Marion Post, 1910-1990, photographer",
+    "source": "https://www.loc.gov/item/2017801422/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c30000/8c30300/8c30339v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c30000/8c30300/8c30339v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/copper-basin-ducktown-640.webp",
+        "width": 640,
+        "height": 673,
+        "bytes": 55054,
+        "modifications": "Downscaled from the 808px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "henry-knox-knoxville-name": {
+    "path": "/assets/photos/henry-knox-knoxville-name.webp",
+    "width": 707,
+    "height": 850,
+    "bytes": 97320,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Stuart, Gilbert, 1755-1828, artist; Detroit Publishing Co., copyright claimant; Detroit Publishing Co., publisher",
+    "source": "https://www.loc.gov/item/2016817096/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a26000/4a26200/4a26205v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a26000/4a26200/4a26205v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/henry-knox-knoxville-name-640.webp",
+        "width": 640,
+        "height": 769,
+        "bytes": 71156,
+        "modifications": "Downscaled from the 707px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "edward-terry-sanford": {
+    "path": "/assets/photos/edward-terry-sanford.webp",
+    "width": 746,
+    "height": 901,
+    "bytes": 27406,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Harris & Ewing, photographer",
+    "source": "https://www.loc.gov/item/2016892013/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/hec/42700/42767v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/hec/42700/42767v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/edward-terry-sanford-640.webp",
+        "width": 640,
+        "height": 773,
+        "bytes": 17348,
+        "modifications": "Downscaled from the 746px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "walter-c-harriman": {
+    "path": "/assets/photos/walter-c-harriman.webp",
+    "width": 601,
+    "height": 365,
+    "bytes": 55026,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Mitchel, L. A., photographer",
+    "source": "https://www.loc.gov/item/2012645283/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a21000/3a21300/3a21365r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a21000/3a21300/3a21365r.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   }
 }
