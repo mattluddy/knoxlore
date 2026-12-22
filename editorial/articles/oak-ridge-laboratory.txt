@@ -1,27 +1,25 @@
-Oak Ridge National Laboratory traces its origins to Clinton Laboratories, established in 1943 as part of the Manhattan Project. Its early mission was closely tied to the wartime government scientific program. The Department of Energy's institutional history describes its later evolution into a large multi-program research laboratory.
+It was called Clinton Laboratories, after the nearest town. Hardly anybody in Clinton could have told you what went on there. In the fall of 1943 some 1,500 people at a closed site near Oak Ridge were getting ready to make an element that hardly existed on earth.
 
-## The X-10 site
+Today it is the Oak Ridge National Laboratory, and it is known all over the world.
 
-The Tennessee Encyclopedia's entry on the laboratory, written by Leland R. Johnson, says it was established during World War II by the Manhattan District and occupied the X-10 site on the fifty-six-thousand-acre reservation between the Clinch River and Black Oak Ridge, purchased by the U.S. Army Corps of Engineers in 1942. It was initially called Clinton Laboratories "after the nearest town," and began as a top-secret installation to produce plutonium for the first nuclear weapons.
+## The plutonium place
 
-Johnson draws a distinction between Oak Ridge's plants. While K-25, Y-12 and others worked on separating uranium 235 to produce enriched uranium, the X-10 site experimented with producing plutonium 239 from uranium 238. In 1943, the entry says, engineers there built "the world's first powerful nuclear reactor for transforming uranium into plutonium," along with the "hot cells" used to chemically separate plutonium from uranium.
+There were two ways to make an atomic bomb. You could take ordinary uranium and sort out the rare kind that would explode, and that was the job of the two giant plants at Oak Ridge, K-25 and Y-12. Or you could put uranium in a nuclear reactor and turn some of it into plutonium. No one had ever built a reactor that could do it on any scale. The third site at Oak Ridge, called X-10, was where they would try.
 
-## Wartime role
+The Graphite Reactor started up in November 1943. By 1944 it was sending small amounts of plutonium to Los Alamos, where the scientists had to learn how it behaved before they could design a weapon. What was learned at X-10 went into the much bigger reactors at Hanford, Washington. The plutonium in the bomb that destroyed Nagasaki came from there. The uranium in the Hiroshima bomb came from the plants over the ridge.
 
-According to the encyclopedia, plutonium produced at X-10 went in 1944 to laboratories at the University of Chicago, the University of California and Los Alamos, and the site's designs and processes served as the pilot plant for the larger reactors and separation plants built that year at Hanford, Washington. Plutonium became the explosive in the "Fat Man" bomb dropped on Nagasaki, while enriched uranium from other Oak Ridge installations went into the "Little Boy" bomb used at Hiroshima. It is essential to place scientific accomplishments alongside those wider consequences of the Manhattan Project, including displacement, secrecy and the human effects of nuclear weapons.
+## Chicago people
 
-The X-10 Graphite Reactor operated until 1963. Johnson writes that it opened to the public during the 1980s as an educational exhibit and as the world's oldest surviving nuclear reactor.
+A good many of the staff had come down from the University of Chicago, where the first chain reaction had been set off under a football stand. Richard Doan, who ran the research at Clinton Laboratories, was one. Arthur Snell, a Canadian-trained physicist, arrived in 1944. He made some of the first studies of how the neutron falls apart. He was supposed to be there for the war. He retired in 1973, and went on advising the laboratory until he died in 1989.
 
-## Two early leaders
+## What to do with a laboratory
 
-The Atomic Heritage Foundation's profiles of Manhattan Project veterans name some of the people who ran Clinton Laboratories. Richard L. Doan, a physicist who had directed the University of Chicago's Metallurgical Laboratory, became associate research director of Clinton Laboratories in 1943 and research director a year later, according to his profile; in 1952 he became supervisor of the Atomic Energy Commission's Idaho National Engineering Laboratory.
+When the war ended there was no obvious reason to keep it. What it had was a reactor, and people who knew how to run one, and it found a use for both. A reactor can make radioactive forms of ordinary elements. They were wanted by doctors to treat cancer, and by biologists to follow what happens inside a living thing. In 1946 X-10 began to ship them.
 
-Arthur H. Snell, who held a Ph.D. from McGill University, transferred from Chicago to Clinton Laboratories in 1944, the foundation says. There he explored the properties of water-uranium lattices and later carried out some of the first studies of neutron decay. He went on to direct the laboratory's Physics Division from 1948 to 1957 and its Thermonuclear Division from 1958 to 1967, served as an assistant and then associate director, retired in 1973 and consulted for the laboratory until his death in 1989.
+In 1948 it got its present name. For the next couple of decades it mostly designed reactors, 14 of them, and trained the people who would run others. Its director, Alvin Weinberg, and those who came after him took it into whatever seemed to be needed next: fusion, coal, solar power, ecology, biology, robots, new kinds of metal.
 
-## From wartime research to civilian science
+It also had to clean up after itself. The early years left behind a good deal of radioactive and poisonous waste, and since the 1990s dealing with that has been a large part of the work there and at the plants nearby.
 
-In 1948, the encyclopedia says, the X-10 site was officially designated Oak Ridge National Laboratory. It was managed in turn by the University of Chicago, Monsanto Chemical, Union Carbide and Lockheed Martin for the Atomic Energy Commission, the Energy Research and Development Administration and, from 1977, the Department of Energy. In its early decades the laboratory focused on developing new types of reactors and training nuclear scientists and engineers; the entry counts fourteen reactors designed there.
+## The old reactor
 
-ORNL's own account of isotope research provides an important connection between the wartime institution and later applications in medicine, industry and science. As national emphasis on nuclear energy waned, Johnson writes, a succession of directors beginning with Alvin Weinberg broadened research to fusion, fossil and renewable energy, high-energy physics, environmental and biological sciences, robotics and advanced materials. During the 1990s the laboratory became deeply involved in Department of Energy efforts to clean up toxic and radioactive wastes generated in earlier years, at its own facilities and elsewhere.
-
-The transformation demonstrates how a research site can outlast the immediate emergency that created it. The laboratory's broader history should be read alongside the experiences of the workers and families who built the surrounding city. Today's laboratory is not an abandoned wartime site; public access is subject to institutional rules.
+The Graphite Reactor was shut down in 1963, twenty years to the day after it started. The building was kept, and it is a National Historic Landmark. It is often a stop on the tours that the laboratory gives. The rest is a working government site, and you cannot just drop in.

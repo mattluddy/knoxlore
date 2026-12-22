@@ -25,3 +25,10 @@
 - "Cite this story" on every story page.
 - Bugs found by testing and fixed: Mystery Files was unreadable in dark mode; the archive scored 88 on mobile (now 100); story pages shifted slightly while loading (now 0).
 - Forms retested end to end against fakes, success and failure paths. Axe: 0 violations in light, dark and phone.
+
+## 04:15-04:30 ET
+- Integrated three more research batches (36 stories: regional places, Knoxville landmarks, Knoxville people), proofread, corrected years, summaries and source lists.
+- Rewrote by hand, from sources read in full: Scopes, National Cemetery, Chilhowee Park, the 1913 Conservation Exposition, the Knaffl house, the Carousel, Long's, the Pilot Light, the Tennessee Amphitheater, the Bottom and urban renewal, Giffin's pool, the McClung Collection, South College, Scarboro (Kattie Strickland), Halloween, Happy Valley, the Oak Ridge laboratory, Jackson Square, Grove Center.
+- Each draft was then audited line by line against its sources and unsupported phrases were removed.
+- Checked source links. Of about 1,700 tested so far, two were dead (both removed). Other failures are sites that block automated checks or hosts closed to this sandbox, so they are unproven, not broken.
+- Still running: images, map coordinates, one regional batch.
