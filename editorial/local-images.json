@@ -5283,5 +5283,167 @@
         "modifications": "Downscaled from the 983px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "first-creek": {
+    "path": "/assets/photos/first-creek.webp",
+    "width": 963,
+    "height": 752,
+    "bytes": 239706,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co., copyright claimant; Detroit Publishing Co., publisher",
+    "source": "https://www.loc.gov/item/2016800484/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a22000/4a22200/4a22298v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a22000/4a22200/4a22298v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/first-creek-640.webp",
+        "width": 640,
+        "height": 500,
+        "bytes": 105406,
+        "modifications": "Downscaled from the 963px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "siege-supply-boats-french-broad": {
+    "path": "/assets/photos/siege-supply-boats-french-broad.webp",
+    "width": 963,
+    "height": 701,
+    "bytes": 77456,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Unknown",
+    "source": "https://www.loc.gov/item/2014646025/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/35000/35075v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/35000/35075v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/siege-supply-boats-french-broad-640.webp",
+        "width": 640,
+        "height": 466,
+        "bytes": 34962,
+        "modifications": "Downscaled from the 963px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sullivan-street-old-city": {
+    "path": "/assets/photos/sullivan-street-old-city.webp",
+    "width": 668,
+    "height": 932,
+    "bytes": 67508,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Historic American Buildings Survey, creator; McCown, Susan, historian; Boucher, Jack E, photographer; Cary, Brian, transmitter",
+    "source": "https://www.loc.gov/item/tn0090/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0000/tn0090/color/571314cv.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0000/tn0090/color/571314cv.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sullivan-street-old-city-640.webp",
+        "width": 640,
+        "height": 893,
+        "bytes": 60682,
+        "modifications": "Downscaled from the 668px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "jefferson-county-winter-battles": {
+    "path": "/assets/photos/jefferson-county-winter-battles.webp",
+    "width": 613,
+    "height": 963,
+    "bytes": 30466,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Unknown",
+    "source": "https://www.loc.gov/item/2018668984/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cwpb/06000/06083v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cwpb/06000/06083v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "norman-thomas-1934": {
+    "path": "/assets/photos/norman-thomas-1934.webp",
+    "width": 446,
+    "height": 640,
+    "bytes": 14744,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Hakkerup Studio",
+    "source": "https://www.loc.gov/item/2005685657/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a38000/3a38600/3a38685r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a38000/3a38600/3a38685r.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "gerald-ford-knoxville-1975": {
+    "path": "/assets/photos/gerald-ford-knoxville-1975.webp",
+    "width": 556,
+    "height": 686,
+    "bytes": 16748,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Kennerly, David Hume, 1947-, photographer",
+    "source": "https://www.loc.gov/item/2015648257/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10700/3g10735v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10700/3g10735v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "alvin-york-pall-mall": {
+    "path": "/assets/photos/alvin-york-pall-mall.webp",
+    "width": 687,
+    "height": 891,
+    "bytes": 84944,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Bain News Service, publisher",
+    "source": "https://www.loc.gov/item/2014709286/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/ggbain/29100/29128v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/ggbain/29100/29128v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/alvin-york-pall-mall-640.webp",
+        "width": 640,
+        "height": 830,
+        "bytes": 68830,
+        "modifications": "Downscaled from the 687px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "kings-mountain-overmountain-men": {
+    "path": "/assets/photos/kings-mountain-overmountain-men.webp",
+    "width": 627,
+    "height": 438,
+    "bytes": 60544,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Unknown",
+    "source": "https://www.loc.gov/item/2018662025/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a22000/3a22200/3a22245r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a22000/3a22200/3a22245r.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "monkey-trial-reporters": {
+    "path": "/assets/photos/monkey-trial-reporters.webp",
+    "width": 729,
+    "height": 942,
+    "bytes": 67932,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Lange, Dorothea, photographer",
+    "source": "https://www.loc.gov/item/2017763057/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29600/8b29698v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/fsa/8b29000/8b29600/8b29698v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/monkey-trial-reporters-640.webp",
+        "width": 640,
+        "height": 827,
+        "bytes": 52506,
+        "modifications": "Downscaled from the 729px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }

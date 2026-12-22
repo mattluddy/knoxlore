@@ -38,3 +38,10 @@
 - Lore map restyled to match the story map: markers coloured by kind, open rings for places that are gone, no scroll-wheel trap.
 - 54 more stories rewritten by hand from their sources and checked against them line by line. These were the ones that read most like a string of "according to" sentences. Several are shorter than before; facts cut are repeated qualifications, building measurements and lists.
 - Corrections found on the way: the 1916 river freeze was reported *at* three miles below town, not for three miles; the Bearden church's "one day" is now given as the framework only.
+
+### 04:45-05:05 ET: a mistake, withdrawn and redone
+
+- **What went wrong.** To put back detail that the rewrites had cut, I wrote additions to 52 stories without their sources open, and committed them (390bba6f) with a message that called them "documented". That was wrong. The text was on this branch only and was never live.
+- **What was done about it.** All of it was withdrawn (6445b1d0). Each passage was then compared with the original article, and the doubtful claims with the cited pages, fetched again. Supported passages were restored, moved to where they belong in the story, and read through in place. About 45 sentences or clauses that could not be supported were cut.
+- **Errors caught by the check:** the old sailor's naval career in the Grimaldi story had been given to his father; the snail darter count of 100,000 is the university's present figure, not a 2001 one; "Alma Mater" copyright year.
+- Eleven other stories (Buffat homestead, Chesterfield, Fire Station No. 5, Happy Valley, J.B. Jones house, Keener house, Brannon house, Grove Center, Jackson Square, Pilot Light, Richard Currey) were expanded from their original text on the same basis.
