@@ -8,12 +8,13 @@ Part 17 was merged to main at Matt's request and checked on knoxlore.com. Part 1
 
 **Done**
 - Search suggests the nearest match for a misspelled query; the 404 page suggests stories that match the address. A code review found six problems in these (Enter after a correction returned nothing, among others); fixed and re-tested.
-- Removed generic advice and filler from about 70 stories.
+- Removed generic advice and filler from about 70 stories; an audit restored a few facts and caveats cut with it.
+- Fixed subheads printing as raw text in two older stories (and stray blank lines and doubled commas).
 - Added sourced detail to about 70 more; the new text was fact-checked against sources and fixes applied. One unconfirmed byline (Jane Jacobs story) removed; two others corrected or reworded.
 
 **Verified (actually run)**
 - build, export_v11, validate_phase1, validate_v11, seo_audit, node --check: 0 errors. Browser smoke: 0 issues. Misspelled searches and 404 suggestions tested in Chromium.
-- Article text 437,435 words. Stories of 500+ words went from 659 to 633 because filler was cut.
+- Article text 437,676 words. Stories of 500+ words went from 659 to 633 because filler was cut.
 
 **Open**
 - Road of Remembrance additions were checked from quoted fragments only. Several thesis scans have poor OCR.
