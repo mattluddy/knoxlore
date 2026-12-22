@@ -517,3 +517,24 @@ header nav.primary-nav{overflow:visible;flex-wrap:wrap}
 
 #nf-suggest .search-results{display:grid;gap:8px;max-width:720px;overflow:visible;padding:0}
 #nf-suggest .result{background:var(--white);border:1px solid var(--line)}
+
+/* Facts pages: reference tables, answers and the A–Z index */
+.prose{max-width:67ch}.prose h2{margin:1.6em 0 .5em}.prose p{font-size:1.08rem;line-height:1.75;margin:0 0 1.1em}
+.table-wrap{overflow-x:auto;margin:0 0 28px;border:1px solid var(--line);border-radius:6px;background:var(--white)}
+.fact-table{width:100%;border-collapse:collapse;font-size:.98rem;font-variant-numeric:tabular-nums}
+.fact-table caption{text-align:left;font-family:var(--serif);font-size:1.25rem;font-weight:700;padding:16px 18px 10px;color:var(--ink)}
+.fact-table th,.fact-table td{text-align:left;padding:10px 18px;border-top:1px solid var(--line);vertical-align:top}
+.fact-table thead th{font-size:.82rem;color:var(--muted);font-weight:650;white-space:nowrap}
+.fact-table tbody th{font-weight:600}.fact-table small{color:var(--muted)}
+.fact-bar{display:block;height:7px;margin-top:6px;min-width:90px}.fact-bar i{display:block;height:100%;background:var(--green);border-radius:0 4px 4px 0}
+.fact-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0 24px;align-items:start}
+.fact-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:0 0 30px}
+.fact-stats div{padding:18px;border:1px solid var(--line);border-radius:6px;background:var(--white)}
+.fact-stats b{display:block;font-family:var(--serif);font-size:1.9rem;line-height:1.1}.fact-stats span{display:block;margin-top:6px;color:var(--muted);font-size:.92rem}
+.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:26px 40px}.faq-item h3{margin:0 0 8px}.faq-item p{margin:0 0 8px;line-height:1.65}.faq-more{font-size:.95rem}
+.people-list,.az-list{list-style:none;margin:0;padding:0}.people-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px 32px}.people-list span{display:block;color:var(--muted);line-height:1.5}
+.az-list{columns:3 270px;column-gap:36px}.az-list li{break-inside:avoid;padding:5px 0;line-height:1.4}.az-list span{color:var(--muted);font-size:.88rem;white-space:nowrap}
+.section.az{padding:22px 0;scroll-margin-top:56px}
+.article .bodycopy p a{color:var(--green);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+:root[data-theme=dark] .fact-bar i{background:#6fae8b}:root[data-theme=dark] .article .bodycopy p a{color:#8fcaa8}
+.facts .crumb{margin-bottom:14px}

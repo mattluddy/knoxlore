@@ -1,0 +1,835 @@
+[
+[
+"Adair Gardens Historic District",
+"district",
+"1994",
+"94001136",
+""
+],
+[
+"Airplane Service Station",
+"building",
+"2004",
+"04000198",
+""
+],
+[
+"Alexander Bishop House",
+"building",
+"1997",
+"97000953",
+"alexander-bishop-house"
+],
+[
+"Alexander McMillan House",
+"building",
+"2001",
+"01000504",
+""
+],
+[
+"Alfred Buffat Homestead",
+"building",
+"1975",
+"75001761",
+"buffat-homestead"
+],
+[
+"Andrew Johnson Hotel",
+"building",
+"1980",
+"80003840",
+"andrew-johnson"
+],
+[
+"Asbury Methodist Episcopal Church, South",
+"building",
+"1997",
+"97000222",
+""
+],
+[
+"Avery Russell House",
+"building",
+"1975",
+"75001759",
+""
+],
+[
+"Ayres Hall",
+"building",
+"2012",
+"12000466",
+"ayres-hall"
+],
+[
+"Benjamin Morton House",
+"building",
+"2004",
+"04001233",
+"benjamin-morton-house"
+],
+[
+"Bethel Confederate Cemetery and Winstead Cottage",
+"district",
+"2015",
+"15000117",
+""
+],
+[
+"Bleak House",
+"building",
+"1984",
+"84000369",
+"bleak-house"
+],
+[
+"Boyd–Harvey House",
+"building",
+"1985",
+"85002774",
+"boyd-harvey-house"
+],
+[
+"Burwell Building Tennessee Theater",
+"building",
+"1982",
+"82003979",
+"tennessee-theatre"
+],
+[
+"Camp House",
+"building",
+"1973",
+"73001800",
+"eldad-camp-greystone"
+],
+[
+"Candoro Marble Works",
+"district",
+"2005",
+"96001399",
+"candoro-marble-building"
+],
+[
+"Capt. James Newman House",
+"building",
+"1998",
+"98001304",
+""
+],
+[
+"Central United Methodist Church",
+"building",
+"2005",
+"05001225",
+""
+],
+[
+"Charles L. Lawhon Cottage",
+"building",
+"2019",
+"100004685",
+""
+],
+[
+"Chesterfield",
+"building",
+"1977",
+"77001276",
+"chesterfield-mascot"
+],
+[
+"Christenberry Club Room",
+"building",
+"1997",
+"97000242",
+""
+],
+[
+"Church Street Methodist Church",
+"building",
+"2009",
+"09000115",
+"church-street-methodist"
+],
+[
+"Col. John Williams House",
+"building",
+"1980",
+"80003843",
+""
+],
+[
+"Concord Village Historic District",
+"district",
+"1987",
+"87001888",
+"village-of-concord"
+],
+[
+"Contractor's Supply, Inc.",
+"building",
+"2011",
+"11000457",
+""
+],
+[
+"Cowan, McClung and Company Building",
+"building",
+"1984",
+"84003566",
+""
+],
+[
+"Craighead-Jackson House",
+"building",
+"1973",
+"73001801",
+""
+],
+[
+"Daniel House",
+"building",
+"1998",
+"98000240",
+"daniel-house"
+],
+[
+"Daylight Building",
+"building",
+"2009",
+"09000956",
+""
+],
+[
+"Ebenezer Mill",
+"building",
+"1987",
+"87001037",
+"ebenezer-mill"
+],
+[
+"Emory Place Historic District",
+"district",
+"1994",
+"94001259",
+"emory-place"
+],
+[
+"Fire Station No. 5",
+"building",
+"1978",
+"78002602",
+"fire-station-no-5"
+],
+[
+"First Baptist Church",
+"building",
+"1997",
+"97000223",
+""
+],
+[
+"First Presbyterian Church Cemetery",
+"site",
+"1996",
+"96001400",
+""
+],
+[
+"Forest Hills Boulevard Historic District",
+"district",
+"1992",
+"92000350",
+""
+],
+[
+"Fort Sanders Historic District",
+"district",
+"1980",
+"80003839",
+"fort-sanders"
+],
+[
+"Fourth and Gill Historic District",
+"district",
+"1985",
+"85000948",
+"fourth-gill"
+],
+[
+"Gay Street Commercial Historic District",
+"district",
+"1986",
+"86002912",
+"gay-street"
+],
+[
+"Gay Street Commercial Historic District (Boundary Increase)",
+"building",
+"2015",
+"15000542",
+""
+],
+[
+"Gen. John T. Wilder House",
+"building",
+"1997",
+"97001463",
+""
+],
+[
+"Gen. Lawrence D. Tyson House",
+"building",
+"2012",
+"12000467",
+"tyson-house"
+],
+[
+"General Building",
+"building",
+"1988",
+"88000174",
+""
+],
+[
+"George F. Barber Cottage",
+"building",
+"2025",
+"100011618",
+""
+],
+[
+"Gibbs Drive Historic District",
+"district",
+"2000",
+"00001354",
+""
+],
+[
+"Giffin Grammar School",
+"building",
+"2016",
+"16000788",
+""
+],
+[
+"H. L. Dulin House",
+"building",
+"1974",
+"74002265",
+"knoxville-museum-of-art"
+],
+[
+"Happy Holler Historic District",
+"district",
+"2014",
+"14000185",
+"happy-holler"
+],
+[
+"Hilltop",
+"building",
+"2016",
+"16000119",
+""
+],
+[
+"Holston National Bank",
+"building",
+"1979",
+"79002446",
+""
+],
+[
+"Hopecote",
+"building",
+"2012",
+"12000137",
+"hopecote"
+],
+[
+"Hotpoint Living-Conditioned Home",
+"building",
+"2010",
+"10000086",
+""
+],
+[
+"Howell Nurseries",
+"district",
+"2022",
+"100007965",
+"howell-nurseries"
+],
+[
+"Island Home Park Historic District",
+"district",
+"1994",
+"94001260",
+"island-home"
+],
+[
+"Ivan Racheff House",
+"building",
+"2002",
+"02000810",
+""
+],
+[
+"Jackson Avenue Warehouse District",
+"district",
+"1973",
+"73001802",
+""
+],
+[
+"Jackson Avenue Warehouse District Extension",
+"district",
+"1975",
+"75002148",
+""
+],
+[
+"James Park House",
+"building",
+"1972",
+"72001242",
+""
+],
+[
+"Joseph Alexander Mabry Jr. House",
+"building",
+"1989",
+"89001974",
+"mabry-house"
+],
+[
+"Kern's Bakery",
+"building",
+"2017",
+"100000979",
+"kerns"
+],
+[
+"Kingston Pike Historic District",
+"district",
+"1996",
+"96001404",
+""
+],
+[
+"Knollwood",
+"building",
+"1975",
+"75001762",
+"knollwood"
+],
+[
+"Knox County Courthouse",
+"building",
+"1973",
+"73001803",
+""
+],
+[
+"Knoxville Business College",
+"building",
+"1983",
+"83003042",
+""
+],
+[
+"Knoxville College Historic District",
+"district",
+"1980",
+"80003841",
+"knox-college"
+],
+[
+"Knoxville Iron Foundry Complex-Nail Factory and Warehouse",
+"building",
+"1982",
+"82003980",
+"iron-foundry"
+],
+[
+"Knoxville National Cemetery",
+"site",
+"1996",
+"96000966",
+"national-cemetery"
+],
+[
+"Knoxville Post Office",
+"building",
+"1984",
+"84003567",
+"albert-milani-eagles"
+],
+[
+"Knoxville YMCA Building",
+"building",
+"1983",
+"83004256",
+"ymca-spy"
+],
+[
+"Lamar House Hotel",
+"building",
+"1975",
+"75001763",
+"bijou"
+],
+[
+"Lebanon in the Forks Cemetery",
+"site",
+"2010",
+"10000934",
+"lebanon-in-fork"
+],
+[
+"Leroy Keener House",
+"building",
+"1997",
+"97001440",
+"leroy-keener-house"
+],
+[
+"Lincoln Park United Methodist Church",
+"building",
+"2005",
+"05000695",
+""
+],
+[
+"Lindbergh Forest Historic District",
+"district",
+"1998",
+"94001261",
+"lindbergh-forest"
+],
+[
+"Louisville and Nashville Freight Depot",
+"building",
+"1982",
+"82003981",
+"l-and-n-depot-1970-reuse-study"
+],
+[
+"Louisville and Nashville Passenger Station",
+"building",
+"1982",
+"82003982",
+"l-and-n-depot-1970-reuse-study"
+],
+[
+"Mall Building",
+"building",
+"1982",
+"82003983",
+""
+],
+[
+"Marble Springs",
+"building",
+"1971",
+"71000823",
+"marble-springs"
+],
+[
+"Market Square Commercial Historic District",
+"district",
+"1984",
+"84001138",
+"market"
+],
+[
+"Maxwell–Kirby House",
+"building",
+"1999",
+"99001446",
+""
+],
+[
+"Mead Marble Quarry",
+"site",
+"2014",
+"14000085",
+""
+],
+[
+"Mechanics' Bank and Trust Company Building",
+"building",
+"1983",
+"83003043",
+"mechanics-bank-knoxville"
+],
+[
+"Mechanicsville Historic District",
+"district",
+"1980",
+"80003842",
+"mechanicsville"
+],
+[
+"Medical Arts Building",
+"building",
+"1984",
+"84003573",
+""
+],
+[
+"Middlebrook",
+"building",
+"1974",
+"74001920",
+""
+],
+[
+"Minvilla",
+"building",
+"2010",
+"10001046",
+""
+],
+[
+"Monday House",
+"building",
+"2001",
+"01000394",
+""
+],
+[
+"Murphy Springs Farm",
+"building",
+"2015",
+"14001034",
+""
+],
+[
+"New Salem United Methodist Church",
+"building",
+"1983",
+"83003044",
+""
+],
+[
+"Nicholas Gibbs House",
+"district",
+"1988",
+"88001447",
+""
+],
+[
+"North Hills Historic District",
+"district",
+"2008",
+"08000677",
+"north-hills"
+],
+[
+"Old Gray Cemetery",
+"site",
+"1996",
+"96001402",
+"old-gray"
+],
+[
+"Old Knoxville City Hall",
+"building",
+"1972",
+"72001241",
+"old-city-hall"
+],
+[
+"Old North Knoxville Historic District",
+"district",
+"1992",
+"92000506",
+"old-north"
+],
+[
+"Old Post Office Building",
+"building",
+"1973",
+"73001804",
+"custom-house"
+],
+[
+"Ossoli Circle Clubhouse",
+"building",
+"1985",
+"85000620",
+"ossoli-circle"
+],
+[
+"Park City Historic District",
+"district",
+"1990",
+"90001578",
+"park-city"
+],
+[
+"Park City Junior High School",
+"building",
+"1983",
+"83003045",
+""
+],
+[
+"Peters House",
+"building",
+"1999",
+"99000364",
+""
+],
+[
+"Ramsey House",
+"building",
+"1969",
+"69000180",
+"ramsey"
+],
+[
+"Riverdale Historic District",
+"district",
+"1997",
+"94001258",
+""
+],
+[
+"Riverdale Mill",
+"building",
+"1987",
+"87000464",
+""
+],
+[
+"Riverdale School",
+"building",
+"1997",
+"97000243",
+""
+],
+[
+"Ross Marble Quarry",
+"site",
+"2014",
+"14000086",
+""
+],
+[
+"Samuel McCammon House",
+"building",
+"1984",
+"84003571",
+"samuel-mccammon-house"
+],
+[
+"Savage House and Garden",
+"district",
+"1997",
+"97001230",
+""
+],
+[
+"Seven Islands Methodist Church",
+"building",
+"1997",
+"97000244",
+""
+],
+[
+"South Market Historic District",
+"district",
+"1996",
+"96001403",
+""
+],
+[
+"Southern Terminal and Warehouse Historic District",
+"district",
+"1985",
+"85002909",
+"southern-station"
+],
+[
+"Southern Terminal and Warehouse Historic District (Boundary Increase)",
+"district",
+"2004",
+"04000153",
+""
+],
+[
+"St. John's Lutheran Church",
+"building",
+"1985",
+"85000700",
+"st-johns-lutheran"
+],
+[
+"Statesview",
+"building",
+"1973",
+"73001805",
+""
+],
+[
+"Stratford",
+"building",
+"2009",
+"09000536",
+""
+],
+[
+"Talahi Improvements",
+"site",
+"1979",
+"79002447",
+"sequoyah-hills"
+],
+[
+"Tennessee School for the Deaf Historic District",
+"district",
+"1996",
+"96001401",
+""
+],
+[
+"Trinity Methodist Episcopal Church",
+"building",
+"1982",
+"82003984",
+""
+],
+[
+"Tyson Junior High School",
+"building",
+"1998",
+"98000821",
+"tyson-junior-high"
+],
+[
+"Westmoreland Water Wheel and Gatepost",
+"structure",
+"2013",
+"13000949",
+"westmoreland-water-wheel"
+],
+[
+"Westwood",
+"building",
+"1984",
+"84000366",
+"westwood"
+],
+[
+"William Blount Mansion",
+"building",
+"1966",
+"66000726",
+"blount"
+]
+]

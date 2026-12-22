@@ -8,6 +8,8 @@ def explore_page(slug,title,desc,body):
 def link_card(url,title,desc,label='Explore'):
  return f'<a class="explore-card" href="{url}"><h3>{E(title)}</h3><p>{E(desc)}</p><span>{E(label)} ↗</span></a>'
 experiences=[
+ ('facts','Knoxville facts','Population, weather records, mayors, historic places and quick answers.'),
+ ('facts/a-z','A–Z index','Every story in alphabetical order.'),
  ('discovery','Find your next story','Choose an interest and discover an archive entry.'),
  ('latest','New in the archive','See the latest researched stories.'),
  ('gallery','Historic photo archive','Search credited photographs and maps by collection or caption.'),
