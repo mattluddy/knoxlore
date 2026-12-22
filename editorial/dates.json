@@ -369,6 +369,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-21"
  },
+ "briceville-community-church": {
+  "hash": "cb89e20625a7",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "bristol-sessions-1927": {
   "hash": "7756135a4d0d",
   "published": "2026-12-22",
@@ -1193,6 +1198,11 @@
   "hash": "f9aa11df1442",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "fort-anderson-militia-hill": {
+  "hash": "1ad37f53f70a",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
  },
  "fort-dickerson": {
   "hash": "c78710f42cf2",
@@ -2874,6 +2884,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "racheff-house-gardens": {
+  "hash": "cc9a8a599bef",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "railroads": {
   "hash": "08d92425b7a5",
   "published": "2026-12-21",
@@ -2919,6 +2934,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "ritz-theatre-clinton": {
+  "hash": "8ed4c0a395d5",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "riverdale-mill": {
   "hash": "7b3234a8b654",
   "published": "2026-12-22",
@@ -2953,6 +2973,11 @@
   "hash": "f7ec33622595",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "rockford-railroad-bridge": {
+  "hash": "8142038e68b0",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
  },
  "rockwood-harriman-christian-churches": {
   "hash": "6817d6de92cc",
@@ -3016,6 +3041,11 @@
  },
  "sandy-mcnabb": {
   "hash": "8d5f604700c5",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
+ "savage-garden": {
+  "hash": "d56ece04c5da",
   "published": "2026-12-22",
   "updated": "2026-12-22"
  },
@@ -3118,6 +3148,11 @@
   "hash": "7d3a184fa798",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "snakey-martin-mills": {
+  "hash": "dee8ec204a18",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
  },
  "snowball-riot": {
   "hash": "72b721e5d853",
@@ -3624,10 +3659,15 @@
   "published": "2026-12-22",
   "updated": "2026-12-22"
  },
+ "walland-power-plant": {
+  "hash": "84311d8c5f03",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "walnut-loo-laundry-greenlees": {
-  "hash": "dfb6296b6812",
+  "hash": "206ffd1559f2",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "walter-c-harriman": {
   "hash": "017ca3eff88f",
