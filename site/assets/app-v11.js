@@ -133,6 +133,10 @@ if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=
  /* Site search: header button, "/" or Ctrl/Cmd+K. Without JavaScript the button is a plain link to the archive. */
  let dialog=null;
  function score(x,words){let n=0;for(const w of words){if(!x.all.includes(w))return 0;n+=x.nt.startsWith(w)?12:x.nt.split(/[^a-z0-9]+/).includes(w)?10:x.nt.includes(w)?6:1}if(n&&words.length>1&&x.nt.startsWith(words.join(' ')))n+=15;return n}
+ /* Typo tolerance: used only when nothing matches, against words that appear in story titles. */
+ function distance(a,b,max){if(Math.abs(a.length-b.length)>max)return max+1;let two=null,prev=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const cur=[i];let best=i;for(let j=1;j<=b.length;j++){let v=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));if(two&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,two[j-2]+1);cur[j]=v;best=Math.min(best,v)}if(best>max)return max+1;two=prev;prev=cur}return prev[b.length]}
+ let vocab=null;
+ function correct(rows,words){if(!vocab){vocab=new Map();rows.forEach(x=>x.nt.split(/[^a-z0-9]+/).forEach(w=>{if(w.length>3)vocab.set(w,(vocab.get(w)||0)+1)}))}return words.map(w=>{if(w.length<4||/\d/.test(w)||rows.some(x=>x.all.includes(w)))return w;const max=w.length>7?2:1;let pick=w,d=max+1,count=0;for(const [v,c] of vocab){const n=distance(w,v,max);if(n<d||(n===d&&c>count)){pick=v;d=n;count=c}}return d<=max?pick:w})}
  function build(){
   dialog=el('dialog','search-dialog');dialog.setAttribute('aria-label','Search KnoxLore');
   dialog.innerHTML='<form role="search" action="/archive/"><label class="sr-only" for="site-q">Search stories</label><input id="site-q" name="q" type="search" autocomplete="off" placeholder="Search people, places, streets, years\u2026"><button type="button" class="search-close">Close</button></form><p class="search-status" role="status"></p><div class="search-results"></div><div class="search-foot"><button type="button" class="search-random">Surprise me</button><a href="/archive/">Advanced filters</a><span class="search-keys">\u2191\u2193 to move \u00b7 Enter to open \u00b7 Esc to close</span></div>';
@@ -142,10 +146,13 @@ if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=
    let rows;try{rows=await load()}catch{status.textContent='Search could not load. Press Enter to search the archive instead.';return}
    const words=norm(input.value).trim().split(/\s+/).filter(Boolean);out.replaceChildren();
    if(!words.length){status.textContent='Popular searches';const chips=el('div','chips');for(const t of ['Gay Street','World\u2019s Fair','Oak Ridge','Smokies','ghost','Market Square','Civil War','railroad']){const b=el('button','chip',t);b.type='button';b.onclick=()=>{input.value=t;run();input.focus()};chips.append(b)}out.append(chips);return}
-   const hits=rows.map(x=>[score(x,words),x]).filter(h=>h[0]).sort((a,b)=>b[0]-a[0]||a[1].title.localeCompare(b[1].title));
-   status.textContent=hits.length?hits.length+(hits.length===1?' story':' stories'):'No titles or summaries match.';
+   const find=ws=>rows.map(x=>[score(x,ws),x]).filter(h=>h[0]).sort((a,b)=>b[0]-a[0]||a[1].title.localeCompare(b[1].title));
+   let hits=find(words),shown=input.value.trim(),fixed='';
+   if(!hits.length){const guess=correct(rows,words);if(guess.join(' ')!==words.join(' ')){const again=find(guess);if(again.length){hits=again;shown=fixed=guess.join(' ')}}}
+   const total=hits.length+(hits.length===1?' story':' stories');
+   status.textContent=fixed?total+' for \u201c'+fixed+'\u201d (nothing matched \u201c'+input.value.trim()+'\u201d)':hits.length?total:'No titles or summaries match.';
    hits.slice(0,12).forEach(h=>out.append(row(h[1])));
-   const all=el('a','search-all',hits.length>12?'See all results in the archive \u2192':'Search the full article text in the archive \u2192');all.href='/archive/?q='+encodeURIComponent(input.value.trim())+(hits.length>12?'':'&fulltext=1');out.append(all);out.scrollTop=0
+   const all=el('a','search-all',hits.length>12?'See all results in the archive \u2192':'Search the full article text in the archive \u2192');all.href='/archive/?q='+encodeURIComponent(shown)+(hits.length>12?'':'&fulltext=1');out.append(all);out.scrollTop=0
   }
   input.addEventListener('input',run);
   dialog.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();dialog.close();return}if(e.key!=='ArrowDown'&&e.key!=='ArrowUp')return;const items=$$('.result,.search-all',out);if(!items.length)return;e.preventDefault();const i=items.indexOf(document.activeElement)+(e.key==='ArrowDown'?1:-1);if(i<0)input.focus();else items[Math.min(i,items.length-1)].focus()});
