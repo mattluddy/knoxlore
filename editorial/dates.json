@@ -2499,6 +2499,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "national-campground-greenback": {
+  "hash": "4e5f5f98a526",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "national-cemetery": {
   "hash": "d7c579225e9e",
   "published": "2026-12-21",
@@ -2704,6 +2709,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-21"
  },
+ "orme-wilson-storehouse": {
+  "hash": "3a7bc7d931c1",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "oscar-blevins-farmstead": {
   "hash": "ff2b00ba7aa2",
   "published": "2026-12-21",
@@ -2788,6 +2798,11 @@
   "hash": "d3f7da732c6e",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "perrys-camp": {
+  "hash": "9f9aa0a9a784",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
  },
  "petro-worlds-fair": {
   "hash": "e6472e892527",
@@ -2973,6 +2988,11 @@
   "hash": "f7ec33622595",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "robinson-mill-loudon": {
+  "hash": "da5d75107f8d",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
  },
  "rockford-railroad-bridge": {
   "hash": "8142038e68b0",
