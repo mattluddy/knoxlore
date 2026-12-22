@@ -511,6 +511,17 @@ URL:https://knoxlore.com/stories/art-and-architecture-building/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-14-1944-fort-loudoun-dam@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240214
+RRULE:FREQ=YEARLY
+SUMMARY:1944: A barge with 1\,600 tons of grain reached Knoxville\, the f
+ irst to travel the whole improved river from Paducah.
+DESCRIPTION:https://knoxlore.com/stories/fort-loudoun-dam/
+URL:https://knoxlore.com/stories/fort-loudoun-dam/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-14-1983-butcher-bank-collapse@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240214
@@ -643,6 +654,17 @@ URL:https://knoxlore.com/stories/baumann-brothers-architects/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-26-1890-harriman-temperance-town@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240226
+RRULE:FREQ=YEARLY
+SUMMARY:1890: Three thousand people gathered in a muddy field to buy lots
+  in the new town of Harriman.
+DESCRIPTION:https://knoxlore.com/stories/harriman-temperance-town/
+URL:https://knoxlore.com/stories/harriman-temperance-town/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-26-1954-ut-all-sing@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240226
@@ -772,6 +794,17 @@ SUMMARY:1907: Knoxville voted 4\,150 to 2\,255 to do away with its saloon
  s.
 DESCRIPTION:https://knoxlore.com/stories/knoxville-prohibition-1907/
 URL:https://knoxlore.com/stories/knoxville-prohibition-1907/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03-12-1929-elizabethton-rayon-strikes-1929@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240312
+RRULE:FREQ=YEARLY
+SUMMARY:1929: Women at the Glanzstoff rayon plant in Elizabethton walked 
+ off the job.
+DESCRIPTION:https://knoxlore.com/stories/elizabethton-rayon-strikes-1929/
+URL:https://knoxlore.com/stories/elizabethton-rayon-strikes-1929/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2455,6 +2488,17 @@ SUMMARY:1925: The cornerstone was laid for the second Holy Ghost Catholic
   Church in North Knoxville.
 DESCRIPTION:https://knoxlore.com/stories/holy-ghost-church/
 URL:https://knoxlore.com/stories/holy-ghost-church/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-02-1943-fort-loudoun-dam@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240802
+RRULE:FREQ=YEARLY
+SUMMARY:1943: TVA closed the gates of Fort Loudoun Dam and the lake at Kn
+ oxville began to fill.
+DESCRIPTION:https://knoxlore.com/stories/fort-loudoun-dam/
+URL:https://knoxlore.com/stories/fort-loudoun-dam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
