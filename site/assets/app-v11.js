@@ -136,13 +136,25 @@ if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=
  /* Typo tolerance: used only when nothing matches, against words that appear in story titles. */
  function distance(a,b,max){if(Math.abs(a.length-b.length)>max)return max+1;let two=null,prev=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){const cur=[i];let best=i;for(let j=1;j<=b.length;j++){let v=Math.min(prev[j]+1,cur[j-1]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));if(two&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,two[j-2]+1);cur[j]=v;best=Math.min(best,v)}if(best>max)return max+1;two=prev;prev=cur}return prev[b.length]}
  let vocab=null;
- function correct(rows,words){if(!vocab){vocab=new Map();rows.forEach(x=>x.nt.split(/[^a-z0-9]+/).forEach(w=>{if(w.length>3)vocab.set(w,(vocab.get(w)||0)+1)}))}return words.map(w=>{if(w.length<4||/\d/.test(w)||rows.some(x=>x.all.includes(w)))return w;const max=w.length>7?2:1;let pick=w,d=max+1,count=0;for(const [v,c] of vocab){const n=distance(w,v,max);if(n<d||(n===d&&c>count)){pick=v;d=n;count=c}}return d<=max?pick:w})}
+ const tokens=t=>t.split(/[^a-z0-9]+/);
+ function correct(rows,words){
+  if(words.length>8)return words;
+  if(!vocab){vocab=new Map();rows.forEach(x=>{const inTitle=new Set(tokens(x.nt));tokens(x.all).forEach(w=>{if(w)vocab.set(w,(vocab.get(w)||0)+(inTitle.has(w)?5:1))})})}
+  return words.map(w=>{
+   if(w.length<4||w.length>30||/\d/.test(w)||vocab.has(w))return w;
+   const max=w.length>7?2:1;let pick=w,d=max+1,count=0;
+   for(const [v,c] of vocab){if(v.length<4||(w.length<7&&v[0]!==w[0]))continue;const n=distance(w,v,max),rank=c+(v.slice(-1)===w.slice(-1)?1e6:0);if(n<d||(n===d&&rank>count)){pick=v;d=n;count=rank}}
+   return d<=max?pick:w})
+ }
  function build(){
   dialog=el('dialog','search-dialog');dialog.setAttribute('aria-label','Search KnoxLore');
-  dialog.innerHTML='<form role="search" action="/archive/"><label class="sr-only" for="site-q">Search stories</label><input id="site-q" name="q" type="search" autocomplete="off" placeholder="Search people, places, streets, years\u2026"><button type="button" class="search-close">Close</button></form><p class="search-status" role="status"></p><div class="search-results"></div><div class="search-foot"><button type="button" class="search-random">Surprise me</button><a href="/archive/">Advanced filters</a><span class="search-keys">\u2191\u2193 to move \u00b7 Enter to open \u00b7 Esc to close</span></div>';
+  dialog.innerHTML='<form role="search" action="/archive/"><label class="sr-only" for="site-q">Search stories</label><input id="site-q" name="q" type="search" maxlength="100" autocomplete="off" placeholder="Search people, places, streets, years\u2026"><button type="button" class="search-close">Close</button></form><p class="search-status" role="status"></p><div class="search-results"></div><div class="search-foot"><button type="button" class="search-random">Surprise me</button><a href="/archive/">Advanced filters</a><span class="search-keys">\u2191\u2193 to move \u00b7 Enter to open \u00b7 Esc to close</span></div>';
   document.body.append(dialog);
   const input=$('#site-q',dialog),out=$('.search-results',dialog),status=$('.search-status',dialog);
+  let corrected='';
+  dialog.querySelector('form').addEventListener('submit',e=>{if(!corrected)return;e.preventDefault();location.href=corrected});
   async function run(){
+   corrected='';
    let rows;try{rows=await load()}catch{status.textContent='Search could not load. Press Enter to search the archive instead.';return}
    const words=norm(input.value).trim().split(/\s+/).filter(Boolean);out.replaceChildren();
    if(!words.length){status.textContent='Popular searches';const chips=el('div','chips');for(const t of ['Gay Street','World\u2019s Fair','Oak Ridge','Smokies','ghost','Market Square','Civil War','railroad']){const b=el('button','chip',t);b.type='button';b.onclick=()=>{input.value=t;run();input.focus()};chips.append(b)}out.append(chips);return}
@@ -152,7 +164,7 @@ if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=
    const total=hits.length+(hits.length===1?' story':' stories');
    status.textContent=fixed?total+' for \u201c'+fixed+'\u201d (nothing matched \u201c'+input.value.trim()+'\u201d)':hits.length?total:'No titles or summaries match.';
    hits.slice(0,12).forEach(h=>out.append(row(h[1])));
-   const all=el('a','search-all',hits.length>12?'See all results in the archive \u2192':'Search the full article text in the archive \u2192');all.href='/archive/?q='+encodeURIComponent(shown)+(hits.length>12?'':'&fulltext=1');out.append(all);out.scrollTop=0
+   const all=el('a','search-all',hits.length>12?'See all results in the archive \u2192':'Search the full article text in the archive \u2192');all.href='/archive/?q='+encodeURIComponent(shown)+(hits.length>12?'':'&fulltext=1');if(fixed)corrected=all.href;out.append(all);out.scrollTop=0
   }
   input.addEventListener('input',run);
   dialog.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();dialog.close();return}if(e.key!=='ArrowDown'&&e.key!=='ArrowUp')return;const items=$$('.result,.search-all',out);if(!items.length)return;e.preventDefault();const i=items.indexOf(document.activeElement)+(e.key==='ArrowDown'?1:-1);if(i<0)input.focus();else items[Math.min(i,items.length-1)].focus()});
@@ -165,10 +177,10 @@ if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=
  /* Not-found page: suggest stories whose titles or summaries match words in the mistyped address. */
  const lost=$('#nf-suggest');
  if(lost)load().then(rows=>{let path=location.pathname;try{path=decodeURIComponent(path)}catch{}
-  const skip=['stories','story','index','html','page','knoxville','the','and','for'];
-  const words=correct(rows,norm(path).split(/[^a-z0-9]+/).filter(w=>w.length>2&&!skip.includes(w)).slice(0,8));
+  const skip=['stories','story','index','html','page','knoxville','the','and','for','about','contact','privacy','policy','blog','feed','tag','category','news','post','admin','login','constructor','proto'];
+  const words=correct(rows,tokens(norm(path)).filter(w=>w.length>2&&!skip.includes(w)).slice(0,8)).filter(w=>!skip.includes(w));
   if(!words.length)return;
-  const hits=rows.map(x=>{let n=0,found=0;for(const w of words)if(x.all.includes(w)){found++;n+=score(x,[w])}return[found*100+n,found,x]}).filter(h=>h[1]>=Math.ceil(words.length/2)).sort((a,b)=>b[0]-a[0]).slice(0,4);
+  const hits=rows.map(x=>{let n=0,found=0;const have=new Set(tokens(x.all));for(const w of words)if(have.has(w)){found++;n+=score(x,[w])}return[found*100+n,found,x]}).filter(h=>h[1]>=Math.ceil(words.length/2)).sort((a,b)=>b[0]-a[0]).slice(0,4);
   if(!hits.length)return;const out=$('.search-results',lost);hits.forEach(h=>out.append(row(h[2])));lost.hidden=false}).catch(()=>{});
  if(typeof HTMLDialogElement==='function'){
   $$('[data-search-open]').forEach(a=>{a.setAttribute('role','button');a.setAttribute('aria-haspopup','dialog');a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();open()});a.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();open()}})});
