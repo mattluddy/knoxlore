@@ -2,6 +2,16 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-22 (part 20) — Picture albums, more businesses and pictures (Claude, cloud session)
+
+**Done**
+- `/postcards/` and `/knoxville-1904/`: picture albums built by `albums.py` from `editorial/postcards.tsv`, `editorial/knoxville-1904.tsv` and `editorial/albums.json` (image sizes). Images are in `site/assets/gallery/`: `<id>.webp` and `<id>-s.webp`. An unknown related story stops the build.
+- Pictures for about 60 stories that had none, from the Boston Public Library, the Library of Congress and the 1904 book.
+- Business stories: C. M. McClung & Co., Lay's Packing, Swan's Bakery, House-Hasson, Mayo's, and the Kingston Pike motor courts.
+
+**Watch out**
+- Before adding a picture to a story, check that the slug is not already in `local-images.json`. Two originals (market, gay-street) were briefly overwritten and restored before publishing; validate_v11's gallery count caught it.
+
 ## 2026-12-22 (part 19) — Businesses, facts pages and new stories (Claude, cloud session)
 
 The work of the night of December 21 in this session had never been pushed. It was saved first (tag `local-overnight-save`), then merged on top of main without removing anything from main. Eight of its stories were dropped because main already covered the same subjects.

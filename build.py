@@ -142,7 +142,7 @@ def page(path,title,desc,body,extra='',schema=None,meta_title=None):
  def navlink(p,label):
   return f'<a href="{p}"'+(' aria-current="page"' if path==p else '')+f'>{E(label)}</a>'
  topics=''.join(navlink('/'+p+'/',c) for c,p in paths.items())
- experiences=''.join(navlink('/'+p+'/',label) for p,label in [('explore','All experiences'),('short-history','A short history'),('questions','Common questions'),('facts','Knoxville facts'),('businesses','Local businesses'),('guides','Reading guides'),('decades','Decades'),('collections','Collections'),('map','Historic map'),('timeline','Timeline'),('then-now','Then & Now'),('walks','Walking tours'),('east-tennessee','East Tennessee'),('lists','Reading lists'),('today','On this day'),('latest','New stories')])
+ experiences=''.join(navlink('/'+p+'/',label) for p,label in [('explore','All experiences'),('short-history','A short history'),('questions','Common questions'),('facts','Knoxville facts'),('businesses','Local businesses'),('postcards','Vintage postcards'),('knoxville-1904','Knoxville in 1904'),('guides','Reading guides'),('decades','Decades'),('collections','Collections'),('map','Historic map'),('timeline','Timeline'),('then-now','Then & Now'),('walks','Walking tours'),('east-tennessee','East Tennessee'),('lists','Reading lists'),('today','On this day'),('latest','New stories')])
  nav=navlink('/archive/','Browse stories')+'<details class="nav-menu"><summary>Topics</summary><div class="nav-panel">'+topics+'</div></details><details class="nav-menu"><summary>Explore</summary><div class="nav-panel">'+experiences+'</div></details>'+navlink('/gallery/','Photos')+navlink('/saved/','Saved')+'<a class="search-open" href="/archive/" data-search-open><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><span>Search</span></a>'
  def _clip(x,n):
   x=' '.join(str(x).split())
@@ -360,6 +360,7 @@ exec((ROOT/'discovery.py').read_text(),globals())
 exec((ROOT/'decades.py').read_text(),globals())
 exec((ROOT/'facts.py').read_text(),globals())
 exec((ROOT/'businesses.py').read_text(),globals())
+exec((ROOT/'albums.py').read_text(),globals())
 render_guides()
 (SITE/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+xml(u)+'</loc>'+(f'<lastmod>{dates[_k]["updated"]}</lastmod>' if (_k:=u.split('/stories/')[-1].strip('/')) in dates and '/stories/' in u else '')+'</url>' for u in urls)+'</urlset>')
 # RSS: the twenty most recently added or substantially updated stories.

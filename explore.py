@@ -30,11 +30,13 @@ experiences=[
  ('reconstructions','Reading lost landscapes','Compare documented before-and-after views without inventing historical images.'),
  ('collections','Special story collections','Browse themed history, lost towns, folklore, and vintage Knoxville.'),
  ('businesses','Knoxville businesses','Pilot, Kern’s, Miller’s, lost restaurants, hotels and mills.'),
+ ('postcards','Vintage Knoxville postcards','Motor courts, diners, Gay Street and the road to the Smokies.'),
+ ('knoxville-1904','Knoxville in 1904','Streets, shops, homes and mills from a 1904 picture book.'),
  ('facts','Knoxville facts','Weather records, mayors, population, earthquakes and an A–Z.'),
  ('support','Support KnoxLore','Useful ways to help, and how to propose a partnership.')
 ]
 _ways=[('Read',['short-history','questions','businesses','facts','guides','lists','collections','decades','timeline','neighborhoods','streets','east-tennessee','mystery-files','latest']),
- ('Look',['gallery','then-now','time-machine','museum','reconstructions','photo-lab','vintage']),
+ ('Look',['gallery','postcards','knoxville-1904','then-now','time-machine','museum','reconstructions','photo-lab','vintage']),
  ('Go',['map','walks','lore-map','field-journal']),
  ('Play and take part',['discovery','today','quiz','listen','community','support'])]
 _more={'short-history':('A short history of Knoxville','From the 1786 log house to now, in one short read.'),'questions':('Common questions','Brief answers, with the stories behind them.'),'guides':('Reading guides','Every story, arranged in a sensible order by subject.'),'decades':('Decades','The twentieth century to now, ten years at a time.'),'timeline':('Timeline','Dated stories from the 1700s onward.'),'map':('Story map','Landmarks and vanished buildings, pinned and searchable.'),'vintage':('Vintage Knoxville','Diners, drive-ins, department stores and neon.')}

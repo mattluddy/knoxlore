@@ -79,8 +79,66 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | William Gibbs McAdoo and Knoxville's streetcars | Harris & Ewing, photographer | No known restrictions | https://www.loc.gov/item/2016858409/ |
 | William Hastie, Knoxville-born governor and judge | Collins, Marjory, 1912-1985, photographer | No known restrictions | https://www.loc.gov/item/2017829814/ |
 | The Woman's Building and the Auditorium Rink on Main Street | Detroit Publishing Co., copyright claimant; Detroit Publishing Co., publisher | No known restrictions | https://www.loc.gov/item/2016803200/ |
+| Kern's Bakery | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60cz87f |
+| When downtown smelled of roasting coffee | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60d021q |
+| Sequoyah Hills and Looney's Bend | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60d0459 |
+| Shields-Watkins Field before it was Neyland Stadium | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60d033h |
+| Neyland Stadium: a century on the river | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858 |
+| Magnolia Avenue and the woman it was named for | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60cz911 |
+| Before Bearden was part of Knoxville | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60d055j |
+| Powell Station, from Menifee's fort to the railroad | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60cz93k |
+| The Pi Beta Phi Settlement School in Gatlinburg | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60cx435 |
+| The curse of the white mule | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60cx93c |
+| Lincoln Memorial University at Cumberland Gap | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60cz334 |
+| Oak Ridge: the Secret City next door | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60d249t |
+| Townsend and the Little River Lumber Company | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60d383b |
+| From parlor to funeral home in upper East Tennessee | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60d101f |
+| The Knoxville recording sessions of 1929 and 1930 | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60cz85w |
+| Why Knoxville has streets, avenues, pikes and drives | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60d029x |
+| The two monuments of Fort Sanders | Library of Congress | No known restrictions | https://www.loc.gov/item/2025675542/ |
+| Alfred Mullett, architect of the Custom House | Library of Congress | No known restrictions | https://www.loc.gov/item/2025675541/ |
+| Old College, UT's first building on the Hill | Detroit Publishing Co., copyright claimant | No known restrictions | https://www.loc.gov/item/2016794749/ |
+| Patricia Neal, from Knoxville stages to Hud | Van Vechten, Carl, 1880-1964, photographer | No known restrictions | https://www.loc.gov/item/2004663397/ |
+| The East Tennessee Relief Association | Library of Congress | No known restrictions | https://www.loc.gov/item/2014646025/ |
+| How Knoxville voted out the saloon | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n55 |
+| The swapped markers at Volunteer Landing | Highsmith, Carol M., 1946-, photographer | No known restrictions | https://www.loc.gov/item/2021756673/ |
+| Before the mall: Knoxville's downtown department stores | Gottscho-Schleisner, Inc., photographer | No known restrictions | https://www.loc.gov/item/2018727788/ |
+| Death in Knoxville, 1900 | Detroit Publishing Co., publisher | No known restrictions | https://www.loc.gov/item/2025164885/ |
+| The vanished Vendome Hotel | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n57 |
+| The Imperial Hotel that vanished in fire | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n41 |
+| The Nazi spy arrested at the downtown YMCA | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n23 |
+| The institutional history beneath Lakeshore Park | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n22 |
+| Island Home's marble gates and bungalow streets | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n79 |
+| Mechanicsville: the Victorian neighborhood | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n80 |
+| Lonsdale and the growth of North Knoxville | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n66 |
+| Oakwood, Knoxville's "magic suburb" | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n65 |
+| Hiram Chamberlain and the Knoxville Iron Company | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n67 |
+| The Knoxville Journal and the newspaper rivalry | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n24 |
+| Knoxville's brickmakers and brickyards | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n73 |
+| UT's land grant and the Knoxville College Industrial Department | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n21 |
+| Knoxville's national banks, 1864 to 1913 | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n45 |
+| Historic Westwood | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n39 |
+| Adelia Armstrong Lutz and her studio | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n39 |
+| Sterchi Brothers and Knoxville’s furniture empire | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n40 |
+| The 1900 Knoxville Cookbook | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n53 |
+| The corner of Gay Street and Union Avenue | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n8 |
+| The lost town of West Knoxville | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n13 |
+| Privies, pigs and public health in old Knoxville | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n27 |
+| The development that never replaced the Fouche Block | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n5 |
+| City stables, hack cabs and the mounted patrol | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n10 |
+| The Lone Tree Saloon and shoe shop at Gay and Vine | Highsmith, Carol M., 1946-, photographer | No known restrictions | https://www.loc.gov/item/2011632237/ |
+| C. M. McClung & Co. and the warehouses on Jackson Avenue | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60cz890 |
+| Swan's Bakery on Magnolia Avenue | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n54 |
+| The motor courts of Kingston Pike | Tichnor Brothers, publisher; Boston Public Library | No known restrictions | https://www.digitalcommonwealth.org/search/commonwealth:bz60d0352 |
+| Ossoli Circle, Tennessee's first women's club | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n16 |
+| The Swiss immigrant communities of Knoxville | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n71 |
+| Park City Historic District | Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy | Public domain | https://archive.org/details/progressiveknoxv00knox/page/n14 |
+| Carrick Hall, UT's three-named building that burned | Detroit Publishing Co., copyright claimant | No known restrictions | https://www.loc.gov/item/2016803206/ |
+| Before Clinton was called Clinton | B. H. Shinliver, via Library of Congress | Public domain (published 1907) | https://www.loc.gov/item/2024693338/ |
+| Wheat: the community displaced by the Manhattan Project | Highsmith, Carol M., 1946-, photographer | No known restrictions | https://www.loc.gov/item/2021756709/ |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".
 - Several stories share a picture on purpose (the 1871 and 1886 bird's-eye maps, the Ogle cabin, the suffrage portrait).
 - Wikimedia refused downloads for most of the night. Still without a picture: Lamar House, Kingston coal ash spill, Brushy Mountain, Chet Atkins, Red Clay, Bessie Harvey, Malfunction Junction.
+- Picture albums: `/postcards/` (Tichnor Brothers Collection, Boston Public Library, no known copyright restrictions; four cards from the Library of Congress) and `/knoxville-1904/` (Progressive Knoxville, 1904, Library of Congress copy on the Internet Archive). Each picture links to its record; ids are in `editorial/postcards.tsv` and `editorial/knoxville-1904.tsv`.

@@ -5511,5 +5511,1211 @@
         "modifications": "Downscaled from the 891px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "kerns": {
+    "path": "/assets/photos/kerns.webp",
+    "width": 1280,
+    "height": 852,
+    "bytes": 304580,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz87f",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz87f",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cz88q/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cz88q/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/kerns-640.webp",
+        "width": 640,
+        "height": 426,
+        "bytes": 53676,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "jfg-coffee": {
+    "path": "/assets/photos/jfg-coffee.webp",
+    "width": 896,
+    "height": 1400,
+    "bytes": 394518,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d021q",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d021q",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d0220/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d0220/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/jfg-coffee-640.webp",
+        "width": 640,
+        "height": 1000,
+        "bytes": 150710,
+        "modifications": "Downscaled from the 896px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sequoyah-hills": {
+    "path": "/assets/photos/sequoyah-hills.webp",
+    "width": 1280,
+    "height": 839,
+    "bytes": 251284,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0459",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0459",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d046k/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d046k/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sequoyah-hills-640.webp",
+        "width": 640,
+        "height": 420,
+        "bytes": 49024,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "shields-watkins-field": {
+    "path": "/assets/photos/shields-watkins-field.webp",
+    "width": 1280,
+    "height": 818,
+    "bytes": 265874,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d033h",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d033h",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d034s/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d034s/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/shields-watkins-field-640.webp",
+        "width": 640,
+        "height": 409,
+        "bytes": 56436,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "neyland-stadium": {
+    "path": "/assets/photos/neyland-stadium.webp",
+    "width": 1280,
+    "height": 820,
+    "bytes": 306086,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d086j/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d086j/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/neyland-stadium-640.webp",
+        "width": 640,
+        "height": 410,
+        "bytes": 67962,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "magnolia-avenue": {
+    "path": "/assets/photos/magnolia-avenue.webp",
+    "width": 1280,
+    "height": 811,
+    "bytes": 309110,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz911",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz911",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cz929/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cz929/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/magnolia-avenue-640.webp",
+        "width": 640,
+        "height": 406,
+        "bytes": 69642,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bearden": {
+    "path": "/assets/photos/bearden.webp",
+    "width": 1280,
+    "height": 813,
+    "bytes": 271084,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d055j",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d055j",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d056t/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d056t/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bearden-640.webp",
+        "width": 640,
+        "height": 406,
+        "bytes": 49336,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "powell-station": {
+    "path": "/assets/photos/powell-station.webp",
+    "width": 1280,
+    "height": 795,
+    "bytes": 269874,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz93k",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz93k",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cz94v/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cz94v/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/powell-station-640.webp",
+        "width": 640,
+        "height": 398,
+        "bytes": 45586,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "pi-beta-phi-settlement-school": {
+    "path": "/assets/photos/pi-beta-phi-settlement-school.webp",
+    "width": 1280,
+    "height": 811,
+    "bytes": 242446,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cx435",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cx435",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cx44f/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cx44f/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/pi-beta-phi-settlement-school-640.webp",
+        "width": 640,
+        "height": 406,
+        "bytes": 39586,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "white-mule": {
+    "path": "/assets/photos/white-mule.webp",
+    "width": 1280,
+    "height": 819,
+    "bytes": 315052,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cx93c",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cx93c",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cx94n/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cx94n/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/white-mule-640.webp",
+        "width": 640,
+        "height": 410,
+        "bytes": 63004,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lincoln-memorial-university": {
+    "path": "/assets/photos/lincoln-memorial-university.webp",
+    "width": 1280,
+    "height": 817,
+    "bytes": 258990,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz334",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz334",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cz34d/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cz34d/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lincoln-memorial-university-640.webp",
+        "width": 640,
+        "height": 408,
+        "bytes": 49634,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "oak-ridge": {
+    "path": "/assets/photos/oak-ridge.webp",
+    "width": 1280,
+    "height": 822,
+    "bytes": 283046,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d249t",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d249t",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d250k/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d250k/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/oak-ridge-640.webp",
+        "width": 640,
+        "height": 411,
+        "bytes": 52366,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "townsend": {
+    "path": "/assets/photos/townsend.webp",
+    "width": 1280,
+    "height": 812,
+    "bytes": 235902,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d383b",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d383b",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d384m/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d384m/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/townsend-640.webp",
+        "width": 640,
+        "height": 406,
+        "bytes": 42368,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "from-parlor-to-funeral-home": {
+    "path": "/assets/photos/from-parlor-to-funeral-home.webp",
+    "width": 1280,
+    "height": 813,
+    "bytes": 254296,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d101f",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d101f",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d102q/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d102q/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/from-parlor-to-funeral-home-640.webp",
+        "width": 640,
+        "height": 406,
+        "bytes": 45094,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "knoxville-sessions": {
+    "path": "/assets/photos/knoxville-sessions.webp",
+    "width": 610,
+    "height": 889,
+    "bytes": 158682,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz85w",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz85w",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cz865/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cz865/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": []
+  },
+  "street-name-etymology": {
+    "path": "/assets/photos/street-name-etymology.webp",
+    "width": 1280,
+    "height": 828,
+    "bytes": 258510,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d029x",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d029x",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d030p/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d030p/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/street-name-etymology-640.webp",
+        "width": 640,
+        "height": 414,
+        "bytes": 55684,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "fort-sanders-monuments": {
+    "path": "/assets/photos/fort-sanders-monuments.webp",
+    "width": 614,
+    "height": 912,
+    "bytes": 110348,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Library of Congress",
+    "source": "https://www.loc.gov/item/2025675542/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a13000/1a13500/1a13567v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a13000/1a13500/1a13567v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": []
+  },
+  "alfred-mullett": {
+    "path": "/assets/photos/alfred-mullett.webp",
+    "width": 773,
+    "height": 607,
+    "bytes": 106092,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Library of Congress",
+    "source": "https://www.loc.gov/item/2025675541/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a13000/1a13500/1a13566v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a13000/1a13500/1a13566v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/alfred-mullett-640.webp",
+        "width": 640,
+        "height": 503,
+        "bytes": 61340,
+        "modifications": "Downscaled from the 773px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "old-college-ut": {
+    "path": "/assets/photos/old-college-ut.webp",
+    "width": 963,
+    "height": 714,
+    "bytes": 89572,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co., copyright claimant",
+    "source": "https://www.loc.gov/item/2016794749/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10881v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10881v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/old-college-ut-640.webp",
+        "width": 640,
+        "height": 475,
+        "bytes": 33334,
+        "modifications": "Downscaled from the 963px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "patricia-neal": {
+    "path": "/assets/photos/patricia-neal.webp",
+    "width": 438,
+    "height": 615,
+    "bytes": 24896,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/rr/print/res/079_vanv.html",
+    "artist": "Van Vechten, Carl, 1880-1964, photographer",
+    "source": "https://www.loc.gov/item/2004663397/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/van/5a52000/5a52400/5a52475r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/van/5a52000/5a52400/5a52475r.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": []
+  },
+  "east-tennessee-relief-association": {
+    "path": "/assets/photos/east-tennessee-relief-association.webp",
+    "width": 963,
+    "height": 686,
+    "bytes": 83778,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Library of Congress",
+    "source": "https://www.loc.gov/item/2014646025/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/35000/35075v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/35000/35075v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/east-tennessee-relief-association-640.webp",
+        "width": 640,
+        "height": 456,
+        "bytes": 34182,
+        "modifications": "Downscaled from the 963px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "knoxville-prohibition-1907": {
+    "path": "/assets/photos/knoxville-prohibition-1907.webp",
+    "width": 531,
+    "height": 1400,
+    "bytes": 173654,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n55",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n55_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n55_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": []
+  },
+  "volunteer-landing-markers": {
+    "path": "/assets/photos/volunteer-landing-markers.webp",
+    "width": 1024,
+    "height": 731,
+    "bytes": 175306,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756673/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68452v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68452v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/volunteer-landing-markers-640.webp",
+        "width": 640,
+        "height": 457,
+        "bytes": 56760,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "knoxville-department-stores": {
+    "path": "/assets/photos/knoxville-department-stores.webp",
+    "width": 499,
+    "height": 378,
+    "bytes": 19086,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Gottscho-Schleisner, Inc., photographer",
+    "source": "https://www.loc.gov/item/2018727788/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a23000/5a23800/5a23857r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a23000/5a23800/5a23857r.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": []
+  },
+  "death-in-knoxville-1900": {
+    "path": "/assets/photos/death-in-knoxville-1900.webp",
+    "width": 953,
+    "height": 752,
+    "bytes": 111452,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co., publisher",
+    "source": "https://www.loc.gov/item/2025164885/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a50000/4a55000/4a55000/4a55093v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a50000/4a55000/4a55000/4a55093v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/death-in-knoxville-1900-640.webp",
+        "width": 640,
+        "height": 505,
+        "bytes": 43892,
+        "modifications": "Downscaled from the 953px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "vendome": {
+    "path": "/assets/photos/vendome.webp",
+    "width": 1280,
+    "height": 1314,
+    "bytes": 330244,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n57",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n57_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n57_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/vendome-640.webp",
+        "width": 640,
+        "height": 657,
+        "bytes": 95970,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "imperial-hotel": {
+    "path": "/assets/photos/imperial-hotel.webp",
+    "width": 1165,
+    "height": 895,
+    "bytes": 130884,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n41",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n41_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n41_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/imperial-hotel-640.webp",
+        "width": 640,
+        "height": 492,
+        "bytes": 56686,
+        "modifications": "Downscaled from the 1165px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ymca-spy": {
+    "path": "/assets/photos/ymca-spy.webp",
+    "width": 1280,
+    "height": 918,
+    "bytes": 293778,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n23",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n23_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n23_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ymca-spy-640.webp",
+        "width": 640,
+        "height": 459,
+        "bytes": 62266,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lakeshore-hospital-history": {
+    "path": "/assets/photos/lakeshore-hospital-history.webp",
+    "width": 1280,
+    "height": 652,
+    "bytes": 189920,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n22",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n22_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n22_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lakeshore-hospital-history-640.webp",
+        "width": 640,
+        "height": 326,
+        "bytes": 50080,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "island-home": {
+    "path": "/assets/photos/island-home.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 238456,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n79",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n79_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n79_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/island-home-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 52418,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "mechanicsville": {
+    "path": "/assets/photos/mechanicsville.webp",
+    "width": 1280,
+    "height": 919,
+    "bytes": 239976,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n80",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n80_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n80_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/mechanicsville-640.webp",
+        "width": 640,
+        "height": 460,
+        "bytes": 51422,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lonsdale": {
+    "path": "/assets/photos/lonsdale.webp",
+    "width": 1280,
+    "height": 577,
+    "bytes": 201274,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n66",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n66_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n66_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lonsdale-640.webp",
+        "width": 640,
+        "height": 288,
+        "bytes": 46342,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "oakwood-magic-suburb": {
+    "path": "/assets/photos/oakwood-magic-suburb.webp",
+    "width": 1280,
+    "height": 480,
+    "bytes": 117366,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n65",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n65_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n65_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/oakwood-magic-suburb-640.webp",
+        "width": 640,
+        "height": 240,
+        "bytes": 29940,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "hiram-chamberlain": {
+    "path": "/assets/photos/hiram-chamberlain.webp",
+    "width": 1280,
+    "height": 433,
+    "bytes": 98478,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n67",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n67_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n67_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/hiram-chamberlain-640.webp",
+        "width": 640,
+        "height": 216,
+        "bytes": 20000,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "knoxville-journal-rivalry": {
+    "path": "/assets/photos/knoxville-journal-rivalry.webp",
+    "width": 814,
+    "height": 1339,
+    "bytes": 269798,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n24",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n24_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n24_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-journal-rivalry-640.webp",
+        "width": 640,
+        "height": 1053,
+        "bytes": 179572,
+        "modifications": "Downscaled from the 814px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "knoxville-brickmakers": {
+    "path": "/assets/photos/knoxville-brickmakers.webp",
+    "width": 1280,
+    "height": 733,
+    "bytes": 215784,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n73",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n73_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n73_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-brickmakers-640.webp",
+        "width": 640,
+        "height": 366,
+        "bytes": 36408,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ut-land-grant-knoxville-college": {
+    "path": "/assets/photos/ut-land-grant-knoxville-college.webp",
+    "width": 1280,
+    "height": 566,
+    "bytes": 231884,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n21",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n21_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n21_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-land-grant-knoxville-college-640.webp",
+        "width": 640,
+        "height": 283,
+        "bytes": 51880,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "knoxville-national-banks-1864-1913": {
+    "path": "/assets/photos/knoxville-national-banks-1864-1913.webp",
+    "width": 927,
+    "height": 1400,
+    "bytes": 253766,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n45",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n45_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n45_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-national-banks-1864-1913-640.webp",
+        "width": 640,
+        "height": 967,
+        "bytes": 145776,
+        "modifications": "Downscaled from the 927px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "westwood": {
+    "path": "/assets/photos/westwood.webp",
+    "width": 1280,
+    "height": 835,
+    "bytes": 233440,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n39",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n39_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n39_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/westwood-640.webp",
+        "width": 640,
+        "height": 418,
+        "bytes": 56092,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "adelia-lutz": {
+    "path": "/assets/photos/adelia-lutz.webp",
+    "width": 1280,
+    "height": 835,
+    "bytes": 233440,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n39",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n39_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n39_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/adelia-lutz-640.webp",
+        "width": 640,
+        "height": 418,
+        "bytes": 56092,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sterchi-furniture": {
+    "path": "/assets/photos/sterchi-furniture.webp",
+    "width": 1280,
+    "height": 971,
+    "bytes": 362586,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n40",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n40_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n40_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sterchi-furniture-640.webp",
+        "width": 640,
+        "height": 486,
+        "bytes": 107564,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "knoxville-cookbook-1900": {
+    "path": "/assets/photos/knoxville-cookbook-1900.webp",
+    "width": 1280,
+    "height": 914,
+    "bytes": 330304,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n53",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n53_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n53_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-cookbook-1900-640.webp",
+        "width": 640,
+        "height": 457,
+        "bytes": 79548,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "gay-and-union": {
+    "path": "/assets/photos/gay-and-union.webp",
+    "width": 1280,
+    "height": 1037,
+    "bytes": 255640,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n8",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n8_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n8_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/gay-and-union-640.webp",
+        "width": 640,
+        "height": 518,
+        "bytes": 73010,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "town-of-west-knoxville": {
+    "path": "/assets/photos/town-of-west-knoxville.webp",
+    "width": 1280,
+    "height": 913,
+    "bytes": 263182,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n13",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n13_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n13_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/town-of-west-knoxville-640.webp",
+        "width": 640,
+        "height": 456,
+        "bytes": 57400,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "privies-pigs-public-health": {
+    "path": "/assets/photos/privies-pigs-public-health.webp",
+    "width": 1280,
+    "height": 727,
+    "bytes": 224648,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n27",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n27_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n27_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/privies-pigs-public-health-640.webp",
+        "width": 640,
+        "height": 364,
+        "bytes": 50722,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "fouche-block": {
+    "path": "/assets/photos/fouche-block.webp",
+    "width": 1280,
+    "height": 915,
+    "bytes": 260618,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n5",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n5_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n5_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/fouche-block-640.webp",
+        "width": 640,
+        "height": 458,
+        "bytes": 67702,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "city-stables-and-hack-cabs": {
+    "path": "/assets/photos/city-stables-and-hack-cabs.webp",
+    "width": 1280,
+    "height": 1057,
+    "bytes": 262798,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n10",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n10_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n10_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/city-stables-and-hack-cabs-640.webp",
+        "width": 640,
+        "height": 528,
+        "bytes": 86068,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lone-tree-saloon": {
+    "path": "/assets/photos/lone-tree-saloon.webp",
+    "width": 1280,
+    "height": 997,
+    "bytes": 130080,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2011632237/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:14000:14043/full/pct:25/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:14000:14043/full/pct:25/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lone-tree-saloon-640.webp",
+        "width": 640,
+        "height": 498,
+        "bytes": 41006,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "mcclung-company": {
+    "path": "/assets/photos/mcclung-company.webp",
+    "width": 1280,
+    "height": 822,
+    "bytes": 291238,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz890",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz890",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cz90r/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cz90r/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/mcclung-company-640.webp",
+        "width": 640,
+        "height": 411,
+        "bytes": 55294,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "swans-bakery": {
+    "path": "/assets/photos/swans-bakery.webp",
+    "width": 1280,
+    "height": 920,
+    "bytes": 315822,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n54",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n54_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n54_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/swans-bakery-640.webp",
+        "width": 640,
+        "height": 460,
+        "bytes": 73606,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "kingston-pike-motor-courts": {
+    "path": "/assets/photos/kingston-pike-motor-courts.webp",
+    "width": 1280,
+    "height": 819,
+    "bytes": 264252,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0352",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0352",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d036b/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d036b/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/kingston-pike-motor-courts-640.webp",
+        "width": 640,
+        "height": 410,
+        "bytes": 42270,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ossoli-circle": {
+    "path": "/assets/photos/ossoli-circle.webp",
+    "width": 1280,
+    "height": 968,
+    "bytes": 290740,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n16",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n16_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n16_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ossoli-circle-640.webp",
+        "width": 640,
+        "height": 484,
+        "bytes": 85702,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "swiss-knoxville": {
+    "path": "/assets/photos/swiss-knoxville.webp",
+    "width": 1280,
+    "height": 733,
+    "bytes": 215376,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n71",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n71_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n71_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/swiss-knoxville-640.webp",
+        "width": 640,
+        "height": 366,
+        "bytes": 50786,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "park-city": {
+    "path": "/assets/photos/park-city.webp",
+    "width": 1280,
+    "height": 907,
+    "bytes": 265430,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n14",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n14_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n14_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/park-city-640.webp",
+        "width": 640,
+        "height": 454,
+        "bytes": 52824,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ut-carrick-hall": {
+    "path": "/assets/photos/ut-carrick-hall.webp",
+    "width": 948,
+    "height": 706,
+    "bytes": 168302,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co., copyright claimant",
+    "source": "https://www.loc.gov/item/2016803206/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10883v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10883v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-carrick-hall-640.webp",
+        "width": 640,
+        "height": 477,
+        "bytes": 67382,
+        "modifications": "Downscaled from the 948px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "burrville-clinton": {
+    "path": "/assets/photos/burrville-clinton.webp",
+    "width": 615,
+    "height": 948,
+    "bytes": 68600,
+    "license": "Public domain (published 1907)",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "B. H. Shinliver, via Library of Congress",
+    "source": "https://www.loc.gov/item/2024693338/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d06000/1d06900/1d06953v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1d00000/1d06000/1d06900/1d06953v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": []
+  },
+  "wheat": {
+    "path": "/assets/photos/wheat.webp",
+    "width": 940,
+    "height": 1024,
+    "bytes": 103066,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756709/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68488v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68488v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/wheat-640.webp",
+        "width": 640,
+        "height": 697,
+        "bytes": 45478,
+        "modifications": "Downscaled from the 940px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }
