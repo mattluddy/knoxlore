@@ -29,9 +29,11 @@ experiences=[
  ('listen','Listen to KnoxLore','Listen to selected articles with your device’s speech engine.'),
  ('reconstructions','Reading lost landscapes','Compare documented before-and-after views without inventing historical images.'),
  ('collections','Special story collections','Browse themed history, lost towns, folklore, and vintage Knoxville.'),
+ ('businesses','Knoxville businesses','Pilot, Kern’s, Miller’s, lost restaurants, hotels and mills.'),
+ ('facts','Knoxville facts','Weather records, mayors, population, earthquakes and an A–Z.'),
  ('support','Support KnoxLore','Useful ways to help, and how to propose a partnership.')
 ]
-_ways=[('Read',['short-history','questions','guides','lists','collections','decades','timeline','neighborhoods','streets','east-tennessee','mystery-files','latest']),
+_ways=[('Read',['short-history','questions','businesses','facts','guides','lists','collections','decades','timeline','neighborhoods','streets','east-tennessee','mystery-files','latest']),
  ('Look',['gallery','then-now','time-machine','museum','reconstructions','photo-lab','vintage']),
  ('Go',['map','walks','lore-map','field-journal']),
  ('Play and take part',['discovery','today','quiz','listen','community','support'])]

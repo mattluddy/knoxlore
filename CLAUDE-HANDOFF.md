@@ -39,3 +39,8 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 - What was left undone and why: `docs/overnight/DEFERRED_TASKS.md`.
 - Shortest stories first: `docs/overnight/CONTENT_INVENTORY.md`.
 - Never tested: real phones, Safari, Firefox, screen readers.
+
+## Added December 22, 2026
+
+- `facts.py` builds `/facts/*`; `businesses.py` builds `/businesses/`. When you add a business story, add its slug to a group in `businesses.py`.
+- `editorial/seo-titles.tsv` (`slug|title`) overrides the search-result title of a story. The page heading does not change.

@@ -2,6 +2,25 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-22 (part 19) — Businesses, facts pages and new stories (Claude, cloud session)
+
+The work of the night of December 21 in this session had never been pushed. It was saved first (tag `local-overnight-save`), then merged on top of main without removing anything from main. Eight of its stories were dropped because main already covered the same subjects.
+
+**Done**
+- `/businesses/`: a hub over the business stories, built by `businesses.py`. It lists slugs by kind of business; an unknown slug stops the build.
+- 13 new business stories: Pilot, Clayton Homes, Ruby Tuesday, Proffitt's, Goody's, Regal, Standard Knitting Mill, Fulton Sylphon, steamed hoagies, Blue Circle, Litton's, Buddy's, Mayfield.
+- `/facts/`: population, weather records, white Christmases, mayors, National Register, earthquakes, famous people and an A–Z, built by `facts.py` from `editorial/{weather-records,national-register,earthquakes}.json` and `mayors.tsv`.
+- Four other new stories: Neyland Stadium, John Hendrix, Peyton Manning, WBIR tower.
+- `editorial/seo-titles.tsv` holds optional search-result titles (59 characters or fewer).
+
+**Verified (actually run)**
+- build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors. Browser smoke in Chromium at four widths: no issues.
+- Not tested: real phones, Safari, Firefox, a screen reader.
+
+**Open**
+- Sources disagree on when Standard Knitting Mill closed; the story says so.
+- Business histories lean on company profiles (FundingUniverse), which often repeat what the company said about itself.
+
 ## 2026-12-21 (part 18) — Search help, filler trim and more expansions (Claude, cloud session)
 
 Parts 17 and 18 were merged to main at Matt's request and checked on knoxlore.com.
