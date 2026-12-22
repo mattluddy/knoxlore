@@ -294,6 +294,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-21"
  },
+ "bill-snyder-organist": {
+  "hash": "506a5f368bb2",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "birthplace-of-tennessee-plaque": {
   "hash": "e8b5050bc485",
   "published": "2026-12-21",
@@ -383,6 +388,11 @@
   "hash": "4a118a4dde51",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "bruce-wheeler": {
+  "hash": "e103177e942f",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
  },
  "brushy-mountain-penitentiary": {
   "hash": "62ac22384af6",
@@ -759,6 +769,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "clover-hill-mill": {
+  "hash": "a00438f263c3",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "coal-creek-museum": {
   "hash": "82d3f73afe8d",
   "published": "2026-12-21",
@@ -824,6 +839,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "craigs-chapel-ame-zion-church": {
+  "hash": "75945cb7ef08",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "crescent-bend": {
   "hash": "338d224603e0",
   "published": "2026-12-21",
@@ -877,6 +897,11 @@
  "daniel-house": {
   "hash": "83def9268d4b",
   "published": "2026-12-21",
+  "updated": "2026-12-22"
+ },
+ "daugherty-furniture-building": {
+  "hash": "6b1b38d7ac60",
+  "published": "2026-12-22",
   "updated": "2026-12-22"
  },
  "david-farragut-stoney-point": {
@@ -943,6 +968,11 @@
   "hash": "efe3f2cf41af",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "dunbar-public-school-loudon": {
+  "hash": "d9778ba1dc4e",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
  },
  "earl-henry-bird-artist": {
   "hash": "a3bccaf9e2e3",
@@ -1344,6 +1374,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "ghosts-of-the-hill": {
+  "hash": "a71144b4134c",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "gibbs-house-bones": {
   "hash": "f168d756d7e2",
   "published": "2026-12-21",
@@ -1352,6 +1387,11 @@
  "gideon-blackburn": {
   "hash": "7ddc4ffb2fe0",
   "published": "2026-12-21",
+  "updated": "2026-12-22"
+ },
+ "giffin-grammar-school": {
+  "hash": "415ff127f9c3",
+  "published": "2026-12-22",
   "updated": "2026-12-22"
  },
  "giffin-pool": {
@@ -1697,6 +1737,11 @@
  "john-litton-farmsteads": {
   "hash": "9dd00693e99d",
   "published": "2026-12-21",
+  "updated": "2026-12-22"
+ },
+ "john-noble-wilford": {
+  "hash": "e4aa6231c779",
+  "published": "2026-12-22",
   "updated": "2026-12-22"
  },
  "john-sevier": {
@@ -2284,6 +2329,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "marshal-andy": {
+  "hash": "2e420b9c055b",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "marshal-carlos": {
   "hash": "4045330d1551",
   "published": "2026-12-21",
@@ -2869,6 +2919,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "riverdale-mill": {
+  "hash": "7b3234a8b654",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "riviera": {
   "hash": "055383fa129f",
   "published": "2026-12-21",
@@ -2959,6 +3014,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "sandy-mcnabb": {
+  "hash": "8d5f604700c5",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "scarboro": {
   "hash": "38d67bf59e89",
   "published": "2026-12-21",
@@ -3017,6 +3077,11 @@
  "shields-watkins-field": {
   "hash": "7c72a6612419",
   "published": "2026-12-21",
+  "updated": "2026-12-22"
+ },
+ "shults-grove-methodist-church": {
+  "hash": "73c50398f322",
+  "published": "2026-12-22",
   "updated": "2026-12-22"
  },
  "siege-supply-boats-french-broad": {
@@ -3539,6 +3604,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "walker-mill-hydroelectric-station": {
+  "hash": "e2e9891d59a1",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "walker-sisters": {
   "hash": "ca2a7ee57a1b",
   "published": "2026-12-21",
@@ -3548,6 +3618,11 @@
   "hash": "ce5b43ddf98a",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "walland-bridge": {
+  "hash": "5ba8862e5c9f",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
  },
  "walnut-loo-laundry-greenlees": {
   "hash": "dfb6296b6812",
@@ -3622,6 +3697,11 @@
  "westmoreland-water-wheel": {
   "hash": "3c268564d21f",
   "published": "2026-12-21",
+  "updated": "2026-12-22"
+ },
+ "weston-fulton-infirmary": {
+  "hash": "6caccd06789a",
+  "published": "2026-12-22",
   "updated": "2026-12-22"
  },
  "westwood": {
