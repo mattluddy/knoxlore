@@ -23,7 +23,7 @@ function filter(){
  }
  if(count)count.textContent=n+' '+(n===1?'story':'stories')+' found'+(full?.checked&&!index?' · article text loading or unavailable':'');
  if($('#no-results'))$('#no-results').hidden=Boolean(n);
- if(sort&&cards.length){const list=original.slice();switch(sort.value){case'alpha':list.sort((a,b)=>a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent));break;case'old':list.sort((a,b)=>(year(a)??9999)-(year(b)??9999));break;case'new':list.sort((a,b)=>(year(b)??-1)-(year(a)??-1));break;case'long':list.sort((a,b)=>+b.dataset.length-+a.dataset.length);break;case'latest':list.reverse();break;default:if(words.length)list.sort((a,b)=>(+b.dataset.score||0)-(+a.dataset.score||0))}for(const card of list)card.parentElement.appendChild(card)}
+ if(sort&&cards.length){const list=original.slice();switch(sort.value){case'alpha':list.sort((a,b)=>a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent));break;case'old':list.sort((a,b)=>(year(a)??9999)-(year(b)??9999));break;case'new':list.sort((a,b)=>(year(b)??-1)-(year(a)??-1));break;case'long':list.sort((a,b)=>+b.dataset.length-+a.dataset.length);break;case'latest':list.sort((a,b)=>+b.dataset.n-+a.dataset.n);break;default:if(words.length)list.sort((a,b)=>(+b.dataset.score||0)-(+a.dataset.score||0))}for(const card of list)card.parentElement.appendChild(card)}
  paginate(n)
 }
 function remember(){const u=new URL(location.href);const put=(k,v,d='')=>v&&v!==d?u.searchParams.set(k,v):u.searchParams.delete(k);put('q',q?.value.trim());put('category',s?.value);put('era',era?.value);put('sort',sort?.value,'default');put('evidence',c?.value);put('fulltext',full?.checked?'1':'');history.replaceState({...history.state,knoxLimit:limit},'',u)}

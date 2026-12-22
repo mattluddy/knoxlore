@@ -515,7 +515,7 @@
   "updated": "2026-12-21"
  },
  "cas-walker": {
-  "hash": "fd32b0fbea08",
+  "hash": "51f5b67a923a",
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
@@ -994,6 +994,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-21"
  },
+ "elkmont-synchronous-fireflies": {
+  "hash": "5d48625e34d3",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "ella-gurus": {
   "hash": "2093223e954f",
   "published": "2026-12-21",
@@ -1247,6 +1252,11 @@
  "gatlinburg-spaceneedle": {
   "hash": "4d1aa17fffa4",
   "published": "2026-12-21",
+  "updated": "2026-12-22"
+ },
+ "gatlinburg-wildfires-2016": {
+  "hash": "4d18fdaa174f",
+  "published": "2026-12-22",
   "updated": "2026-12-22"
  },
  "gay-and-union": {
@@ -1709,6 +1719,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-21"
  },
+ "kingsport-model-city": {
+  "hash": "a50f44599ec2",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "kingston": {
   "hash": "ea50aca607b7",
   "published": "2026-12-21",
@@ -2128,6 +2143,11 @@
   "hash": "8c072dfd60c9",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "lost-sea-craighead-caverns": {
+  "hash": "404152175420",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
  },
  "louis-drive-in": {
   "hash": "49013ce26dc1",

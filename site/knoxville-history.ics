@@ -36,6 +36,17 @@ URL:https://knoxlore.com/stories/isaac-gammon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:01-02-1896-brushy-mountain-penitentiary@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240102
+RRULE:FREQ=YEARLY
+SUMMARY:1896: A train brought 125 prisoners to Morgan County to open the 
+ Brushy Mountain prison.
+DESCRIPTION:https://knoxlore.com/stories/brushy-mountain-penitentiary/
+URL:https://knoxlore.com/stories/brushy-mountain-penitentiary/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:01-03-1843-sprankle@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240103
@@ -176,6 +187,17 @@ SUMMARY:1969: A DC-3 given to UT by Sears Roebuck crashed at Dulles Airpo
  rt three days after the school received it.
 DESCRIPTION:https://knoxlore.com/stories/ut-airplanes/
 URL:https://knoxlore.com/stories/ut-airplanes/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01-19-1946-dolly-parton-knoxville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240119
+RRULE:FREQ=YEARLY
+SUMMARY:1946: Dolly Parton was born in Sevier County\, the fourth of twel
+ ve children.
+DESCRIPTION:https://knoxlore.com/stories/dolly-parton-knoxville/
+URL:https://knoxlore.com/stories/dolly-parton-knoxville/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -709,6 +731,17 @@ URL:https://knoxlore.com/stories/perkins-hall/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:03-08-1909-lamar-house@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240308
+RRULE:FREQ=YEARLY
+SUMMARY:1909: The Bijou Theatre opened on Gay Street with Little Johnny J
+ ones.
+DESCRIPTION:https://knoxlore.com/stories/lamar-house/
+URL:https://knoxlore.com/stories/lamar-house/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:03-08-1968-harvey-broome@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240308
@@ -717,6 +750,17 @@ SUMMARY:1968: Conservationist Harvey Broome died at his Knoxville home wh
  ile building a house for a wren.
 DESCRIPTION:https://knoxlore.com/stories/harvey-broome/
 URL:https://knoxlore.com/stories/harvey-broome/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03-10-1838-red-clay-cherokee-removal@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240310
+RRULE:FREQ=YEARLY
+SUMMARY:1838: Jane Bushyhead wrote from Red Clay that the Cherokee were t
+ o be driven to the west.
+DESCRIPTION:https://knoxlore.com/stories/red-clay-cherokee-removal/
+URL:https://knoxlore.com/stories/red-clay-cherokee-removal/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1064,6 +1108,17 @@ URL:https://knoxlore.com/stories/hugh-white/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-10-1905-l-and-n-station@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240410
+RRULE:FREQ=YEARLY
+SUMMARY:1905: The Louisville and Nashville Railroad opened its Knoxville 
+ station by the Western Avenue viaduct.
+DESCRIPTION:https://knoxlore.com/stories/l-and-n-station/
+URL:https://knoxlore.com/stories/l-and-n-station/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-14-1920-baumann-brothers-architects@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240414
@@ -1258,6 +1313,17 @@ RRULE:FREQ=YEARLY
 SUMMARY:1982: The World's Fair opened in Knoxville with an energy theme.
 DESCRIPTION:https://knoxlore.com/stories/worlds-fair/
 URL:https://knoxlore.com/stories/worlds-fair/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-02-1817-nancy-ward-nanyehi@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240502
+RRULE:FREQ=YEARLY
+SUMMARY:1817: Cherokee women petitioned their National Council not to giv
+ e up any more land.
+DESCRIPTION:https://knoxlore.com/stories/nancy-ward-nanyehi/
+URL:https://knoxlore.com/stories/nancy-ward-nanyehi/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1755,6 +1821,17 @@ URL:https://knoxlore.com/stories/ijams/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:06-12-2009-malfunction-junction@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240612
+RRULE:FREQ=YEARLY
+SUMMARY:2009: Interstate 40 reopened through downtown Knoxville\, 18 days
+  ahead of schedule.
+DESCRIPTION:https://knoxlore.com/stories/malfunction-junction/
+URL:https://knoxlore.com/stories/malfunction-junction/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:06-15-1948-norris@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240615
@@ -1895,6 +1972,17 @@ RRULE:FREQ=YEARLY
 SUMMARY:1829: The Baptists of Cades Cove became an independent church.
 DESCRIPTION:https://knoxlore.com/stories/cades-cove-churches/
 URL:https://knoxlore.com/stories/cades-cove-churches/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-29-2001-chet-atkins@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240629
+RRULE:FREQ=YEARLY
+SUMMARY:2001: Guitarist Chet Atkins\, who had worked at WNOX in Knoxville
+  as a teenager\, died.
+DESCRIPTION:https://knoxlore.com/stories/chet-atkins/
+URL:https://knoxlore.com/stories/chet-atkins/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2216,6 +2304,17 @@ URL:https://knoxlore.com/stories/battle-of-island-flats-1776/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:07-22-1927-bristol-sessions-1927@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240722
+RRULE:FREQ=YEARLY
+SUMMARY:1927: Ralph Peer and two engineers began setting up a temporary r
+ ecording studio in Bristol.
+DESCRIPTION:https://knoxlore.com/stories/bristol-sessions-1927/
+URL:https://knoxlore.com/stories/bristol-sessions-1927/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-22-2006-stars-before-they-were-stars@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240722
@@ -2400,6 +2499,17 @@ SUMMARY:1835: Hiram Chamberlain\, who helped found the Knoxville Iron Com
  pany\, was born in Ohio.
 DESCRIPTION:https://knoxlore.com/stories/hiram-chamberlain/
 URL:https://knoxlore.com/stories/hiram-chamberlain/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-06-1922-l-and-n-station@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240806
+RRULE:FREQ=YEARLY
+SUMMARY:1922: Knoxville's L&N freight house burned\, with losses estimate
+ d at $500\,000.
+DESCRIPTION:https://knoxlore.com/stories/l-and-n-station/
+URL:https://knoxlore.com/stories/l-and-n-station/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2647,6 +2757,16 @@ URL:https://knoxlore.com/stories/lawrence-tyson-general/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:08-25-2026-dolly-parton-knoxville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240825
+RRULE:FREQ=YEARLY
+SUMMARY:2026: Dolly Parton died.
+DESCRIPTION:https://knoxlore.com/stories/dolly-parton-knoxville/
+URL:https://knoxlore.com/stories/dolly-parton-knoxville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:08-27-1772-gideon-blackburn@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240827
@@ -2655,6 +2775,17 @@ SUMMARY:1772: Gideon Blackburn\, the Maryville minister who opened a scho
  ol for Cherokee children\, was born.
 DESCRIPTION:https://knoxlore.com/stories/gideon-blackburn/
 URL:https://knoxlore.com/stories/gideon-blackburn/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-28-1838-red-clay-cherokee-removal@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240828
+RRULE:FREQ=YEARLY
+SUMMARY:1838: The first detachment of Cherokee organized under John Ross 
+ left for the west.
+DESCRIPTION:https://knoxlore.com/stories/red-clay-cherokee-removal/
+URL:https://knoxlore.com/stories/red-clay-cherokee-removal/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2840,6 +2971,17 @@ SUMMARY:1901: Manufacturer Clay Brown Atkin bought the land that became K
  noxville's Oakwood neighborhood.
 DESCRIPTION:https://knoxlore.com/stories/oakwood-magic-suburb/
 URL:https://knoxlore.com/stories/oakwood-magic-suburb/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-13-1916-murderous-mary-erwin@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240913
+RRULE:FREQ=YEARLY
+SUMMARY:1916: Mary\, a circus elephant that had killed a handler\, was ha
+ nged at the railroad yard in Erwin.
+DESCRIPTION:https://knoxlore.com/stories/murderous-mary-erwin/
+URL:https://knoxlore.com/stories/murderous-mary-erwin/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3245,6 +3387,17 @@ SUMMARY:1918: McGhee Tyson of Knoxville\, a Navy flyer\, was lost in a co
  llision off the coast of England.
 DESCRIPTION:https://knoxlore.com/stories/mcghee-tyson/
 URL:https://knoxlore.com/stories/mcghee-tyson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-11-1929-bessie-harvey@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241011
+RRULE:FREQ=YEARLY
+SUMMARY:1929: Artist Bessie Harvey was born in Dallas\, Georgia\, the sev
+ enth of thirteen children.
+DESCRIPTION:https://knoxlore.com/stories/bessie-harvey/
+URL:https://knoxlore.com/stories/bessie-harvey/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3906,6 +4059,17 @@ URL:https://knoxlore.com/stories/old-city-hall/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:11-28-2016-gatlinburg-wildfires-2016@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241128
+RRULE:FREQ=YEARLY
+SUMMARY:2016: Driven by high winds\, a wildfire from the national park re
+ ached Gatlinburg\; 14 people died.
+DESCRIPTION:https://knoxlore.com/stories/gatlinburg-wildfires-2016/
+URL:https://knoxlore.com/stories/gatlinburg-wildfires-2016/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:11-29-1863-fort-sanders@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241129
@@ -4180,6 +4344,17 @@ SUMMARY:1919: Evangelist Billy Sunday preached in Knoxville against drink
  ing.
 DESCRIPTION:https://knoxlore.com/stories/first-methodist/
 URL:https://knoxlore.com/stories/first-methodist/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-22-2008-kingston-coal-ash-spill@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241222
+RRULE:FREQ=YEARLY
+SUMMARY:2008: A dam failed at TVA's Kingston plant\, spilling 5.4 million
+  cubic yards of coal ash.
+DESCRIPTION:https://knoxlore.com/stories/kingston-coal-ash-spill/
+URL:https://knoxlore.com/stories/kingston-coal-ash-spill/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

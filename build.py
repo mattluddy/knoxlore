@@ -155,19 +155,22 @@ def badge(t):
  return f'<span class="badge {cl}">{E(t["confidence"])}</span>'
 _card_photo={}
 def card_visual(t):
- """Picture strip for a story card: its lead photo, else the first archive photo linked to the story, else a section-tinted year plate."""
+ """Picture strip for a story card: its lead photo, else the first archive photo linked to the story, else a nothing: the card is then set as type only."""
  k=t['slug']
  if not _card_photo:
   for x in [*images,*more_images]: _card_photo.setdefault(photo_related(x),x)
  key=k if image_data(k) else _card_photo.get(k)
  if key: return photo(key,True,href='/stories/'+k+'/')
- tone={'History':'history','Lost Knoxville':'lost','People':'people','Places':'places','Mysteries':'mysteries'}.get(t['section'],'history')
- h=int(hashlib.md5(k.encode()).hexdigest()[:6],16); pos=f'{h%100}% {(h>>8)%100}%'
- return f'<a class="yearplate tone-{tone}" href="/stories/{k}/" tabindex="-1" aria-hidden="true" style="background-position:0 0,{pos}">'+(f'<b>{E(t["year"])}</b>' if t['year'] else '')+'</a>'
+ return ''
 def card(t,featured=False,search=False):
- attr=f' data-story data-slug="{t["slug"]}" data-category="{E(t["section"],quote=True)}" data-confidence="{E(t["confidence"],quote=True)}" data-year="{E(t["year"],quote=True)}" data-length="{length(t)}" data-photo="{int(bool(image_data(t["slug"]) or any(photo_related(x)==t["slug"] for x in more_images)))}"' if search else ''
- return f'<article class="card"{attr}>{card_visual(t)}{badge(t) if t['confidence']!='Documented' else ''}<div class="eyebrow">{E(t["section"])}'+(f' · {E(t["year"])}' if t['year'] else '')+f'</div><h3><a href="/stories/{t["slug"]}/">{E(t["title"])}</a></h3><p>{E(t["summary"])}</p><div class="foot">'+(str(max(1,math.ceil(length(t)/200)))+' min read' if length(t) else 'Research note')+'</div></article>'
+ attr=f' data-story data-slug="{t["slug"]}" data-category="{E(t["section"],quote=True)}" data-confidence="{E(t["confidence"],quote=True)}" data-year="{E(t["year"],quote=True)}" data-length="{length(t)}" data-n="{T.index(t)}" data-photo="{int(bool(image_data(t["slug"]) or any(photo_related(x)==t["slug"] for x in more_images)))}"' if search else ''
+ vis=card_visual(t)
+ return f'<article class="card{"" if vis else " plain"}"{attr}>{vis}{badge(t) if t['confidence']!='Documented' else ''}<div class="eyebrow">{E(t["section"])}'+(f' · {E(t["year"])}' if t['year'] else '')+f'</div><h3><a href="/stories/{t["slug"]}/">{E(t["title"])}</a></h3><p>{E(t["summary"])}</p><div class="foot">'+(str(max(1,math.ceil(length(t)/200)))+' min read' if length(t) else 'Research note')+'</div></article>'
 def grid(ts,**kw):return '<div class="grid">'+''.join(card(t,**kw) for t in ts)+'</div>'
+def photos_first(ts,n=6):
+ """Open a section with stories that have pictures; everything else keeps editorial order."""
+ lead=[t for t in ts if card_visual(t)][:n]
+ return lead+[t for t in ts if t not in lead]
 def options(items):return ''.join(f'<option value="{E(i,quote=True)}">{E(i)}</option>' for i in items)
 def filters(ts,category=True):
  return '<div class="searchbox"><div><label for="query">Search stories</label><input id="query" type="search" placeholder="Try marble, ghosts, Gay Street…"></div><div><label for="confidence">Evidence</label><select id="confidence"><option value="">All evidence labels</option>'+options(['Documented','Disputed','Legend/Unverified'])+'</select></div>'+('<div><label for="category">Section</label><select id="category"><option value="">All sections</option>'+options(cats)+'</select></div>' if category else '')+'</div><div class="filterbar"><p id="count" class="archive-count" aria-live="polite"></p><label for="era">Period</label><select id="era"><option value="">All periods</option><optgroup label="Centuries"><option value="1700">1700–1799</option><option value="1800">1800–1899</option><option value="1900">1900–1999</option><option value="2000">2000–2099</option></optgroup><optgroup label="Decades">'+''.join(f'<option value="d{d}">{d}s</option>' for d in range(1900,2030,10))+'</optgroup><option value="unknown">Undated</option></select><label for="sort">Sort</label><select id="sort"><option value="default">Editorial order</option><option value="latest">Recently added</option><option value="alpha">A–Z</option><option value="old">Oldest period</option><option value="new">Newest period</option><option value="long">Longest reads</option></select><button class="btn alt" id="reset" type="button">Clear filters</button></div><details class="more-filters"><summary>More filters</summary><div class="filter-extra"><label><input id="fulltext" type="checkbox"> Search article text too</label><label><input id="unread-only" type="checkbox"> Hide stories marked read</label><label><input id="has-photo" type="checkbox"> Has credited imagery</label><label for="depth">Story depth</label><select id="depth"><option value="">All lengths</option><option value="feature">Deep dives</option><option value="article">Short stories</option></select></div></details><p id="no-results" class="notice" hidden>No stories match. Try fewer search terms or clear filters.</p>'+grid(ts,search=True)
@@ -194,7 +197,7 @@ hero_url,_,_,hero_link=image_data('map1871')
 page('/archive/','Search the Knoxville history archive','Search Knoxville history, legends, people, places, and mysterious stories.',f'<div class="shell"><div class="pagehead"><h1>Explore the archive</h1><p>Search {len(T)} written stories and features. Filter by category, evidence or period, or <a href="/guides/">follow a historical reading guide</a>.</p></div>{filters(T)}</div>')
 for cat,p in paths.items():
  ts=[t for t in T if t['section']==cat]
- page('/'+p+'/',f'{cat} in Knoxville',f'Explore sourced {cat.lower()} stories, places and historical records from Knoxville and East Tennessee.',f'<div class="shell"><div class="pagehead"><div class="eyebrow">Explore the archive</div><h1>{E(cat)}</h1><p>{len(ts)} stories from Knoxville and the surrounding region.</p>{category_intro(cat)}</div>{filters(ts,False)}</div>')
+ page('/'+p+'/',f'{cat} in Knoxville',f'Explore sourced {cat.lower()} stories, places and historical records from Knoxville and East Tennessee.',f'<div class="shell"><div class="pagehead"><h1>{E(cat)}</h1><p>{len(ts)} stories from Knoxville and the surrounding region.</p>{category_intro(cat)}</div>{filters(photos_first(ts),False)}</div>')
 labels={'Documented':'The central historical claim is supported by the linked sources. Unanswered questions and interpretations remain separate.','Disputed':'Sources support aspects of this subject, but the specific location, interpretation or account remains uncertain.','Legend/Unverified':'The existence of a story or tradition is not evidence that the purported supernatural event, creature or hidden feature is real.'}
 source_titles=json.loads((ED/'source-titles.json').read_text()) if (ED/'source-titles.json').exists() else {}
 def source_item(u):

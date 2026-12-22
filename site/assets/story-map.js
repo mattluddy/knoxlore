@@ -28,7 +28,7 @@ function update(fit){
 function focusHash(){
  const k=decodeURIComponent(location.hash.slice(1)),p=places.find(x=>x[0]===k);if(!p||!map)return;
  if(!group.hasLayer(marks.get(k))){find.value='';cat.value='';cond.value='';update(false)}
- map.setView([p[3],p[4]],16,{animate:!still});marks.get(k).openPopup();
+ map.setView([p[3],p[4]],16,{animate:!still});marks.get(k).openPopup();box.scrollIntoView({block:'center',behavior:'instant'});
 }
 fetch('/assets/places.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
  places=data;

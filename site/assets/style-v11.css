@@ -211,8 +211,6 @@ header nav a[href="/decades/"]{color:#f2c98f}
 .context-links{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
 .context-links article{border-top:1px solid var(--line,#d9d6cb);padding:15px 0 0}
 .context-links h3{font-size:1.1rem}
-.topic-guide-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.topic-guide-links a{display:inline-block;padding:8px 13px;border:1px solid var(--line,#d9d6cb);border-radius:20px;font-size:.92rem}
 @media(max-width:650px){.guide-entry,.context-links{grid-template-columns:1fr}.guide-entry figure{max-width:100%}.story-context{padding:16px}.story-context .sectionhead{display:block}}
 
 /* Compact primary navigation and photo preview treatment. */
@@ -758,3 +756,13 @@ main{padding-bottom:24px}.shell>.section:last-child{padding-bottom:40px}
 .reading-list article{background:none;border:0;border-top:1px solid var(--rule);border-radius:0;box-shadow:none;padding:26px 0}.reading-list .list-number{font:400 1.7rem/1 var(--serif);color:var(--rust);margin:0 0 8px;letter-spacing:0}
 .reading-list article .list-number{font-size:1.7rem;line-height:1}
 .search-inside{font-weight:600;font-size:.86rem;color:var(--muted);margin:16px 0 4px}
+.topic-guide-links{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:20px}
+.topic-guide-links a{font-weight:600;font-size:.95rem;padding:4px 0}
+/* a story without a photograph is set as type, not given a stand-in picture */
+.card.plain{border-top:2px solid var(--ink);padding-top:12px}
+.card.plain h3{font-size:1.72rem;line-height:1.14;margin:6px 0 10px;text-wrap:balance}
+.card.plain p{font-size:1.02rem}
+.article .grid .card.plain{border-top:1px solid var(--line);padding-top:12px}
+.article .grid .card.plain h3{font-size:1.4rem}
+@media(max-width:650px){.card.plain h3{font-size:1.5rem}}
+.place-list li{scroll-margin-top:90px}.place-list li:target{background:color-mix(in srgb,var(--gold) 16%,transparent)}
