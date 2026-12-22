@@ -56,7 +56,7 @@ for slug,title,desc,items in lists:
  rows=''
  for i,(k,note) in enumerate(items,1):
   t=by[k]; key=k if image_data(k) else next((x for x in all_photos if photo_related(x)==k),None)
-  rows+=f'<article><div><p class="list-number">{i:02d} / {len(items):02d}</p>{badge(t)}<h2>{storylink(k)}</h2><p>{E(note)}</p><p>{E(t["summary"])}</p><a href="/stories/{k}/">Read the story &amp; sources ↗</a></div>{photo(key,href="/stories/"+k+"/") if key else ""}</article>'
+  rows+=f'<article><div><p class="list-number">{i}</p><h2>{storylink(k)}</h2><p>{E(note)}</p><p>{E(t["summary"])}</p>{badge(t) if t["confidence"]!="Documented" else ""}</div>{photo(key,href="/stories/"+k+"/") if key else ""}</article>'
  guide_ids=list(dict.fromkeys(guide_for[k][1] for k,_ in items))[:3]
  body='<p><a href="/lists/">← All reading lists</a></p>'+md(list_intro[slug])+'<div class="reading-list">'+rows+'</div><section class="section"><h2>Read the wider historical context</h2>'+guide_list([g for g in reading_guides if g[1] in guide_ids])+'<p><a href="/lists/">Browse all reading lists ↗</a></p></section>'
  page('/lists/'+slug+'/',title,desc,shell(title,desc,body))

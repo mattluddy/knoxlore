@@ -439,7 +439,7 @@ nav a.search-open:hover{background:#2b4437;border-color:#e9c58c;text-decoration:
 .jumpbar{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 0;background:var(--paper);border-bottom:1px solid var(--line);scrollbar-width:thin}
 .jumpbar a{flex:0 0 auto;padding:6px 12px;border:1px solid var(--line);border-radius:99px;background:var(--white);font-size:.8rem;font-weight:700;text-decoration:none}
 .jumpbar a:hover{border-color:var(--green);color:var(--forest)}
-.era-group{scroll-margin-top:66px;content-visibility:auto;contain-intrinsic-size:auto 900px;padding-top:26px}
+.era-group{scroll-margin-top:66px;content-visibility:auto;contain-intrinsic-size:auto calc(90px + var(--n,10)*87px);padding-top:26px}
 .era-group>h2{color:var(--forest);margin-bottom:14px}
 .era-group>h2 small{font:700 .72rem var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-left:10px}
 @media(max-width:650px){
@@ -736,3 +736,24 @@ main{padding-bottom:24px}.shell>.section:last-child{padding-bottom:40px}
 @media(max-width:640px){.guide-grid{grid-template-columns:1fr}.place-list{columns:1}.map-controls .btn{grid-column:1/-1}.era-group .event{grid-template-columns:1fr}#map{height:60vh}}
 .bodycopy p a{color:inherit;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:1px;text-underline-offset:.18em}.bodycopy p a:hover{color:var(--green);text-decoration-thickness:2px}
 .more-filters{margin:0 0 22px}.more-filters summary{cursor:pointer;font-weight:600;font-size:.92rem;padding:10px 0;min-height:44px}
+@media(max-width:640px){.era-group{contain-intrinsic-size:auto calc(90px + var(--n,10)*158px)}}
+
+/* v12: almanac, quiz, walks, lists, guide pages */
+.shell>.crumb{padding-top:28px}.shell>.crumb+.pagehead{padding-top:18px}
+.today-card{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:22px 0 20px;margin:0 0 22px}
+.today-nav{display:flex;align-items:center;gap:14px}.today-nav h2{margin:0;font-family:var(--display);font-weight:400;font-size:clamp(1.8rem,4vw,2.7rem);order:-1;margin-right:auto}
+.today-nav button{width:46px;height:46px;border:1px solid var(--rule);background:none;color:inherit;font-size:1.15rem;border-radius:2px;cursor:pointer}.today-nav button:hover{border-color:var(--green)}
+.today-entry{font:400 clamp(1.15rem,2.2vw,1.42rem)/1.45 var(--serif);margin:16px 0 0;padding-top:14px;border-top:1px solid var(--rule);max-width:50em}.today-entry span,.almanac span{color:var(--rust);margin-right:.35em}.today-entry a{display:block;font:600 .9rem/1.5 var(--sans);margin-top:4px;width:max-content;max-width:100%}
+.today-none{font-size:1.05rem;margin:16px 0 0}.today-tools{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:22px 0 0;font-size:.92rem}.today-tools input{width:auto;min-height:44px}
+.almanac{list-style:none;margin:0;padding:0}.almanac li{display:grid;grid-template-columns:3.2em minmax(0,1fr);padding:11px 0;border-top:1px solid var(--rule);scroll-margin-top:80px}
+.almanac time{font:400 1.35rem/1.3 var(--serif);color:var(--rust)}.almanac p{margin:0;line-height:1.55}.almanac p a{font-size:.88rem;margin-left:.3em}
+.quiz{max-width:720px;border-top:2px solid var(--ink);padding-top:22px;min-height:430px}.quiz h2{font:400 clamp(1.4rem,3vw,1.95rem)/1.25 var(--serif);margin:6px 0 20px;outline:0}.quiz-count{margin:0;color:var(--muted);font-size:.9rem}
+.quiz-options{display:grid;gap:10px}.quiz-option{text-align:left;font:500 1.05rem/1.4 var(--sans);padding:14px 16px;min-height:52px;background:none;color:inherit;border:1px solid var(--rule);border-radius:2px;cursor:pointer}
+.quiz-option:hover:not(:disabled){border-color:var(--green)}.quiz-option:disabled{opacity:1;cursor:default}.quiz-option.right{border:2px solid var(--green);font-weight:700}.quiz-option.right::after{content:" ✓"}.quiz-option.wrong{text-decoration:line-through;color:var(--muted)}
+.quiz-feedback{margin-top:18px}.quiz-feedback p{margin:0 0 16px;line-height:1.6}
+.quiz-static li{padding:6px 0}.quiz-static summary{cursor:pointer;min-height:32px}
+.walk.panel,.guide-entry,.list-page article,.curated-list article{background:none;border:0;border-top:1px solid var(--rule);border-radius:0;box-shadow:none;padding:24px 0}
+.walk.panel{border-top:2px solid var(--ink);margin-bottom:26px}
+.linkbtn{min-height:32px}
+.reading-list article{background:none;border:0;border-top:1px solid var(--rule);border-radius:0;box-shadow:none;padding:26px 0}.reading-list .list-number{font:400 1.7rem/1 var(--serif);color:var(--rust);margin:0 0 8px;letter-spacing:0}
+.reading-list article .list-number{font-size:1.7rem;line-height:1}

@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//KnoxLore//This Day in Knoxville History//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:This Day in Knoxville History
+BEGIN:VEVENT
+UID:03-19-1949-elza@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240319
+RRULE:FREQ=YEARLY
+SUMMARY:1949: Oak Ridge opens to the public
+DESCRIPTION:https://knoxlore.com/stories/elza/
+URL:https://knoxlore.com/stories/elza/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-08-1897-great-fire@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240408
+RRULE:FREQ=YEARLY
+SUMMARY:1897: The Great Fire reshapes downtown
+DESCRIPTION:https://knoxlore.com/stories/great-fire/
+URL:https://knoxlore.com/stories/great-fire/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-01-1982-worlds-fair@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240501
+RRULE:FREQ=YEARLY
+SUMMARY:1982: The World’s Fair opens
+DESCRIPTION:https://knoxlore.com/stories/worlds-fair/
+URL:https://knoxlore.com/stories/worlds-fair/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-18-1933-tva@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240518
+RRULE:FREQ=YEARLY
+SUMMARY:1933: TVA Act becomes law
+DESCRIPTION:https://knoxlore.com/stories/tva/
+URL:https://knoxlore.com/stories/tva/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-01-1796-capital@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240601
+RRULE:FREQ=YEARLY
+SUMMARY:1796: Tennessee enters the Union
+DESCRIPTION:https://knoxlore.com/stories/capital/
+URL:https://knoxlore.com/stories/capital/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07-06-1914-queen-theatre@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240706
+RRULE:FREQ=YEARLY
+SUMMARY:1914: Queen Theatre opens
+DESCRIPTION:https://knoxlore.com/stories/queen-theatre/
+URL:https://knoxlore.com/stories/queen-theatre/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-23-1961-civic-coliseum@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240823
+RRULE:FREQ=YEARLY
+SUMMARY:1961: Civic Auditorium and Coliseum opens
+DESCRIPTION:https://knoxlore.com/stories/civic-coliseum/
+URL:https://knoxlore.com/stories/civic-coliseum/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-03-1863-fort-sanders@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240903
+RRULE:FREQ=YEARLY
+SUMMARY:1863: Union forces enter Knoxville
+DESCRIPTION:https://knoxlore.com/stories/fort-sanders/
+URL:https://knoxlore.com/stories/fort-sanders/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-01-1928-tennessee-theatre@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241001
+RRULE:FREQ=YEARLY
+SUMMARY:1928: Tennessee Theatre opens
+DESCRIPTION:https://knoxlore.com/stories/tennessee-theatre/
+URL:https://knoxlore.com/stories/tennessee-theatre/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-01-1933-norris@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241001
+RRULE:FREQ=YEARLY
+SUMMARY:1933: Construction of Norris Dam begins
+DESCRIPTION:https://knoxlore.com/stories/norris/
+URL:https://knoxlore.com/stories/norris/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-31-1982-worlds-fair@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241031
+RRULE:FREQ=YEARLY
+SUMMARY:1982: World’s Fair closes
+DESCRIPTION:https://knoxlore.com/stories/worlds-fair/
+URL:https://knoxlore.com/stories/worlds-fair/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-01-1942-wheat@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241201
+RRULE:FREQ=YEARLY
+SUMMARY:1942: Displacement order affects Wheat
+DESCRIPTION:https://knoxlore.com/stories/wheat/
+URL:https://knoxlore.com/stories/wheat/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
