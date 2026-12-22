@@ -1,19 +1,27 @@
-Of the more than a thousand calutrons that separated uranium at Oak Ridge's Y-12 Plant during the Manhattan Project, one building's worth kept running for half a century. According to the Atomic Heritage Foundation, when all the other Y-12 calutrons were shut down in December 1946, the 36 calutrons in the Beta 3 building were kept, along with the pilot units in Building 9731. Beta 3 stopped production in 1998, but its control room and other parts of the facility remain as they were in 1945.
+They had a contest at Oak Ridge to see who could run the machines better, the physicists or the girls just out of high school. It lasted a week, and the girls won.
 
-## Lawrence's machines in Tennessee
+The machines were at the Y-12 plant in Oak Ridge. There were 1,152 of them. They were called calutrons, and their job was to pull apart two kinds of uranium. The girls were told that they were making some kind of catalyst, and that it was important to the war. They sat in front of a panel of dials and turned the knobs.
 
-The foundation explains that Y-12 used electromagnetic separation, the method Ernest O. Lawrence developed at the University of California at Berkeley. An electrically charged atom in a magnetic field travels a circular path whose radius depends on its mass, so the slightly lighter uranium-235 could be caught in a collecting pocket placed in its path. At Y-12 the machines were called calutrons, from "CALifornia University cycloTRONs." Ground was broken for the plant on February 1, 1943, and construction of the first calutron building began on February 18.
+## A quarter of an inch
 
-There were 1,152 calutrons, the foundation says, in two sizes: the larger Alpha machines and the smaller Beta machines. The Alpha I calutrons were arranged in giant ellipses called racetracks, while the Alpha II and Beta units were set out in rectangles. Because of a wartime shortage of copper, the huge magnet coils were wound with 14,700 tons of silver obtained from the U.S. Treasury.
+Ernest Lawrence had thought of it, at the University of California, and that is where the "cal" comes from. You heated the uranium and gave it an electric charge, and sent it through a magnet. It went around in a half circle. The kind they wanted was a little lighter and made a slightly tighter turn. At the end there was about a quarter of an inch between the two, Bill Wilcox said, who worked there. You put a pocket in the right place and caught it.
 
-In an interview on the foundation's Ranger tour, Y-12 veteran Bill Wilcox described the process: uranium tetrachloride was heated to about 400 degrees, given a positive charge and bent by the magnet into a semicircle, leaving perhaps a quarter of an inch between the 235 and 238 streams at the top. It was a batch process, he said, run for three or four days before the machine was taken apart and cleaned. Engineer Theodore Rockwell recalled that on the catwalk over a magnet you could feel the field tugging at the nails in your shoes, and that workers' watches came back from the watchmaker smashed inside.
+You ran it for three or four days. Then you took the thing to pieces and cleaned it, and put it together and ran it again.
 
-## The calutron girls
+The magnets were enormous. There was not enough copper to make them, because of the war, so the Treasury lent them silver. It was 14,700 tons. Theodore Rockwell, who was an engineer, said that when you walked across the catwalk you could feel the magnet pulling at the nails in your shoes. People took their watches to be fixed, and found that the insides had been smashed.
 
-The foundation says wartime labor shortages led Tennessee Eastman Corporation to hire young women, mostly recent high school graduates and farm girls, to run the control panels. They were not told what they were producing, only, as Rockwell remembered, that it was some sort of catalyst important to the war. Called "cubicle girls" at the time, they are now known as the "calutron girls." In a week-long test, according to the foundation, they proved better at adjusting the knobs for maximum production than the Ph.D. physicists. Operator Gladys Evans recalled watching four or six gauges at once, trying to push production as high as possible without letting the machine "pop off."
+The larger machines were called Alpha and the smaller ones Beta. The uranium went through one and then the other. The first Alphas stood in big ovals, and people called them racetracks.
 
-## After the war
+## The cubicle girls
 
-The foundation notes that the calutrons, though they eventually produced the enriched uranium for the first atomic bomb, required an exorbitant amount of energy and more than 22,000 employees. The foundation says that starting in 1959 the Beta 3 calutrons produced more than 200 stable isotopes used in cancer treatment, medical diagnostics, nonproliferation and other work. When National Park Service and Department of Energy officials toured sites for the new Manhattan Project National Historical Park, the foundation reported, their Y-12 stops were Building 9731 and Building 9204-3, "also known as Beta 3."
+Tennessee Eastman ran the plant. There were not enough men to go around, so it hired young women, many of them off the farms. They were called cubicle girls. "Calutron girls" came later.
 
-The counts do not all agree. The foundation gives the total as 1,152 calutrons. In his interview Wilcox gave the same total, but described 864 large machines and "350 or so" smaller ones, figures that do not add up to 1,152.
+Gladys Evans was one. She had four or five or six gauges to watch at a time. She was supposed to get as much out of the machine as she could, without letting it "pop off."
+
+It took more than 22,000 people to run Y-12. It used a fantastic amount of electricity. But the uranium that was in the first atomic bomb used in war came from there.
+
+## Beta 3
+
+At the end of 1946 they turned them off, except for one building and a few in another. Beta 3 had 36 of the calutrons, and it turned out that they could separate other things besides uranium. From 1959 they made more than 200 kinds of stable isotopes, which were used to treat cancer, among other things, and to find out what was wrong with people. It ran until 1998.
+
+It is still there, and the control room is the way it was in 1945. When the Manhattan Project National Historical Park was being planned it was one of the places that the people from Washington came to see.

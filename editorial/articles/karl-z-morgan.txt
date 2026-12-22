@@ -1,31 +1,27 @@
-Karl Z. Morgan spent twenty-seven years at Oak Ridge National Laboratory building the science of protecting people from radiation. The Tennessee Encyclopedia says he was called the "father of health physics."
+In 1943 there was a group at the University of Chicago whose job was to keep the other scientists from being hurt by what they were making. They were making the bomb. They couldn't say what it was that might hurt them, because it was a secret, and so the work was called "health physics." That was partly because most of them were physicists, and partly because it didn't tell you much.
 
-According to the encyclopedia, Morgan was born in North Carolina, studied physics at the University of North Carolina and Duke, and earned his Ph.D. in 1934. He chaired the physics department at Lenoir Rhyne College and studied cosmic radiation until 1943, when he joined the Metallurgical Laboratory of the University of Chicago. He then moved to Oak Ridge, where in 1944 he became director of the Health Physics Division, leading studies on detecting ionizing radiation and protecting people and the environment from it.
+Ernest Wollan was the head of it. One of the people who came to work for him that year was Karl Z. Morgan.
 
-## Instruments and institutions
+## From Enochsville
 
-Under Morgan, the encyclopedia says, Oak Ridge teams designed ionization chambers, film meters and advanced Geiger counters for monitoring workers and surveying buildings and the environment. He was a founder and first president of the National Health Physics Society and of the International Radiation Protection Association, edited Health Physics Journal and co-authored the first textbook on health physics. He became an international authority on safe limits for radionuclides in the human body.
+Morgan was from North Carolina, from a place called Enochsville. The Z was for Ziegler. He was 35. He had been teaching physics at a small college, Lenoir-Rhyne, and studying cosmic rays, which come down out of the sky.
 
-After retiring from Oak Ridge in 1972, Morgan taught at the Georgia Institute of Technology, continuing work on reducing low-level radiation exposure from radon, medical diagnostic procedures and nuclear power.
+The next year they moved to Oak Ridge. Wollan went on to something else, and most of the rest of them were sent out to Hanford, in Washington State. Morgan stayed. In 1944 they put him in charge of health physics, and he had the job until 1972.
 
-## The Atomic Heritage Foundation's profile
+## The badge
 
-A profile from the Atomic Heritage Foundation, adapted from Morgan's oral history with the U.S. Department of Energy, adds detail to the encyclopedia's account. Its timeline says he was born on September 7, 1907, in Enochsville, North Carolina, and that he attended Lenoir-Rhyne College and the University of North Carolina, receiving a B.S. in physics in 1929 and an M.S. in mathematics in 1930, before his 1934 Duke Ph.D. in cosmic radiation. He then returned to Lenoir-Rhyne as a physics professor until 1943.
+There wasn't anybody to ask. Nobody had ever had this much radiation in one place. Plutonium was so new that there had been only specks of it in the whole world. A young man named Louis Turner was sent to Oak Ridge to learn about it, and he remembered years later that some of the people had burns on their hands from the solutions. He said that Morgan and a man named Herbert Parker were the ones who knew that there had to be some kind of limit, and a special permit before you went in to do certain things.
 
-According to the profile, Morgan joined the health physics group at the University of Chicago in 1943 as part of the Manhattan Project. The group studied the effects of radiation on the body and developed new ways of measuring radiation, and it moved to Oak Ridge the following year to help set up a radiation safety program at the new facility. There, the profile says, Morgan was responsible for worker safety and set up programs and tools to limit radiation exposure. The profile's text dates his directorship from 1944 to 1972, matching the encyclopedia, though its timeline lists 1943 as the starting year.
+So they worked it out. You wore a badge with a piece of film in it, and they developed the film, and it told them how much you had gotten. Morgan's people made better Geiger counters, and other instruments, to go over the buildings with, and the places around them.
 
-The profile also states that Morgan oversaw some human experiments to determine the effects of plutonium radiation on the body. Neither source gives further detail.
+Then he worked on how much of it a person could have inside him, and still be all right. People came to him about it from other countries. He started the Health Physics Society and was its first president, in 1955. He was the editor of its journal. He helped to write the first textbook. They called him the father of it.
 
-## The team that moved to Oak Ridge
+## The other side of it
 
-A 2017 Atomic Heritage Foundation article on health physics and nuclear medicine in the Manhattan Project explains where the field's name came from. It says a group was formed at the University of Chicago under Ernest Wollan, a cosmic ray physicist, to study radiation and protect coworkers from it, and that the term "health physics" arose partly from the project's secrecy and partly because it was mostly physicists working on problems of health.
+There was something else. Doctors gave plutonium to people, near the end of the war and afterward, to see what it did, and it was kept secret for a long time. It was done in several places. The Atomic Heritage Foundation says that Morgan "oversaw some human experiments" of that kind. It doesn't say any more than that, and we have not found out any more.
 
-According to the same article, Wollan's team, which included Parker, Morgan, Carl Gamertsfelder and Jim Hart, then moved to Oak Ridge. The rest of the team set up a radiation safety program that emphasized film badges and "a system of behavior to help decrease risk." Morgan began small studies of the effects of plutonium, then known only in microscopic quantities. Parker, Gamertsfelder and Hart left for Hanford in 1944, while Morgan stayed.
+When he left Oak Ridge he went to Georgia Tech, and taught. He worried about the small amounts, the kind that you get from an X-ray, or that comes up out of the ground into your cellar.
 
-## Remembered by a trainee
+And he turned against a good deal of what he had been part of. There were court cases about people who had gotten sick after the bomb tests, and he testified in a number of them. He talked against nuclear power. Nobody could very well say that he didn't know what he was talking about.
 
-An Atomic Heritage Foundation oral history with Louis Turner offers a glimpse of Morgan. Turner recalls being sent to Oak Ridge to learn to be "a health instrument person," and meeting Morgan there. He names Parker and Morgan as "the leading exponents" of work permits and radiation tolerances.
-
-## A later critic
-
-The profile says Morgan became the Health Physics Society's first president in 1955, and that later in life he became a critic of nuclear power, testifying in a number of cases about diseases caused by radiation from nuclear tests. He died in Oak Ridge on June 8, 1999.
+He died in Oak Ridge in 1999. He was 91.

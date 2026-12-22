@@ -1,17 +1,23 @@
-Kenneth L. Hertel was a University of Tennessee physicist known internationally for research on cotton fibers. According to the Tennessee Encyclopedia, he was born in Van Wert, Ohio, earned an engineering degree from Ohio State University in 1920 and a Ph.D. in physics from the University of Chicago in 1926, and joined UT's physics faculty that fall.
+In 1932 a cotton breeder named Newman Hancock went to see a physicist. He had been trying to grow better cotton at the University of Tennessee's experiment station, and he had a problem. Good cotton has long fibers. But a fiber is thinner than a hair, and a handful has thousands of them, all different. How was he supposed to know if he was getting anywhere?
 
-## Measuring cotton
+The physicist was Kenneth Hertel. He spent most of the rest of his life on that question.
 
-Hertel chaired the UT physics department from 1935 to 1956 and directed the UT Fiber Research Laboratory from 1938 to 1968, a regional laboratory supported by the UT Agricultural Experiment Station and the U.S. Department of Agriculture. The encyclopedia says he invented instruments for measuring cotton fibers, including the Fibrograph and the Arealometer, which in improved forms remained in use. He was one of seven founding members of the Fiber Society and received the Smith Award from the American Society for Testing and Materials' textile committee in 1970. Volopedia, the university's online encyclopedia, gives the full name as the Harold DeWitt Smith Award, for outstanding achievement in the science of textile-fiber utilization, and says Hertel held 12 patents and wrote many professional articles and specifications for the society.
+## The fibrograph
 
-## Research and Oak Ridge
+What he and the others in the department built was a machine about the size of a typewriter. You plugged it into the wall and gave it a tuft of cotton, and it drew a curve. From the curve you could tell how long the fibers were, on the average, and how much they varied. It worked on raw cotton and it worked on yarn. He called it the Fibrograph.
 
-In 1934 Hertel helped found the University of Tennessee Research Corporation, a nonprofit that handles legal and marketing costs of commercializing patents by UT faculty and shares the profits with inventors; he was its president from 1954 to 1969. As department head he promoted closer ties between UT and Oak Ridge, efforts the encyclopedia links to the founding of the Oak Ridge Institute of Nuclear Studies, now Oak Ridge Associated Universities, and a Ph.D. program in physics. He retired in 1968 after forty-two years and died in Knoxville in 1976.
+It mattered to more people than Hancock. Cotton was bought and sold on how it looked and felt to somebody who had been doing it for a long time. Here was a number.
 
-## How the Fibrograph came about
+There were others after that. The Arealometer measured how fine the fibers were, and the Stelometer how hard you had to pull to break them. He had 12 patents. A local company called Spinlab, which had grown out of the Manhattan Project, improved the machines, and by the 1950s it led the world at measuring cotton.
 
-Volopedia tells the origin of his best-known instrument. In 1932 Newman Hancock, a cotton breeder at the Agricultural Experiment Station, asked Hertel for help measuring whether the qualities that made cotton more valuable were actually being bred into new varieties. Hertel and colleagues in the physics department developed the random fibrograph, which measured the length of baled cotton. Volopedia describes it as "slightly larger than a typewriter," running from an ordinary light socket, and charting fiber lengths in a "fibrogram." From it Hertel could quickly work out the average length, the standard deviation and the median length of any percentage of a sample, and the machine worked on cotton at every stage from raw fiber to finished product.
+In January 1938 the president of the university got 33 people together, from 11 different departments, to form a Cotton Institute. Hertel was the one who got up and explained how you measured the stuff. The Fiber Research Laboratory was set up that year, and he was in charge of it. The U.S. Department of Agriculture helped to pay for it.
 
-Other instruments followed. Volopedia says the Arealometer, which measured fineness, and the Stelometer, which gave a very rapid measurement of strength, tenacity and elongation, were both developed at the UT Fiber Research Laboratory. Spinlab, a local company founded in 1948 as a spin-off of the Manhattan Project in Oak Ridge, refined the instruments, and by the 1950s, according to Volopedia, it had become the world leader in measuring the properties of cotton and other fibers.
+## Forty-two years
 
-In January 1938, when UT President Hoskins gathered 33 faculty and staff from 11 parts of the university to form a Cotton Institute to coordinate research for the cotton industry, Hertel explained his fiber-measurement work at the founding meeting, Volopedia says. The university later placed a plaque in his honor on a faculty study.
+He was from Van Wert, Ohio. He had been an engineer first, and got his Ph.D. at Chicago in 1926, and came to Knoxville that same fall. He was head of the physics department for 21 years and ran the cotton laboratory for 30.
+
+In 1934 he helped to set up a nonprofit corporation to handle the patents of people at the university. It paid the lawyers, and split whatever was made with the inventor. He was president of that from 1954 until 1969, a year after he had retired from everything else.
+
+When the government opened its laboratories at Oak Ridge he pushed for the two to work together, and it helped to get the university a doctorate in physics. The ties between them grew into the Oak Ridge Institute of Nuclear Studies. It is called Oak Ridge Associated Universities now. There is a faculty study at the university with a plaque to him.
+
+He retired in 1968. Two years later the people who set the standards for American textiles gave him their award, the one named for Harold DeWitt Smith. There is a society for people who study fibers, and he was one of the seven who started it. He died in Knoxville in 1976.

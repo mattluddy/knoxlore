@@ -2,15 +2,6 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-22 (part 19) — Knoxville Facts, big missing topics and contextual links (Claude, cloud session)
-
-**Done**
-- New Knoxville Facts section (`facts.py`): hub with common questions, population, weather records, white Christmases, mayors, National Register list, earthquakes, famous people and an A–Z index of every story. Data files: `editorial/weather-records.json`, `national-register.json`, `earthquakes.json`, `mayors.tsv`. Addresses are left out of the National Register list on purpose.
-- Twelve new stories on heavily searched subjects the archive lacked: Dolly Parton, the Body Farm, Neyland Stadium, John Hendrix, the 2016 Gatlinburg fires, the Kingston ash spill, the Lost Sea, Malfunction Junction, House Mountain, Peyton Manning, The Bottom and the WBIR tower.
-- Expanded the thinnest high-interest stories: World's Fair, Tennessee Theatre, Bat Creek Stone, Wildman, Wampus Cat, Gatlinburg Space Needle.
-- Contextual links: `editorial/autolinks.tsv` maps a name to its story; build.py links the first plain mention (at most 8 per story). Rules in that file stop surnames such as Bearden and Townsend from linking to places.
-- Search titles: `editorial/seo-titles.tsv` overrides the page title in search results without changing the headline. Sitemap has lastmod, story data has dateModified (`editorial/updated.json`), and there is an RSS feed at /feed.xml.
-
 ## 2026-12-21 (part 18) — Search help, filler trim and more expansions (Claude, cloud session)
 
 Parts 17 and 18 were merged to main at Matt's request and checked on knoxlore.com.
@@ -418,3 +409,11 @@ Parts 17 and 18 were merged to main at Matt's request and checked on knoxlore.co
 - Stories drafted with Wikipedia as a source were re-sourced or dropped; relative source URLs in eight Tennessee Encyclopedia stories fixed.
 - Wikimedia Commons lead photos added for further stories.
 - Six Ed Westcott public-domain wartime Oak Ridge photos added (Wikimedia Commons, PD federal work).
+
+## 2026-12-22 (overnight session, on branch claude/bold-cori-cis7wt, not yet on main)
+Full account: `docs/overnight/MORNING_REPORT.md` and `docs/overnight/OVERNIGHT_PROGRESS.md`.
+- New design (type, layout, home page, story pages, maps, forms, footer), new pages (`/short-history/`, `/questions/`, `/lore-map/`, `/latest/`, trust pages), This Day almanac, quiz bank, RSS.
+- New and expanded stories; every source link checked; image credits audited; 73 stories given a photograph by the image pass.
+- Forms: email through a private Worker with visitor Reply-To. Mock-tested only; needs one live test after publishing.
+- `typography.py` curls quotation marks in visible text at build time. Keep typing straight quotes in `editorial/`.
+- Correction: detail added to 52 stories without its sources open was withdrawn, checked, and restored only where supported.

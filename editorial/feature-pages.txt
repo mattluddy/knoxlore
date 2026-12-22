@@ -1,0 +1,111 @@
+# Hand-picked story groupings. Format: "= slug | title | guide" starts a page, "> " its introduction,
+# "+ heading | note" an optional group, then story slugs separated by spaces.
+= unsolved | Unsolved Knoxville | case-records
+> Some of these questions belong to historians, such as what became of the people in Leola Manning’s songs. Others are open police cases about people whose families are still waiting. Those pages carry only what officials have published. If you know something, call the investigating agency, not us.
++ Questions for historians
+manning cavetts lost-in-the-smokies signor-grimaldi gallows
++ Open cases and public appeals
+quarry-case brown-case fox-case sanderson-case missing
+= after-dark | Knoxville after dark | folklore
+> The ghost stories people tell about real Knoxville buildings, with what the records do and don’t say about each one. A story marked as legend is exactly that.
++ Said to be haunted
+courthouse-spirit bijou mabry-apparition presbyterian-ghost baker-peters strong-hall-ghost lady-in-white gallows-reanimation
++ Strange but documented
+hank-williams-last-night carnicus knoxville-halloween-history baroness-zollner-christmas-1917
+= beneath | Beneath Knoxville | hidden-city
+> Knoxville has real rooms under its sidewalks, a creek under its streets and caves under its hills. It does not have a proven network of secret tunnels. Caves and old basements here are private or protected, so read about them rather than looking for a way in.
+gay-street tunnels sullivan-street-old-city first-creek caves andy-holt-tower ella-gurus gibbs-house-bones ut-indian-mound sanborn
+= dark-history | Knoxville’s difficult history | difficult-history
+> Violence, disaster and injustice, told from the record and without spectacle. Many of the people in these stories have descendants living here.
++ Racial violence and displacement
+riot jail-riot-1921 mountain-view-school-fight urb-renewal mountain-view-morningside-renewal scarboro clinton-twelve red-clay-cherokee-removal
++ Fires, floods and epidemics
+great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill
++ Work and its dangers
+fraterville-mine-disaster coal-creek-war wilder-davidson-mine-strike harriman-hosiery-strike brushy-mountain-penitentiary
++ Feuds and crimes
+mabry-feud kid-curry oakwood-store-shootout-1908 butcher-bank-collapse
+= forgotten-towns | Forgotten towns | secret-city
+> Communities that were flooded by dams, fenced off for the atomic bomb, bought out for a national park or left behind when the mill closed.
++ Taken for Oak Ridge
+wheat robertsville elza new-bethel new-hope happy-valley
++ Under the lakes
+morganton sequoyah-birthplace dandridge nances-ferry
++ Inside the parks
+elkmont cades-cove cataloochee last-buildings-sugarlands-greenbrier no-business-creek hensley-settlement john-litton-farmsteads
++ Company towns and colonies
+calderwood-alcoa-village lenoir-car-works tellico-iron-works brynyffynon wartburg-german-colony rugby
++ Swallowed by Knoxville
+town-of-west-knoxville ben-hur-avenue mountain-view-morningside-renewal bearden
+= never-was | Knoxville that never was | downtown-buildings
+> Plans that were drawn, announced and sometimes paid for, but that never turned out the way anyone intended.
+fouche-block wnox-auditorium clifftop-park sharps-ridge palmyra-plan knoxville-1927-major-street-plan l-and-n-depot-1970-reuse-study richs-store-of-tomorrow state-of-franklin
+= appalachian-lore | Appalachian lore | folklore
+> Creatures, cures and tall tales from the mountains. Some began as Cherokee stories and changed when other people retold them; we say so where the sources do.
+spearfinger wampus apple-devil wildman white-mule cumberland-creature conjure knoxville-girl marshal-carlos murderous-mary-erwin bat-creek-stone upper-cumberland-burial-traditions christmas-stump
+= vintage | Vintage Knoxville | nostalgia
+> Lunch counters, picture palaces, drive-ins and department stores. Most are gone, and a few you can still walk into.
++ Eating out
+sw-cafeteria regas-restaurant louis-drive-in pizza-palace rankin-restaurant charlies-pie-shop chandlers-deli longs-drugstore kay-ice-cream
++ Going to the show
+tennessee-theatre riviera queen-theatre gem-theatre-vine staubs silent-film-knoxville downtown-bowling-alleys chilhowee
++ Shopping
+market miller-department-store knoxville-department-stores richs-store-of-tomorrow kress-building sterchi-furniture east-towne-mall
++ Checking in
+andrew-johnson farragut-hotel imperial-hotel colonial-hotel vendome chapman-highway-holiday-inn
++ Made in Knoxville
+kerns jfg-coffee white-lily-factory weigels mountain-dew bush-brothers-beans
+= historic-homes | Historic homes | historic-architecture
+> From log houses to a Quonset-ribbed “tree house.” Some are museums; most of the others are private, so please look from the street.
++ Early Knoxville
+james-white blount ramsey marble-springs samuel-mccammon-house buffat-homestead alexander-bishop-house
++ Along Kingston Pike and the river
+crescent-bend bleak-house westwood baker-peters knollwood benjamin-morton-house eugenia-williams-house christenberry-house scenic-drive-blows-ferry
++ Across the city
+mabry-house knauffl belcaro hopecote daniel-house knoxville-shotgun-houses george-barber
++ Around East Tennessee
+carter-mansion twin-creeks-voorheis-estate freels-cabin jb-jones-house chesterfield-mascot boyd-harvey-house leroy-keener-house
+= streets | Historical street explorer | neighborhood-design
+> Pick a street and follow it through the archive.
++ Gay Street | The main street since the 1790s, from the railroad to the river.
+gay-street southern-station lone-tree-saloon regas-restaurant miller-department-store gay-and-union queen-theatre riviera kress-building great-fire tennessee-theatre custom-house mcghee-house-masonic-temple colonial-hotel bijou lamar-house staubs andrew-johnson courthouse-spirit gay-bridge armistice-day-knoxville
++ Market Square and Market Street | The farmers’ market, City Hall and the streets around them.
+market market-square-mall sit-ins fouche-block weather-kiosk lawson-mcghee-library
++ Central Street and Jackson Avenue | Saloons, warehouses and, later, nightclubs.
+old-city old-city-saloon-era kid-curry jfg-coffee sullivan-street-old-city annies-lucilles ella-gurus barleys pilot-light blue-cat happy-holler charlies-pie-shop
++ Vine Avenue | The heart of Black business and entertainment until urban renewal.
+gem-theatre-vine urb-renewal lone-tree-saloon friendly-town riot
++ Walnut, Clinch, Wall and Main | The quieter blocks west of Gay.
+crooked-street lyceum-building walnut-loo-laundry-greenlees wall-avenue immmaculate st-johns-cathedral church-street-methodist ymca-spy sprankle
++ Magnolia Avenue | The streetcar road east.
+magnolia-avenue chandlers-deli pizza-palace caswell-baseball park-city chilhowee
++ Broadway and Emory Place | North toward Fountain City.
+emory-place first-christian-church st-johns-lutheran knoxville-high-school old-gray national-cemetery louis-drive-in fountain-city
++ Kingston Pike | The old road west, lined with estates.
+bearden first-concrete-highway road-of-remembrance crescent-bend bleak-house westwood benjamin-morton-house christenberry-house baker-peters knollwood
++ Cumberland Avenue | The Strip.
+snowball-riot dugout-doug hobos-on-the-strip tyson-junior-high longs-drugstore
++ Chapman Highway and the south side | Over the bridge.
+henley-bridge kerns kay-ice-cream chapman-highway-holiday-inn lindbergh-forest fort-dickerson
+= neighborhoods | Knoxville neighborhood histories | neighborhood-design
+> How the parts of the city came to be, grouped loosely by direction rather than by official boundaries.
++ Downtown and the Old City
+gay-street market old-city sullivan-street-old-city first-creek urb-renewal
++ North Knoxville
+old-north fourth-gill emory-place happy-holler oakwood-magic-suburb north-hills fairmont-emoriland sharps-ridge brookside-mills knoxville-general-hospital rankin-restaurant holy-ghost-church north-central-show-grounds
++ Fountain City and beyond
+fountain-city belcaro roy-acuff
++ Mechanicsville, Beaumont and Lonsdale
+mechanicsville fire-station-no-5 knoxville-shotgun-houses beaumont lonsdale forest-avenue-lonsdale-christian-churches knox-college victor-ashe-park
++ East Knoxville
+park-city george-barber magnolia-avenue burlington speedway ben-hur-avenue mabry-house beck chilhowee caswell-baseball mountain-view-morningside-renewal colored-high-school howell-nurseries knoxville-zoo-origins buffat-homestead
++ South Knoxville
+island-home vestal candoro-marble-building lindbergh-forest marble suttree-landing giffin-pool south-haven fort-dickerson johnsons-south-side-racetrack ijams kerns neubert-springs marble-springs
++ Fort Sanders and the university
+fort-sanders fort-sanders-monuments town-of-west-knoxville laurel-theatre james-agee circle-park melrose-mansion-hess-hall tyson-park
++ West Knoxville
+sequoyah-hills polo-field scenic-drive-blows-ferry bearden bearden-airfield knollwood lakeshore-hospital-history lakeshore-park westwood crescent-bend bleak-house western-plaza-lore
++ Farragut and Concord
+town-of-farragut village-of-concord campbells-station-battle ebenezer-mill boyd-harvey-house david-farragut-stoney-point
++ North and west Knox County
+powell-station halls-crossroads karns corryton-house-mountain harbisons-crossroads-gibbs strawberry-plains

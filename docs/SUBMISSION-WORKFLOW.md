@@ -1,38 +1,30 @@
-# Local history submission workflow (proposal, not implemented)
+# How messages reach the editor
 
-Status: Matt chose option 2 (form service) on 2026-12-20. The site code is READY but INACTIVE until an endpoint is configured; nothing is transmitted today. Today `/submit/` is a local draft form (fields: Subject, Type, Details, Sources) that downloads a text file. It transmits nothing and has no inbox.
+Forms on `/submit/`, `/contact/` and `/community/` post to `/api/submit` (`functions/api/submit.js`).
 
-## Goals
-- Let readers offer corrections, memories, photographs and leads without weakening the site's rule: never publish unverified history as fact.
-- Keep documented history, personal memory and folklore clearly separate.
+1. The message is checked and saved in the D1 database `knoxlore-tips`, table `tips` (binding `DB`).
+2. The function calls the private Worker `knoxlore-mailer` (service binding `MAILER`), which emails **nolmgroup@gmail.com** from **hello@knoxlore.com** with Reply-To set to the visitor.
+3. The visitor sees success only if at least one of the two worked. A saved message whose email failed has `notes = 'email notice not sent'`.
 
-## Intake options (pick one; each needs Matt's approval)
-1. **Email only (no backend).** Replace the download with instructions to email a dedicated address Matt controls. Simplest; no data stored on the site. Readers must use their own mail app.
-2. **Hosted form service or Cloudflare-based form handler.** Adds a backend and stores personal data (names, emails). Needs a privacy notice, spam protection and a retention rule before launch. Details and limits of any service must be checked against its current documentation first.
-3. **Keep the local draft form** and add a clear "send this file to ..." line. No new data collection.
+## Set up in Cloudflare on December 22, 2026
+- Email Routing turned on for knoxlore.com only: MX, SPF and DKIM records added by Cloudflare, plus `_dmarc` TXT `v=DMARC1; p=none`. The website and Google verification records were left alone.
+- `hello@knoxlore.com` forwards to nolmgroup@gmail.com (already a verified destination in the account).
+- Worker `knoxlore-mailer` deployed from `workers/knoxlore-mailer/worker.js`. It has no public URL and can send only to nolmgroup@gmail.com, only from hello@knoxlore.com.
+- `MAILER` binding added to the **production** settings of the `knoxlore` Pages project. Pages applies bindings at the next production deployment. Previews have no `MAILER`, so they save without emailing.
+- Cost: none. Sends to a verified destination are free on the Workers Free plan.
 
-## Triage (any option)
-| Type | First check | Publish only if |
-|---|---|---|
-| Correction | Compare against the cited source and one independent source | The source supports the change; log the change in the changelog |
-| Historical record | Find the original record (archive, newspaper, deed, directory) | Original is located and cited |
-| Personal memory | Ask whether first-hand; ask date and place | Labeled "reported memory", never as documented fact |
-| Folklore account | Record how and where it was told | Labeled folklore, separate from documented history |
-| Photograph lead | Identify the rights holder and license | Written permission or verified public-domain/open license; credit recorded in `editorial/local-images.json` |
+## First live test (after deployment)
+1. Send a message at https://knoxlore.com/contact/ using your own address.
+2. Check nolmgroup@gmail.com, and spam. In Gmail use "Show original": SPF, DKIM and DMARC should say PASS.
+3. Reply, and check the reply is addressed to the visitor's address.
+4. Email hello@knoxlore.com from an outside account to test forwarding.
+If nothing arrives: Cloudflare → Workers → knoxlore-mailer → Logs shows the error code, never the message.
 
-## Rules
-- Never accept or publish private personal data, current addresses of private people, or crime tips (the form already says to contact the agency directly).
-- Never publish a submitted photo without documented rights.
-- Every accepted change goes through the normal flow: edit `editorial/`, rebuild, validate, commit, deploy from `main`.
-- Reply template should say what was changed or why it was not.
+Read saved messages: Cloudflare → D1 → knoxlore-tips → `SELECT * FROM tips ORDER BY id DESC`.
+Missed notices: `SELECT * FROM tips WHERE notes = 'email notice not sent'`.
 
-## Open decisions for Matt
-- Which intake option, and which email address.
-- Whether to accept photographs at all at launch.
-- Privacy notice text and how long to keep submissions.
+## Protections
+Server-side validation and length limits, origin check, honeypot, five messages per sender in ten minutes (in memory only), sixty per hour site-wide, duplicate suppression, control characters stripped, strict reply-address check.
 
-## Decision recorded: form service
-- Matt chose a form service. The specific service is not chosen yet.
-- Code is in place: `editorial/form-config.json` has an empty `endpoint`. While empty, /submit/ is the local draft download. To activate: Matt creates an account with a form service, adds the destination email, and gives Claude (or ChatGPT) the https endpoint URL. Set `endpoint`, rebuild, validate, deploy.
-- When active, the form adds an optional reply email, a consent checkbox, a hidden spam-trap field and a privacy notice (text from `retention` in the config; Matt must review it). It POSTs the fields as multipart form data and expects a 2xx response. Check the chosen service's current documentation: some require specific field names or a different success response, and the spam-trap name (`_gotcha`) may need changing.
-- Still needed before activation: review the privacy wording, decide retention, confirm the service's data location and terms, and send one real test submission end to end. That end-to-end test has NOT been run (only a simulated endpoint).
+Tests (no real email): `node qa/test_submit.mjs`. Local preview with fake bindings: `node qa/dev_server.mjs`.
+If the forms change what they store or send, update `editorial/form-config.json` and `/privacy/` (`trust.py`).
