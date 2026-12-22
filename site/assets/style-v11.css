@@ -771,3 +771,6 @@ main{padding-bottom:24px}.shell>.section:last-child{padding-bottom:40px}
 .qa .qa-more{font-size:.95rem;font-weight:600}
 .walk-stops li>div>a{display:inline-block;margin-bottom:12px}
 .section>h2+.section-note{margin-top:-6px}
+.cite{margin:18px 0;max-width:68ch}
+.cite summary{cursor:pointer;font-weight:600;font-size:.95rem;padding:6px 0}
+.cite p{overflow-wrap:anywhere;user-select:text}
