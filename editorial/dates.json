@@ -430,9 +430,9 @@
   "updated": "2026-12-22"
  },
  "butcher-bank-collapse": {
-  "hash": "03652606522b",
+  "hash": "e2e4f73db05d",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "cable-mill": {
   "hash": "c734d9aa97ff",
@@ -1765,7 +1765,7 @@
   "updated": "2026-12-22"
  },
  "kid-curry": {
-  "hash": "9fd77391e171",
+  "hash": "286bf5cac638",
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
@@ -3120,9 +3120,9 @@
   "updated": "2026-12-21"
  },
  "state-of-franklin": {
-  "hash": "e4fe174ab7a3",
+  "hash": "7264bc04d3f3",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "staubs": {
   "hash": "8bb5c3e124b2",
