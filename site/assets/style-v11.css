@@ -506,3 +506,7 @@ header nav.primary-nav{overflow:visible;flex-wrap:wrap}
 :root[data-theme=dark] .card .foot{color:#a9b3a2}
 :root[data-theme=dark] .event time{color:#d9ab6e}
 :root[data-theme=dark] .leaflet-container a{color:#22553a}
+:root[data-theme=dark] .result .thumb{background:#23392f}
+:root[data-theme=dark] .decade-switch a[aria-current=page]{background:#cfe3d3;color:#13261f;border-color:#cfe3d3}
+:root[data-theme=dark] .library-progress{background:#1f2a24;color:var(--ink)}
+:root[data-theme=dark] .library-progress strong{color:var(--ink)}
