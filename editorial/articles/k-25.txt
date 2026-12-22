@@ -1,27 +1,43 @@
-For a time, the largest building under one roof anywhere stood in a valley west of Knoxville. The Atomic Heritage Foundation describes the K-25 plant at Oak Ridge as a mile-long, U-shaped building that was the world's largest roofed building when it was built. It housed the gaseous diffusion equipment that partially enriched uranium for the Manhattan Project. The name, the foundation explains, came from the Kellex Corporation, which designed and built the plant, and from "25," a common shorthand for uranium-235.
+General Leslie Groves ordered the biggest building in the world before anyone knew whether it would work. K-25 was a third finished when the engineers finally solved the problem that it had been built around.
 
-## Building a giant
+It was shaped like a U, and it was a mile long. It was four stories high and covered 44 acres. When it was built there was not a bigger roofed building anywhere. It stood on the Clinch River 11 miles from the town of Oak Ridge, and it cost $512 million.
 
-According to the foundation, the K-25 site lay about eleven miles southwest of the Oak Ridge town site on the Clinch River. The plant was authorized in late 1942. Site preparation for its power plant began in June, by the foundation's account, and contractors worked on primitive roads to bring in materials for what became the world's largest steam electric plant. Work on the main building began that September, the foundation says. The foundation says K-25 cost $512 million to build, covered forty-four acres, stood four stories high and was up to 400 feet wide. General Leslie Groves ordered construction to begin before engineers had solved the central technical problem, and the plant was one-third complete before a solution was found.
+You can go and look at where it was. There is only the place.
 
-Because the site was so far from Oak Ridge's headquarters, the foundation says, it grew into a satellite town for a population that eventually reached 15,000, which residents called Happy Valley. Running the finished plant took 9,000 employees working three shifts. The foundation calls K-25 the first large-scale, fully automated factory in history.
+## Holes
 
-After the war, the foundation says, K-25 was joined by the K-27, K-29, K-31 and K-33 plants, and the complex produced most of the enriched uranium for the Cold War arsenal. Until 1985 it also produced fuel for civilian nuclear power reactors around the world.
+Uranium comes in two main kinds, and only one of them, the rare one, was any use for a bomb. They are chemically the same. One is a very little lighter.
 
-## A worker's view
+The idea at K-25 was to turn the uranium into a gas and pump it against a barrier full of holes, millions of them, too small to see. The lighter kind would go through slightly more often. You would then do it again. There were 3,000 stages, one after another, and hundreds of miles of pipe.
 
-An oral history recorded in Oak Ridge on August 13, 2013, and published by the Atomic Heritage Foundation, gives one worker's memory of the plant. Colleen Black lived in Happy Valley, which she said was originally called Wheat and was a J.A. Jones construction camp where most residents worked at K-25. She recalled her own number for the camp as "twelve thousand people".
+The British had suggested it in 1941. Nobody could make the barrier. Columbia University worked on it, and so did the Kellex Corporation and Union Carbide, while the walls were going up in Tennessee.
 
-Black worked the four-to-twelve shift in the leak-testing department while the "big U-building" was still under construction. She remembered that she was actually stationed in building 1401 beside it, testing pipes that millwrights brought in; a probe and helium showed leaks on a mass spectrometer. Her color-coded badge limited where she could go. "Everything was a secret," she said, and workers did not ask what the pipes were for.
+The gas ate metal, so the pipes had to have special coatings. If any damp got in there could be a violent reaction. A fingerprint could spoil a part. Everything was cleaned before it went in, and somebody had to invent a machine to find the leaks.
 
-## Demolition
+Kellex had designed it, and that is where the K came from. People on the project used "25" to mean uranium 235.
 
-In 2005 the Department of Energy committed to keeping a portion of the plant's North End. In 2009 it proposed changing that agreement because preservation had "proven impractical." At a meeting on November 17, 2011, Oak Ridge Operations manager John Eschenberg announced that all of K-25 would be demolished, calling a partial preservation "imprudent," "unsafe" and "too costly." A National Park Service assessment requested by the Advisory Council on Historic Preservation argued for saving as much of the building as practical, saying that "the K-25 building has no substitute." The Department of Energy completed the demolition on December 17, 2013.
+## Happy Valley
 
-As mitigation, the Atomic Heritage Foundation reports, the department agreed in August 2012 to create a K-25 History Center, a viewing tower over the plant's original footprint, and exhibits on the site's role in the Manhattan Project and the Cold War. Part of the same mitigation was a $500,000 grant that helped save Oak Ridge's Alexander Inn. The foundation's report on the history center said it would occupy the second floor of Fire Station Number 4 at East Tennessee Technology Park, with construction expected to begin in 2018.
+Work on the power plant began in June 1943, and on the main building in September. The roads were hardly roads. It was too far to send everyone back to Oak Ridge at night, so another town grew up next to the plant, with its own stores. They called it Happy Valley. The Atomic Heritage Foundation says that as many as 15,000 people lived there. Even so, half of the builders had to come in from somewhere else every day.
 
-## A note on the record
+Colleen Black was one of the people who lived there. She remembered it as 12,000. She worked from four to midnight, looking for leaks. Men brought her pipes, and she went over them with a probe and helium. If there was a leak it showed on an instrument. The big building was still going up next door.
 
-The foundation's own descriptions of the building's size differ. Its plant profile gives a mile-long U shape up to 400 feet wide, while its longer Oak Ridge history describes fifty four-story buildings in a U shape measuring "a half-mile long by 1,000 feet wide."
+There was a badge with a color that said where you could go. "Everything was a secret," she said. She did not know what the pipes were for, and she did not ask.
 
-Black's recollection of twelve thousand people in Happy Valley also differs from the foundation's figure of 15,000.
+## It worked
+
+The plant turned out better than anybody had expected. It did not do the whole job. The uranium went from one Oak Ridge plant to another, and got a little richer at each. K-25 took it to about 20 percent, and Y-12 did the rest. That was what was in the bomb that was dropped on Hiroshima.
+
+It was the first big factory in the world that ran itself, more or less. It still took 9,000 people, in three shifts, to watch it.
+
+After the war they built four more like it next door, K-27, K-29, K-31 and K-33. Between them they made most of the uranium for the bombs of the Cold War. Until 1985 they made fuel for power stations, too, for this country and others.
+
+## Taking it down
+
+In 2005 the Department of Energy said that it would save a piece, at the north end. Four years later it asked to be let off. The preservation people argued. The National Park Service went over it and said that "the K-25 building has no substitute." The manager for the department, John Eschenberg, came to a meeting in November 2011 and said that all of it would have to go. To save any would be "imprudent," "unsafe" and "too costly."
+
+The last of it came down in December 2013.
+
+The government agreed to some things in exchange. There would be a history center, on the upper floor of a fire station, and a tower to look out over the place where the building had been. And there was $500,000 to help fix up the old Alexander Inn, in town, where the scientists used to stay.
+
+The accounts do not agree on how big it really was. The foundation gives it in one place as a mile long and 400 feet wide, and in another as half a mile by a thousand feet.
