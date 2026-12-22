@@ -7,6 +7,13 @@ def _load_places():
  out={}
  for r in csv.DictReader(f.open(),delimiter='|'):
   if r['slug'] in by: out[r['slug']]=dict(r,lat=float(r['lat']),lng=float(r['lng']))
+ # Stories that share a building share a point; fan them out about 15 metres so every pin can be tapped.
+ same={}
+ for p in out.values(): same.setdefault((p['lat'],p['lng']),[]).append(p)
+ for (lat,lng),ps in same.items():
+  if len(ps)>1:
+   for i,p in enumerate(ps):
+    t=2*math.pi*i/len(ps); p['lat']=round(lat+.00014*math.sin(t),6); p['lng']=round(lng+.00017*math.cos(t),6)
  return out
 PLACES=_load_places()
 def miles(a,b):
