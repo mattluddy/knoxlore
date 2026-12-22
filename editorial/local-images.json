@@ -4048,19 +4048,6 @@
       }
     ]
   },
-  "patricia-neal": {
-    "path": "/assets/photos/patricia-neal.webp",
-    "width": 465,
-    "height": 640,
-    "bytes": 23812,
-    "license": "No known restrictions",
-    "license_url": "https://www.loc.gov/legal/",
-    "artist": "Van Vechten, Carl, 1880-1964, photographer",
-    "source": "https://www.loc.gov/item/2004663397/",
-    "remote": "https://tile.loc.gov/storage-services/service/pnp/van/5a52000/5a52400/5a52475r.jpg",
-    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/van/5a52000/5a52400/5a52475r.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
-  },
   "harcourt-morgan": {
     "path": "/assets/photos/harcourt-morgan.webp",
     "width": 686,
