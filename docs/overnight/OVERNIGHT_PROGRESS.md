@@ -53,3 +53,11 @@
 - Section introductions rewritten in plainer words.
 - Image pass finished: 73 stories gained a picture. All 73 looked at. Media log rebuilt with every added record.
 - Forms (mock), accessibility (27 pages, light, dark and phone) and browser checks rerun: clean.
+
+### 05:15-05:46 ET
+
+- About 75 more stories rewritten by hand, each with its sources open, then checked against them and corrected before commit. They were chosen because they still read like reports, broadest interest first: Kid Curry, Franklin, the Butcher banks, K-25, Campbell's Station, Greeneville, Hank Williams' last night, Smokey, Kings Mountain, Blount College, Harriman, Morristown, Christmas 1914/1920/1924, the Fourth of July, the Black Cultural Center, McClung Museum, Circle Park, George Masa, the 1921 jail riot, the Queen Theatre, the Arbeelys, the 1918 flu, the YMCA spy, Mountain Dew, Flatt and Scruggs and others. The commit list names all of them.
+- Kid Curry: four Library of Congress newspaper pages added; the fate of the two wounded policemen is now settled in the story.
+- About 35 stories had research notes left in the reader's text ("KnoxLore has not resolved..."). Reworded as plain sentences; the uncertainty itself was kept.
+- 28 summaries over 160 characters tightened; share cards redrawn (517; stories with a photograph use the photograph).
+- Left alone on purpose: the recent unsolved cases (Brown, Sanderson, Fox) and the missing-persons story.
