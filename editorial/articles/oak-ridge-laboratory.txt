@@ -10,11 +10,13 @@ The Graphite Reactor started up in November 1943. By 1944 it was sending small a
 
 ## Chicago people
 
-A good many of the staff had come down from the University of Chicago, where the first chain reaction had been set off under a football stand. Richard Doan, who ran the research at Clinton Laboratories, was one. Arthur Snell, a Canadian-trained physicist, arrived in 1944. He made some of the first studies of how the neutron falls apart. He was supposed to be there for the war. He retired in 1973, and went on advising the laboratory until he died in 1989.
+A good many of the staff had come down from the University of Chicago, where the first chain reaction had been set off under a football stand. Richard Doan, who ran the research at Clinton Laboratories, was one. Arthur Snell, a Canadian-trained physicist, arrived in 1944. He made some of the first studies of how the neutron falls apart. He was supposed to be there for the war. He ran the physics division, and then the one that was trying to get power out of fusion. He retired in 1973, and went on advising the laboratory until he died in 1989.
 
 ## What to do with a laboratory
 
 When the war ended there was no obvious reason to keep it. What it had was a reactor, and people who knew how to run one, and it found a use for both. A reactor can make radioactive forms of ordinary elements. They were wanted by doctors to treat cancer, and by biologists to follow what happens inside a living thing. In 1946 X-10 began to ship them.
+
+The University of Chicago ran the place at first, and then Monsanto, the chemical company, and later Union Carbide and Lockheed Martin. The government owned it, and hired them to look after it.
 
 In 1948 it got its present name. For the next couple of decades it mostly designed reactors, 14 of them, and trained the people who would run others. Its director, Alvin Weinberg, and those who came after him took it into whatever seemed to be needed next: fusion, coal, solar power, ecology, biology, robots, new kinds of metal.
 
@@ -22,4 +24,4 @@ It also had to clean up after itself. The early years left behind a good deal of
 
 ## The old reactor
 
-The Graphite Reactor was shut down in 1963, twenty years to the day after it started. The building was kept, and it is a National Historic Landmark. It is often a stop on the tours that the laboratory gives. The rest is a working government site, and you cannot just drop in.
+The Graphite Reactor was shut down in 1963, twenty years to the day after it started. The building was kept, and it is a National Historic Landmark. The Tennessee Encyclopedia calls it the oldest nuclear reactor in the world that survives. It was opened to visitors in the 1980s. It is often a stop on the tours that the laboratory gives. The rest is a working government site, and you cannot just drop in.
