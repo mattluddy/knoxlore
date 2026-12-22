@@ -106,6 +106,6 @@ fort-sanders fort-sanders-monuments town-of-west-knoxville laurel-theatre james-
 + West Knoxville
 sequoyah-hills polo-field scenic-drive-blows-ferry bearden bearden-airfield knollwood lakeshore-hospital-history lakeshore-park westwood crescent-bend bleak-house western-plaza-lore
 + Farragut and Concord
-village-of-concord campbells-station-battle ebenezer-mill boyd-harvey-house david-farragut-stoney-point
+town-of-farragut village-of-concord campbells-station-battle ebenezer-mill boyd-harvey-house david-farragut-stoney-point
 + North and west Knox County
-powell-station halls-crossroads karns corryton-house-mountain
+powell-station halls-crossroads karns corryton-house-mountain harbisons-crossroads-gibbs strawberry-plains

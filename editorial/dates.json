@@ -100,9 +100,9 @@
   "updated": "2026-12-22"
  },
  "appalachian-exposition": {
-  "hash": "ee62a760e32e",
+  "hash": "37438dfb4e4b",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "apple-devil": {
   "hash": "90e3dd0f828e",
@@ -315,7 +315,7 @@
   "updated": "2026-12-22"
  },
  "blizzard-1993": {
-  "hash": "e5f65e4db3cd",
+  "hash": "f7809762f900",
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
@@ -825,7 +825,7 @@
   "updated": "2026-12-22"
  },
  "crescent-bend": {
-  "hash": "f24f343e5053",
+  "hash": "a06fea5b7b68",
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
@@ -882,6 +882,11 @@
  "david-farragut-stoney-point": {
   "hash": "0e8f2d791669",
   "published": "2026-12-21",
+  "updated": "2026-12-22"
+ },
+ "daylight-building": {
+  "hash": "f3f059fbe817",
+  "published": "2026-12-22",
   "updated": "2026-12-22"
  },
  "death-in-knoxville-1900": {
@@ -1249,6 +1254,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-21"
  },
+ "friendsville-quakers-antislavery": {
+  "hash": "34e5ce39065a",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "from-parlor-to-funeral-home": {
   "hash": "4a6310a2fb5d",
   "published": "2026-12-21",
@@ -1295,7 +1305,7 @@
   "updated": "2026-12-21"
  },
  "gay-bridge": {
-  "hash": "5e6fdf77496a",
+  "hash": "e2d3e6679309",
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
@@ -1315,7 +1325,7 @@
   "updated": "2026-12-21"
  },
  "george-barber": {
-  "hash": "db80ced7287e",
+  "hash": "9a64ad448253",
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
@@ -1413,6 +1423,11 @@
   "hash": "0ff87fc65519",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "harbisons-crossroads-gibbs": {
+  "hash": "d3a96ea4cccf",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
  },
  "harcourt-morgan": {
   "hash": "cd90dfc1a094",
@@ -1555,7 +1570,7 @@
   "updated": "2026-12-21"
  },
  "hubert-bebb": {
-  "hash": "5d9064b81866",
+  "hash": "2d4ac468968a",
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
@@ -2055,9 +2070,9 @@
   "updated": "2026-12-21"
  },
  "lakeshore-park": {
-  "hash": "f28be1571e13",
+  "hash": "9e257376d7ae",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "lamar-house": {
   "hash": "9618fd5e0b0d",
@@ -2175,9 +2190,9 @@
   "updated": "2026-12-21"
  },
  "lonsdale": {
-  "hash": "72c5a0bfc44b",
+  "hash": "c79f2fde25f5",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "lora-blevins-farmstead": {
   "hash": "ca2e4ad57178",
@@ -3129,6 +3144,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-21"
  },
+ "strawberry-plains": {
+  "hash": "4341495206be",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "street-name-etymology": {
   "hash": "26e401b75061",
   "published": "2026-12-21",
@@ -3288,6 +3308,11 @@
   "hash": "204f3dec721f",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "town-of-farragut": {
+  "hash": "067e76e7c49f",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
  },
  "town-of-west-knoxville": {
   "hash": "595c89ae8800",
@@ -3474,6 +3499,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-21"
  },
+ "ut-volunteers-nickname": {
+  "hash": "ae80dfb39566",
+  "published": "2026-12-22",
+  "updated": "2026-12-22"
+ },
  "vagabondia": {
   "hash": "2f7196b31f40",
   "published": "2026-12-21",
@@ -3650,14 +3680,14 @@
   "updated": "2026-12-21"
  },
  "william-hastie": {
-  "hash": "0453c5a29c54",
+  "hash": "06bf7864cb14",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "william-yardley": {
-  "hash": "53738ef783d1",
+  "hash": "57588303be8f",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "wnox": {
   "hash": "d5f8fd9c9f3e",

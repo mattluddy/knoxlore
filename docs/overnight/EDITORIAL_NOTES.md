@@ -1,10 +1,11 @@
 # Editorial notes from the overnight research
 
-## Sources that disagree (176)
+## Sources that disagree (192)
 
 Both versions are given in the story unless noted.
 
 - **annies-lucilles**: Cuisine: KHP says continental; WVLT says both French and Italian. Stated in text.
+- **appalachian-exposition**: Taft is often said to have attended in 1910; Lukens shows he canceled. KHP did not say which exposition Roosevelt attended; thesis dates his speech to the 1910 fair (reported Oct. 8).
 - **archie-campbell**: Grandpappy's debut: Mid-Day Merry-Go-Round, 1936 (KHP) or Tennessee Barn Dance (Tennessee Encyclopedia). Country Playhouse: radio from 1949 (KHP) or WROL-TV show (Encyclopedia). Stated in text.
 - **athens-tennessee-wesleyan**: Transfer to the northern Methodists: 1865 (Tennessee Encyclopedia) vs 1867 (National Register); both in text. The nomination's account of the 1889 merger differs from both encyclopedia entries, which are followed.
 - **baker-peters**: Motive for Abner Baker's 1865 killing of William Hall, and whether Dr. Baker treated Confederate wounded, are disputed in the source and presented so.
@@ -46,7 +47,9 @@ Both versions are given in the story unless noted.
 - **corryton-house-mountain**: The KnoxTNToday church article dates the church to 1797 but also puts it in a 1786 association; only 1797 is used.
 - **courthouse-spirit**: Abner Baker is said to have shot Hall in the clerk's office (library) or on the courthouse lawn (KHP "Matilda X"); the library account was followed.
 - **cove-lake-park**: Tennessee Encyclopedia dates the UT excavation to 1937; Webb's own report dates Norris fieldwork Jan.-July 1934. CCC: Company 4493 from summer 1937 (Encyclopedia) vs 449th, 1933-41 (state plan). Acreage 606/667/673.
+- **crescent-bend**: Built 1832 (KHP page, tour) vs 1834 (KHP registry, National Register, Focus). Both given.
 - **cumberland-gap**: Migration totals (200,000-300,000 NPS; more than 300,000 Tenn. Encyclopedia), 1955 deed month (July vs September 14) and restoration target (1780-1810 NPS vs 1750 TE) differ. Old line on a 1941 authorization dropped; Congress authorized June 1940.
+- **cumberland-gap**: Settler totals 200,000-300,000 (NPS) vs more than 300,000 (TN Encyclopedia); both given. Railroad tunnel finished August 1889 (NPS study) vs 1888 (TN Encyclopedia); NPS study used. Restoration target 1780-1810 (NPS) vs 1750 (TN Encyclopedia); NPS used.
 - **custom-house**: Construction: KHP 1871-74, National Register form c. 1869-73; 1874 completion kept (Mullett inspected it April 1874).
 - **david-farragut-stoney-point**: Birthplace: KHP says Stoney Point (Lowe's Ferry); Loyall Farragut's biography says Campbell's Station. Both given, same part of the county.
 - **david-farragut-stoney-point**: Family left Knox County in 1806 (Tennessee Encyclopedia) or fall 1807 (KHP); both given.
@@ -59,6 +62,7 @@ Both versions are given in the story unless noted.
 - **elizabethton-rayon-strikes-1929**: Walkout size: 523 women (Tennessee Encyclopedia) vs 550 (Margaret Bowen); both in text. Union claim of 5,500 strikers exceeds the encyclopedia payroll total of 3,223; both in text. Bowen raise: $10.64 in the text of the story, $10.80 in the headline; text figure used.
 - **elkmont**: Land owned by lumber company: ~80,000 acres (NPS) vs 86,000 (old text); left out. Preserved cabins 16, 18 or 19 depending on the NPS page. Fate of the Wonderland Hotel after 1992 not confirmed in an openable source.
 - **ella-gurus**: Sources call Capps manager, co-owner or booker; Old City history implies club life by 1985, KHP says 1988.
+- **emory-place**: Central Market dated mid-1880s on one KHP page, 1888 on two others; 1889 directory lists it. A county planning study says Emory Park was acquired in 1894; KHP's 1905 date followed. New Market wreck toll 56 (early) to about 70.
 - **eugenia-williams-house**: Completion 1940 (KHP driving tour) vs 1941 (all others); size 10,600 vs 10,800 sq ft; nursing home 1983 vs mid-1980s. Stated in text.
 - **farragut-hotel**: Imperial Hotel fire cause: KHP hotels article reports defective wiring; KHP Shoebox page calls it a lightning fire.
 - **farragut-hotel**: Opening: 1919 supported by three KHP pages (hotel in use Dec 1919); two KHP Ghost Walking articles say 1920. Article keeps 1919 and says so.
@@ -71,6 +75,7 @@ Both versions are given in the story unless noted.
 - **foothills-parkway**: This slug was on both the juniper and larch lists. Larch's version was saved over juniper's at 3:48 AM and is the one in place; juniper left it alone.
 - **fort-knox**: KHP's July 4 article dates the blockhouse both to 1793 and, in one sentence, "two years later". NPS says 1793; article uses 1793.
 - **fort-sanders**: Union losses: 13 (Encyclopedia), 15 (NPS battle page), about 100 (NPS Camp Nelson). Ditch depth: 4-8 ft, 8 ft, or 4-10 ft.
+- **friendsville-quakers-antislavery**: Friendsville's founding: 1796 (Goodspeed, Tennessee Encyclopedia), 1808 (National Register), 1790 (Focus). Academy: 1854 (catalogue) or 1855 (Goodspeed). Manumission society: Feb. 1815 (Temple) or Dec. 1814 (Weeks).
 - **gatlinburg-white-oak-flats**: First settlement about 1806, Martha Ogle (Tennessee Encyclopedia) vs 1790s, Jane Huskey Ogle (Martin); both in text.
 - **gatlinburg-wildfires-2016**: Acreage: NPS page ~11,000 acres in park and ~6,000 outside; review 11,410. Fire left the park at 6:08 p.m. (NPS review) vs logged in the city 6:06 (911 records). The 2020 and 2026 rulings by the same judge differ; the 2023 appeal opinion was not readable, only WVLT summary.
 - **gay-bridge**: Ferry permit 1792 vs c. 1793; pontoon bridge taken near Lenoir City vs Loudon. Both given.
@@ -82,6 +87,8 @@ Both versions are given in the story unless noted.
 - **halls-crossroads**: "Oldest continuing church" claim for Beaver Dam Baptist (Focus) is reported as disputed (KnoxTNToday).
 - **halls-crossroads**: Focus says Halls was founded before statehood; KnoxTNToday has Hall arriving about 1796. Also two different crossings are given for the name (Andersonville Pike or Maynardville Highway).
 - **halls-crossroads**: KnoxTNToday calls Hall's grandson Pugh in one article and Pulaski in another; Pulaski used.
+- **harbisons-crossroads-gibbs**: Gibbs house: 1792 (National Register survey) or 1793 (family society, Focus). Governor Reynolds's birthplace and link to Reynolds' Fort differ; story gives the versions.
+- **harbisons-crossroads-gibbs**: KnoxTNToday prints an impossible 1885 birth year for Governor Reynolds (he died in 1865); no birth year is used.
 - **harriman-temperance-town**: Lots sold: 573 in ten hours (Roane County entry) vs 300 in three days (temperance entry), both in text. 1919 election: nomination gives 236 women voting but 240 votes for Emery, stated in text.
 - **henley-bridge**: Completed 1931 (KHP) vs built Sept. 1930 to dedication Jan. 2, 1932 (SAH Archipedia). Topic year 1931 can stay. Detail on the Gay Street Bridge 1897/1898 date conflict was dropped here as off-topic (text now says 1890s).
 - **henry-knox-knoxville-name**: Naming credited to White by Phelan, to Blount by Wright, Roosevelt and current references; given in text.
@@ -106,11 +113,14 @@ Both versions are given in the story unless noted.
 - **knoxville-giants**: League years: 1920-22 (Smokies and others) vs 1920-24 (Tennessee Encyclopedia). First-season finish also disputed. Both given.
 - **knoxville-railroad-convention-1836**: Official journal prints 380 delegates but its state figures total 400; Holland lists Maryland and Pennsylvania where the journal has Virginia and Alabama. Stated in text.
 - **kress-building**: Exact year: Downtown Knoxville says 1925; National Register nomination says c. 1925. No source read says whether the Knoxville Kress counter was a sit-in target.
+- **lakeshore-park**: 1874 land transfer: daughters of William Lyon (planning study, most specific), a Williams family (KHP page), or a sale by Lyon (KHP Bearden list). State record shows April 1, 1874, at no cost. All given.
+- **lakeshore-park**: Lyon's purchase 1809 vs 1814 vs "from the Cherokee"; transfer to city 2012 vs 2013. Given in text.
 - **lamar-house**: Construction dated 1815, before 1816 and c.1817; all given. Nomination's "1880's" for Jackson's Hotel is an evident slip and is not used.
 - **lawson-mcghee-library**: Black branch on Vine: NR form and Tennessee Encyclopedia say 1917; county library timeline and KHP say 1918. Article follows the library's timeline. Gift dated 1884 by the library, 1885 by KHP.
 - **lawson-mcghee-library**: Cause of Lawson McGhee's death: contemporary accounts split between pneumonia and typhoid, KHP suspects childbirth. Stated.
 - **lewis-buckner**: Andes House dated 1867 (National Register) or about 1890 (Tennessee Encyclopedia). Explained in text.
 - **little-river-railroad**: Passenger service dated 1908 or 1909; holdings more than 76,000 or almost 80,000 acres. Logging ended 1939, railroad company dissolved 1940.
+- **lonsdale**: KHP tour gives both 1907 and 1917 for Lonsdale's incorporation; 1907 is confirmed by two other sources, 1917 is annexation. Explained in text.
 - **lora-blevins-farmstead**: Builder: George vs Lora Blevins. Federal purchase: 1974 (2016 study) vs 1980 (NPS web page). Stated in text.
 - **lost-sea-craighead-caverns**: Lake size: 100 x 40-50 ft visible in 1929 thesis vs 4.5 acres today. 1820s, 1940s and 1950s uses rest on tour-guide accounts and are attributed so. Peer-reviewed jaguar find paper could not be opened, so it is left out.
 - **malfunction-junction**: 2008 state release said nine bridges and 14 walls; the 2009 reopening release said 13 and 15. The final 2009 figures are used. Survey's "mid-1980s ... 1982 fair" wording is flagged in text.
@@ -137,6 +147,7 @@ Both versions are given in the story unless noted.
 - **old-gray**: Nomination says Confederate troops camped there in 1863 and 1864; Union forces held Knoxville from September 1863. Text flags it.
 - **oscar-blevins-farmstead**: 1998 inventory: both pens 1879, corncrib same era, family left 1980. Later NPS study: west pen 1925, corncrib 1925-35, acquired 1981. Both given.
 - **otis-stephens**: OWNER CHECK: KHP says law degree from Harvard; a search summary of the ACB memorial (page not opened) says UT J.D., 1983. Text attributes Harvard to KHP.
+- **overhill-towns**: Mialoquo/Mialaquo and Tuskegee spelled several ways in sources. Dates for first Cherokee settlement disputed (1500s vs late 1600s); stated.
 - **parson-brownlow**: Move to Knoxville: Tennessee Encyclopedia 1849, KHP 1848; both given.
 - **pat-summitt**: UT Athletics dates naming of The Summitt court to Mar 22 2005 (880th win); Volopedia says Jan 2003 (800th win). Birthplace: Clarksville (UT) vs Henrietta (Tenn. Encyclopedia). Both stated.
 - **patricia-neal**: Tennessee Encyclopedia dates her 1965 aneurysm to Nov 17, 1965, three years to the day after her daughter's death; standard accounts reportedly put it earlier in 1965. Article now says only 1965; check an obituary.
@@ -151,6 +162,7 @@ Both versions are given in the story unless noted.
 - **regas-restaurant**: Closing date remains December 31, 2010 versus July 2000 (Congressional Record). WVLT supports 2010. The Congressional Record, WBIR, WUOT and city pages could not be reopened.
 - **riot**: Spellings vary (Mays/Mayes, Lindsey/Lindsay, Smyth/Smith). Death toll 2 to 40. Tenn. Encyclopedia calls McMillan paternity a rumor; Paine states it as fact. Lt. Payne: shot by own men by accident vs. hit by sniper first.
 - **riviera**: Seating given as close to 1,200 and as 1,000 in different KHP articles. Stated in text.
+- **robert-neyland**: Championships: four (UT) vs one (Tennessee Encyclopedia). Stadium dedication Oct. 20, 1962 (UT Athletics, KHP) vs Oct. 27 (Volopedia stadium entry); Oct. 20 used. Assistant pay $700 vs $750. Hall of Fame 1953 vs 1956, omitted. Encyclopedia spells birthplace Greeneville; Greenville, Texas is right per UT.
 - **rogersville**: How the press reached Rogersville: wagon (Tenn. Encyclopedia) vs horseback, and planned stop vs Indian trouble (Volopedia). Hawkins County created 1787 (TE) vs 1786 (nomination); story uses January 6, 1787.
 - **roy-acuff**: Age at move to Fountain City (about 15 or 16) and how he learned the fiddle (father's instrument or a mechanic) differ. Stated in text.
 - **rugby**: Alexander's 2014 dissertation disputes the encyclopedia's Egerton-based account of Hughes as founder; article now says so.
@@ -163,6 +175,8 @@ Both versions are given in the story unless noted.
 - **st-johns-cathedral**: First church on the site: Rule says cornerstone laid July 22, 1845; two KHP articles say c. 1862.
 - **st-johns-cathedral**: Founding: site and cathedral say 1826; Rule's 1900 history says the parish was established March 1844. Cathedral site blocked, so 1826 not rechecked.
 - **st-johns-lutheran**: Founding members: 29 (congregation) vs 21 (NRHP nomination). Architect R. F. Graf dates: 1865-1929 (nomination) vs 1863-1940 (KHP). Both given.
+- **strawberry-plains**: Crowd size: Temple recalls two or three thousand present; the resolution says 3,000 to 5,000. The story attributes the higher figure to the resolution.
+- **strawberry-plains**: Name: in use since earliest settlement (Goodspeed) or fixed by railroad workers (Focus). Guard is James Keelin in Temple; theses cited in the bridge-burning story spell it Keelan or give Edward.
 - **streetcars**: First electric service: 1890 (KHP) vs. 1892 company (1994 NPS study). Depot Street 1897: 'riot' (TE, KHP) vs. Rule's milder account. Stated in text.
 - **streetcars**: Minor: KHP pages differ on timing of a 1919 streetcar event (October vs weeks before Christmas). Text uses October.
 - **tennessee-theatre**: Original vertical sign removed 1956 (KHP) or 1966 (National Register nomination). KHP also gives both 1972 and 1977 for end of regular movies.
@@ -172,16 +186,18 @@ Both versions are given in the story unless noted.
 - **tusculum-greeneville-colleges**: Charter date Sept. 3 (National Register) vs Sept. 9, 1794 (Tennessee Encyclopedia); both in text. Brickmaking and emancipation story is labelled tradition in the nomination and in text.
 - **upper-cumberland-burial-traditions**: Report's transcription says Roberds, its caption Robards. Dates make the girl, called a wife, 12 at death; worth checking the stone.
 - **ut-streaking-1974**: Title: Cronkite "streaking capital of the world" (Volopedia) vs "Streaking Capital of America" (KHP). Both given.
+- **ut-volunteers-nickname**: "Volunteer State" is dated to 1813 (Tennessee Encyclopedia, Torchbearer) or the Mexican War (Volopedia). The Mexican War call is 2,800 or 2,600, dated 1846 or 1848. Story explains.
 - **weigels**: Farm size: 500 acres (Bill Weigel, WVLT) vs 700 (KnoxTNToday). First retail store: 1950s (KHP caption) vs after Weigel joined in 1960. One oral history places Broad Acre Dairy near Lowe's Ferry before Powell; not used.
 - **west-town-mall**: Sears opened with the mall in August 1972 (Knox TN Today, WVLT) or in 1973 (earlier source, now blocked). Noted in text.
 - **wheat**: Church date: 1901 (nomination and NPS) versus 1904 (Oak Ridge multiple property form). 1901 used, with dedication date.
 - **wheat**: Land price: $45-$75 an acre (NPS wayside), $35-$45 (NPS church page), $34.26 Roane County average (National Register). Text gives all three.
 - **white-mule**: 1904 explosion: one KHP piece reports backdrafts (fire department's claim), another says accidental dynamite. Both given.
+- **wnox**: Tennessee Encyclopedia puts the Saturday Barn Dance at the Lyric Theater; ETHS gives January 1942 start. Compatible, but only the date is used. Country Music Hall of Fame pages were blocked.
 - **woodland-scarboro-historic-district**: NRHP nomination says Black leaders chose Gamble Valley; NPS context study says no documentation supports that. Both given.
 - **woodland-scarboro-historic-district**: School integration: NPS gives Sept 6, 1955; the nomination gives 1955-56 and 1956. Used Sept 6, 1955 and noted the other.
 - **worlds-fair**: Participating nations: 22 (Knox County library, KHP) vs. US plus 19 (Tennessee Encyclopedia). Origin of Evans's idea also differs in three sources. All stated in text.
 
-## Stories still thin (64)
+## Stories still thin (71)
 
 Sources ran out or could not be opened from this environment.
 
@@ -190,6 +206,7 @@ Sources ran out or could not be opened from this environment.
 - **barleys**: No source found for the building's original occupant.
 - **barnwarmin-dance**: Volopedia is close to the only readable source.
 - **bijou**: Ghost material is limited to what the Bijou FAQ (blocked this session, kept from the earlier text) says; WATE's haunted-venue page was blocked and not used.
+- **blizzard-1993**: National Weather Service and WBIR figures (14.7, 18.8, 18.2 inches; 70s on March 10) were kept from the existing article; both sites were blocked here and could not be rechecked.
 - **brown-case**: The sheriff's cold-case page is the only source found. Light cleanup only.
 - **brynyffynon**: Shepperson's 1961 book and the UT Welsh Colony Papers page could not be read; settler numbers and the colony's later history are missing.
 - **bud-ogle-place**: Rests almost wholly on the 1977 nomination; NPS visitor pages for the site returned 404.
@@ -200,12 +217,14 @@ Sources ran out or could not be opened from this environment.
 - **cherokee-dam**: Whether Bean Station tavern was ever rebuilt was not confirmed in any source opened.
 - **chet-atkins**: The "throw that fiddle away" story is one man's recollection; labelled as such.
 - **chug-rigsby**: Only Neely's 2025 essay documents Rigsby; it does not say which parades he appeared in.
+- **crescent-bend**: No opened source names or counts the enslaved people held here; the article says so. McClung Collection's Armstrong diary would be the place to look.
 - **earl-terrell**: Two short sources only; about 500 words is what they support.
 - **elkmont-synchronous-fireflies**: History of the scientific recognition of the Elkmont population could not be read; sources are NPS and WVLT. year = 2006, first access limits.
 - **first-methodist**: Knoxville Focus and UT Libraries pages blocked here; their facts carried over from the old text.
 - **fort-knox**: No source read calls the 1793 blockhouse (or White's Fort) "Fort Knox". War Department papers and the Territorial Papers were not reachable; owner may want an archivist to check. Keep "Legend/Unverified".
 - **fort-loudoun-dam**: Rests mostly on one deep source, TVA's own National Register nomination; no displaced family is quoted there, and the text says so.
 - **fox-case**: Only one official source exists (a three-sentence sheriff's profile). Removed filler; article is now shorter on purpose.
+- **friendsville-quakers-antislavery**: Underground Railroad use of the cave rests on the Focus and local tradition; NPS says details are lacking. Story says so.
 - **gallows**: Everything about the hill itself rests on one Knoxville History Project page. The 1868, 1910 and 1935 newspapers were not reachable; checking the June 1868 report is the obvious next step.
 - **gay-street**: Inside of Knoxville (existing source), WBIR and city pages blocked from this session; how many feet the street rose is therefore not stated.
 - **hawkins-county-marble**: No quarry names, owners or closing date found; the MTSU marble study is on a blocked host (jewlscholar.mtsu.edu).
@@ -221,6 +240,7 @@ Sources ran out or could not be opened from this environment.
 - **knoxville-greenways**: knoxvilletn.gov returns 403. A 1973 construction date appeared only in a snippet and was not used; city statements kept from the earlier text were not rechecked.
 - **knoxville-zoo-origins**: Could not confirm whether the last elephant, Tonka, has since moved; article states his status only as of Dec 2023. About 53 acres is carried over from the existing Visit Knoxville source, which could not be reopened.
 - **l-and-n-station**: Interior and segregation details come from the 1981 nomination. Kept separate from l-and-n-depot-1970-reuse-study.
+- **lakeshore-park**: The count of 4,000+ patient burials rests on one newspaper column; attributed in text.
 - **lamar-house**: Andrew Jackson's stays rest on the nomination, which cites no register or letter; said in text.
 - **laurel-theatre**: Jubilee's site, communitydc.org and the UT Daily Beacon were blocked; claims from Jubilee's history are kept from the earlier text and not rechecked. No fire report or performer list found.
 - **malfunction-junction**: Origin and date of the nickname not found in readable sources; no total of houses taken found.
@@ -239,10 +259,13 @@ Sources ran out or could not be opened from this environment.
 - **riot**: Matthew Lakin 2000 journal article (teachtnhistory.org) and WBIR pages are blocked from this session; both would add detail.
 - **sanderson-case**: Only WVLT (Aug. 2024) could be opened. Police release facts kept from the earlier version, not re-verified. Order corrected: height/age description came from the forensic center in 2017.
 - **sprankle**: Metro Pulse reporting blocked this session. Little is documented about the building itself; its construction date was not found in a readable source.
+- **strawberry-plains**: The college's founding year (about 1848) and destruction rest on Goodspeed alone; no source found says who destroyed it.
 - **street-photographers**: Rests on one KHP column (2022); a web search found no second source.
 - **sw-cafeteria**: No opened source gives a founding date, closing date, architect or menu. Building date 1936 (nomination) or move in 1937 (KHP), stated in text.
 - **tennessee-marble-national-gallery-grand-central**: Supplier of Grand Central's original marble not established; Candoro nomination says only "probably".
+- **town-of-farragut**: The incorporation vote and campaign could not be documented; the town's site and Farragut Press were blocked. The story gives no vote totals. "Avoided annexation" is attributed to the Focus.
 - **trolley-416**: Car-specific facts all rest on one East Tennessee Historical Society article.
+- **ut-volunteers-nickname**: The 1902 Constitution and 1905 Journal and Tribune reports were not seen in the original; both rest on Volopedia and Torchbearer.
 - **victor-ashe-park**: City of Knoxville news pages returned 403, so the 2010 five-acre gift is carried over from the old text, not re-verified. Acreage omitted for the same reason.
 - **wampus**: A November 1918 Knoxville wampus scare appears only in search snippets (WBIR and Atlas Obscura pages blocked); not used. Worth following up. ETSU and AOL sources could not be rechecked.
 - **wdvx**: Station history and UT alumni magazine blocked; founding facts carried over from the old text. Move downtown is not covered for lack of a readable source.
@@ -250,8 +273,9 @@ Sources ran out or could not be opened from this environment.
 - **womens-basketball-hof**: wbhof.com and aol.com (Knox News) blocked here; opening and exhibit facts carried over from the earlier text unrechecked.
 - **wrol-tv-1953**: WATE and Television Digest pages blocked here; exact sign-on date (search results suggest Oct. 1, 1953) left out as unverified. Television Digest "first station" line carried over.
 
-## Errors corrected (43)
+## Errors corrected (48)
 
+- **appalachian-exposition**: Old source URL tennesseeencyclopedia.net/entries/appalachian-express-of-1910/ is wrong/dead; use ?p=303 link.
 - **austin-peay-building**: 1975 tunnel to Hesler now described as part of a larger scheme; Volopedia records that a separate Walters-Hesler link was dropped.
 - **baker-peters**: Removed generic how-to-research advice; replaced with the documented 1863 and 1865 deaths, kept separate from folklore.
 - **beck**: Removed KnoxLore boilerplate and visitor advice; article no longer opens with a subhead.
@@ -260,10 +284,13 @@ Sources ran out or could not be opened from this environment.
 - **clinton-twelve**: First day of classes was Monday, Aug 27, 1956; Tennessee Encyclopedia's 'Monday, August 26' was a Sunday. Explained in text.
 - **coal-creek-war**: Old text said Coal Creek is 'now Lake City'; the town has been Rocky Top since 2014.
 - **colored-high-school**: The East Vine auditorium puzzle is resolved: Austin High moved to a new Vine Avenue building in 1928.
+- **crescent-bend**: Address is 2728 Kingston Pike; the 27828 printed on one KHP page is a typo and was removed from the article.
 - **custom-house**: Building stands at Clinch and Market, not Gay Street; 601 S. Gay is the modern entrance to the East Tennessee History Center.
+- **daylight-building**: The nomination says Arthur Morgan was president of UT before TVA; it was Harcourt Morgan (Volopedia). Story corrects this.
 - **east-tennessee-relief-association**: Was "founded by Northerners". Its own 1865 report shows it was organized at a Knoxville public meeting on Feb 8, 1864.
 - **east-towne-mall**: Removed generic advice sections; story now runs through the Amazon opening in 2024. WBIR and Cinema Treasures facts carried over, not re-opened.
 - **ella-gurus**: Merged repeated paragraphs (name, dates, basement). Cited page knoxvillehistoryproject.org/?p=58403 now returns 404; address, 1988-90 dates and Beefheart origin rest on it.
+- **emory-place**: The post office family history no longer repeats the "sometime after the Civil War" building claim as if established.
 - **eugenia-williams-house**: Old text said only that it had been acquired and restored; now covers the April 11, 2026 public opening, 2019 sale bid and the owner's biography.
 - **everly-brothers**: Park was said to be dedicated August 7, 2015. KHP says named 2015, opened 2019, Tennessee Music Pathways sign 2022, dedication photo captioned 2023. All now stated.
 - **federal-whiskey-tax-book**: Gallon figures were presented without a caveat. The abstract does not say whether its Gallons column is output or still size, and fills it only for the first two periods. Jackson appears in 1799-1800 as well as 1798-1799.
@@ -280,6 +307,7 @@ Sources ran out or could not be opened from this environment.
 - **kay-ice-cream**: Earlier text implied the site simply closed in 2017; KHP says it reopened as Scott's.
 - **knox-college**: Old text said nothing of the school's 1862 Nashville origin and disclaimed current status; origin and dated status now sourced.
 - **knoxville-zoo-origins**: Elephants did not begin leaving in late 2022; the move was announced Aug 2022 and the first (Jana) left May 2023.
+- **lakeshore-park**: Removed a stray ",." typo and reconciled the land-transfer accounts.
 - **lawson-mcghee-library**: Library began free service with the 1917 building, and only for white residents; old text said "free to all city residents".
 - **lewis-buckner**: Andes House was sold to the Dentons in 1942, so it is probably the encyclopedia's Andes-Denton House; old text called this unclear.
 - **little-river-railroad**: The railroad itself began at Walland, where it met the Knoxville and Augusta from Maryville; the old text ran it from Maryville.
@@ -296,7 +324,7 @@ Sources ran out or could not be opened from this environment.
 - **tusculum-greeneville-colleges**: The nomination calls Andrew Johnson a Greeneville native; not repeated.
 - **whittle-springs**: Old text said the fate of the site was unknown; it became a park-like area by spring 1965, and the golf course and WNOX auditorium remained in 2015. The 1927 sale to Thomas Brown was added.
 
-## Date suggestions (22)
+## Date suggestions (30)
 
 - **baker-peters**: Topic year 1830 is unsupported. Zoning files cited by KnoxTNToday say about 1849; the same article implies nearer 1840.
 - **barleys**: c. 1910 (National Register date for the building). Barley's opening, about 1999, rests on Jack Neely's hedged recollection.
@@ -305,20 +333,28 @@ Sources ran out or could not be opened from this environment.
 - **burnett**: Suggest 1868 (first stories sold).
 - **chet-atkins**: Approximate: KHP says he was at WNOX by 1940.
 - **corryton-house-mountain**: 1887 is the year of Woodbury's land purchase.
+- **daylight-building**: 1927 is the completion year; construction began in 1926.
 - **downtown-bowling-alleys**: Consider 1859: a directory lists Knott's Bowling Saloon on Market Square that year.
+- **emory-place**: 1905 (Emory Park named; topics.tsv year is blank)
+- **friendsville-quakers-antislavery**: 1815 follows Temple's dated account of the society's organization.
 - **gatlinburg-spaceneedle**: 1968 per Dobson's 1975 UT dissertation (construction/establishment); travel pages say 1969 or 1970, none opened. Operator page not reachable this session; its 407-ft figure kept from the existing article.
 - **halls-crossroads**: 1796 is the reported approximate date of Hall's arrival.
+- **harbisons-crossroads-gibbs**: 1797 is when Harbison acquired land.
 - **iron-foundry**: 1875
 - **karns**: 1913 is the first Karns High School; the vote on the community name is dated only to the 1950s.
 - **kerns**: 1931
 - **knoxville-greenways**: Year 2023 marks only the improvement project. 1970s better reflects the greenway's origin.
 - **knoxville-iron-company-v-harbison**: 1901 (decision, Oct. 21, 1901). Current 1899 is the year of the Tennessee law and the lawsuit.
+- **lonsdale**: 1890 (topics.tsv year is blank)
 - **newfound-gap**: 1938
 - **nikki**: Suggest 1971 (Gemini, containing "400 Mulvaney Street", per the UT dissertation).
 - **pizza-palace**: 1961
 - **powell-station**: 1787 is the survey's "c. 1787" for Menifee's Station; the Focus dates the community to 1789.
+- **strawberry-plains**: 1861 is the year of the rally and bridge attack.
 - **tennessee-valley-fair**: 1916 (first fair; topics.tsv has 1900s)
 - **textiles**: 1885 (Brookside) or 1910 (Hine photographs) would be more precise than 1900s
+- **town-of-farragut**: Incorporation January 16, 1980 (TDOT study); mayor's term began April 1, 1980.
+- **ut-volunteers-nickname**: 1902 is the Georgia Tech game.
 - **victor-ashe-park**: 2004 (park established, per 2009 parks plan); 2010 is only the date of a five-acre addition
 
 ## Other notes (1)
