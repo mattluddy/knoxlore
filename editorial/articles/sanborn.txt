@@ -1,8 +1,16 @@
 Sanborn fire insurance maps reveal a different Knoxville from panoramic views and postcards. They were made to help insurers assess the characteristics of buildings and hazards, not primarily to entertain or advertise the city.
 
+## Where the maps came from
+
+The Sanborn Map Company gave its own account in a booklet, Description and Utilization of the Sanborn Map, which the Internet Archive dates to 1953. The company traced American fire insurance mapping to New York in the 1850s. It said that in 1866 D. A. Sanborn, a civil engineer from Somerville, Massachusetts, was employed to map certain towns in Tennessee, and that he established his own insurance map business in New York that same year. The booklet does not name those towns.
+
+The company described its primary object as picturing buildings to scale, so that a reader who had never seen a city could still understand the buildings, how they were used and what surrounded them.
+
 ## Read the symbols
 
 A Sanborn sheet may distinguish buildings by construction material, footprint, use or number of stories. Symbols and abbreviations vary by edition. The legend of the particular volume is the best guide to interpreting those details.
+
+The company's booklet shows what a key can cover: building materials such as frame, brick, stone and iron; wall thickness in inches; fire walls, elevators, chimneys and window openings; and fire protection such as automatic sprinklers, hydrants and water pipes. It also notes that where two house numbers appear, the one nearest the building is the official or posted number and the one farther out is the old number. That detail matters when an address has changed.
 
 ## Compare dates
 
@@ -13,3 +21,7 @@ An old map documents the period when its survey was prepared, with some editions
 The Library of Congress provides public-domain Knoxville map volumes, including editions from the late nineteenth century and 1917. The 1917 volume is a particularly extensive resource for studying the city's urban development.
 
 These maps are valuable tools for studying lost hotels, theaters, commercial buildings and former industrial districts. They can sometimes help distinguish between a proposed location and a documented former structure. They are not permission to enter any property.
+
+The maps have also supported academic work on Knoxville. For a 2015 University of Tennessee thesis in geography, Joseph Ryan Roberts turned five Sanborn maps of the central business district, dating from between 1884 and 1950, into three-dimensional models to study how downtown changed. The thesis is available through TRACE, the university's online repository.
+
+For house history, the Knoxville History Project points out that Sanborn maps, especially those from about 1880 to 1940, can offer information on construction materials, outbuildings, changes to a house and neighboring structures.
