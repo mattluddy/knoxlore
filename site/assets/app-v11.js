@@ -206,3 +206,12 @@ if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=
   const mark=()=>{queued=false;let i=0;groups.forEach((g,n)=>{if(g&&g.getBoundingClientRect().top<140)i=n});if(links[i]===last)return;last?.removeAttribute('aria-current');last=links[i];last.setAttribute('aria-current','true');bar.scrollTo({left:last.offsetLeft-bar.clientWidth/2+last.offsetWidth/2})};
   addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(mark)}},{passive:true});mark()}
 })();
+(()=>{
+ 'use strict';
+ // Light / dark switch in the footer. Follows the device until the reader chooses.
+ const btn=document.querySelector('.theme-toggle');if(!btn)return;
+ const root=document.documentElement;
+ const paint=()=>{const dark=root.dataset.theme==='dark';btn.textContent=dark?'Use light colors':'Use dark colors';btn.setAttribute('aria-pressed',String(dark))};
+ btn.hidden=false;paint();
+ btn.addEventListener('click',()=>{const next=root.dataset.theme==='dark'?'light':'dark';if(next==='dark')root.dataset.theme='dark';else delete root.dataset.theme;try{localStorage.setItem('knoxlore-theme',next)}catch{}paint()});
+})();
