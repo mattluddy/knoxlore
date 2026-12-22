@@ -32,3 +32,9 @@
 - Each draft was then audited line by line against its sources and unsupported phrases were removed.
 - Checked source links. Of about 1,700 tested so far, two were dead (both removed). Other failures are sites that block automated checks or hosts closed to this sandbox, so they are unproven, not broken.
 - Still running: images, map coordinates, one regional batch.
+
+### 04:31-04:45 ET
+
+- Lore map restyled to match the story map: markers coloured by kind, open rings for places that are gone, no scroll-wheel trap.
+- 54 more stories rewritten by hand from their sources and checked against them line by line. These were the ones that read most like a string of "according to" sentences. Several are shorter than before; facts cut are repeated qualifications, building measurements and lists.
+- Corrections found on the way: the 1916 river freeze was reported *at* three miles below town, not for three miles; the Bearden church's "one day" is now given as the framework only.
