@@ -62,19 +62,29 @@ const body=$('[data-story-body]');
 if(body){const bar=document.createElement('div');bar.className='reading-progress';bar.setAttribute('aria-hidden','true');document.body.append(bar);let scheduled=false;const update=()=>{const rect=body.getBoundingClientRect(),viewport=window.innerHeight;const pct=Math.min(100,Math.max(0,(viewport*.7-rect.top)/Math.max(1,rect.height)*100));bar.style.width=pct+'%';scheduled=false};addEventListener('scroll',()=>{if(!scheduled){scheduled=true;requestAnimationFrame(update)}},{passive:true});update()}
 const form=$('#tipform');
 if(form){
- const draft=()=>{const out=Array.from(new FormData(form).entries()).filter(([k])=>k!=='_gotcha').map(([k,v])=>k+': '+v).join('\n\n');const url=URL.createObjectURL(new Blob([out],{type:'text/plain'}));const a=document.createElement('a');a.href=url;a.download='knoxlore-tip-draft.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('#formstatus').textContent='Your draft was downloaded to your device. Nothing was sent or stored by KnoxLore.'};
- const ep=form.dataset.endpoint;
- form.addEventListener('submit',async e=>{e.preventDefault();
-  if(!ep){draft();return}
-  const status=$('#formstatus'),btn=form.querySelector('[data-mode=send]');
-  if(form.querySelector('[name=_gotcha]')?.value){status.textContent='Thank you.';return}
-  if(btn)btn.disabled=true;status.textContent='Sending...';
-  try{const r=await fetch(ep,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});if(!r.ok)throw Error();form.reset();status.textContent='Thank you. Your message was sent to the KnoxLore editor. Nothing is published without review.'}
-  catch{status.textContent='Sorry, that could not be sent. Please try again later, or download a draft and keep it.'}
-  finally{if(btn)btn.disabled=false}
+ const status=$('#formstatus'),params=new URLSearchParams(location.search),type=$('#type'),subject=$('#topic'),pageField=$('#page-field'),pageInput=$('#aboutpage');
+ const say=(msg,kind)=>{status.textContent=msg;status.dataset.kind=kind||'';if(kind)status.focus()};
+ if([...type.options].some(o=>o.value===params.get('type')))type.value=params.get('type');
+ const story=params.get('story');
+ if(story&&/^[a-z0-9-]{1,80}$/.test(story)){pageField.hidden=false;pageInput.value='https://knoxlore.com/stories/'+story+'/';fetch('/assets/quick-index.json').then(r=>r.json()).then(q=>{const hit=q.find(x=>x[0]===story);if(hit&&!subject.value)subject.value=hit[1]}).catch(()=>{})}
+ const values=()=>[...new FormData(form)].filter(([k,v])=>k!=='_gotcha'&&v.trim());
+ $('#draftdl').addEventListener('click',()=>{const rows=values();if(!rows.some(([k])=>k!=='Type')){say('There is nothing to save yet.','error');return}const url=URL.createObjectURL(new Blob([rows.map(([k,v])=>k+': '+v).join('\n\n')],{type:'text/plain'})),a=document.createElement('a');a.href=url;a.download='knoxlore-message.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);say('A copy was saved to your device. It has not been sent.','note')});
+ let busy=false;
+ form.addEventListener('submit',async e=>{e.preventDefault();if(busy)return;busy=true;
+  const btn=form.querySelector('[data-mode=send]'),label=btn.textContent;btn.setAttribute('aria-disabled','true');btn.textContent='Sending…';say('');
+  let message='Your message was not sent. Check your connection and try again, or save a copy to your device.';
+  try{
+   const r=await fetch(form.dataset.endpoint,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+   const out=await r.json().catch(()=>({}));
+   if(r.ok&&out.ok===true){form.reset();pageField.hidden=true;say('Thank you. Your message is on its way to the editor. Nothing is published without review.','ok');return}
+   if(out.message)message=out.message+' Your text is still here.';
+   say(message,'error');
+  }catch{say(message,'error')}
+  finally{busy=false;btn.removeAttribute('aria-disabled');btn.textContent=label}
  });
- $('#draftdl')?.addEventListener('click',()=>{if(form.reportValidity())draft()});
 }
+const otd=$('[data-onthisday]');
+if(otd){const rows=[...otd.querySelectorAll('[data-md]')],d=new Date(),md=String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),pick=rows.find(r=>r.dataset.md>=md)||rows[0];rows.forEach(r=>{r.hidden=r!==pick});otd.dataset.when=pick.dataset.md===md?'today':'next'}
 function fallback(img){
   if(!img.dataset.retried&&img.dataset.original&&img.dataset.original!==img.getAttribute('src')){
     img.dataset.retried='true';img.src=img.dataset.original;return;

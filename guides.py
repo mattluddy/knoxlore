@@ -22,7 +22,7 @@ def editorial_connections(k,rel):
  nearby=keys[max(0,i-2):i]+keys[i+1:i+3]
  combined=list(dict.fromkeys(nearby+[r['slug'] for r in rel]+[x for x in keys if x!=k]))
  picks=[by[x] for x in combined[:4]]
- return '<section class="story-context" aria-labelledby="context-title"><div class="sectionhead"><div><p class="eyebrow">The bigger picture</p><h2 id="context-title">'+E(title)+'</h2></div><a href="'+guide_url(slug)+'">Full reading guide ↗</a></div><p>'+E(lede(desc))+'</p><div class="context-links">'+''.join(f'<article><h3><a href="/stories/{r["slug"]}/">{E(r["title"])}</a></h3><p>{E(r["summary"])}</p>{badge(r)}</article>' for r in picks)+'</div></section>'
+ return '<section class="story-context" aria-labelledby="context-title"><div class="sectionhead"><div><p class="eyebrow">The bigger picture</p><h2 id="context-title">'+E(title)+'</h2></div><a href="'+guide_url(slug)+'">Full reading guide ↗</a></div><p>'+E(lede(desc))+'</p><div class="context-links">'+''.join(f'<article><h3><a href="/stories/{r["slug"]}/">{E(r["title"])}</a></h3><p>{E(r["summary"])}</p>{badge(r) if r["confidence"]!="Documented" else ""}</article>' for r in picks)+'</div></section>'
 def guide_list(gs):
  return '<div class="guide-grid">'+''.join(f'<article class="guide-tile"><h3><a href="{guide_url(slug)}">{E(title)}</a></h3><p>{E(lede(desc))}</p><a class="guide-open" href="{guide_url(slug)}">Read {len(keys)} connected stories →</a></article>' for title,slug,desc,keys in gs)+'</div>'
 def render_guides():

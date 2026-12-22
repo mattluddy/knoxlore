@@ -1,8 +1,8 @@
 {
-  "_note": "endpoint /api/submit is the Pages Function in functions/api/submit.js, which stores tips in the Cloudflare D1 database knoxlore-tips (binding DB). Set endpoint to empty to go back to draft-download only. Matt should review the how/retention/consent wording.",
+  "_note": "endpoint /api/submit is functions/api/submit.js: it saves to the D1 database knoxlore-tips (binding DB) and emails the editor through the knoxlore-mailer Worker (binding MAILER). Setup and testing: docs/SUBMISSION-WORKFLOW.md.",
   "endpoint": "/api/submit",
-  "service": "Cloudflare Pages Function + D1 (knoxlore-tips)",
+  "service": "Cloudflare Pages Function + D1 (knoxlore-tips) + knoxlore-mailer Worker",
   "retention": "Submissions are kept only as long as needed to review them and are not published without your permission.",
-  "how": "Your message is saved in KnoxLore's own database, hosted by Cloudflare, and read by the KnoxLore editor, who may reply if you give an email address. We do not record your IP address or set cookies.",
-  "consent": "I understand this message, and my email if I give one, will be saved for the KnoxLore editor to read."
+  "how": "Your message is saved in KnoxLore's own database, hosted by Cloudflare, and emailed to the editor, who may reply if you give an email address. No cookies are set.",
+  "consent": "I understand that this message, with my name and email if I give them, will be saved and emailed to the KnoxLore editor."
 }
