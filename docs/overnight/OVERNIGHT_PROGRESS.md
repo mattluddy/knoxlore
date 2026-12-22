@@ -45,3 +45,11 @@
 - **What was done about it.** All of it was withdrawn (6445b1d0). Each passage was then compared with the original article, and the doubtful claims with the cited pages, fetched again. Supported passages were restored, moved to where they belong in the story, and read through in place. About 45 sentences or clauses that could not be supported were cut.
 - **Errors caught by the check:** the old sailor's naval career in the Grimaldi story had been given to his father; the snail darter count of 100,000 is the university's present figure, not a 2001 one; "Alma Mater" copyright year.
 - Eleven other stories (Buffat homestead, Chesterfield, Fire Station No. 5, Happy Valley, J.B. Jones house, Keener house, Brannon house, Grove Center, Jackson Square, Pilot Light, Richard Currey) were expanded from their original text on the same basis.
+
+### 05:05-05:15 ET
+
+- Twelve more shortened stories given back detail, written with the original text open.
+- Curly quotation marks in all visible text (`typography.py`); every page checked for stray or unbalanced marks.
+- Section introductions rewritten in plainer words.
+- Image pass finished: 73 stories gained a picture. All 73 looked at. Media log rebuilt with every added record.
+- Forms (mock), accessibility (27 pages, light, dark and phone) and browser checks rerun: clean.

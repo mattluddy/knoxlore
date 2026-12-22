@@ -23,3 +23,18 @@ George Masa's cause of death; who negotiated for Watauga; the death toll in 1919
 - **Smokies dedication, 1940:** the crowd figure and the motorcade come from a UNC page that could not be reopened.
 - **Vendome:** no openable source gives the architect, builder or reason it came down.
 - **Andrew Johnson Hotel, Staub's Theatre, Carter Mansion, Sevierville:** sources disagree on dates; each story states the disagreement or uses the better-supported date. Details in the source notes document.
+
+## More facts to confirm (added 05:10 ET)
+- **Dandridge winter battle:** one encyclopedia page misdates it. The story uses January 1864.
+- **James Tanner and the banded woodpecker:** sources give both 1937 and 1938.
+- **Rodgers' first automobile:** "about 1899" is as close as the sources get.
+- **Andy Holt and Dick Gregory:** accounts differ on who formally refused the 1968 invitation.
+- **Fort Southwest Point:** reported to have become a state park in July 2026. Worth a call before relying on it.
+- **Fraterville graves:** 89 and 87 are both in print for the circle at Leach Cemetery.
+- **Convict leasing:** ended 1895 or 1896 depending on the source.
+- **Coal Creek Miners Museum and Fire Station No. 5:** present-day hours and use not confirmed.
+- **Fort Sanders Hall:** the last source is from 2015. What stands there now is not stated in the story.
+- **Bearden Christian Church:** status after 2024 not confirmed.
+- **Lenoir City car works strike:** the man who died is not named in any source we could open.
+- **Staub's Theatre corner:** sources differ on southeast or southwest.
+- **Map pins:** the McGhee house and Montvale/Tate pins are approximate (Tate Springs only for the second). A few coordinates were taken from Wikipedia; no historical fact was.

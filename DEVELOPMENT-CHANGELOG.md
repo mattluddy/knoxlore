@@ -409,3 +409,11 @@ Parts 17 and 18 were merged to main at Matt's request and checked on knoxlore.co
 - Stories drafted with Wikipedia as a source were re-sourced or dropped; relative source URLs in eight Tennessee Encyclopedia stories fixed.
 - Wikimedia Commons lead photos added for further stories.
 - Six Ed Westcott public-domain wartime Oak Ridge photos added (Wikimedia Commons, PD federal work).
+
+## 2026-12-22 (overnight session, on branch claude/bold-cori-cis7wt, not yet on main)
+Full account: `docs/overnight/MORNING_REPORT.md` and `docs/overnight/OVERNIGHT_PROGRESS.md`.
+- New design (type, layout, home page, story pages, maps, forms, footer), new pages (`/short-history/`, `/questions/`, `/lore-map/`, `/latest/`, trust pages), This Day almanac, quiz bank, RSS.
+- New and expanded stories; every source link checked; image credits audited; 73 stories given a photograph by the image pass.
+- Forms: email through a private Worker with visitor Reply-To. Mock-tested only; needs one live test after publishing.
+- `typography.py` curls quotation marks in visible text at build time. Keep typing straight quotes in `editorial/`.
+- Correction: detail added to 52 stories without its sources open was withdrawn, checked, and restored only where supported.
