@@ -510,3 +510,7 @@ header nav.primary-nav{overflow:visible;flex-wrap:wrap}
 :root[data-theme=dark] .decade-switch a[aria-current=page]{background:#cfe3d3;color:#13261f;border-color:#cfe3d3}
 :root[data-theme=dark] .library-progress{background:#1f2a24;color:var(--ink)}
 :root[data-theme=dark] .library-progress strong{color:var(--ink)}
+
+/* Full-width stacked hero buttons on phones; printed stories show source links */
+@media (max-width:560px){.hero .actions{display:grid;grid-template-columns:1fr;gap:12px}.hero .actions .btn{justify-content:center;text-align:center;margin:0}}
+@media print{.article-main a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em;overflow-wrap:anywhere}article.story{display:block!important}.article-main{max-width:none}.article-main h2{break-after:avoid}.article-main img{max-height:4in;width:auto}}
