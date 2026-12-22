@@ -141,7 +141,7 @@ if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=
    const all=el('a','search-all',hits.length>12?'See all results in the archive \u2192':'Search the full article text in the archive \u2192');all.href='/archive/?q='+encodeURIComponent(input.value.trim());out.append(all);out.scrollTop=0
   }
   input.addEventListener('input',run);
-  dialog.addEventListener('keydown',e=>{if(e.key!=='ArrowDown'&&e.key!=='ArrowUp')return;const items=$$('.result,.search-all',out);if(!items.length)return;e.preventDefault();const i=items.indexOf(document.activeElement)+(e.key==='ArrowDown'?1:-1);if(i<0)input.focus();else items[Math.min(i,items.length-1)].focus()});
+  dialog.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();dialog.close();return}if(e.key!=='ArrowDown'&&e.key!=='ArrowUp')return;const items=$$('.result,.search-all',out);if(!items.length)return;e.preventDefault();const i=items.indexOf(document.activeElement)+(e.key==='ArrowDown'?1:-1);if(i<0)input.focus();else items[Math.min(i,items.length-1)].focus()});
   $('.search-close',dialog).onclick=()=>dialog.close();
   $('.search-random',dialog).onclick=async()=>{const rows=await load();location.href=href(rows[Math.floor(Math.random()*rows.length)])};
   dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
