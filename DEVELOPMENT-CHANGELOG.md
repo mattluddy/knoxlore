@@ -2,6 +2,23 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-21 (part 18) — Search help, filler trim and more expansions (Claude, cloud session)
+
+Part 17 was merged to main at Matt's request and checked on knoxlore.com. Part 18 is on claude/bold-cori-cis7wt only.
+
+**Done**
+- Search suggests the nearest match for a misspelled query; the 404 page suggests stories that match the address.
+- Removed generic advice and filler from about 70 stories.
+- Added sourced detail to about 70 more; the new text was fact-checked against sources and fixes applied. One unconfirmed byline (Jane Jacobs story) removed; two others corrected or reworded.
+
+**Verified (actually run)**
+- build, export_v11, validate_phase1, validate_v11, seo_audit, node --check: 0 errors. Browser smoke: 0 issues. Misspelled searches and 404 suggestions tested in Chromium.
+- Article text 436,606 words. Stories of 500+ words went from 659 to 633 because filler was cut.
+
+**Open**
+- Road of Remembrance additions were checked from quoted fragments only. Several thesis scans have poor OCR.
+- Same cautions as part 17 on source conflicts and untested browsers.
+
 ## 2026-12-21 (part 17) — Reader tools, design pass and story expansion (Claude, cloud session)
 
 **Done**

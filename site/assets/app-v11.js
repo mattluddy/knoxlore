@@ -162,6 +162,14 @@ if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=
   dialog.run=run
  }
  function open(){if(!dialog)build();if(!dialog.open){dialog.showModal();dialog.run()}const i=$('#site-q',dialog);i.focus();i.select()}
+ /* Not-found page: suggest stories whose titles or summaries match words in the mistyped address. */
+ const lost=$('#nf-suggest');
+ if(lost)load().then(rows=>{let path=location.pathname;try{path=decodeURIComponent(path)}catch{}
+  const skip=['stories','story','index','html','page','knoxville','the','and','for'];
+  const words=correct(rows,norm(path).split(/[^a-z0-9]+/).filter(w=>w.length>2&&!skip.includes(w)).slice(0,8));
+  if(!words.length)return;
+  const hits=rows.map(x=>{let n=0,found=0;for(const w of words)if(x.all.includes(w)){found++;n+=score(x,[w])}return[found*100+n,found,x]}).filter(h=>h[1]>=Math.ceil(words.length/2)).sort((a,b)=>b[0]-a[0]).slice(0,4);
+  if(!hits.length)return;const out=$('.search-results',lost);hits.forEach(h=>out.append(row(h[2])));lost.hidden=false}).catch(()=>{});
  if(typeof HTMLDialogElement==='function'){
   $$('[data-search-open]').forEach(a=>{a.setAttribute('role','button');a.setAttribute('aria-haspopup','dialog');a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();open()});a.addEventListener('keydown',e=>{if(e.key===' '){e.preventDefault();open()}})});
   document.addEventListener('keydown',e=>{const typing=/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)||e.target.isContentEditable;if((e.key.toLowerCase()==='k'&&(e.metaKey||e.ctrlKey))||(e.key==='/'&&!typing&&!e.metaKey&&!e.ctrlKey&&!e.altKey)){if(document.querySelector('dialog[open]:not(.search-dialog)'))return;e.preventDefault();open()}})
