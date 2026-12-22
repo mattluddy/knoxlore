@@ -769,3 +769,5 @@ main{padding-bottom:24px}.shell>.section:last-child{padding-bottom:40px}
 .qa h3{font-size:1.45rem;margin:30px 0 8px;scroll-margin-top:90px}
 .qa p{max-width:68ch;font-size:1.06rem;margin-bottom:6px}
 .qa .qa-more{font-size:.95rem;font-weight:600}
+.walk-stops li>div>a{display:inline-block;margin-bottom:12px}
+.section>h2+.section-note{margin-top:-6px}

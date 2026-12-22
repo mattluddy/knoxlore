@@ -1,5 +1,5 @@
 slug|lat|lng|place|status|precision|source
-james-white|35.96310|-83.91220|James White's Fort, Knoxville|open|exact|https://en.wikipedia.org/wiki/James_White's_Fort
+james-white|35.96310|-83.91220|James White's Fort, Knoxville|open|approximate|https://en.wikipedia.org/wiki/James_White's_Fort
 blount|35.96128|-83.91510|Blount Mansion, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/66000726_text
 fort-sanders|35.95890|-83.93380|Fort Sanders battle site, Knoxville|gone|approximate|https://en.wikipedia.org/wiki/Battle_of_Fort_Sanders
 oak-ridge|36.01028|-84.26972|Oak Ridge, Anderson County|open|approximate|https://en.wikipedia.org/wiki/Oak_Ridge,_Tennessee
@@ -8,12 +8,13 @@ sunsphere|35.96170|-83.92320|Sunsphere, Knoxville|open|exact|https://en.wikipedi
 old-city|35.97040|-83.91852|Old City (Jackson Avenue warehouses), Knoxville|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/73001802_text
 market|35.96506|-83.91934|Market Square, Knoxville|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/84001138_text
 gay-street|35.96569|-83.91819|Gay Street, Knoxville|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/86002912_text
-bijou|35.96330|-83.91728|Bijou Theatre, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/75001763_text
+bijou|35.96222|-83.91667|Bijou Theatre, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Bijou_Theatre_(Knoxville,_Tennessee)
 chilhowee|35.99830|-83.88530|Chilhowee Park, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Chilhowee_Park
+fort-dickerson|35.94734|-83.91604|Fort Dickerson, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:Replica_Civil_War_Cannon_-_Knoxville,_Tennessee_-_April_24,_2014.jpg
 old-gray|35.97437|-83.92584|Old Gray Cemetery, Knoxville|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/96001402_text
 national-cemetery|35.97567|-83.92750|Knoxville National Cemetery, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/96000966_text
 immmaculate|35.96710|-83.92170|Immaculate Conception Church, Knoxville|open|exact|https://en.wikipedia.org/wiki/Church_of_the_Immaculate_Conception_(Knoxville,_Tennessee)
-tennessee-theatre|35.96235|-83.91936|Tennessee Theatre, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/82003979_text
+tennessee-theatre|35.96431|-83.91769|Tennessee Theatre, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:The_Burwell_2025a.jpg
 southern-station|35.96968|-83.91995|Southern Railway Station, Knoxville|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/85002909_text
 beck|35.97297|-83.89817|Beck Cultural Exchange Center, Knoxville|open|exact|https://en.wikipedia.org/wiki/Beck_Cultural_Exchange_Center
 mabry-house|35.97131|-83.90306|Mabry-Hazen House, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/89001974_text
@@ -30,6 +31,7 @@ courthouse-spirit|35.96096|-83.91658|Old Knox County Courthouse, Knoxville|open|
 gay-bridge|35.95830|-83.91450|Gay Street Bridge, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Gay_Street_Bridge
 henley-bridge|35.95680|-83.91820|Henley Bridge, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Henley_Bridge_(Tennessee)
 fountain-city|36.03194|-83.93750|Fountain City, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Fountain_City,_Knoxville
+farragut-hotel|35.96450|-83.91750|Farragut Hotel, Knoxville|open|exact|https://commons.wikimedia.org/wiki/File:Farragut_Hotel_first_floor_plan.png
 andrew-johnson|35.96145|-83.91555|Andrew Johnson Building, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/80003840_text
 norris|36.19652|-84.06875|Norris Historic District, Norris|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/75001727_text
 bearden|35.93625|-83.99177|Bearden, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Bearden,_Knoxville
@@ -53,9 +55,10 @@ caswell-baseball|35.98045|-83.91384|Caswell Park (Bill Meyer Stadium site), Knox
 clinton-twelve|36.10453|-84.14005|Green McAdoo School, Clinton|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/05001218_text
 maryville-college|35.75215|-83.96418|Maryville College, Maryville|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/82003953_text
 blairs-ferry|35.74096|-84.33326|Blair's Ferry Storehouse, Loudon|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/77001277_text
-tennessee-amphitheater|35.96120|-83.92390|Tennessee Amphitheater, Knoxville|open|exact|https://en.wikipedia.org/wiki/Tennessee_Amphitheater
+tennessee-amphitheater|35.96120|-83.92390|Tennessee Amphitheater, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Tennessee_Amphitheater
 fort-loudoun|35.59610|-84.20350|Fort Loudoun, Vonore|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/66000729_text
 knoxville-zoo-origins|35.99990|-83.88800|Zoo Knoxville, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Zoo_Knoxville
+candy-factory|35.96159|-83.92523|Candy Factory, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:Candy_Factory_Lofts,_World%E2%80%99s_Fair_Park_Drive,_Knoxville,_TN_-_52473476956.jpg
 norris-dam|36.22417|-84.09139|Norris Dam, Anderson County|open|exact|https://en.wikipedia.org/wiki/Norris_Dam
 norris-dam-park|36.22500|-84.08158|Norris Dam State Park, Rocky Top|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/14000446_text
 cove-lake-park|36.30904|-84.21106|Cove Lake State Park, Caryville|open|approximate|https://en.wikipedia.org/wiki/Cove_Lake_State_Park
@@ -66,21 +69,25 @@ east-towne-mall|36.03284|-83.87662|East Towne Mall site, Knoxville|gone|exact|ht
 west-town-mall|35.92497|-84.03722|West Town Mall, Knoxville|open|exact|https://en.wikipedia.org/wiki/West_Town_Mall
 shields-watkins-field|35.95500|-83.92500|Neyland Stadium, Knoxville|open|exact|https://en.wikipedia.org/wiki/Neyland_Stadium
 tellico-dam-snail-darter|35.77778|-84.25972|Tellico Dam, Lenoir City|open|exact|https://en.wikipedia.org/wiki/Tellico_Dam
-womens-basketball-hof|35.96306|-83.91083|Women's Basketball Hall of Fame, Knoxville|open|exact|https://en.wikipedia.org/wiki/Women's_Basketball_Hall_of_Fame
+womens-basketball-hof|35.96306|-83.91083|Women's Basketball Hall of Fame, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Women's_Basketball_Hall_of_Fame
 dollywood-origins|35.80570|-83.52884|Dollywood, Pigeon Forge|open|approximate|https://en.wikipedia.org/wiki/Dollywood
 pi-beta-phi-settlement-school|35.71297|-83.51247|Settlement School (Arrowmont), Gatlinburg|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/07000686_text
 fontana-dam|35.45222|-83.80472|Fontana Dam, North Carolina|open|exact|https://en.wikipedia.org/wiki/Fontana_Dam
 cumberland-gap|36.60410|-83.67370|Cumberland Gap, Claiborne County|open|exact|https://en.wikipedia.org/wiki/Cumberland_Gap
+kress-building|35.96567|-83.91859|Kress Building, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:S.H._Kress_Store_Gay_Street_Knoxville_TN.jpg
 custom-house|35.96373|-83.91852|Custom House, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/73001804_text
 old-city-hall|35.96528|-83.92333|Old City Hall, Knoxville|open|exact|https://commons.wikimedia.org/wiki/File:Old-knoxville-city-hall-habs-tn-5-1.jpg
 church-street-methodist|35.95929|-83.92052|Church Street United Methodist Church, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/09000115_text
+st-johns-cathedral|35.96167|-83.91897|St. John's Cathedral, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:St._John's_Episcopal_Cathedral_2025a.jpg
 st-johns-lutheran|35.97405|-83.92367|St. John's Lutheran Church, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/85000700_text
 tyson-junior-high|35.95251|-83.94571|Tyson Junior High School, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/98000821_text
 ayres-hall|35.95747|-83.92570|Ayres Hall, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/12000466_text
 south-college|35.95724|-83.92561|South College, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:South_College_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg
+hoskins-library|35.95849|-83.92748|Hoskins Library, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:James_D._Hoskins_Library,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN_-_52496768207.jpg
 hodges-library|35.95504|-83.92886|Hodges Library, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:HodgesLibraryUTKSoutheast.jpg
 tyson-house|35.95577|-83.93021|Tyson House, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/12000467_text
 thompson-boling-arena|35.95117|-83.92503|Thompson-Boling Arena, Knoxville|open|exact|https://en.wikipedia.org/wiki/Thompson%E2%80%93Boling_Arena
+tennessee-volunteer-statue|35.95335|-83.92734|Torchbearer statue, Circle Park, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:The_Volunteer_Statue_(Torchbearer).jpg
 oak-ridge-american-museum|36.01258|-84.25280|American Museum of Science and Energy, Oak Ridge|open|exact|https://en.wikipedia.org/wiki/American_Museum_of_Science_and_Energy
 dandridge|36.01656|-83.41494|Dandridge Historic District, Dandridge|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/73001792_text
 douglas-dam|35.96117|-83.53835|Douglas Dam, Sevier County|open|exact|https://commons.wikimedia.org/wiki/File:Douglas_Dam_-_French_Broad_River,_Sevier_County,_Tennessee_-_October_19,_2014.jpg
@@ -118,7 +125,7 @@ k-25|35.93222|-84.39500|K-25 site, Oak Ridge|gone|approximate|https://en.wikiped
 x-10-graphite-reactor|35.92823|-84.31753|X-10 Graphite Reactor (guided tours only), Oak Ridge|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/66000720_text
 oak-ridge-checking-stations|35.98052|-84.33406|Oak Ridge Turnpike Checking Station, Oak Ridge|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/92000412_text
 happy-holler|35.98179|-83.92968|Happy Holler, Knoxville|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/14000185_text
-knoxville-museum-of-art|35.96250|-83.92528|Knoxville Museum of Art, Knoxville|open|exact|https://en.wikipedia.org/wiki/Knoxville_Museum_of_Art
+knoxville-museum-of-art|35.96250|-83.92528|Knoxville Museum of Art, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Knoxville_Museum_of_Art
 ymca-spy|35.96321|-83.92105|Downtown YMCA, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/83004256_text
 museum-of-appalachia|36.18144|-84.06946|Museum of Appalachia (Arnwine Cabin), Norris|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/76001760_text
 johnson-bible-college|35.93620|-83.75040|Johnson University, Kimberlin Heights|open|approximate|https://en.wikipedia.org/wiki/Johnson_University
@@ -143,6 +150,8 @@ lincoln-memorial-university|36.58080|-83.65660|Lincoln Memorial University, Harr
 etowah-railroad-town|35.32352|-84.52432|Etowah Depot, Etowah|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/77001513_text
 bulls-gap|36.25323|-83.08747|Bulls Gap Historic District, Bulls Gap|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/87001232_text
 ut-armory-field-house|35.95123|-83.92944|Stokely Athletics Center site, Knoxville|gone|exact|https://en.wikipedia.org/wiki/Stokely_Athletic_Center
+alumni-memorial-building|35.95634|-83.92654|Alumni Memorial Building, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:Alumni_Memorial_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN_-_52496772372.jpg
+austin-peay-building|35.95716|-83.92679|Austin Peay Building, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:Austin_Peay_Memorial_Administration_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN_-_52496769282.jpg
 sam-houston-schoolhouse|35.80207|-83.90435|Sam Houston Schoolhouse, Maryville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/72001228_text
 pittman-center|35.75863|-83.39537|Pittman Community Center Home Economics Building, Pittman Center|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/96001406_text
 mcclung-museum-ut|35.95200|-83.92718|McClung Museum, Knoxville|open|exact|https://en.wikipedia.org/wiki/McClung_Museum_of_Natural_History_and_Culture
@@ -156,13 +165,12 @@ candoro-marble-building|35.93300|-83.91816|Candoro Marble Building, Knoxville|op
 volunteer-landing-markers|35.95873|-83.91682|Volunteer Landing, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Volunteer_Landing
 lenoir-car-works|35.79050|-84.26498|Lenoir City Company Office, Lenoir City|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/82003987_text
 oakwood-magic-suburb|35.99758|-83.93074|Oakwood-Lincoln Park, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Oakwood-Lincoln_Park
-mechanics-bank-knoxville|35.96500|-83.91779|Mechanics' Bank and Trust Building, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/83003043_text
 post-oak-springs-church|35.87384|-84.63373|Post Oak Springs Christian Church, Rockwood|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/07000156_text
 morristown-college|36.22111|-83.29278|Morristown College site, Morristown|gone|approximate|https://en.wikipedia.org/wiki/Morristown_College
 ebenezer-mill|35.90528|-84.07361|Ebenezer Mill, Knox County|open|approximate|https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Knox_County,_Tennessee
 fire-station-no-5|35.96943|-83.93226|Fire Station No. 5, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/78002602_text
 westmoreland-water-wheel|35.92212|-83.99922|Westmoreland Water Wheel, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/13000949_text
-lamar-house|35.96330|-83.91728|Lamar House (Bijou Theatre), Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/75001763_text
+lamar-house|35.96222|-83.91667|Lamar House (Bijou Theatre), Knoxville|open|approximate|https://en.wikipedia.org/wiki/Bijou_Theatre_(Knoxville,_Tennessee)
 l-and-n-station|35.96439|-83.92442|L&N Station, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/82003982_text
 nancy-ward-nanyehi|35.16458|-84.68077|Nancy Ward Tomb, Benton|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/73001815_text
 red-clay-cherokee-removal|34.99216|-84.94808|Red Clay Council Ground, Bradley County|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/72001229_text
