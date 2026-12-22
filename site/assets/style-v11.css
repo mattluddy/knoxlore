@@ -766,3 +766,6 @@ main{padding-bottom:24px}.shell>.section:last-child{padding-bottom:40px}
 .article .grid .card.plain h3{font-size:1.4rem}
 @media(max-width:650px){.card.plain h3{font-size:1.5rem}}
 .place-list li{scroll-margin-top:90px}.place-list li:target{background:color-mix(in srgb,var(--gold) 16%,transparent)}
+.qa h3{font-size:1.45rem;margin:30px 0 8px;scroll-margin-top:90px}
+.qa p{max-width:68ch;font-size:1.06rem;margin-bottom:6px}
+.qa .qa-more{font-size:.95rem;font-weight:600}
