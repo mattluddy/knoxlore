@@ -8,7 +8,7 @@ else: almanac=[(d,y,t,k) for d,y,t,k,u in anniversaries]
 anniversaries=[(d,y,t,k,'') for d,y,t,k in almanac]
 assert all(1<=int(d[:2])<=12 and 1<=int(d[3:])<=MLEN[int(d[:2])-1] for d,*_ in almanac)
 def _day(d): return MONTHS[int(d[:2])-1]+' '+str(int(d[3:]))
-(SITE/'assets'/'almanac.json').write_text(json.dumps([[d,y,t,k] for d,y,t,k in almanac],ensure_ascii=False,separators=(',',':')))
+(SITE/'assets'/'almanac.json').write_text(json.dumps([[d,y,t,k] for d,y,t,k in sorted(almanac,key=lambda a:(a[0],-length(by[a[3]])))],ensure_ascii=False,separators=(',',':')))
 _days=len({d for d,*_ in almanac})
 def _month(i):
  rows=[a for a in almanac if int(a[0][:2])==i+1]
