@@ -101,7 +101,7 @@ def fill_heading_gap(body):
  at=i1+best.start()
  return body[:at]+'<h2 class="sr-only">'+LIST_LABELS[best.group(1)]+'</h2>'+body[at:]
 def ver(name): return hashlib.md5((SITE/'assets'/name).read_bytes()).hexdigest()[:8]
-THEME_JS='try{var t=localStorage.getItem("knoxlore-theme");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}'
+THEME_JS='document.documentElement.classList.add("js");try{var t=localStorage.getItem("knoxlore-theme");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}'
 PAGE_META={r[0]:(r[1],r[2]) for r in (l.split('|') for l in (ED/'page-meta.tsv').read_text().split('\n') if l)}
 def page_schema(path,title,desc,canon,body):
  """Collection pages say what they are, where they sit, and which stories they link to, in page order."""
@@ -281,7 +281,7 @@ for t in T:
  if headings:
   for i,h in enumerate(headings):body=body.replace('<h2>'+E(h)+'</h2>',f'<h2 id="section-{i}">'+E(h)+'</h2>',1)
  toc='<details class="toc" open><summary>In this story</summary><ol>'+''.join(f'<li><a href="#section-{i}">{E(h)}</a></li>' for i,h in enumerate(headings))+'</ol></details>' if len(headings)>1 else ''
- tools_html=f'<div class="article-tools"><span>{"" if text else "Research note · "}{max(1,math.ceil(length(t)/200))} min read</span><button class="btn alt save-btn" type="button" data-save="{k}" aria-pressed="false">Save story</button><button class="btn alt share-btn" type="button">Copy link</button><button class="btn alt mark-read" data-read="{k}" type="button" aria-pressed="false">Mark as read</button><span class="textsize" role="group" aria-label="Article text size" hidden><button type="button" data-textsize="-1" aria-label="Smaller text">A−</button><button type="button" data-textsize="1" aria-label="Larger text">A+</button></span><a class="source-jump" href="#story-sources">Sources ↓</a></div>'
+ tools_html=f'<div class="article-tools"><span>{"" if text else "Research note · "}{max(1,math.ceil(length(t)/200))} min read</span><button class="btn alt save-btn" type="button" data-save="{k}" aria-pressed="false">Save story</button><button class="btn alt share-btn" type="button">Copy link</button><button class="btn alt mark-read" data-read="{k}" type="button" aria-pressed="false">Mark as read</button><span class="textsize" role="group" aria-label="Article text size"><button type="button" data-textsize="-1" aria-label="Smaller text">A−</button><button type="button" data-textsize="1" aria-label="Larger text">A+</button></span><a class="source-jump" href="#story-sources">Sources ↓</a></div>'
 
  extra_keys=[key for key in [*images,*more_images] if photo_related(key)==k and key!=k]
  story_photos=('<section class="section"><div class="sectionhead"><h2>From the photo archive</h2><a href="/gallery/">All images ↗</a></div><div class="gallery-grid">'+''.join('<div class="gallery-item">'+photo(key)+'</div>' for key in extra_keys)+'</div></section>') if extra_keys else ''

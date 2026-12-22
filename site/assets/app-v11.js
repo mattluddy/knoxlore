@@ -15,7 +15,7 @@ function filter(){
  let n=0;const words=normalize(q?.value||'').trim().split(/\s+/).filter(Boolean);
  for(const card of cards){
   const y=year(card),len=+card.dataset.length,e=era?.value;
-  const hay=normalize(card.textContent+(full?.checked&&index?' '+(index[card.dataset.slug]||''):''));
+  const hay=words.length?normalize(card.textContent+(full?.checked&&index?' '+(index[card.dataset.slug]||''):'')):'';
   const show=words.every(w=>hay.includes(w))&&(!c?.value||card.dataset.confidence===c.value)&&(!s?.value||card.dataset.category===s.value)&&(!e||(e==='unknown'?y===null:y!==null&&(e.startsWith('d')?y>=+e.slice(1)&&y<+e.slice(1)+10:y>=+e&&y<+e+100)))&&(!depth?.value||(depth.value==='feature'?len>=500:depth.value==='article'?len>0&&len<500:!len))&&(!unread?.checked||!completed.has(card.dataset.slug))&&(!photo?.checked||card.dataset.photo==='1');
   if(show&&words.length){const t=normalize(card.querySelector('h3')?.textContent||''),tw=t.split(/[^a-z0-9]+/);let sc=0;for(const w of words){if(t.includes(w))sc+=10;if(tw.includes(w))sc+=3;if(t.startsWith(w))sc+=2;if(!t.includes(w)&&normalize(card.textContent).includes(w))sc+=4;else if(!t.includes(w))sc+=1}card.dataset.score=String(sc)}else delete card.dataset.score;
   card.hidden=!show;n+=Number(show);
@@ -230,7 +230,7 @@ if(choose&&interest&&output){let previous='';choose.addEventListener('click',()=
  const sizer=$('.textsize');
  if(sizer){const sizes=[1.06,1.2,1.34,1.5];let i=1;try{const v=+localStorage.getItem('knoxlore-textsize');if(localStorage.getItem('knoxlore-textsize')!==null&&sizes[v])i=v}catch{}
   const apply=()=>{if(i===1)document.documentElement.style.removeProperty('--story-size');else document.documentElement.style.setProperty('--story-size',sizes[i]+'rem');$$('button',sizer).forEach(b=>b.disabled=+b.dataset.textsize<0?i===0:i===sizes.length-1)};
-  sizer.hidden=false;apply();
+  apply();
   $$('button',sizer).forEach(b=>b.addEventListener('click',()=>{i=Math.min(sizes.length-1,Math.max(0,i+Number(b.dataset.textsize)));try{localStorage.setItem('knoxlore-textsize',String(i))}catch{}apply()}))
  }
 

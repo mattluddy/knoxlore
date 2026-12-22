@@ -414,7 +414,7 @@ nav a.search-open:hover{background:#2b4437;border-color:#e9c58c;text-decoration:
 .article.story .bodycopy p{font-size:var(--story-size,1.2rem)}
 .article-side .toc a[aria-current]{color:var(--rust);font-weight:700}
 .textsize{display:inline-flex;margin:0!important}
-.textsize[hidden]{display:none}
+html:not(.js) .textsize{display:none}
 .textsize button{border:1px solid #8b988a;background:transparent;color:var(--forest);min-width:40px;min-height:38px;font-weight:700;font-size:12px}
 .textsize button:first-child{border-radius:3px 0 0 3px}
 .textsize button:last-child{border-radius:0 3px 3px 0;border-left:0;font-size:15px}
@@ -774,3 +774,6 @@ main{padding-bottom:24px}.shell>.section:last-child{padding-bottom:40px}
 .cite{margin:18px 0;max-width:68ch}
 .cite summary{cursor:pointer;font-weight:600;font-size:.95rem;padding:6px 0}
 .cite p{overflow-wrap:anywhere;user-select:text}
+:root[data-theme=dark] .evidence-cols>div{background:var(--white);border-left-color:var(--gold)}
+/* The full archive lists every story; let the browser skip cards that are off screen. */
+#no-results~.grid>.card:nth-child(n+13){content-visibility:auto;contain-intrinsic-size:auto 260px}
