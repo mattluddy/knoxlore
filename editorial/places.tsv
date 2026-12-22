@@ -33,6 +33,7 @@ kerns|35.95342|-83.91453|Kern's Bakery, Knoxville|open|exact|https://npgallery.n
 iron-foundry|35.96542|-83.92645|Knoxville Iron Foundry, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/82003980_text
 mcclung|35.96373|-83.91852|McClung Collection (Custom House), Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/73001804_text
 courthouse-spirit|35.96096|-83.91658|Old Knox County Courthouse, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/73001803_text
+mabry-apparition|35.97131|-83.90306|Mabry-Hazen House, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/89001974_text
 gay-bridge|35.95830|-83.91450|Gay Street Bridge, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Gay_Street_Bridge
 henley-bridge|35.95680|-83.91820|Henley Bridge, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Henley_Bridge_(Tennessee)
 fountain-city|36.03194|-83.93750|Fountain City, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Fountain_City,_Knoxville
@@ -90,6 +91,8 @@ pi-beta-phi-settlement-school|35.71297|-83.51247|Settlement School (Arrowmont), 
 robert-neyland|35.95500|-83.92500|Neyland Stadium, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Neyland_Stadium
 fontana-dam|35.45222|-83.80472|Fontana Dam, North Carolina|open|exact|https://en.wikipedia.org/wiki/Fontana_Dam
 cumberland-gap|36.60410|-83.67370|Cumberland Gap, Claiborne County|open|exact|https://en.wikipedia.org/wiki/Cumberland_Gap
+annies-lucilles|35.97061|-83.91811|Annie's and Lucille's site, 106 North Central Street, Knoxville|gone|approximate|https://commons.wikimedia.org/wiki/File:Charlie_Boss_at_Pilot_Light_14_August_2024.jpg
+ella-gurus|35.97061|-83.91811|Ella Guru's site, 111 North Central Street, Knoxville|gone|approximate|https://commons.wikimedia.org/wiki/File:Charlie_Boss_at_Pilot_Light_14_August_2024.jpg
 pilot-light|35.97061|-83.91811|Pilot Light, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:Charlie_Boss_at_Pilot_Light_14_August_2024.jpg
 sterchi-furniture|35.96884|-83.92079|Emporium Building, 100 block of Gay Street, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:100th_Block_Gay_St_Knoxville,_TN_-_panoramio.jpg
 miller-department-store|35.96530|-83.91836|Miller's Building, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:Fidelity_Building_Knoxville_2025c.jpg
@@ -150,6 +153,7 @@ oak-ridge-checking-stations|35.98052|-84.33406|Oak Ridge Turnpike Checking Stati
 happy-holler|35.98179|-83.92968|Happy Holler, Knoxville|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/14000185_text
 knoxville-museum-of-art|35.96250|-83.92528|Knoxville Museum of Art, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Knoxville_Museum_of_Art
 ymca-spy|35.96321|-83.92105|Downtown YMCA, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/83004256_text
+bicentennial-park|35.95873|-83.91682|Bicentennial Park site (Volunteer Landing), Knoxville|gone|approximate|https://en.wikipedia.org/wiki/Volunteer_Landing
 museum-of-appalachia|36.18144|-84.06946|Museum of Appalachia (Arnwine Cabin), Norris|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/76001760_text
 johnson-bible-college|35.93620|-83.75040|Johnson University, Kimberlin Heights|open|approximate|https://en.wikipedia.org/wiki/Johnson_University
 fort-southwest-point|35.86096|-84.52882|Fort Southwest Point, Kingston|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/72001252_text
@@ -179,18 +183,25 @@ york-institute|36.44444|-84.93694|York Institute, Jamestown|open|exact|https://e
 alvin-york-pall-mall|36.54781|-84.96221|Sgt. Alvin C. York State Historic Park, Pall Mall|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/73001763_text
 fraterville-mine-disaster|36.21103|-84.14008|Fraterville Miners' Circle, Rocky Top|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/04001459_text
 big-ridge-state-park|36.26000|-83.92250|Big Ridge State Park, Maynardville|open|approximate|https://en.wikipedia.org/wiki/Big_Ridge_State_Park
+montvale-and-tate-springs|36.33929|-83.34642|Tate Springs springhouse, Bean Station|open|approximate|https://en.wikipedia.org/wiki/Tate_Springs
 lincoln-memorial-university|36.58080|-83.65660|Lincoln Memorial University, Harrogate|open|approximate|https://en.wikipedia.org/wiki/Lincoln_Memorial_University
 mcghee-house-masonic-temple|35.96396|-83.92106|Masonic Temple, Locust Street, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:Daylight_Building_Knoxville_2025b.jpg
+weather-kiosk|35.96373|-83.91852|Weather kiosk, Market Street and Clinch Avenue, Knoxville|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/73001804_text
 etowah-railroad-town|35.32352|-84.52432|Etowah Depot, Etowah|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/77001513_text
 bulls-gap|36.25323|-83.08747|Bulls Gap Historic District, Bulls Gap|open|approximate|https://npgallery.nps.gov/GetAsset/NRHP/87001232_text
+fort-sanders-monuments|35.96028|-83.93167|Fort Sanders neighborhood, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Fort_Sanders,_Knoxville
+barbara-blount-hall|35.95669|-83.92449|Barbara Blount Hall site, UT Hill, Knoxville|gone|approximate|https://commons.wikimedia.org/wiki/File:Perkins_Hall,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN_-_52497736930.jpg
 old-college-ut|35.95702|-83.92551|Old College site (Ayres Hall), Knoxville|gone|approximate|https://commons.wikimedia.org/wiki/File:Ayres_Hall_in_April_2016.jpg
+science-hall-ut|35.95703|-83.92504|Science Hall site, UT Hill, Knoxville|gone|approximate|https://commons.wikimedia.org/wiki/File:Science_and_Engineering_Research_Facility,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN_-_52497737675.jpg
 ut-armory-field-house|35.95123|-83.92944|Stokely Athletics Center site, Knoxville|gone|exact|https://en.wikipedia.org/wiki/Stokely_Athletic_Center
 alumni-memorial-building|35.95634|-83.92654|Alumni Memorial Building, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:Alumni_Memorial_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN_-_52496772372.jpg
 austin-peay-building|35.95716|-83.92679|Austin Peay Building, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:Austin_Peay_Memorial_Administration_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN_-_52496769282.jpg
 colonial-hotel|35.96239|-83.91617|Colonial Hotel site (Plaza Tower), Knoxville|gone|approximate|https://commons.wikimedia.org/wiki/File:First_Tennessee_Plaza_-_Knoxville,_Tennessee_-_April_19,_2014.jpg
 sam-houston-schoolhouse|35.80207|-83.90435|Sam Houston Schoolhouse, Maryville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/72001228_text
 pittman-center|35.75863|-83.39537|Pittman Community Center Home Economics Building, Pittman Center|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/96001406_text
+ut-jefferson-hall|35.95757|-83.92663|First Jefferson Hall site, UT Hill, Knoxville|gone|approximate|https://commons.wikimedia.org/wiki/File:Ayres_Hall,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN_-_52496768892.jpg
 mcclung-museum-ut|35.95200|-83.92718|McClung Museum, Knoxville|open|exact|https://en.wikipedia.org/wiki/McClung_Museum_of_Natural_History_and_Culture
+ut-carrick-hall|35.95782|-83.92538|Old Carrick Hall site, UT Hill, Knoxville|gone|approximate|https://commons.wikimedia.org/wiki/File:Dabney_Hall,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN_-_52496778772.jpg
 ut-college-of-law|35.95799|-83.92853|UT College of Law, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:George_C._Taylor_Law_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg
 ossoli-circle|35.95302|-83.94362|Ossoli Circle Clubhouse, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/85000620_text
 headless-sevier-statue|35.96411|-83.91780|John Sevier statue, East Tennessee History Center, Knoxville|open|approximate|https://en.wikipedia.org/wiki/East_Tennessee_Historical_Society
@@ -202,11 +213,13 @@ carmichael-inn|35.74188|-84.33499|Carmichael Inn, Loudon|open|exact|https://en.w
 east-tennessee-historical-society|35.96411|-83.91780|East Tennessee History Center, Knoxville|open|exact|https://en.wikipedia.org/wiki/East_Tennessee_Historical_Society
 ut-medical-center-knoxville|35.94056|-83.94333|UT Medical Center, Knoxville|open|approximate|https://en.wikipedia.org/wiki/University_of_Tennessee_Medical_Center
 candoro-marble-building|35.93300|-83.91816|Candoro Marble Building, Knoxville|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/96001399_text
+ut-university-center-visitors|35.95773|-83.92752|University Center site (Student Union), Knoxville|gone|approximate|https://commons.wikimedia.org/wiki/File:Student_Union_from_Circle_Drive,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_T_-_52497249021.jpg
 volunteer-landing-markers|35.95873|-83.91682|Volunteer Landing, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Volunteer_Landing
 wall-avenue|35.96566|-83.91995|Wall Avenue at Market Square, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:Market_Square,_Knoxville,_TN_-_52464106552.jpg
 lenoir-car-works|35.79050|-84.26498|Lenoir City Company Office, Lenoir City|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/82003987_text
 oakwood-magic-suburb|35.99758|-83.93074|Oakwood-Lincoln Park, Knoxville|open|approximate|https://en.wikipedia.org/wiki/Oakwood-Lincoln_Park
 mechanics-bank-knoxville|35.96407|-83.91752|Mechanics' Bank and Trust Building, Knoxville|open|approximate|https://commons.wikimedia.org/wiki/File:Mechanics_bank_and_trust_building_.jpg
+town-of-west-knoxville|35.96028|-83.93167|Old town of West Knoxville (Fort Sanders), Knoxville|open|approximate|https://en.wikipedia.org/wiki/Fort_Sanders,_Knoxville
 post-oak-springs-church|35.87384|-84.63373|Post Oak Springs Christian Church, Rockwood|open|exact|https://npgallery.nps.gov/GetAsset/NRHP/07000156_text
 morristown-college|36.22111|-83.29278|Morristown College site, Morristown|gone|approximate|https://en.wikipedia.org/wiki/Morristown_College
 ebenezer-mill|35.90528|-84.07361|Ebenezer Mill, Knox County|open|approximate|https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Knox_County,_Tennessee
