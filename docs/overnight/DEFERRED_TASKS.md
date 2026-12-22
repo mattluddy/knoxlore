@@ -16,3 +16,10 @@ George Masa's cause of death; who negotiated for Watauga; the death toll in 1919
 ## Blocked here
 - Sites this environment cannot open: wbir.com's `www` address, wjhl.com, knoxnews.com, visitknoxville.com, hmdb.org, utdailybeacon.com, smithsonianmag.com, lib.utk.edu and others. Stories that lean on them are marked in the notes.
 - Not testable here: real phones, Safari, Firefox, screen readers, map tiles.
+
+## Story facts to confirm (added 04:20 ET)
+- **Carousel Theatre:** search results say UT replaced it with the Jenny Boyd Theatre on the same site, dedicated Nov. 7, 2025. The university's pages (news.utk.edu, our.tennessee.edu, theatre.utk.edu) are blocked here, so I could not read them. The story is in the past tense and stops at 2019. Please confirm and add the ending.
+- **Alcoa, July 7, 1937:** the account follows a 1970 union-history thesis based mostly on union interviews and says so. Worth a careful read.
+- **Smokies dedication, 1940:** the crowd figure and the motorcade come from a UNC page that could not be reopened.
+- **Vendome:** no openable source gives the architect, builder or reason it came down.
+- **Andrew Johnson Hotel, Staub's Theatre, Carter Mansion, Sevierville:** sources disagree on dates; each story states the disagreement or uses the better-supported date. Details in the source notes document.

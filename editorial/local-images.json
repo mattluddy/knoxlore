@@ -4812,5 +4812,93 @@
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "knoxville-suffrage-delegation-1920": {
+    "path": "/assets/photos/knoxville-suffrage-delegation-1920.webp",
+    "width": 1010,
+    "height": 1400,
+    "bytes": 74262,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Wiles, Nashville, Tenn. (Photographer)",
+    "source": "https://www.loc.gov/item/mnwp000312/",
+    "remote": "https://tile.loc.gov/storage-services/service/mss/mnwp/276/276039v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/mss/mnwp/276/276039v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-suffrage-delegation-1920-640.webp",
+        "width": 640,
+        "height": 887,
+        "bytes": 40486,
+        "modifications": "Downscaled from the 1010px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "leonidas-houk": {
+    "path": "/assets/photos/leonidas-houk.webp",
+    "width": 712,
+    "height": 891,
+    "bytes": 79206,
+    "license": "Public domain",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Unknown",
+    "source": "https://www.loc.gov/item/91480798/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c04000/3c04300/3c04347v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3c00000/3c04000/3c04300/3c04347v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/leonidas-houk-640.webp",
+        "width": 640,
+        "height": 801,
+        "bytes": 63760,
+        "modifications": "Downscaled from the 712px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "civil-war-knoxville-economy": {
+    "path": "/assets/photos/civil-war-knoxville-economy.webp",
+    "width": 953,
+    "height": 675,
+    "bytes": 85064,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Unknown",
+    "source": "https://www.loc.gov/item/2014646024/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/35000/35074v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/35000/35074v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/civil-war-knoxville-economy-640.webp",
+        "width": 640,
+        "height": 453,
+        "bytes": 37320,
+        "modifications": "Downscaled from the 953px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "harriman-temperance-town": {
+    "path": "/assets/photos/harriman-temperance-town.webp",
+    "width": 926,
+    "height": 756,
+    "bytes": 94020,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Historic American Engineering Record, creator; Luten Bridge Company; Reagan, J B; Daugherty, George; Tennessee Department of Transportation, sponsor; Calloway, Deborah, transmitter",
+    "source": "https://www.loc.gov/item/tn0271/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0200/tn0271/photos/203670pv.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0200/tn0271/photos/203670pv.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/harriman-temperance-town-640.webp",
+        "width": 640,
+        "height": 523,
+        "bytes": 42286,
+        "modifications": "Downscaled from the 926px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }
