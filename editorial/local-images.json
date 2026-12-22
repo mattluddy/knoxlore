@@ -4359,5 +4359,458 @@
     "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a21000/3a21300/3a21365r.jpg",
     "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a21000/3a21300/3a21365r.jpg",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "fort-loudoun-dam": {
+    "path": "/assets/photos/fort-loudoun-dam.webp",
+    "width": 1024,
+    "height": 683,
+    "bytes": 88516,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756612/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68391v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68391v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/fort-loudoun-dam-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 29540,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "town-of-farragut": {
+    "path": "/assets/photos/town-of-farragut.webp",
+    "width": 683,
+    "height": 1024,
+    "bytes": 206902,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756644/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68423v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68423v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/town-of-farragut-640.webp",
+        "width": 640,
+        "height": 960,
+        "bytes": 177480,
+        "modifications": "Downscaled from the 683px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "smokey-mascot": {
+    "path": "/assets/photos/smokey-mascot.webp",
+    "width": 1024,
+    "height": 683,
+    "bytes": 163576,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756694/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68473v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68473v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/smokey-mascot-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 65510,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ut-volunteers-nickname": {
+    "path": "/assets/photos/ut-volunteers-nickname.webp",
+    "width": 1024,
+    "height": 659,
+    "bytes": 180964,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756696/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68475v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68475v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-volunteers-nickname-640.webp",
+        "width": 640,
+        "height": 412,
+        "bytes": 64980,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "wall-avenue": {
+    "path": "/assets/photos/wall-avenue.webp",
+    "width": 766,
+    "height": 891,
+    "bytes": 104702,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co., publisher",
+    "source": "https://www.loc.gov/item/2016815236/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23500/4a23529v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23500/4a23529v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/wall-avenue-640.webp",
+        "width": 640,
+        "height": 744,
+        "bytes": 69860,
+        "modifications": "Downscaled from the 766px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "richs-store-of-tomorrow": {
+    "path": "/assets/photos/richs-store-of-tomorrow.webp",
+    "width": 489,
+    "height": 387,
+    "bytes": 17104,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Gottscho-Schleisner, Inc., photographer; Raymond Loewy Associates, client; Stevens & Wilkinson, client",
+    "source": "https://www.loc.gov/item/2018727788/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a23000/5a23800/5a23857r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/gsc/5a23000/5a23800/5a23857r.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "gatlinburg-white-oak-flats": {
+    "path": "/assets/photos/gatlinburg-white-oak-flats.webp",
+    "width": 1024,
+    "height": 602,
+    "bytes": 250526,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756605/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68384v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68384v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/gatlinburg-white-oak-flats-640.webp",
+        "width": 640,
+        "height": 376,
+        "bytes": 90284,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "strawberry-plains": {
+    "path": "/assets/photos/strawberry-plains.webp",
+    "width": 963,
+    "height": 940,
+    "bytes": 147738,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Barnard, George N., 1819-1902, photographer",
+    "source": "https://www.loc.gov/item/2018666968/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cwpb/02100/02139v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cwpb/02100/02139v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/strawberry-plains-640.webp",
+        "width": 640,
+        "height": 625,
+        "bytes": 69212,
+        "modifications": "Downscaled from the 963px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "circle-park": {
+    "path": "/assets/photos/circle-park.webp",
+    "width": 963,
+    "height": 756,
+    "bytes": 133316,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co., publisher",
+    "source": "https://www.loc.gov/item/2016811018/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19723v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19723v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/circle-park-640.webp",
+        "width": 640,
+        "height": 502,
+        "bytes": 53070,
+        "modifications": "Downscaled from the 963px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "womans-building-auditorium-rink": {
+    "path": "/assets/photos/womans-building-auditorium-rink.webp",
+    "width": 963,
+    "height": 746,
+    "bytes": 113510,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co., copyright claimant; Detroit Publishing Co., publisher",
+    "source": "https://www.loc.gov/item/2016803200/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10875v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10875v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/womans-building-auditorium-rink-640.webp",
+        "width": 640,
+        "height": 496,
+        "bytes": 41432,
+        "modifications": "Downscaled from the 963px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tennessee-marble-national-gallery-grand-central": {
+    "path": "/assets/photos/tennessee-marble-national-gallery-grand-central.webp",
+    "width": 819,
+    "height": 755,
+    "bytes": 129820,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co., publisher",
+    "source": "https://www.loc.gov/item/2016807575/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a17000/4a17000/4a17065v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a17000/4a17000/4a17065v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tennessee-marble-national-gallery-grand-central-640.webp",
+        "width": 640,
+        "height": 590,
+        "bytes": 76554,
+        "modifications": "Downscaled from the 819px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "capital": {
+    "path": "/assets/photos/capital.webp",
+    "width": 1024,
+    "height": 683,
+    "bytes": 188574,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756677/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68456v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68456v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/capital-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 65628,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "robert-neyland": {
+    "path": "/assets/photos/robert-neyland.webp",
+    "width": 1024,
+    "height": 683,
+    "bytes": 166578,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756699/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68478v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68478v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/robert-neyland-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 65294,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "east-tennessee-historical-society": {
+    "path": "/assets/photos/east-tennessee-historical-society.webp",
+    "width": 732,
+    "height": 586,
+    "bytes": 94166,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Unknown",
+    "source": "https://www.loc.gov/item/2025675541/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a13000/1a13500/1a13566v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/pcrd/1a10000/1a13000/1a13500/1a13566v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/east-tennessee-historical-society-640.webp",
+        "width": 640,
+        "height": 512,
+        "bytes": 67174,
+        "modifications": "Downscaled from the 732px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "dan-lawson-place": {
+    "path": "/assets/photos/dan-lawson-place.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 270318,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Courtesy U.S. National Parks",
+    "source": "https://npgallery.nps.gov/AssetDetail/c1057537-245c-4acc-9977-03c22387d196",
+    "remote": "https://npgallery.nps.gov/GetAsset/c1057537-245c-4acc-9977-03c22387d196/original.jpg",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/c1057537-245c-4acc-9977-03c22387d196/proxy/hires",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/dan-lawson-place-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 64206,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tipton-oliver-place": {
+    "path": "/assets/photos/tipton-oliver-place.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 311614,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Courtesy U.S. National Parks",
+    "source": "https://npgallery.nps.gov/AssetDetail/edb00766-bc03-4250-a122-f5b36e88d650",
+    "remote": "https://npgallery.nps.gov/GetAsset/edb00766-bc03-4250-a122-f5b36e88d650/original.jpg",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/edb00766-bc03-4250-a122-f5b36e88d650/proxy/hires",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tipton-oliver-place-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 101274,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "elijah-oliver-place": {
+    "path": "/assets/photos/elijah-oliver-place.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 325232,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Courtesy U.S. National Parks",
+    "source": "https://npgallery.nps.gov/AssetDetail/927a4c73-3fc7-44fc-9bde-435116c4bc62",
+    "remote": "https://npgallery.nps.gov/GetAsset/927a4c73-3fc7-44fc-9bde-435116c4bc62/original.jpg",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/927a4c73-3fc7-44fc-9bde-435116c4bc62/proxy/hires",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/elijah-oliver-place-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 105890,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "carter-shields-cabin": {
+    "path": "/assets/photos/carter-shields-cabin.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 319226,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Courtesy U.S. National Parks",
+    "source": "https://npgallery.nps.gov/AssetDetail/77f12825-1613-482d-b892-dea32ed9a547",
+    "remote": "https://npgallery.nps.gov/GetAsset/77f12825-1613-482d-b892-dea32ed9a547/original.jpg",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/77f12825-1613-482d-b892-dea32ed9a547/proxy/hires",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/carter-shields-cabin-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 107066,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tyson-mccarter-place": {
+    "path": "/assets/photos/tyson-mccarter-place.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 319790,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Courtesy U.S. National Parks",
+    "source": "https://npgallery.nps.gov/AssetDetail/35618355-c7eb-4dbf-2025-001400300001",
+    "remote": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-001400300001/original.jpg",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-001400300001/proxy/hires",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tyson-mccarter-place-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 86702,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "avent-cabin": {
+    "path": "/assets/photos/avent-cabin.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 315438,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Courtesy U.S. National Parks",
+    "source": "https://npgallery.nps.gov/AssetDetail/35618355-c7eb-4dbf-2025-113467600001",
+    "remote": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-113467600001/original.jpg",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-113467600001/proxy/hires",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/avent-cabin-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 101434,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "last-buildings-sugarlands-greenbrier": {
+    "path": "/assets/photos/last-buildings-sugarlands-greenbrier.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 317732,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Courtesy U.S. National Parks",
+    "source": "https://npgallery.nps.gov/AssetDetail/35618355-c7eb-4dbf-2025-001308000001",
+    "remote": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-001308000001/original.jpg",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-001308000001/proxy/hires",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/last-buildings-sugarlands-greenbrier-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 95900,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }
