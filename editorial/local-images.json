@@ -5120,5 +5120,137 @@
         "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "gsmnp-dedication": {
+    "path": "/assets/photos/gsmnp-dedication.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 336812,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Courtesy U.S. National Parks",
+    "source": "https://npgallery.nps.gov/AssetDetail/35618355-c7eb-4dbf-2025-009142700001",
+    "remote": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-009142700001/original.jpg",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-009142700001/proxy/hires",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/gsmnp-dedication-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 95022,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "elkmont-synchronous-fireflies": {
+    "path": "/assets/photos/elkmont-synchronous-fireflies.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 323540,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Courtesy U.S. National Parks",
+    "source": "https://npgallery.nps.gov/AssetDetail/35618355-c7eb-4dbf-2025-093330600001",
+    "remote": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-093330600001/original.jpg",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-093330600001/proxy/hires",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/elkmont-synchronous-fireflies-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 93134,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "norris": {
+    "path": "/assets/photos/norris.webp",
+    "width": 850,
+    "height": 664,
+    "bytes": 156176,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Unknown",
+    "source": "https://www.loc.gov/item/2017877298/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00600/8e00637v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00600/8e00637v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/norris-640.webp",
+        "width": 640,
+        "height": 500,
+        "bytes": 80996,
+        "modifications": "Downscaled from the 850px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sultana-monument": {
+    "path": "/assets/photos/sultana-monument.webp",
+    "width": 747,
+    "height": 529,
+    "bytes": 55914,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Bankes, T. W. (Thomas W.), approximately 1830-, photographer",
+    "source": "https://www.loc.gov/item/2024630258/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/96300/96324v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/96300/96324v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sultana-monument-640.webp",
+        "width": 640,
+        "height": 453,
+        "bytes": 36952,
+        "modifications": "Downscaled from the 747px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "jane-jacobs-earth-day-1970": {
+    "path": "/assets/photos/jane-jacobs-earth-day-1970.webp",
+    "width": 881,
+    "height": 681,
+    "bytes": 75944,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Stanziola, Phil, photographer",
+    "source": "https://www.loc.gov/item/2008677538/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c37000/3c37800/3c37838v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c37000/3c37800/3c37838v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/jane-jacobs-earth-day-1970-640.webp",
+        "width": 640,
+        "height": 495,
+        "bytes": 44030,
+        "modifications": "Downscaled from the 881px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "thomas-hughes-knoxville-1880": {
+    "path": "/assets/photos/thomas-hughes-knoxville-1880.webp",
+    "width": 667,
+    "height": 880,
+    "bytes": 98342,
+    "license": "Public domain",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Unknown",
+    "source": "https://www.loc.gov/item/97506856/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c18000/3c18700/3c18785v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c18000/3c18700/3c18785v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/thomas-hughes-knoxville-1880-640.webp",
+        "width": 640,
+        "height": 844,
+        "bytes": 88510,
+        "modifications": "Downscaled from the 667px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }
