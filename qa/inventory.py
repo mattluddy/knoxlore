@@ -8,7 +8,7 @@ S=[]
 for r in rows:
  f=R/'editorial/articles'/(r[0]+'.txt')
  S.append((len(f.read_text().split()),before.get(r[0]),r[0],r[1],r[2],len(r[6].split(';')),r[4]))
-S.sort()
+S.sort(key=lambda s:(s[0],s[2]))
 P=[]
 for f in (R/'site').rglob('index.html'):
  u='/'+str(f.relative_to(R/'site')).replace('index.html','')

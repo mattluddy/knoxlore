@@ -1,17 +1,33 @@
-Few tax records survive from Tennessee between 1795 and 1801, which makes one ledger unusually valuable. The East Tennessee Historical Society has published an abstract, by Ann K. Blomquist, of the Federal Distillery Tax Book for Tennessee 1796-1801, held by the Tennessee State Library and Archives.
+In 1795-1796 a federal tax collector wrote down 32 distilling entries for Knox County. Patrick Slatery and William Hinds were each listed at 154 gallons. Alexander Cunningham had 39. Nicholas Gibbs, for whom the Gibbs community is apparently named, had 54.
 
-## John Overton's ledger
+The names are in the Federal Distillery Tax Book for Tennessee 1796-1801, held by the Tennessee State Library and Archives. The East Tennessee Historical Society has published an abstract by Ann K. Blomquist that turns its pages into nearly 5,000 searchable lines. Because so few Tennessee tax records survive from those years, a list of people who made whiskey doubles as a kind of census.
 
-The society quotes the state library's description: "John Overton was the collector in Tennessee of the first Federal excise tax, the so-called Whiskey Tax." His ledgers list distillers by county, with the number of pots or stills, their yearly production in gallons and the tax owed. The volume includes entries for Andrew Jackson's whiskey operation at Hunter's Hill outside Nashville, his home before he bought the Hermitage. The full ledger has been digitized by the state library.
+## Who paid
 
-## Who John Overton was
+The society points out that some distillers rented their farms, left no marriage record and never went to court. The tax book may be the only proof of where they lived.
 
-The Tennessee Encyclopedia's entry on John Overton fills in the collector's background. Born in Louisa County, Virginia, he moved to Nashville in March 1789, was admitted to the bar in 1790, and lodged with the young Andrew Jackson; in 1794 the two became partners in land speculation. In 1795, the encyclopedia says, President George Washington appointed Overton supervisor of revenue for the District of Tennessee, Territory South of the River Ohio, and the following June named him district inspector of the revenue. Overton later succeeded Jackson on the Superior Court of Tennessee in 1804 and, with Judge Thomas Emerson, published the first two volumes of the Tennessee Reports, the state's first official compilation of high-court decisions.
+Most were men, but Martha Dillard and Jane Trotter appear in Washington County in 1795-1796, and Susanna Richardson in Greene County. Many names recur from year to year. Slatery and Gibbs are still on the Knox County lists for 1799-1800.
 
-The tax Overton collected had a contentious history. According to the encyclopedia's entry on moonshine, the federal excise on whiskey imposed by the Washington administration in 1791 set off a rebellion by western Pennsylvania farmers in 1794, and the tax was lifted in 1817. The ledger therefore records Tennessee distillers during the tax's first years in force.
+The first list also covers Greene, Hawkins, Sullivan, Sevier, Blount, Jefferson, Grainger, Davidson and Sumner counties, along with a county then called Tennessee. Later ones add Carter, Cocke, Robertson and Montgomery.
 
-## A kind of census
+## Reading Knox County
 
-The society describes the list as a type of census. Many distillers can be found in land grants, deeds, marriage and court records, but some rented their farms, left no marriage record and never appeared in court, so the tax book may be the only record of their names and where they lived.
+Knox County's entries rose from 32 in the first period to 48 in the next. In the last one, covering the first half of 1800, there are 76. That is a count of lines and not of stills or people. Some names repeat, and an increase could reflect more distilling, more thorough collection or both.
 
-The abstract arranges each entry by tax year, name, county, ledger page and gallons. Knox County distillers appear in every collection period from 1795-1796 onward, alongside neighbors in Jefferson, Greene, Washington, Sullivan, Hawkins, Sevier, Blount, Grainger, Carter and Cocke counties and, in Middle Tennessee, Davidson, Sumner, Robertson and Montgomery. In the abstract, the first Knox County entries for 1795-1796 include James King at 69 gallons and William Hinds and Pat. Slatery at 154 gallons each; a Samuel Fleniken appears twice on the same ledger page. Andrew Jackson's own name appears under Davidson County in the 1798-1799 collections. Women appear too: Martha Dillard and Jane Trotter are among the Washington County distillers listed for 1795-1796.
+The largest Knox County figure belongs to Stephen Byrd, at 245 gallons in 1796-1797. Patrick Stabry follows at 192. David Flemming and David Fleniken were each listed at 176.
+
+Those numbers need care. The state library says the ledger recorded pots or stills, annual production in gallons and tax owed. The society's table has a single column headed "Gallons," and it is filled in only for the first two collection periods. The digitized ledger is the place to check any individual entry. The table also labels its last year "1799-1780," an obvious slip for 1799-1800.
+
+## Andrew Jackson, distiller
+
+The book's best-known taxpayer is Andrew Jackson, who had a whiskey operation at Hunter's Hill outside Nashville before he bought the Hermitage. He appears under Davidson County in the lists for 1798-1799 and 1799-1800, twice in one of them.
+
+He and the collector knew each other well. John Overton had come to Nashville in 1789, lodged with the young Jackson and in 1794 become his partner in land speculation. President George Washington appointed Overton supervisor of revenue for the Tennessee district in 1795 and district inspector the following June.
+
+Overton went on to succeed Jackson on the state's Superior Court in 1804. He was reputed to be one of the richest men in Tennessee. The Tennessee Encyclopedia records that he engaged in the slave trade, and that he helped found Memphis in 1819 on land he owned with Jackson and James Winchester.
+
+## A tax with a rebellion behind it
+
+Congress passed the whiskey excise in 1791 under Washington's administration. Farmers in western Pennsylvania, who found whiskey easier to transport than a bulky corn crop, rose against it in 1794. The revolt failed.
+
+The Tennessee ledger opens soon afterward. It records people who were found and taxed, and it cannot count those who were not. The encyclopedia's history of moonshine says the excise was lifted in 1817 and brought back in 1862.
