@@ -4,7 +4,7 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 
 ## 2026-12-21 (part 18) — Search help, filler trim and more expansions (Claude, cloud session)
 
-Part 17 was merged to main at Matt's request and checked on knoxlore.com. Part 18 is on claude/bold-cori-cis7wt only.
+Parts 17 and 18 were merged to main at Matt's request and checked on knoxlore.com.
 
 **Done**
 - Search suggests the nearest match for a misspelled query; the 404 page suggests stories that match the address. A code review found six problems in these (Enter after a correction returned nothing, among others); fixed and re-tested.
