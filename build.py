@@ -17,6 +17,7 @@ local_images=json.loads((ED/'local-images.json').read_text()) if (ED/'local-imag
 local_by_path={r['path']:r for r in local_images.values()}
 image_meta=json.loads((ED/'image-meta.json').read_text()) if (ED/'image-meta.json').exists() else {}
 import thumbs
+from typography import curl,curl_html
 small=thumbs.make(local_images.values())
 def auto_size(fname,size):
   w=(image_meta.get(fname.replace(' ','_')) or {}).get('w') or 0
@@ -150,7 +151,7 @@ def page(path,title,desc,body,extra='',schema=None):
   _bc=schema.pop('breadcrumb'); schema.pop('@context',None); schema={'@context':'https://schema.org','@graph':[schema,_bc]}
  js=json.dumps(schema or page_schema(path,title,desc,canon,body),ensure_ascii=False).replace('<','\\u003c')
  out=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{E(meta_title)}</title><meta name="description" content="{E(meta_desc,quote=True)}"><link rel="alternate" type="application/rss+xml" title="KnoxLore" href="/feed.xml"><link rel="canonical" href="{canon}"><meta name="theme-color" content="#13261f"><script>{THEME_JS}</script><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><meta property="og:title" content="{E(title,quote=True)}"><meta property="og:description" content="{E(meta_desc,quote=True)}"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="KnoxLore"><meta property="og:type" content="{'article' if story_key else 'website'}"><meta property="og:locale" content="en_US">{share_tags}<link rel="preload" href="/assets/fonts/caslon-display.woff2" as="font" type="font/woff2" crossorigin>{font_text}<link rel="stylesheet" href="/assets/style-v11.css?v={ver("style-v11.css")}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><script type="application/ld+json">{js}</script>{extra}</head><body><a class="skip" href="#main">Skip to content</a><header><div class="shell"><div class="mast"><a class="brand" href="/">Knox<span>Lore</span><small>Knoxville, Tennessee</small></a><nav class="primary-nav" aria-label="Main navigation">{nav}</nav></div></div></header><main id="main">{body}</main><footer><div class="shell footgrid"><div class="footbrand"><strong>KnoxLore</strong><p>The history, legends and lost places of Knoxville and East Tennessee. Please respect private property.</p><p class="footnetwork">A project of <a href="https://nolmg.com/">NOL Media Group</a><br>Also explore <a href="https://knoxbeat.com/">KnoxBeat.com</a></p></div><nav class="footnav" aria-label="Stories"><h2>Stories</h2>{''.join(f'<a href="/{_p}/">{E(_c)}</a>' for _c,_p in paths.items())}</nav><nav class="footnav" aria-label="Explore"><h2>Explore</h2><a href="/archive/">Search the archive</a><a href="/map/">Map</a><a href="/timeline/">Timeline</a><a href="/decades/">Decades</a><a href="/gallery/">Photographs</a><a href="/guides/">Reading guides</a><a href="/short-history/">A short history</a><a href="/questions/">Common questions</a><a href="/saved/">Saved stories</a></nav><nav class="footnav" aria-label="About"><h2>KnoxLore</h2><a href="/about/">About</a><a href="/editorial-standards/">Editorial standards</a><a href="/sources/">Sources &amp; credits</a><a href="/submit/">Tell us something</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms &amp; copyright</a></nav><div class="footbase"><button type="button" class="theme-toggle" hidden></button></div></div></footer><script src="/assets/app-v11.js?v={ver("app-v11.js")}" defer></script><script src="/assets/explore-v10.js?v={ver("explore-v10.js")}" defer></script></body></html>'''
- dest=SITE/path.strip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(out)
+ dest=SITE/path.strip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(curl_html(out))
 def badge(t):
  cl={'Documented':'documented','Disputed':'disputed','Legend/Unverified':'legend'}[t['confidence']]
  return f'<span class="badge {cl}">{E(t["confidence"])}</span>'
@@ -292,7 +293,7 @@ for t in T:
 # Compact index behind the header search, saved/history lists and "recently read".
 def _quick(t):
  k=t['slug']; vis=card_visual(t); m=re.search(r'<img src="([^"]+)"',vis)
- return [k,t['title'],t['section'],t['year'],t['confidence'],max(1,math.ceil(length(t)/200)),html.unescape(m.group(1)) if m else '',t['summary']]
+ return [k,curl(t['title'])[0],t['section'],t['year'],t['confidence'],max(1,math.ceil(length(t)/200)),html.unescape(m.group(1)) if m else '',curl(t['summary'])[0]]
 # Search names: the phrases that link to a story, plus editorial/search-aliases.tsv.
 _names={}
 for _p,_s in _AUTO.items(): _names.setdefault(_s,[]).append(_norm(_p))

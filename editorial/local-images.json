@@ -5445,5 +5445,71 @@
         "modifications": "Downscaled from the 729px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "tusculum-greeneville-colleges": {
+    "path": "/assets/photos/tusculum-greeneville-colleges.webp",
+    "width": 952,
+    "height": 691,
+    "bytes": 114054,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Historic American Buildings Survey, creator",
+    "source": "https://www.loc.gov/item/tn0119/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0100/tn0119/photos/153194pv.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0100/tn0119/photos/153194pv.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tusculum-greeneville-colleges-640.webp",
+        "width": 640,
+        "height": 465,
+        "bytes": 56016,
+        "modifications": "Downscaled from the 952px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "samuel-doak": {
+    "path": "/assets/photos/samuel-doak.webp",
+    "width": 963,
+    "height": 692,
+    "bytes": 98004,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Historic American Buildings Survey, creator",
+    "source": "https://www.loc.gov/item/tn0053/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0000/tn0053/photos/153189pv.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0000/tn0053/photos/153189pv.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/samuel-doak-640.webp",
+        "width": 640,
+        "height": 460,
+        "bytes": 48794,
+        "modifications": "Downscaled from the 963px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "watauga-association": {
+    "path": "/assets/photos/watauga-association.webp",
+    "width": 891,
+    "height": 680,
+    "bytes": 75094,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Historic American Buildings Survey, creator",
+    "source": "https://www.loc.gov/item/tn0007/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0000/tn0007/sheet/00005v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0000/tn0007/sheet/00005v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/watauga-association-640.webp",
+        "width": 640,
+        "height": 488,
+        "bytes": 35894,
+        "modifications": "Downscaled from the 891px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }
