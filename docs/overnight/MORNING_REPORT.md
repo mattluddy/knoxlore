@@ -1,8 +1,6 @@
 # Morning report, December 22, 2026
 
-**Status: finished on the branch, not live.** knoxlore.com still shows last night's version. Merging `claude/bold-cori-cis7wt` into `main` publishes everything here in about two minutes.
-
-**Look first:** Cloudflare has built this branch as a preview at https://claude-bold-cori-cis7wt.knoxlore-r3c.pages.dev. Anyone with the link can open it. Do not judge the forms there; test those after publishing.
+**Status: live.** Published to knoxlore.com on December 22 at 6:32 AM ET (commit `1d7214c9`) after Matt's go-ahead. Sections below that say "not live" were written before that. No real form message has been sent yet, so inbox delivery is still unverified.
 
 ## 1. Executive summary
 KnoxLore went from an archive of short research notes toward a publication people can read for pleasure. 486 of the 711 existing stories were mostly rewritten, 38 new stories were added, and the text grew from 437,676 to 560,039 words. The site has a new design, a rebuilt story map, a short history of the city, revised reading guides, and forms built to email you once deployed. No page was removed and no address changed.
