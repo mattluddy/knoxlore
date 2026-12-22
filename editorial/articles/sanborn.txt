@@ -1,27 +1,39 @@
-Sanborn fire insurance maps reveal a different Knoxville from panoramic views and postcards. They were made to help insurers assess the characteristics of buildings and hazards, not primarily to entertain or advertise the city.
+On a Sanborn map, a brick building is red and a wooden one is yellow. Stone and concrete block are blue. Gray means metal. The colors told an insurance clerk who had never seen Knoxville which of its buildings would burn, and how quickly the fire might reach the one next door.
 
-## Where the maps came from
+The maps outlived the clerks. They are now among the best records of a downtown that has been rebuilt several times over.
 
-The Sanborn Map Company gave its own account in a booklet, Description and Utilization of the Sanborn Map, which the Internet Archive dates to 1953. The company traced American fire insurance mapping to New York in the 1850s. It said that in 1866 D. A. Sanborn, a civil engineer from Somerville, Massachusetts, was employed to map certain towns in Tennessee, and that he established his own insurance map business in New York that same year. The booklet does not name those towns.
+## A Tennessee beginning
 
-The company described its primary object as picturing buildings to scale, so that even a reader unfamiliar with the city could understand the buildings, how they were used and what surrounded them.
+The company's own history gives Tennessee a place in its founding. In 1866, according to a booklet the firm issued in the 1950s, an insurance manager named J.B. Bennett hired D.A. Sanborn, a civil engineer from Somerville, Massachusetts, to map certain towns in the state. The booklet does not say which ones. The work persuaded Sanborn that every insurer could use such maps, and he set up his own bureau in New York that same year.
 
-## Read the symbols
+He was not the first in the field. William Perris had published insurance maps of New York City in 1852. But Sanborn's firm eventually absorbed the competition, and by the time of the booklet it claimed maps of every town in the country with 2,000 people or more.
 
-A Sanborn sheet may distinguish buildings by construction material, footprint, use or number of stories. Symbols and abbreviations vary by edition. The legend of the particular volume is the best guide to interpreting those details.
+## What the sheets show
 
-The company's booklet shows what a key can cover: building materials such as frame, brick, stone and iron; wall thickness in inches; fire walls, elevators, chimneys and window openings; and fire protection such as automatic sprinklers, hydrants and water pipes. It also notes that where two house numbers appear, the one nearest the building is the official or posted number and the one farther out is the old number. That detail matters when an address has changed.
+Each building is drawn to scale. Color gives the basic material, and notes and symbols add the number of stories, the thickness of walls, the roof covering, elevators, chimneys, hydrants, water pipes and sprinklers.
 
-## Compare dates
+Where a building carries two street numbers, the one nearest it is the official number and the one farther out is the old one. That small rule can save a researcher from hunting for the wrong address.
 
-An old map documents the period when its survey was prepared, with some editions receiving later revisions. A building might be marked on successive maps under different names or uses. A map does not necessarily show who owned a property, so compare directories and deeds when a story depends on occupants.
+The company kept its maps current by mailing out correction slips, which subscribers attached to their sheets. A surviving volume may therefore show a building that did not exist when the map was first printed.
 
-## Research Knoxville
+## Knoxville in five frames
 
-The Library of Congress provides public-domain Knoxville map volumes, including editions from the late nineteenth century and 1917. The 1917 volume is a particularly extensive resource for studying the city's urban development.
+In 2015 Joseph Ryan Roberts, a geography student at the University of Tennessee, turned five sets of Knoxville sheets into three-dimensional models. The dates were 1884, 1890, 1903, 1924 and 1950.
 
-These maps are valuable tools for studying lost hotels, theaters, commercial buildings and former industrial districts. They can sometimes help distinguish between a proposed location and a documented former structure. They are not permission to enter any property.
+The first set mapped only the eastern half of the business district, because the rest was too thinly built to bother with. In 1903 the lots on Gay Street were small and tightly packed, two-thirds of them under 2,800 square feet. The largest buildings were wholesale houses at the north end.
 
-The maps have also supported academic work on Knoxville. For a 2015 University of Tennessee thesis in geography, Joseph Ryan Roberts turned five Sanborn maps of the central business district, dating from between 1884 and 1950, into three-dimensional models to study how downtown changed. The thesis is available through TRACE, the university's online repository.
+By 1924 the city had grown upward. Steel framing reached Knoxville in 1907 with the seven-story Arnstein Building. The Burwell, the Holston Bank tower and the Farragut Hotel followed on three corners of a single intersection, and those three accounted for 14 percent of all the building volume added downtown between 1903 and 1924.
 
-For house history, the Knoxville History Project points out that Sanborn maps, especially those from about 1880 to 1940, can offer information on construction materials, outbuildings, changes to a house and neighboring structures.
+The 1950 sheets show the reverse. Homes had all but vanished from the center, surviving only at the fringes, and more land had been given over to cars.
+
+## Where the maps go quiet
+
+Roberts also listed what the sheets leave out. In a tall building they often give the use of the ground floor and not the ones above, unless something upstairs was a fire hazard. They rarely say when a building went up. Vacant ground was poorly labeled on the early editions, and thinly settled areas were skipped.
+
+Nor do they name owners as a rule. For that, deeds and city directories are needed.
+
+They can still settle an argument. The Knoxville History Project used the 1890 map to show the East Tennessee Brewing plant beside the tracks in Mechanicsville. It also recommends the maps to anyone tracing the past of a house, particularly from about 1880 to 1940, since they record outbuildings, neighbors and alterations.
+
+## Finding them
+
+The Library of Congress has put Knoxville volumes online, including late 19th-century editions and a large one from 1917. The University of Tennessee's digital library holds sheets as well, and Roberts's thesis can be read free through the university's TRACE archive.

@@ -102,7 +102,21 @@ def fill_heading_gap(body):
  return body[:at]+'<h2 class="sr-only">'+LIST_LABELS[best.group(1)]+'</h2>'+body[at:]
 def ver(name): return hashlib.md5((SITE/'assets'/name).read_bytes()).hexdigest()[:8]
 THEME_JS='try{var t=localStorage.getItem("knoxlore-theme");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.dataset.theme="dark"}catch(e){}'
+PAGE_META={r[0]:(r[1],r[2]) for r in (l.split('|') for l in (ED/'page-meta.tsv').read_text().split('\n') if l)}
+def page_schema(path,title,desc,canon,body):
+ """Collection pages say what they are, where they sit, and which stories they link to, in page order."""
+ parts=[x for x in path.split('/') if x]
+ crumbs=[('Home','/')]+([({'guides':'Reading guides','decades':'Decades','lists':'Lists'}.get(parts[0],title),'/'+parts[0]+'/')] if len(parts)>1 else [])+[(title,path)]
+ main=re.findall(r'<a href="/stories/([a-z0-9-]+)/"',body); seen=[]
+ for k in main:
+  if k in by and k not in seen: seen.append(k)
+ node={'@type':'CollectionPage' if len(seen)>=3 else 'WebPage','@id':canon,'name':title,'description':desc,'url':canon,'inLanguage':'en-US','isPartOf':{'@id':D+'/#website'},'publisher':{'@id':D+'/#org'}}
+ if len(seen)>=3: node['mainEntity']={'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i,'url':D+'/stories/'+k+'/','name':by[k]['title']} for i,k in enumerate(seen[:30],1)]}
+ graph=[node]
+ if parts: graph.append({'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i,'name':n,'item':D+u} for i,(n,u) in enumerate(crumbs,1)]})
+ return {'@context':'https://schema.org','@graph':graph}
 def page(path,title,desc,body,extra='',schema=None):
+ if path in PAGE_META: title,desc=PAGE_META[path][0] or title,PAGE_META[path][1] or desc
  canon=D+path; urls.append(canon)
  body=fill_heading_gap(body)
  story_key=path.split('/')[2] if path.startswith('/stories/') else None
@@ -131,7 +145,9 @@ def page(path,title,desc,body,extra='',schema=None):
   return x if len(x)<=n else x[:n-1].rsplit(' ',1)[0].rstrip(' ,;:-–—')+'…'
  meta_title=(title if len(title)+11<=70 else _clip(title,59))+' | KnoxLore'
  meta_desc=_clip(desc,160)
- js=json.dumps(schema or {'@context':'https://schema.org','@type':'WebPage','name':title,'description':desc,'url':canon},ensure_ascii=False).replace('<','\\u003c')
+ if schema and schema.get('@type')=='Article' and 'breadcrumb' in schema:
+  _bc=schema.pop('breadcrumb'); schema.pop('@context',None); schema={'@context':'https://schema.org','@graph':[schema,_bc]}
+ js=json.dumps(schema or page_schema(path,title,desc,canon,body),ensure_ascii=False).replace('<','\\u003c')
  out=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{E(meta_title)}</title><meta name="description" content="{E(meta_desc,quote=True)}"><link rel="canonical" href="{canon}"><meta name="theme-color" content="#13261f"><script>{THEME_JS}</script><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><meta property="og:title" content="{E(title,quote=True)}"><meta property="og:description" content="{E(meta_desc,quote=True)}"><meta property="og:url" content="{canon}"><meta property="og:site_name" content="KnoxLore"><meta property="og:type" content="{'article' if story_key else 'website'}"><meta property="og:locale" content="en_US">{share_tags}<link rel="preload" href="/assets/fonts/caslon-display.woff2" as="font" type="font/woff2" crossorigin>{font_text}<link rel="stylesheet" href="/assets/style-v11.css?v={ver("style-v11.css")}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><script type="application/ld+json">{js}</script>{extra}</head><body><a class="skip" href="#main">Skip to content</a><header><div class="shell"><div class="mast"><a class="brand" href="/">Knox<span>Lore</span><small>Knoxville, Tennessee</small></a><nav class="primary-nav" aria-label="Main navigation">{nav}</nav></div></div></header><main id="main">{body}</main><footer><div class="shell footgrid"><div class="footbrand"><strong>KnoxLore</strong><p>The history, legends and lost places of Knoxville and East Tennessee. Please respect private property.</p><p class="footnetwork">A project of <a href="https://nolmg.com/">NOL Media Group</a><br>Also explore <a href="https://knoxbeat.com/">KnoxBeat.com</a></p></div><nav class="footnav" aria-label="Stories"><h2>Stories</h2>{''.join(f'<a href="/{_p}/">{E(_c)}</a>' for _c,_p in paths.items())}</nav><nav class="footnav" aria-label="Explore"><h2>Explore</h2><a href="/archive/">Search the archive</a><a href="/map/">Map</a><a href="/timeline/">Timeline</a><a href="/decades/">Decades</a><a href="/gallery/">Photographs</a><a href="/guides/">Reading guides</a><a href="/saved/">Saved stories</a></nav><nav class="footnav" aria-label="About"><h2>KnoxLore</h2><a href="/about/">About</a><a href="/editorial-standards/">Editorial standards</a><a href="/sources/">Sources &amp; credits</a><a href="/submit/">Tell us something</a><a href="/contact/">Contact</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms &amp; copyright</a></nav><div class="footbase"><button type="button" class="theme-toggle" hidden></button></div></div></footer><script src="/assets/app-v11.js?v={ver("app-v11.js")}" defer></script><script src="/assets/explore-v10.js?v={ver("explore-v10.js")}" defer></script></body></html>'''
  dest=SITE/path.strip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(out)
 def badge(t):

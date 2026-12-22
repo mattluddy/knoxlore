@@ -59,7 +59,7 @@ for slug,title,desc,items in lists:
   rows+=f'<article><div><p class="list-number">{i:02d} / {len(items):02d}</p>{badge(t)}<h2>{storylink(k)}</h2><p>{E(note)}</p><p>{E(t["summary"])}</p><a href="/stories/{k}/">Read the story &amp; sources ↗</a></div>{photo(key,href="/stories/"+k+"/") if key else ""}</article>'
  guide_ids=list(dict.fromkeys(guide_for[k][1] for k,_ in items))[:3]
  body='<p><a href="/lists/">← All reading lists</a></p>'+md(list_intro[slug])+'<div class="reading-list">'+rows+'</div><section class="section"><h2>Read the wider historical context</h2>'+guide_list([g for g in reading_guides if g[1] in guide_ids])+'<p><a href="/lists/">Browse all reading lists ↗</a></p></section>'
- page('/lists/'+slug+'/',title+' — Knoxville',desc,shell(title,desc,body),schema={'@context':'https://schema.org','@type':'ItemList','name':title,'description':desc,'itemListElement':[{'@type':'ListItem','position':i,'url':D+'/stories/'+k+'/','name':by[k]['title']} for i,(k,n) in enumerate(items,1)]})
+ page('/lists/'+slug+'/',title,desc,shell(title,desc,body))
 
 # Reading-list trail navigation on story pages: membership, previous and next within each list.
 _trail={}
