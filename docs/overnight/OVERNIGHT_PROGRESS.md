@@ -11,3 +11,10 @@
 - Search: "worlds fair", "gay st", "trains", "oakridge" and "market house fire" now find the right story; article words are searched when titles find little.
 - Story-page layout shift 0.045 to 0. Lighthouse mobile (local): home 99, story 100, timeline 100, archive 99; other categories 100.
 - Timeline reserves the right height for each decade, so the scrollbar no longer jumps.
+
+## 01:33 to 03:42
+- Usage limit reached; all work was saved. Resumed 03:42.
+## 03:42 to 03:55
+- Short history of Knoxville and a common-questions page (24 answers). Checking the drafts against our own stories corrected five claims before publication.
+- Market Square and Underground Gay Street fully rewritten.
+- Eleven feature pages re-curated from the whole archive (for example Forgotten towns 9 to 26 stories, Vintage 7 to 35); walks went from five thin ones to seven.
