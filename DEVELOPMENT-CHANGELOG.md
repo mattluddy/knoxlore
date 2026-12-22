@@ -10,8 +10,9 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 - Archive, category, latest and photo lists load in steps; filters are kept in the URL. Saved and history lists render from the index (saved page 1.2 MB to 8 KB).
 - Timeline grouped by decade with a jump bar; dark theme with a footer switch; home-screen icons and web manifest; breadcrumb data; back-to-top; "Pick up where you left off".
 - Fixed: Topics and Explore menus were clipped and invisible on phones (predated this session).
-- 89 stories grew; article text 423,323 to 435,453 words. Longer introductions on category, decade, region, reading-list and reading-guide pages.
+- About 90 stories grew or had sources replaced; article text 423,323 to 435,876 words. Longer introductions on category, decade, region, reading-list and reading-guide pages.
 - Independent spot fact-checks of the new text; their corrections are applied.
+- Removed every Wikipedia mention and link from article files and the catalog. Claims were re-attributed to a fetched source or cut.
 - A code review found and we fixed: the search window's full-text link, filters not reapplying after Back, a crash on corrupted stored visits (explore-v10.js), Ctrl+K with Caps Lock, Escape in the search box.
 
 **Verified (actually run)**
@@ -20,7 +21,8 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 - Not tested: real phones, Safari, Firefox, a screen reader. Fact-checks were samples and targeted searches, not a full read.
 
 **Open**
-- 29 article files still name Wikipedia and 23 catalog rows still link to it; replace or cut.
+- Some claims cut with Wikipedia may be true and worth restoring from a source that could not be fetched (for example the date of Bobby Cain's fellow Clinton 12 member Allen's death in clinton-twelve).
+- Sources differ and need an owner check: George Masa's cause of death; the Watauga negotiator's name; the Moses School origin; John Sevier's congressional terms; a date in staubs. Horace Kephart's birth date rests on NCpedia alone, not re-fetched.
 - Many stories under about 600 words remain; several hosts were blocked (see blocked-source notes in earlier parts).
 
 ## 2026-12-21 (part 16) — Launch update (Claude, cloud session)
