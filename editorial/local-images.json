@@ -6717,5 +6717,726 @@
         "modifications": "Downscaled from the 940px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "courthouse-2008": {
+    "path": "/assets/photos/courthouse-2008.webp",
+    "width": 1280,
+    "height": 918,
+    "bytes": 194098,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Knox-county-courthouse-tn3.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Knox-county-courthouse-tn3.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Knox-county-courthouse-tn3.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/courthouse-2008-640.webp",
+        "width": 640,
+        "height": 459,
+        "bytes": 43862,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "parson-brownlow": {
+    "path": "/assets/photos/parson-brownlow.webp",
+    "width": 768,
+    "height": 992,
+    "bytes": 64808,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/item/2017893832/",
+    "artist": "Brady-Handy photograph collection, Library of Congress",
+    "source": "https://www.loc.gov/item/2017893832/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cwpbh/00100/00157v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cwpbh/00100/00157v.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/parson-brownlow-640.webp",
+        "width": 640,
+        "height": 827,
+        "bytes": 45856,
+        "modifications": "Downscaled from the 768px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "aloha-oe-ceremony": {
+    "path": "/assets/photos/aloha-oe-ceremony.webp",
+    "width": 1280,
+    "height": 736,
+    "bytes": 138590,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Nightryder84",
+    "source": "https://commons.wikimedia.org/wiki/File:Ayres_Hall_abree.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/51/Ayres_Hall_abree.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/51/Ayres_Hall_abree.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/aloha-oe-ceremony-640.webp",
+        "width": 640,
+        "height": 368,
+        "bytes": 34798,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "boyd-harvey-house": {
+    "path": "/assets/photos/boyd-harvey-house.webp",
+    "width": 1280,
+    "height": 853,
+    "bytes": 256430,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "JGTeacher",
+    "source": "https://commons.wikimedia.org/wiki/File:Boyd-Harvey_House_Side_View_of_Entryway.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Boyd-Harvey_House_Side_View_of_Entryway.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Boyd-Harvey_House_Side_View_of_Entryway.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/boyd-harvey-house-640.webp",
+        "width": 640,
+        "height": 426,
+        "bytes": 80370,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "brushy-mountain-penitentiary": {
+    "path": "/assets/photos/brushy-mountain-penitentiary.webp",
+    "width": 1267,
+    "height": 951,
+    "bytes": 180938,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "Michael Hodge",
+    "source": "https://commons.wikimedia.org/wiki/File:Brushy_Mountain_State_Prison.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Brushy_Mountain_State_Prison.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Brushy_Mountain_State_Prison.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/brushy-mountain-penitentiary-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 50740,
+        "modifications": "Downscaled from the 1267px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "carmichael-inn": {
+    "path": "/assets/photos/carmichael-inn.webp",
+    "width": 1280,
+    "height": 894,
+    "bytes": 109058,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Carmichael-inn-lenoir-city-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Carmichael-inn-lenoir-city-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Carmichael-inn-lenoir-city-tn1.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/carmichael-inn-640.webp",
+        "width": 640,
+        "height": 447,
+        "bytes": 34550,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "chesterfield-mascot": {
+    "path": "/assets/photos/chesterfield-mascot.webp",
+    "width": 1280,
+    "height": 864,
+    "bytes": 238350,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Chesterfield-knox-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Chesterfield-knox-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Chesterfield-knox-tn1.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/chesterfield-mascot-640.webp",
+        "width": 640,
+        "height": 432,
+        "bytes": 73344,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "civic-coliseum": {
+    "path": "/assets/photos/civic-coliseum.webp",
+    "width": 1267,
+    "height": 951,
+    "bytes": 169128,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Walker Kinsler",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville_Civic_Coliseum.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/64/Knoxville_Civic_Coliseum.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/64/Knoxville_Civic_Coliseum.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/civic-coliseum-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 45734,
+        "modifications": "Downscaled from the 1267px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "daniel-house": {
+    "path": "/assets/photos/daniel-house.webp",
+    "width": 1280,
+    "height": 625,
+    "bytes": 200366,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Daniel-house-south-knox-tn1.JPG",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/30/Daniel-house-south-knox-tn1.JPG",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/30/Daniel-house-south-knox-tn1.JPG",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/daniel-house-640.webp",
+        "width": 640,
+        "height": 312,
+        "bytes": 59790,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "oliver-perry-temple": {
+    "path": "/assets/photos/oliver-perry-temple.webp",
+    "width": 682,
+    "height": 992,
+    "bytes": 133508,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown photographer; portrait first published 1912",
+    "source": "https://commons.wikimedia.org/wiki/File:Oliver-perry-temple-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/91/Oliver-perry-temple-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/91/Oliver-perry-temple-tn1.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": []
+  },
+  "pressmens-home": {
+    "path": "/assets/photos/pressmens-home.webp",
+    "width": 1280,
+    "height": 904,
+    "bytes": 81656,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Martha Hagedorn (National Register nomination photograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:Pressmen%27s_Home_mall_1985.png",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Pressmen%27s_Home_mall_1985.png",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Pressmen%27s_Home_mall_1985.png",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/pressmens-home-640.webp",
+        "width": 640,
+        "height": 452,
+        "bytes": 32118,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "rocky-top-song": {
+    "path": "/assets/photos/rocky-top-song.webp",
+    "width": 1280,
+    "height": 820,
+    "bytes": 449994,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "W. M. Cline Co., publisher; Tichnor Bros.; Boston Public Library",
+    "source": "https://commons.wikimedia.org/wiki/File:The_new_Gatlinburg_Inn%2C_Gatlinburg%2C_Tenn.%2C_entrance_to_Great_Smoky_Mountains_National_Park_%2869375%29.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_new_Gatlinburg_Inn%2C_Gatlinburg%2C_Tenn.%2C_entrance_to_Great_Smoky_Mountains_National_Park_%2869375%29.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/0f/The_new_Gatlinburg_Inn%2C_Gatlinburg%2C_Tenn.%2C_entrance_to_Great_Smoky_Mountains_National_Park_%2869375%29.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/rocky-top-song-640.webp",
+        "width": 640,
+        "height": 410,
+        "bytes": 78790,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "obed-river-and-nemo-bridge": {
+    "path": "/assets/photos/obed-river-and-nemo-bridge.webp",
+    "width": 1267,
+    "height": 950,
+    "bytes": 414212,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Nemo-bridge-emory-river-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Nemo-bridge-emory-river-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Nemo-bridge-emory-river-tn1.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/obed-river-and-nemo-bridge-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 112796,
+        "modifications": "Downscaled from the 1267px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sharps-ridge": {
+    "path": "/assets/photos/sharps-ridge.webp",
+    "width": 1280,
+    "height": 688,
+    "bytes": 110792,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville-from-sharps-ridge-tn2.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Knoxville-from-sharps-ridge-tn2.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Knoxville-from-sharps-ridge-tn2.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sharps-ridge-640.webp",
+        "width": 640,
+        "height": 344,
+        "bytes": 25098,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lloyd-branson": {
+    "path": "/assets/photos/lloyd-branson.webp",
+    "width": 1280,
+    "height": 638,
+    "bytes": 192090,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lloyd Branson (painter), 1915; reproduction published 1921",
+    "source": "https://commons.wikimedia.org/wiki/File:Gathering-of-overmountain-men-branson-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Gathering-of-overmountain-men-branson-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Gathering-of-overmountain-men-branson-tn1.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lloyd-branson-640.webp",
+        "width": 640,
+        "height": 319,
+        "bytes": 54612,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "union-monument-1900s": {
+    "path": "/assets/photos/union-monument-1900s.webp",
+    "width": 780,
+    "height": 992,
+    "bytes": 75848,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/item/2016803203/",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016803203/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10879v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10879v.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/union-monument-1900s-640.webp",
+        "width": 640,
+        "height": 814,
+        "bytes": 46070,
+        "modifications": "Downscaled from the 780px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "union-monument-2010": {
+    "path": "/assets/photos/union-monument-2010.webp",
+    "width": 1267,
+    "height": 950,
+    "bytes": 185998,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville-union-soldier-monument-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Knoxville-union-soldier-monument-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Knoxville-union-soldier-monument-tn1.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/union-monument-2010-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 50912,
+        "modifications": "Downscaled from the 1267px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "southern-terminal-2010": {
+    "path": "/assets/photos/southern-terminal-2010.webp",
+    "width": 1278,
+    "height": 943,
+    "bytes": 207474,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville-southern-terminal-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Knoxville-southern-terminal-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Knoxville-southern-terminal-tn1.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/southern-terminal-2010-640.webp",
+        "width": 640,
+        "height": 472,
+        "bytes": 55600,
+        "modifications": "Downscaled from the 1278px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "coal-creek-museum": {
+    "path": "/assets/photos/coal-creek-museum.webp",
+    "width": 1024,
+    "height": 716,
+    "bytes": 89134,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/item/2018676200/",
+    "artist": "Lewis Wickes Hine (National Child Labor Committee)",
+    "source": "https://www.loc.gov/item/2018676200/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/nclc/01100/01105v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/nclc/01100/01105v.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/coal-creek-museum-640.webp",
+        "width": 640,
+        "height": 448,
+        "bytes": 40550,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "st-johns-1903": {
+    "path": "/assets/photos/st-johns-1903.webp",
+    "width": 1024,
+    "height": 808,
+    "bytes": 152970,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/item/2016799619/",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016799619/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10876v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10876v.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/st-johns-1903-640.webp",
+        "width": 640,
+        "height": 505,
+        "bytes": 53678,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "st-johns-2008": {
+    "path": "/assets/photos/st-johns-2008.webp",
+    "width": 1174,
+    "height": 992,
+    "bytes": 144630,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:St-johns-cathedral-knoxville-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/69/St-johns-cathedral-knoxville-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/69/St-johns-cathedral-knoxville-tn1.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/st-johns-2008-640.webp",
+        "width": 640,
+        "height": 541,
+        "bytes": 55274,
+        "modifications": "Downscaled from the 1174px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "brownie-mcghee": {
+    "path": "/assets/photos/brownie-mcghee.webp",
+    "width": 920,
+    "height": 992,
+    "bytes": 66800,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "artist": "Salem State Archives",
+    "source": "https://commons.wikimedia.org/wiki/File:Sonny_Terry_and_Brownie_McGhee%2C_1964.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sonny_Terry_and_Brownie_McGhee%2C_1964.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sonny_Terry_and_Brownie_McGhee%2C_1964.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/brownie-mcghee-640.webp",
+        "width": 640,
+        "height": 690,
+        "bytes": 35104,
+        "modifications": "Downscaled from the 920px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "kingsport-model-city": {
+    "path": "/assets/photos/kingsport-model-city.webp",
+    "width": 1280,
+    "height": 854,
+    "bytes": 142716,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "AppalachianCentrist",
+    "source": "https://commons.wikimedia.org/wiki/File:Broad_Street%2C_Downtown_Kingsport%2C_TN.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Broad_Street%2C_Downtown_Kingsport%2C_TN.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Broad_Street%2C_Downtown_Kingsport%2C_TN.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/kingsport-model-city-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 25052,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "armistice-day-knoxville": {
+    "path": "/assets/photos/gay-street.webp",
+    "width": 952,
+    "height": 734,
+    "bytes": 177636,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://commons.wikimedia.org/wiki/File:Gay-street-knoxville-1900s-tn4.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gay-street-knoxville-1900s-tn4.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gay-street-knoxville-1900s-tn4.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "gay-street"
+  },
+  "christmas-1914": {
+    "path": "/assets/photos/market.webp",
+    "width": 831,
+    "height": 569,
+    "bytes": 60672,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unsigned photograph",
+    "source": "https://commons.wikimedia.org/wiki/File:Old-market-house-knoxville-1919.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/03/Old-market-house-knoxville-1919.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/03/Old-market-house-knoxville-1919.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "market"
+  },
+  "christmas-1915": {
+    "path": "/assets/photos/market.webp",
+    "width": 831,
+    "height": 569,
+    "bytes": 60672,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unsigned photograph",
+    "source": "https://commons.wikimedia.org/wiki/File:Old-market-house-knoxville-1919.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/03/Old-market-house-knoxville-1919.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/03/Old-market-house-knoxville-1919.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "market"
+  },
+  "christmas-1916": {
+    "path": "/assets/photos/gay-street.webp",
+    "width": 952,
+    "height": 734,
+    "bytes": 177636,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://commons.wikimedia.org/wiki/File:Gay-street-knoxville-1900s-tn4.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gay-street-knoxville-1900s-tn4.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gay-street-knoxville-1900s-tn4.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "gay-street"
+  },
+  "christmas-1918": {
+    "path": "/assets/photos/gay-union.webp",
+    "width": 955,
+    "height": 754,
+    "bytes": 121866,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville-gay-street-1900s.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Knoxville-gay-street-1900s.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Knoxville-gay-street-1900s.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "gay-union"
+  },
+  "christmas-1921": {
+    "path": "/assets/photos/market-vendor1.webp",
+    "width": 960,
+    "height": 1014,
+    "bytes": 86640,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Barbara Wright",
+    "source": "https://commons.wikimedia.org/wiki/File:Market-square-knoxville-vendor-1941-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Market-square-knoxville-vendor-1941-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Market-square-knoxville-vendor-1941-tn1.jpg/960px-Market-square-knoxville-vendor-1941-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "market-vendor1"
+  },
+  "chapman-highway-holiday-inn": {
+    "path": "/assets/photos/market.webp",
+    "width": 831,
+    "height": 569,
+    "bytes": 60672,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unsigned photograph",
+    "source": "https://commons.wikimedia.org/wiki/File:Old-market-house-knoxville-1919.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/03/Old-market-house-knoxville-1919.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/03/Old-market-house-knoxville-1919.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "market"
+  },
+  "hank-williams-last-night": {
+    "path": "/assets/photos/andrew-johnson.webp",
+    "width": 498,
+    "height": 520,
+    "bytes": 41184,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Barbara Wright",
+    "source": "https://commons.wikimedia.org/wiki/File:Andrew-johnson-hotel-1941-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/21/Andrew-johnson-hotel-1941-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/21/Andrew-johnson-hotel-1941-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "andrew-johnson"
+  },
+  "knabe-philharmonic-society": {
+    "path": "/assets/photos/staubs.webp",
+    "width": 313,
+    "height": 251,
+    "bytes": 19048,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "H. Wellge (drawing); Beck & Pauli (lithograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:Staub-theatre-knoxville-1886-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Staub-theatre-knoxville-1886-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Staub-theatre-knoxville-1886-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "staubs"
+  },
+  "knoxville-railroad-convention-1836": {
+    "path": "/assets/photos/map1871.webp",
+    "width": 960,
+    "height": 767,
+    "bytes": 221230,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "A. Ruger (drawing), Merchants Lithography Company (lithograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:1-birds-eye-view-knoxville-1871-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/ce/1-birds-eye-view-knoxville-1871-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/1-birds-eye-view-knoxville-1871-tn1.jpg/960px-1-birds-eye-view-knoxville-1871-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/map1871-640.webp",
+        "width": 640,
+        "height": 511,
+        "bytes": 81656,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "map1871"
+  },
+  "l-and-n-depot-1970-reuse-study": {
+    "path": "/assets/photos/l-and-n-station.webp",
+    "width": 1280,
+    "height": 775,
+    "bytes": 202728,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Louisville-and-nashville-station-knoxville-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Louisville-and-nashville-station-knoxville-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Louisville-and-nashville-station-knoxville-tn1.jpg/1280px-Louisville-and-nashville-station-knoxville-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/l-and-n-station-640.webp",
+        "width": 640,
+        "height": 388,
+        "bytes": 53980,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "l-and-n-station"
+  },
+  "market-square-mall": {
+    "path": "/assets/photos/market.webp",
+    "width": 831,
+    "height": 569,
+    "bytes": 60672,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unsigned photograph",
+    "source": "https://commons.wikimedia.org/wiki/File:Old-market-house-knoxville-1919.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/03/Old-market-house-knoxville-1919.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/03/Old-market-house-knoxville-1919.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "market"
+  },
+  "ut-all-sing": {
+    "path": "/assets/photos/alumni-memorial-building.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 321420,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "w_lemay",
+    "source": "https://commons.wikimedia.org/wiki/File:Alumni_Memorial_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/be/Alumni_Memorial_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Alumni_Memorial_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg/1280px-Alumni_Memorial_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/alumni-memorial-building-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 81112,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "alumni-memorial-building"
+  },
+  "barber-mcmurry": {
+    "path": "/assets/photos/church-street-methodist.webp",
+    "width": 960,
+    "height": 773,
+    "bytes": 109754,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Church-street-methodist-knox-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Church-street-methodist-knox-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Church-street-methodist-knox-tn1.jpg/960px-Church-street-methodist-knox-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "church-street-methodist"
   }
 }

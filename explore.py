@@ -48,6 +48,9 @@ pairs=[('Market Square before the second Market House','market1889','market2022'
  ('Blount Mansion','blount','blount2019','The 1934 architectural survey documents the building plan; a later photograph shows its exterior. These are different types of evidence.','blount'),
  ('Post Office and Custom House','mcclung','custom-house','The same building photographed around 1900–1906 and in 2010, from similar corner angles. The street, utility poles and surrounding skyline changed around it.','custom-house'),
  ('Andrew Johnson Hotel','andrew-johnson','v10-photo-032','The hotel tower seen from the south around 1941 and in 2010. The viewpoints differ: the earlier photograph looks up past houses on the hillside below the hotel.','andrew-johnson'),
+ ('Union Army monument, Knoxville National Cemetery','union-monument-1900s','union-monument-2010','The same monument from a similar spot, between 1901 and 1904 and in April 2010. A lightning strike in August 1904 wrecked the monument and its bronze eagle; the rebuilt monument, finished in 1906, has a marble soldier on top.','national-cemetery'),
+ ("St. John's Episcopal Church",'st-johns-1903','st-johns-2008','The church from the corner of Walnut Street and Cumberland Avenue about 1903 and in February 2008, from close to the same angle. The tower and gables survive; the tower now has a red tile roof.','st-johns-cathedral'),
+ ('Southern Railway Terminal','southern-station','southern-terminal-2010','The station in the early 1900s and in April 2010. The later photograph looks down from the Gay Street Viaduct, so the viewpoint is higher, and the clock tower is gone.','southern-station'),
  ('Norris Dam','norris-dam','v10-photo-081','A construction photograph from about 1933–1936 and a later view of the finished dam. The two photographs show different parts of the dam and are not aligned; the date of the later photograph is not recorded.','norris-dam')]
 def credits(k):
  u,a,l,href=image_data(k)
@@ -133,7 +136,7 @@ for _p in _feature_pages():
  if _p['slug'] not in ('streets','neighborhoods'): theme_collections.append((_p['slug'],_p['title'],[k for x in _p['groups'] for k in x[2]]))
 # Museum: browsable evidence carousel alternative, not invented exhibits.
 museum='<section class="section"><h2>Browse the archive by object</h2><div class="map-controls"><label for="museumfilter">Object type</label><select id="museumfilter"><option value="">All objects</option><option>Photograph</option><option>Map or illustration</option><option>Architectural drawing</option></select></div><div class="gallery-grid">'
-for k in list(images)+list(more_images):
+for k in [x for x in list(images)+list(more_images) if x not in REUSED]:
  typ=photo_kind(k)
  museum+=f'<article class="gallery-item" data-object="{E(typ)}">{photo(k)}<p class="small">{typ}</p>'+ (storylink(photo_related(k)) if photo_related(k) in by else '')+'</article>'
 museum+='</div></section><section class="section"><h2>Original document collections</h2><div class="experience-grid">'+''.join(link_card(u,n,'Browse records and collection descriptions.','Open source') for n,u in sources)+'</div></section>'
