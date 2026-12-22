@@ -1,19 +1,33 @@
-A Knoxville company's coal orders reached the U.S. Supreme Court at the turn of the twentieth century. According to the Tennessee Encyclopedia, in Knoxville Iron Company v. Harbison the Court upheld an 1899 Tennessee statute that required store orders and other noncash payments to employees to be redeemed in cash.
+"Let bearer have" so many "bushels of coal and charge to my account." Workers at the Knoxville Iron Company signed slips with those words in 1899, and many then sold them for cash at a loss. The slips led to a United States Supreme Court decision on whether a state could make an employer pay in money.
 
-## Coal orders instead of cash
+## The company
 
-The encyclopedia entry, written by John R. Vile, explains how the company paid its workers. Its roughly two hundred employees were paid in cash on the Saturday of each month nearest the twentieth, for all work done before that month, which kept workers at least twenty days behind in their pay. In the meantime, employees could collect coal orders, valued at twelve cents a bushel, in lieu of cash on any Saturday afternoon.
+The Knoxville Iron Company was incorporated in 1868 with $150,000 in authorized capital and H. S. Chamberlain as president. William Rule's 1900 history of Knoxville says about 200 men worked in the mill, which could turn out 15,000 to 18,000 tons of finished iron a year.
 
-The case began when a licensed securities dealer bought 614 of these coal orders from the company's employees, at eighty-five cents on the dollar, and then tried without success to redeem them with the company.
+It also mined coal in Anderson County. After strikes in 1878 the company brought in convict labor, which it used until 1896. Free miners twice forced the convicts' release, Rule writes, and troops were stationed at the mines for 18 months.
 
-## The company's argument
+## Pay at 85 cents on the dollar
 
-The Knoxville Iron Company challenged what the encyclopedia calls the "script law" as a violation of freedom of contract and a deprivation of the due process guaranteed by the Fourteenth Amendment. Its case was argued by Tennessee's Edward Sanford, who would later sit on the U.S. Supreme Court himself. The chancellor of Knox County, Tennessee's Court of Chancery Appeals and the Tennessee Supreme Court all rejected the company's claims before it appealed to Washington.
+Employees were paid in cash once a month, on the Saturday nearest the twentieth, and only for work done before the month began. That kept the company about 20 days behind. In between, a worker could ask for a coal order. The company set aside Saturday afternoons from one to five to accept them.
 
-Justice George Shiras wrote the seven-to-two majority opinion. Justices David Brewer and Rufus Peckham dissented without recording their reasons. The encyclopedia says Shiras quoted extensively from the Tennessee law and from the Tennessee Supreme Court's opinion. He acknowledged that the law abridged contract rights but noted approvingly that it was not class-based and applied equally to all, and he concluded that it was a legitimate exercise of the state's police powers, equalizing the relationship between employers and employees and promoting peace and good order. He cited three precedents, including Holden v. Hardy, the 1898 Utah case in which the Court had upheld limits on the hours of underground miners.
+About 75 percent of wages went out this way, according to the facts recorded in the Supreme Court's opinion. Some workers used the orders to buy coal. Many of the lowest paid, earning 90 cents to $1.20 a day, sold them "to get money to live on."
 
-## A companion case and a changing view of the Court
+Samuel Harbison, a licensed securities dealer, sent agents to buy the orders. They had been trading at 75 cents on the dollar, and he told his agents to pay 85. He collected 614 of them, worth $1,678. The company would redeem them only in coal.
 
-A companion case, Dayton Coal and Iron Company v. Barton, rejected another challenge to the Tennessee law, this time over a requirement that stores pay cash on demand for store orders issued in lieu of wages. According to the encyclopedia, Shiras rested that second decision on his reasoning in the Knoxville case.
+## The law of 1899
 
-The entry places the decision in a wider debate. Scholars, it says, traditionally described the Fuller Court as a bastion of laissez-faire capitalism, pointing to Lochner v. New York (1905), in which the Court struck down a New York limit on bakers' hours. More recent scholars have argued that this picture was overdrawn and that the Court often upheld state police-power laws, especially when they did not carry a perceived class bias. The encyclopedia says the Knoxville Iron and Dayton Coal and Iron decisions support that newer understanding.
+On March 17, 1899, Tennessee had enacted a law requiring that such orders be redeemable in cash. Harbison sued in Knox County chancery court on June 2. The chancellor awarded him $1,702.66, including interest, and the state's Court of Chancery Appeals and Supreme Court agreed.
+
+The lower courts did not find that the company had forced anyone to take coal. They noted that a worker who refused it simply had to wait for pay. The Tennessee Supreme Court thought the law tended, if only slightly, to place employer and worker "upon equal ground in the matter of wages."
+
+## Seven to two
+
+The company argued that the statute interfered with freedom of contract and took its property without due process under the Fourteenth Amendment. Edward Sanford, a Tennessee lawyer who later became a Supreme Court justice himself, presented its case, according to the Tennessee Encyclopedia.
+
+The justices ruled against the company on October 21, 1901. George Shiras wrote for the majority, quoting the Tennessee court at length. He granted that the law limited the right to contract, but found it a proper use of the state's power to protect peace and good order. It applied to every employer alike. Among his precedents was Holden v. Hardy, the 1898 decision that upheld limits on the hours of underground miners in Utah. David Brewer and Rufus Peckham dissented without giving reasons.
+
+A companion case, Dayton Coal and Iron Company v. Barton, applied the same reasoning to store orders.
+
+## What historians made of it
+
+The Supreme Court of those years is often remembered for Lochner v. New York, the 1905 case that struck down a limit on bakers' hours. In the Tennessee Encyclopedia, John R. Vile points to the Knoxville and Dayton rulings as support for a different view. More recent scholars have argued that the Court often upheld state regulation, particularly when they did not seem to favor one class over another.

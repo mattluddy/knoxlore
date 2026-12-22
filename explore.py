@@ -31,7 +31,13 @@ experiences=[
  ('collections','Special story collections','Browse themed history, lost towns, folklore, and vintage Knoxville.'),
  ('support','Support KnoxLore','Useful ways to help, and how to propose a partnership.')
 ]
-explore_page('explore','Discover Knoxville','An interactive research library and field guide for exploring local history.', '<div class="experience-grid">'+''.join(link_card('/'+s+'/',t,d) for s,t,d in experiences)+'</div>')
+_ways=[('Read',['guides','lists','collections','decades','timeline','neighborhoods','streets','east-tennessee','mystery-files','latest']),
+ ('Look',['gallery','then-now','time-machine','museum','reconstructions','photo-lab','vintage']),
+ ('Go',['map','walks','lore-map','field-journal']),
+ ('Play and take part',['discovery','today','quiz','listen','community','support'])]
+_more={'guides':('Reading guides','Every story, arranged in a sensible order by subject.'),'decades':('Decades','The twentieth century to now, ten years at a time.'),'timeline':('Timeline','Dated stories from the 1700s onward.'),'map':('Story map','Landmarks and vanished buildings, pinned and searchable.'),'vintage':('Vintage Knoxville','Diners, drive-ins, department stores and neon.')}
+_info={s:(t,d) for s,t,d in experiences}|_more
+page('/explore/','Explore Knoxville history: maps, photographs, walks and reading guides','All the ways into the KnoxLore archive: reading guides, historic photographs, a story map, walking tours, a quiz and more.','<div class="shell"><div class="pagehead"><h1>Explore</h1><p>Maps, photographs, walks and reading lists built from the same archive of stories.</p></div>'+''.join(f'<section class="section"><div class="sectionhead"><h2>{E(h)}</h2></div><ul class="ways">'+''.join(f'<li><a href="/{s}/"><strong>{E(_info[s][0])}</strong><span>{E(_info[s][1])}</span></a></li>' for s in ss)+'</ul></section>' for h,ss in _ways)+'</div>')
 pairs=[('Market Square before the second Market House','market1889','market2022','The earlier Market House was replaced before the later building disappeared. The comparison shows the same public square from different viewpoints.','market'),
  ('Market Square','market1941','market2022','The Market House stood in the square before its demolition in 1960. These different viewpoints show the change in use; they are not precisely aligned.','market'),
  ('Gay Street river crossing','gay-bridge','gaybridge2010','The 1886 illustration shows an earlier bridge; the 2010 photograph documents a later crossing and skyline. The illustration is not a photograph.','gay-bridge'),

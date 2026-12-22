@@ -11,9 +11,9 @@ def _when(d):
  m,dd=d.split('-'); return ['January','February','March','April','May','June','July','August','September','October','November','December'][int(m)-1]+' '+str(int(dd))
 def _mins(t): return f'{max(1,math.ceil(length(t)/200))} min read'
 def _lead(t):
- return f'<article class="lead-story">{photo(t["slug"],True).replace(" loading=\"lazy\"","",1)}<p class="eyebrow">{E(t["section"])} · {E(t["year"])}</p><h3><a href="/stories/{t["slug"]}/">{E(t["title"])}</a></h3><p>{E(t["summary"])}</p><p class="readtime">{_mins(t)}</p></article>'
+ return f'<article class="lead-story">{photo(t["slug"],True,sizes="(max-width:900px) 94vw, 650px").replace(" loading=\"lazy\"","",1)}<p class="eyebrow">{E(t["section"])} · {E(t["year"])}</p><h3><a href="/stories/{t["slug"]}/">{E(t["title"])}</a></h3><p>{E(t["summary"])}</p><p class="readtime">{_mins(t)}</p></article>'
 def _brief(t):
- pic=photo(t['slug'],True) if image_data(t['slug']) else ''
+ pic=photo(t['slug'],True,sizes='132px') if image_data(t['slug']) else ''
  return f'<article class="brief{"" if pic else " no-pic"}">{pic}<div><p class="eyebrow">{E(t["section"])}'+(f' · {E(t["year"])}' if t['year'] else '')+f'</p><h3><a href="/stories/{t["slug"]}/">{E(t["title"])}</a></h3><p>{E(t["summary"])}</p></div></article>'
 LEAD='great-fire'; BRIEFS=['oak-ridge-ed-westcott','cal-johnson','walker-sisters','dandridge']
 _front='<div class="frontpage">'+_lead(by[LEAD])+'<div class="briefs">'+''.join(_brief(by[k]) for k in BRIEFS)+'</div></div>'
