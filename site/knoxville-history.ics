@@ -69,6 +69,17 @@ URL:https://knoxlore.com/stories/circle-park/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:01-04-1961-theotis@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240104
+RRULE:FREQ=YEARLY
+SUMMARY:1961: Theotis Robinson Jr.\, Charles Edgar Blair and Willie Mae G
+ illespie began classes as UT's first Black undergraduates.
+DESCRIPTION:https://knoxlore.com/stories/theotis/
+URL:https://knoxlore.com/stories/theotis/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:01-05-1966-haslam-music-center@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240105
@@ -176,6 +187,16 @@ SUMMARY:1869: East Tennessee University\, the future University of Tennes
  see\, became the state's land-grant college.
 DESCRIPTION:https://knoxlore.com/stories/ut-land-grant-knoxville-college/
 URL:https://knoxlore.com/stories/ut-land-grant-knoxville-college/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01-16-1980-town-of-farragut@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240116
+RRULE:FREQ=YEARLY
+SUMMARY:1980: Farragut became an incorporated town with 6\,279 residents.
+DESCRIPTION:https://knoxlore.com/stories/town-of-farragut/
+URL:https://knoxlore.com/stories/town-of-farragut/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -400,6 +421,17 @@ URL:https://knoxlore.com/stories/constitutional-convention-1796/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-06-2010-fontana-dam@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240206
+RRULE:FREQ=YEARLY
+SUMMARY:2010: A settlement ended the fight over the Road to Nowhere at Fo
+ ntana Lake.
+DESCRIPTION:https://knoxlore.com/stories/fontana-dam/
+URL:https://knoxlore.com/stories/fontana-dam/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-07-1996-ut-international-house@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240207
@@ -585,6 +617,17 @@ SUMMARY:1890: The University of Tennessee's law school opened with nine s
  tudents in a downtown Knoxville office.
 DESCRIPTION:https://knoxlore.com/stories/ut-college-of-law/
 URL:https://knoxlore.com/stories/ut-college-of-law/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-18-1894-clifftop-park@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240218
+RRULE:FREQ=YEARLY
+SUMMARY:1894: A cable car over the Tennessee River broke loose at Knoxvil
+ le\, killing one passenger and stranding six.
+DESCRIPTION:https://knoxlore.com/stories/clifftop-park/
+URL:https://knoxlore.com/stories/clifftop-park/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -783,6 +826,16 @@ SUMMARY:1838: Jane Bushyhead wrote from Red Clay that the Cherokee were t
  o be driven to the west.
 DESCRIPTION:https://knoxlore.com/stories/red-clay-cherokee-removal/
 URL:https://knoxlore.com/stories/red-clay-cherokee-removal/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03-10-1978-karns@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240310
+RRULE:FREQ=YEARLY
+SUMMARY:1978: A student set the first of two fires at Karns High School.
+DESCRIPTION:https://knoxlore.com/stories/karns/
+URL:https://knoxlore.com/stories/karns/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2315,6 +2368,17 @@ URL:https://knoxlore.com/stories/ut-medical-center-knoxville/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:07-18-1960-sit-ins@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240718
+RRULE:FREQ=YEARLY
+SUMMARY:1960: Seven downtown Knoxville lunch counters served customers of
+  every race for the first time.
+DESCRIPTION:https://knoxlore.com/stories/sit-ins/
+URL:https://knoxlore.com/stories/sit-ins/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-19-1954-maryville-six@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240719
@@ -2464,6 +2528,17 @@ DTSTART;VALUE=DATE:20240801
 RRULE:FREQ=YEARLY
 SUMMARY:1946: Returning veterans in Athens\, Tennessee\, fought sheriff's
   deputies over the counting of votes.
+DESCRIPTION:https://knoxlore.com/stories/battle-of-athens/
+URL:https://knoxlore.com/stories/battle-of-athens/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-01-1946-battle-of-athens@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240801
+RRULE:FREQ=YEARLY
+SUMMARY:1946: Veterans in Athens fought sheriff's deputies for the ballot
+  boxes in the county jail.
 DESCRIPTION:https://knoxlore.com/stories/battle-of-athens/
 URL:https://knoxlore.com/stories/battle-of-athens/
 TRANSP:TRANSPARENT
@@ -3292,6 +3367,17 @@ URL:https://knoxlore.com/stories/tennessee-theatre/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-01-1937-marble@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241001
+RRULE:FREQ=YEARLY
+SUMMARY:1937: Knoxville's rival marble companies agreed to work together 
+ on the National Gallery of Art.
+DESCRIPTION:https://knoxlore.com/stories/marble/
+URL:https://knoxlore.com/stories/marble/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-03-1791-knoxville-city-flag@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241003
@@ -3466,6 +3552,17 @@ URL:https://knoxlore.com/stories/obed-river-and-nemo-bridge/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-13-1873-gay-bridge@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241013
+RRULE:FREQ=YEARLY
+SUMMARY:1873: Knox County celebrated the opening of a toll bridge at Gay 
+ Street.
+DESCRIPTION:https://knoxlore.com/stories/gay-bridge/
+URL:https://knoxlore.com/stories/gay-bridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-13-1873-knoxville-freshet@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241013
@@ -3543,6 +3640,17 @@ URL:https://knoxlore.com/stories/cumberland-gap/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-19-1882-mabry-feud@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241019
+RRULE:FREQ=YEARLY
+SUMMARY:1882: A gunfight on Gay Street killed Joseph Mabry\, his son and 
+ the banker Thomas O'Conner within two minutes.
+DESCRIPTION:https://knoxlore.com/stories/mabry-feud/
+URL:https://knoxlore.com/stories/mabry-feud/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-20-1934-big-ridge-state-park@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241020
@@ -3551,6 +3659,17 @@ SUMMARY:1934: A Civilian Conservation Corps company began building Big Ri
  dge State Park.
 DESCRIPTION:https://knoxlore.com/stories/big-ridge-state-park/
 URL:https://knoxlore.com/stories/big-ridge-state-park/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-20-1948-halls-crossroads@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241020
+RRULE:FREQ=YEARLY
+SUMMARY:1948: Beaver Dam Baptist Church in Halls burned before the Wednes
+ day evening service.
+DESCRIPTION:https://knoxlore.com/stories/halls-crossroads/
+URL:https://knoxlore.com/stories/halls-crossroads/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3824,6 +3943,16 @@ DTSTART;VALUE=DATE:20241107
 RRULE:FREQ=YEARLY
 SUMMARY:1944: Fontana Dam closed\, and its lake began to rise over small 
  mountain communities.
+DESCRIPTION:https://knoxlore.com/stories/fontana-dam/
+URL:https://knoxlore.com/stories/fontana-dam/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11-07-1944-fontana-dam@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241107
+RRULE:FREQ=YEARLY
+SUMMARY:1944: The gates of Fontana Dam closed and the lake began to fill.
 DESCRIPTION:https://knoxlore.com/stories/fontana-dam/
 URL:https://knoxlore.com/stories/fontana-dam/
 TRANSP:TRANSPARENT
@@ -4320,6 +4449,17 @@ SUMMARY:1896: Elnathan Hall at Knoxville College burned and was rebuilt w
  ithin two years.
 DESCRIPTION:https://knoxlore.com/stories/knox-college/
 URL:https://knoxlore.com/stories/knox-college/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-16-2025-gay-bridge@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241216
+RRULE:FREQ=YEARLY
+SUMMARY:2025: The Gay Street Bridge reopened to walkers and cyclists only
+ .
+DESCRIPTION:https://knoxlore.com/stories/gay-bridge/
+URL:https://knoxlore.com/stories/gay-bridge/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

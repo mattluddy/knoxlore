@@ -1,6 +1,6 @@
 # Editorial notes from the overnight research
 
-## Sources that disagree (231)
+## Sources that disagree (240)
 
 Both versions are given in the story unless noted.
 
@@ -85,6 +85,7 @@ Both versions are given in the story unless noted.
 - **fontana-dam**: 1,311 families moved vs 600 original families, both in the nomination. Proctor: listed as flooded by NCpedia, but Taylor says it lost its only road; article follows Taylor.
 - **foothills-parkway**: Construction start: 1950s with the Spur (NPS 2024) vs 1960 (TN Encyclopedia, Look Rock nomination). Both given.
 - **foothills-parkway**: This slug was on both the juniper and larch lists. Larch's version was saved over juniper's at 3:48 AM and is the one in place; juniper left it alone.
+- **fort-dickerson**: Number of Union forts at Knoxville: 16 (KnoxTNToday) vs 20-odd (KHP); quarry depth 300 or 350 ft
 - **fort-knox**: KHP's July 4 article dates the blockhouse both to 1793 and, in one sentence, "two years later". NPS says 1793; article uses 1793.
 - **fort-sanders**: Union losses: 13 (Encyclopedia), 15 (NPS battle page), about 100 (NPS Camp Nelson). Ditch depth: 4-8 ft, 8 ft, or 4-10 ft.
 - **friendsville-quakers-antislavery**: Friendsville's founding: 1796 (Goodspeed, Tennessee Encyclopedia), 1808 (National Register), 1790 (Focus). Academy: 1854 (catalogue) or 1855 (Goodspeed). Manumission society: Feb. 1815 (Temple) or Dec. 1814 (Weeks).
@@ -109,9 +110,13 @@ Both versions are given in the story unless noted.
 - **hubert-bebb**: Buckhorn Inn dated 1937-40 by SAH, but encyclopedia has Bebb moving to Gatlinburg in 1950.
 - **hubert-bebb**: Clingmans Dome (Kuwohi) tower: Tennessee Encyclopedia and KHP say 1955; National Park Service and SAH Archipedia say 1959. Article states both and explains.
 - **hubert-bebb**: Sunsphere commission: 1978 (Don Shell), 1979 (SAH), early 1980 (KHP).
+- **hugh-white**: Family's move west: memoir says at age eight (about 1781-82); older text cites 1785 or 1787. Article gives the range by age.
+- **hugh-white**: King Fisher at Etowah: Ramsey's Annals says White and a few comrades fired; the family memoir says White shot him. Both given.
 - **immmaculate**: KHP says both that there were hangings on the hill in the early 1800s and that when it was used for hangings is a mystery. Text says so.
 - **iron-foundry**: Surviving building dated 1865 (KHP children's guide), about 1870 (KHP fair history) and 1875 (National Register, supported by Rule). Rule says Chamberlain's wartime effort failed; the nomination says it succeeded. Stated in text.
 - **island-home**: Seller of farm: KHP Col. Thomas Williams, NRHP Col. Thomas L. Spence. Company date 1899 (NRHP) vs by 1911 (KHP); gateposts 1899 vs 1909; mansion 1870s (KHP) vs 1846/1848 (TSD nomination). All stated in text.
+- **james-agee**: Father's name: Tennessee Encyclopedia Hugh James Agee; KHP James Agee. Both given. Exact death date (May 16) is from the encyclopedia only.
+- **james-agee**: Highland Avenue house: KHP says torn down 1963, just before filming, but its film article dates the shoot to September 1962. Article gives no year for the demolition.
 - **james-white**: Reconstructed fort opened 1970 (KHP) vs 1973 (Tennessee Encyclopedia); house one-and-a-half stories vs two; both stated. Encyclopedia's own entries also give Rowan County birth and Iredell County departure, which are compatible.
 - **jfg-coffee**: JFG arrival on West Jackson: article uses 1936 (Neely, Old City history). Search results from pages blocked here give 1924 or 1926. Needs a city directory check.
 - **jgm-ramsey**: Who burned Mecklenburg: Tennessee Encyclopedia says Union soldiers; KHP says allegedly rogue Union troops. Both stated. Society's revival: encyclopedia 1883 (Ramsey alive), KHP 1885 after his death; article uses 1883 for the start.
@@ -177,6 +182,8 @@ Both versions are given in the story unless noted.
 - **otis-stephens**: OWNER CHECK: KHP says law degree from Harvard; a search summary of the ACB memorial (page not opened) says UT J.D., 1983. Text attributes Harvard to KHP.
 - **overhill-towns**: Fort Loudoun garrison: most ransomed (Fort Loudoun entry, used) vs most massacred (Oconastota entry), both TN Encyclopedia.
 - **overhill-towns**: Mialoquo/Mialaquo and Tuskegee spelled several ways in sources. Dates for first Cherokee settlement disputed (1500s vs late 1600s); stated.
+- **park-city**: Barber death: 1917 in the National Register nomination; Feb 1915 in KHP and SAH Archipedia (used 1915)
+- **park-city**: Barber house count: 16 or 17 (nomination) vs about 30 (KHP); both given in article
 - **parson-brownlow**: Move to Knoxville: Tennessee Encyclopedia 1849, KHP 1848; both given.
 - **pat-summitt**: UT Athletics dates naming of The Summitt court to Mar 22 2005 (880th win); Volopedia says Jan 2003 (800th win). Birthplace: Clarksville (UT) vs Henrietta (Tenn. Encyclopedia). Both stated.
 - **patricia-neal**: Tennessee Encyclopedia dates her 1965 aneurysm to Nov 17, 1965, three years to the day after her daughter's death; standard accounts reportedly put it earlier in 1965. Article now says only 1965; check an obituary.
@@ -215,6 +222,8 @@ Both versions are given in the story unless noted.
 - **sut-lovingood-harris**: Encyclopedia: Yarns stayed in print from original plates until 1960; KHP: in print more than 150 years. Compatible; phrased accordingly.
 - **tennessee-theatre**: Original vertical sign removed 1956 (KHP) or 1966 (National Register nomination). KHP also gives both 1972 and 1977 for end of regular movies.
 - **tennessee-valley-fair**: Influenza closure in 1919 (KHP) vs the third fair, i.e. 1918 (KnoxTNToday); name simplified in the 1930s (KHP 2025) vs 1980s (KHP 2016, KnoxTNToday). Given in text.
+- **theotis**: Council election: Tennessee Encyclopedia and Volopedia 1969; a 2021 UT profile says 1970 (when he took office). Article uses 1969.
+- **theotis**: Lunch counters opened: Tennessee Encyclopedia July 12, 1960; UT Torchbearer July 18 (seven counters). Article uses July 18. The encyclopedia's Robinson entry puts the sit-ins in spring; its sit-ins entry says they began June 9.
 - **treaty**: Treaty text gives the site as "near the mouth of the French Broad"; Ramsey, Tennessee Encyclopedia and KHP all place it at White's Fort/Knoxville. Stated in article.
 - **trotter-family-collection**: Register nomination says Dr. William H. Trotter's unnamed son was a Sevierville dentist. Link to Ashley W. Trotter is an inference and is labelled as such; ETHS or the family could confirm.
 - **tusculum-greeneville-colleges**: Charter date Sept. 3 (National Register) vs Sept. 9, 1794 (Tennessee Encyclopedia); both in text. Brickmaking and emancipation story is labelled tradition in the nomination and in text.
@@ -324,7 +333,7 @@ Sources ran out or could not be opened from this environment.
 - **womens-basketball-hof**: wbhof.com and aol.com (Knox News) blocked here; opening and exhibit facts carried over from the earlier text unrechecked.
 - **wrol-tv-1953**: WATE and Television Digest pages blocked here; exact sign-on date (search results suggest Oct. 1, 1953) left out as unverified. Television Digest "first station" line carried over.
 
-## Errors corrected (55)
+## Errors corrected (58)
 
 - **appalachian-exposition**: Old source URL tennesseeencyclopedia.net/entries/appalachian-express-of-1910/ is wrong/dead; use ?p=303 link.
 - **austin-peay-building**: 1975 tunnel to Hesler now described as part of a larger scheme; Volopedia records that a separate Walters-Hesler link was dropped.
@@ -351,6 +360,7 @@ Sources ran out or could not be opened from this environment.
 - **first-creek**: The 1863 pontoon bridge was Confederate-built and captured by Union troops; old text implied it was a Union bridge.
 - **first-methodist**: Library record's "United Evangelical Brethren" given by its usual name, Evangelical United Brethren.
 - **foothills-parkway**: Old text left "1.6 miles unfinished" vs "22.5 of 72 miles" as an unexplained conflict. NPS shows 1.65 miles was only the missing link in the Walland-Wears Valley section; now explained. 2018 opening and 8D status added.
+- **fort-dickerson**: KnoxTNToday calls Dickerson the fort's first commander; the 1885 regimental history shows he was killed at Cleveland on Sept 18, 1863, before it was built
 - **fort-sanders**: Replaced generic passages and stated that the fort location was revised a block west by the Faulkners' 2020 research.
 - **gay-bridge**: 1873 bridge was said to have been lost to a flood; KHP's 2026 article (from 1875 newspapers) and the county's National Register study say a windstorm/tornado took it after the flood.
 - **gay-bridge**: Article said the bridge was closed with its future in question. It reopened to pedestrians and cyclists Dec 16, 2025; vehicles are permanently excluded.
@@ -360,6 +370,7 @@ Sources ran out or could not be opened from this environment.
 - **harriman-temperance-town**: Nomination says the Senate ratified the 19th Amendment in June 1919; text says approved. Company charter May 25 vs June 1889; text says 1889.
 - **horace-kephart**: Book dates resolved from title pages: The Book of Camping and Woodcraft, 1906; enlarged Camping and Woodcraft vol. 1, 1916. Old text gave only 1917 vs 1906.
 - **hubert-bebb**: Sunsphere was presented as Bebb's alone; now credits Bill Denton, Don Shell and the engineers, each attributed.
+- **hugh-white**: Old text said he studied law in Ohio; the 1856 memoir says Lancaster, Pennsylvania, under James Hopkins, after Philadelphia. Changed.
 - **kay-ice-cream**: Earlier text implied the site simply closed in 2017; KHP says it reopened as Scott's.
 - **knox-college**: Old text said nothing of the school's 1862 Nashville origin and disclaimed current status; origin and dated status now sourced.
 - **knoxville-zoo-origins**: Elephants did not begin leaving in late 2022; the move was announced Aug 2022 and the first (Jana) left May 2023.
@@ -373,6 +384,7 @@ Sources ran out or could not be opened from this environment.
 - **norris**: Old text omitted that Black residents were barred from Norris; now stated from the TVA National Register study. Planner is Augur, not Auger as in Tenn. Encyclopedia.
 - **north-central-show-grounds**: "A few weeks a year" was wrong; source says a few times a year.
 - **north-central-show-grounds**: Dempster/circus detail was attributed to the "Salute to Central Street" article; it is in "Bump Easy". Attribution simplified.
+- **park-city**: topics.tsv source tn.gov thc_nr-inventory.pdf is a 404; nomination dates of the expositions (1910-1912) are wrong and not used
 - **peabody**: Dropped two paragraphs about a Girls' High School photo that had nothing to do with Peabody.
 - **railroads**: Old text had both railroads meeting in Knoxville in 1855; the Virginia line was not finished to Bristol until 1858.
 - **spearfinger**: Mooney's fieldwork dated chiefly 1887-1890 (was 'in the 1890s'). Dropped unsourced line about modern sightings.
@@ -382,7 +394,7 @@ Sources ran out or could not be opened from this environment.
 - **tusculum-greeneville-colleges**: The nomination calls Andrew Johnson a Greeneville native; not repeated.
 - **whittle-springs**: Old text said the fate of the site was unknown; it became a park-like area by spring 1965, and the golf course and WNOX auditorium remained in 2015. The 1927 sale to Thomas Brown was added.
 
-## Date suggestions (33)
+## Date suggestions (35)
 
 - **baker-peters**: Topic year 1830 is unsupported. Zoning files cited by KnoxTNToday say about 1849; the same article implies nearer 1840.
 - **barleys**: c. 1910 (National Register date for the building). Barley's opening, about 1999, rests on Jack Neely's hedged recollection.
@@ -394,6 +406,7 @@ Sources ran out or could not be opened from this environment.
 - **daylight-building**: 1927 is the completion year; construction began in 1926.
 - **downtown-bowling-alleys**: Consider 1859: a directory lists Knott's Bowling Saloon on Market Square that year.
 - **emory-place**: 1905 (Emory Park named; topics.tsv year is blank)
+- **fort-dickerson**: 1863
 - **friendsville-quakers-antislavery**: 1815 follows Temple's dated account of the society's organization.
 - **gatlinburg-spaceneedle**: 1968 per Dobson's 1975 UT dissertation (construction/establishment); travel pages say 1969 or 1970, none opened. Operator page not reachable this session; its 407-ft figure kept from the existing article.
 - **halls-crossroads**: 1796 is the reported approximate date of Hall's arrival.
@@ -408,6 +421,7 @@ Sources ran out or could not be opened from this environment.
 - **newfound-gap**: 1938
 - **nikki**: Suggest 1971 (Gemini, containing "400 Mulvaney Street", per the UT dissertation).
 - **old-north**: 1889
+- **park-city**: 1907
 - **pizza-palace**: 1961
 - **powell-station**: 1787 is the survey's "c. 1787" for Menifee's Station; the Focus dates the community to 1789.
 - **presbyterian-ghost**: 1863
