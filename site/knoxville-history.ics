@@ -2533,17 +2533,6 @@ URL:https://knoxlore.com/stories/battle-of-athens/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:08-01-1946-battle-of-athens@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20240801
-RRULE:FREQ=YEARLY
-SUMMARY:1946: Veterans in Athens fought sheriff's deputies for the ballot
-  boxes in the county jail.
-DESCRIPTION:https://knoxlore.com/stories/battle-of-athens/
-URL:https://knoxlore.com/stories/battle-of-athens/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:08-01-1947-william-gibbs-mcadoo@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240801
@@ -3943,16 +3932,6 @@ DTSTART;VALUE=DATE:20241107
 RRULE:FREQ=YEARLY
 SUMMARY:1944: Fontana Dam closed\, and its lake began to rise over small 
  mountain communities.
-DESCRIPTION:https://knoxlore.com/stories/fontana-dam/
-URL:https://knoxlore.com/stories/fontana-dam/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:11-07-1944-fontana-dam@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20241107
-RRULE:FREQ=YEARLY
-SUMMARY:1944: The gates of Fontana Dam closed and the lake began to fill.
 DESCRIPTION:https://knoxlore.com/stories/fontana-dam/
 URL:https://knoxlore.com/stories/fontana-dam/
 TRANSP:TRANSPARENT

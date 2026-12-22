@@ -122,14 +122,15 @@ def page(path,title,desc,body,extra='',schema=None):
  story_key=path.split('/')[2] if path.startswith('/stories/') else None
  font_text='<link rel="preload" href="/assets/fonts/caslon-text.woff2" as="font" type="font/woff2" crossorigin>' if story_key else ''
  image_key=story_key if story_key in local_images else next((k for k in local_images if story_key and photo_related(k)==story_key),None)
- if not image_key:
+ card=bool(story_key and not image_key and (SITE/'assets/cards'/(story_key+'.png')).exists())
+ if not image_key and not card:
   _m=re.search(r'/assets/photos/([^"\'/]+)\.webp',body)
   if _m:image_key=next((k for k,v in local_images.items() if v.get('path')=='/assets/photos/'+_m.group(1)+'.webp'),None)
  share=local_images.get(image_key) if image_key else None
- shareimg=D+share['path'] if share else D+'/assets/share-card.jpg'
- sharealt=image_data(image_key)[1] if share else 'KnoxLore: Knoxville history, legends and mysteries'
+ shareimg=D+share['path'] if share else D+(f'/assets/cards/{story_key}.png' if card else '/assets/share-card.jpg')
+ sharealt=image_data(image_key)[1] if share else title+' | KnoxLore' if card else 'KnoxLore: Knoxville history, legends and mysteries'
  share_tags=f'<meta property="og:image" content="{E(shareimg,quote=True)}"><meta property="og:image:alt" content="{E(sharealt,quote=True)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{E(title,quote=True)}"><meta name="twitter:description" content="{E(desc,quote=True)}"><meta name="twitter:image" content="{E(shareimg,quote=True)}"><meta name="twitter:image:alt" content="{E(sharealt,quote=True)}">'
- share_tags+=(f'<meta property="og:image:width" content="{share["width"]}"><meta property="og:image:height" content="{share["height"]}"><meta property="og:image:type" content="image/webp">' if share else '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg">')
+ share_tags+=(f'<meta property="og:image:width" content="{share["width"]}"><meta property="og:image:height" content="{share["height"]}"><meta property="og:image:type" content="image/webp">' if share else '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/'+('png' if card else 'jpeg')+'">')
  if schema and schema.get('@type')=='Article':
   if image_key:schema['image']=[shareimg]
   schema['description']=desc

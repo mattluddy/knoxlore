@@ -27,6 +27,7 @@ Updated December 22, 2026. Read this first, then `docs/overnight/MORNING_REPORT.
 
 ## After any change
 ```
+python3 tools/share_cards.py   # only when titles change
 python3 update_dates.py && python3 build.py && python3 export_v11.py
 python3 validate_phase1.py; python3 validate_v11.py; python3 qa/seo_audit.py; python3 qa/inventory.py
 node qa/test_submit.mjs; node --check site/assets/app-v11.js
