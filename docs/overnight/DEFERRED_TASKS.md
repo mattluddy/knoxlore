@@ -38,3 +38,19 @@ George Masa's cause of death; who negotiated for Watauga; the death toll in 1919
 - **Lenoir City car works strike:** the man who died is not named in any source we could open.
 - **Staub's Theatre corner:** sources differ on southeast or southwest.
 - **Map pins:** the McGhee house and Montvale/Tate pins are approximate (Tate Springs only for the second). A few coordinates were taken from Wikipedia; no historical fact was.
+
+## Quotations to look at by eye (added 06:15 ET)
+A script looked for about 1,500 quotations from the changed stories in their sources and in the texts read overnight. These, added tonight, were not found by machine. The two scans and web pages opened by hand (Hopecote, TBI) matched, so scanning errors are the likely reason, but these were not opened again:
+- `brynyffynon`: "and we have robbed them in return."
+- `burnett`: "Think how queer it will look on letters,"
+- `champ-ferguson-tinker-dave-beatty`: "Well, there are meaner men than Tinker Dave,"
+- `champ-ferguson-tinker-dave-beatty`: "fight them to Doomsday,"
+- `champ-ferguson-tinker-dave-beatty`: "in good Rebel soil."
+- `david-farragut-stoney-point`: "Damn the torpedoes! Four bells! Captain Drayton, go ahead! Jouett, full speed!"
+- `elizabethton-rayon-strikes-1929`: "partisan in their peace efforts, favoring the plants."
+- `ella-gurus`: "Much Too Young (To Feel This Damn Old)"
+- `market`: "until 1960 when it burned."
+- `mingus-mill`: "I have never heard of any place where such a complete record exists of the development of the grinding of grain,"
+- `red-clay-cherokee-removal`: "very loth to go on."
+- `sevierville`: "a stone-cutter from Italy, said to have been blind."
+- `wildman`: "as agile as a cat"

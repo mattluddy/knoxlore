@@ -61,3 +61,9 @@
 - About 35 stories had research notes left in the reader's text ("KnoxLore has not resolved..."). Reworded as plain sentences; the uncertainty itself was kept.
 - 28 summaries over 160 characters tightened; share cards redrawn (517; stories with a photograph use the photograph).
 - Left alone on purpose: the recent unsolved cases (Brown, Sanderson, Fox) and the missing-persons story.
+
+## 05:46-06:20 ET
+- Rewrote the first breweries, South Haven, the Chapman Highway Holiday Inn, Mardi Gras, Western Plaza, the WNOX auditorium, Karl Z. Morgan and the Alumni Memorial Building.
+- Checked about 1,500 quotations by script. Corrected the King story, which quoted a paraphrase as his words. Untraced ones are in `DEFERRED_TASKS.md`.
+- Final checks: link crawl of 868 pages and 91,379 internal links, none broken; axe clean in three layouts; forms tested against mock and failing servers; Lighthouse rerun. Figures are in `MORNING_REPORT.md`.
+
