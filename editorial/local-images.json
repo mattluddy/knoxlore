@@ -13987,5 +13987,538 @@
         "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "apple-stack-cake": {
+    "path": "/assets/photos/apple-stack-cake.webp",
+    "width": 1280,
+    "height": 863,
+    "bytes": 259554,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/14a609f1-dae2-4b26-994f-bb492f3cc518",
+    "remote": "https://npgallery.nps.gov/GetAsset/14a609f1-dae2-4b26-994f-bb492f3cc518",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/14a609f1-dae2-4b26-994f-bb492f3cc518",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/apple-stack-cake-640.webp",
+        "width": 640,
+        "height": 431,
+        "bytes": 52838,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/apple-stack-cake.webp",
+      "width": 1600,
+      "height": 1078,
+      "bytes": 466096,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "apple-butter-twin-creeks": {
+    "path": "/assets/photos/apple-butter-twin-creeks.webp",
+    "width": 1280,
+    "height": 860,
+    "bytes": 315902,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/0bd3c42f-c934-4bc3-8f4f-c81e7d0f9368",
+    "remote": "https://npgallery.nps.gov/GetAsset/0bd3c42f-c934-4bc3-8f4f-c81e7d0f9368",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/0bd3c42f-c934-4bc3-8f4f-c81e7d0f9368",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/apple-butter-twin-creeks-640.webp",
+        "width": 640,
+        "height": 430,
+        "bytes": 88742,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/apple-butter-twin-creeks.webp",
+      "width": 1600,
+      "height": 1075,
+      "bytes": 647668,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "smoky-mountain-conservation-association-1923": {
+    "path": "/assets/photos/smoky-mountain-conservation-association-1923.webp",
+    "width": 948,
+    "height": 522,
+    "bytes": 37276,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/c19d044d-9e27-410e-bc9e-b7f0da57670e",
+    "remote": "https://npgallery.nps.gov/GetAsset/c19d044d-9e27-410e-bc9e-b7f0da57670e",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/c19d044d-9e27-410e-bc9e-b7f0da57670e",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/smoky-mountain-conservation-association-1923-640.webp",
+        "width": 640,
+        "height": 352,
+        "bytes": 18498,
+        "modifications": "Downscaled from the 948px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "leconte-lodge": {
+    "path": "/assets/photos/leconte-lodge.webp",
+    "width": 512,
+    "height": 752,
+    "bytes": 79632,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/13404914-a6b2-41cb-acaa-8ee37e03a11a",
+    "remote": "https://npgallery.nps.gov/GetAsset/13404914-a6b2-41cb-acaa-8ee37e03a11a",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/13404914-a6b2-41cb-acaa-8ee37e03a11a",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "loyston": {
+    "path": "/assets/photos/loyston.webp",
+    "width": 893,
+    "height": 684,
+    "bytes": 164384,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Rear_view_of_the_Glandon_home_at_Bridges_Chapel_near_Loyston,_Tennessee._The_children_have_shown_considerable..._-_NARA_-_532690.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/05/%22Rear_view_of_the_Glandon_home_at_Bridges_Chapel_near_Loyston%2C_Tennessee._The_children_have_shown_considerable..._-_NARA_-_532690.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/05/%22Rear_view_of_the_Glandon_home_at_Bridges_Chapel_near_Loyston%2C_Tennessee._The_children_have_shown_considerable..._-_NARA_-_532690.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/loyston-640.webp",
+        "width": 640,
+        "height": 490,
+        "bytes": 85038,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "glandon-loyston": {
+    "path": "/assets/photos/glandon-loyston.webp",
+    "width": 893,
+    "height": 687,
+    "bytes": 60820,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Esco_Glandon,_a_renter_at_Bridges_Chapel_near_Loyston,_Tennessee._He_rebuilt_the_cabin_in_which_his_family_lives...._-_NARA_-_532688.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8a/%22Esco_Glandon%2C_a_renter_at_Bridges_Chapel_near_Loyston%2C_Tennessee._He_rebuilt_the_cabin_in_which_his_family_lives...._-_NARA_-_532688.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8a/%22Esco_Glandon%2C_a_renter_at_Bridges_Chapel_near_Loyston%2C_Tennessee._He_rebuilt_the_cabin_in_which_his_family_lives...._-_NARA_-_532688.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/glandon-loyston-640.webp",
+        "width": 640,
+        "height": 492,
+        "bytes": 35654,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "stooksbury-spinning-wheel": {
+    "path": "/assets/photos/stooksbury-spinning-wheel.webp",
+    "width": 893,
+    "height": 624,
+    "bytes": 55682,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Mrs._Jacob_Stooksbury,_Loyston,_Tennessee,_at_her_spinning_wheel.%22_-_NARA_-_532792.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%22Mrs._Jacob_Stooksbury%2C_Loyston%2C_Tennessee%2C_at_her_spinning_wheel.%22_-_NARA_-_532792.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%22Mrs._Jacob_Stooksbury%2C_Loyston%2C_Tennessee%2C_at_her_spinning_wheel.%22_-_NARA_-_532792.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/stooksbury-spinning-wheel-640.webp",
+        "width": 640,
+        "height": 447,
+        "bytes": 30142,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "oakdale-school-inside": {
+    "path": "/assets/photos/oakdale-school-inside.webp",
+    "width": 893,
+    "height": 633,
+    "bytes": 93508,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Interior_view_of_Oakdale_School_near_Loyston,_Tennessee._From_30_to_40_pupils_usually_attend.%22_-_NARA_-_532648.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/24/%22Interior_view_of_Oakdale_School_near_Loyston%2C_Tennessee._From_30_to_40_pupils_usually_attend.%22_-_NARA_-_532648.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/24/%22Interior_view_of_Oakdale_School_near_Loyston%2C_Tennessee._From_30_to_40_pupils_usually_attend.%22_-_NARA_-_532648.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/oakdale-school-inside-640.webp",
+        "width": 640,
+        "height": 454,
+        "bytes": 43800,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sharps-station-church": {
+    "path": "/assets/photos/sharps-station-church.webp",
+    "width": 893,
+    "height": 628,
+    "bytes": 161942,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22A_little_country_church,_Sharps_Station_M.E._Church,_near_Loyston,_Tennessee._Congregation_leaving_at_close_of_the..._-_NARA_-_532681.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/97/%22A_little_country_church%2C_Sharps_Station_M.E._Church%2C_near_Loyston%2C_Tennessee._Congregation_leaving_at_close_of_the..._-_NARA_-_532681.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/97/%22A_little_country_church%2C_Sharps_Station_M.E._Church%2C_near_Loyston%2C_Tennessee._Congregation_leaving_at_close_of_the..._-_NARA_-_532681.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sharps-station-church-640.webp",
+        "width": 640,
+        "height": 450,
+        "bytes": 75766,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "stooksberry-sorghum": {
+    "path": "/assets/photos/stooksberry-sorghum.webp",
+    "width": 893,
+    "height": 631,
+    "bytes": 171124,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Boiling_down_sorghum_at_the_Stooksberry_homestead_near_Andersonville,_Tennessee.%22_-_NARA_-_532646.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%22Boiling_down_sorghum_at_the_Stooksberry_homestead_near_Andersonville%2C_Tennessee.%22_-_NARA_-_532646.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/7e/%22Boiling_down_sorghum_at_the_Stooksberry_homestead_near_Andersonville%2C_Tennessee.%22_-_NARA_-_532646.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/stooksberry-sorghum-640.webp",
+        "width": 640,
+        "height": 452,
+        "bytes": 78934,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "norris-cafeteria": {
+    "path": "/assets/photos/norris-cafeteria.webp",
+    "width": 893,
+    "height": 621,
+    "bytes": 69358,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Noon_meal_at_the_cafeteria_at_Norris_townsite.%22_-_NARA_-_532809.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%22Noon_meal_at_the_cafeteria_at_Norris_townsite.%22_-_NARA_-_532809.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%22Noon_meal_at_the_cafeteria_at_Norris_townsite.%22_-_NARA_-_532809.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/norris-cafeteria-640.webp",
+        "width": 640,
+        "height": 445,
+        "bytes": 38920,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "marie-clabo-loom": {
+    "path": "/assets/photos/marie-clabo-loom.webp",
+    "width": 893,
+    "height": 633,
+    "bytes": 65982,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Marie_Clabo,_a_mountain_girl,_making_cotton_bags_at_the_Pi_Beta_Phi_School,_Gatlinburg,_Tennessee.%22_-_NARA_-_532766.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/14/%22Marie_Clabo%2C_a_mountain_girl%2C_making_cotton_bags_at_the_Pi_Beta_Phi_School%2C_Gatlinburg%2C_Tennessee.%22_-_NARA_-_532766.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/14/%22Marie_Clabo%2C_a_mountain_girl%2C_making_cotton_bags_at_the_Pi_Beta_Phi_School%2C_Gatlinburg%2C_Tennessee.%22_-_NARA_-_532766.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/marie-clabo-loom-640.webp",
+        "width": 640,
+        "height": 454,
+        "bytes": 32536,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "mrs-watson-spinning": {
+    "path": "/assets/photos/mrs-watson-spinning.webp",
+    "width": 893,
+    "height": 625,
+    "bytes": 72940,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Mrs._James_Watson_in_her_mountain_cabin_near_Gatlinburg,_Tennessee._(P.O._Sevierville-Star_Route)._Mrs._Watson_is_65..._-_NARA_-_532767.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a6/%22Mrs._James_Watson_in_her_mountain_cabin_near_Gatlinburg%2C_Tennessee._%28P.O._Sevierville-Star_Route%29._Mrs._Watson_is_65..._-_NARA_-_532767.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/a6/%22Mrs._James_Watson_in_her_mountain_cabin_near_Gatlinburg%2C_Tennessee._%28P.O._Sevierville-Star_Route%29._Mrs._Watson_is_65..._-_NARA_-_532767.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/mrs-watson-spinning-640.webp",
+        "width": 640,
+        "height": 448,
+        "bytes": 37170,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lizzie-reagan-loom": {
+    "path": "/assets/photos/lizzie-reagan-loom.webp",
+    "width": 893,
+    "height": 626,
+    "bytes": 79672,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Aunt_Lizzie_Reagan,_at_the_Pi_Beta_Phi_School,_Gatlinburg,_Tennessee,_weaving_old-fashioned_jean._Very_few_can_weave..._-_NARA_-_532763.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/37/%22Aunt_Lizzie_Reagan%2C_at_the_Pi_Beta_Phi_School%2C_Gatlinburg%2C_Tennessee%2C_weaving_old-fashioned_jean._Very_few_can_weave..._-_NARA_-_532763.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/37/%22Aunt_Lizzie_Reagan%2C_at_the_Pi_Beta_Phi_School%2C_Gatlinburg%2C_Tennessee%2C_weaving_old-fashioned_jean._Very_few_can_weave..._-_NARA_-_532763.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lizzie-reagan-loom-640.webp",
+        "width": 640,
+        "height": 449,
+        "bytes": 40638,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "southern-potteries-1933": {
+    "path": "/assets/photos/southern-potteries-1933.webp",
+    "width": 893,
+    "height": 1203,
+    "bytes": 51772,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22James_White,_a_kiln_placer_at_Southern_Potteries,_Elroy,_Tennessee._White,_like_others_employed_at_the_Potteries..._-_NARA_-_532756.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c7/%22James_White%2C_a_kiln_placer_at_Southern_Potteries%2C_Elroy%2C_Tennessee._White%2C_like_others_employed_at_the_Potteries..._-_NARA_-_532756.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c7/%22James_White%2C_a_kiln_placer_at_Southern_Potteries%2C_Elroy%2C_Tennessee._White%2C_like_others_employed_at_the_Potteries..._-_NARA_-_532756.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/southern-potteries-1933-640.webp",
+        "width": 640,
+        "height": 862,
+        "bytes": 27602,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "norris-dam-workers": {
+    "path": "/assets/photos/norris-dam-workers.webp",
+    "width": 893,
+    "height": 622,
+    "bytes": 202206,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22A_group_of_several_hundred_workers_at_Norris_Dam_construction_camp_site_during_noon_hour.%22_-_NARA_-_532734.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%22A_group_of_several_hundred_workers_at_Norris_Dam_construction_camp_site_during_noon_hour.%22_-_NARA_-_532734.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/0b/%22A_group_of_several_hundred_workers_at_Norris_Dam_construction_camp_site_during_noon_hour.%22_-_NARA_-_532734.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/norris-dam-workers-640.webp",
+        "width": 640,
+        "height": 446,
+        "bytes": 100292,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tva-job-exam": {
+    "path": "/assets/photos/tva-job-exam.webp",
+    "width": 893,
+    "height": 630,
+    "bytes": 85140,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22A_view_of_a_group_of_applicants_at_the_High_School_building,_Clinton,_Tennessee,_ready_to_take_the_examination_for..._-_NARA_-_532812.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%22A_view_of_a_group_of_applicants_at_the_High_School_building%2C_Clinton%2C_Tennessee%2C_ready_to_take_the_examination_for..._-_NARA_-_532812.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c4/%22A_view_of_a_group_of_applicants_at_the_High_School_building%2C_Clinton%2C_Tennessee%2C_ready_to_take_the_examination_for..._-_NARA_-_532812.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tva-job-exam-640.webp",
+        "width": 640,
+        "height": 452,
+        "bytes": 39974,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "stiners-store-interviews": {
+    "path": "/assets/photos/stiners-store-interviews.webp",
+    "width": 893,
+    "height": 622,
+    "bytes": 61596,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22E._H._Elam,_interviewer_from_the_Personnel_Division,_TVA,_conferring_with_residents_of_the_neighborhood_at_Stiner%27s..._-_NARA_-_532728.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%22E._H._Elam%2C_interviewer_from_the_Personnel_Division%2C_TVA%2C_conferring_with_residents_of_the_neighborhood_at_Stiner%27s..._-_NARA_-_532728.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/0d/%22E._H._Elam%2C_interviewer_from_the_Personnel_Division%2C_TVA%2C_conferring_with_residents_of_the_neighborhood_at_Stiner%27s..._-_NARA_-_532728.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/stiners-store-interviews-640.webp",
+        "width": 640,
+        "height": 446,
+        "bytes": 36040,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "cloud-family-norris": {
+    "path": "/assets/photos/cloud-family-norris.webp",
+    "width": 893,
+    "height": 624,
+    "bytes": 102494,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Oscar_Cloud_and_family,_living_in_the_Norris_townsite_area._Cloud_has_been_a_quarryman_and_farmer._His_oldest_son_is..._-_NARA_-_532732.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/af/%22Oscar_Cloud_and_family%2C_living_in_the_Norris_townsite_area._Cloud_has_been_a_quarryman_and_farmer._His_oldest_son_is..._-_NARA_-_532732.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/af/%22Oscar_Cloud_and_family%2C_living_in_the_Norris_townsite_area._Cloud_has_been_a_quarryman_and_farmer._His_oldest_son_is..._-_NARA_-_532732.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/cloud-family-norris-640.webp",
+        "width": 640,
+        "height": 447,
+        "bytes": 50648,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sharps-station-service": {
+    "path": "/assets/photos/sharps-station-service.webp",
+    "width": 855,
+    "height": 625,
+    "bytes": 86608,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Interior_view_of_Sharps_Station_M.E._Church_near_Loyston,_Tennessee._Reverend_Lovelace_and_some_children_from_an..._-_NARA_-_532682.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/64/%22Interior_view_of_Sharps_Station_M.E._Church_near_Loyston%2C_Tennessee._Reverend_Lovelace_and_some_children_from_an..._-_NARA_-_532682.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/64/%22Interior_view_of_Sharps_Station_M.E._Church_near_Loyston%2C_Tennessee._Reverend_Lovelace_and_some_children_from_an..._-_NARA_-_532682.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sharps-station-service-640.webp",
+        "width": 640,
+        "height": 468,
+        "bytes": 47054,
+        "modifications": "Downscaled from the 855px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "kingsport-press-1933": {
+    "path": "/assets/photos/kingsport-press-1933.webp",
+    "width": 893,
+    "height": 621,
+    "bytes": 53376,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Beulah_Wilhelm,_205_Wanola_Street,_Kingsport,_Tennessee._Skill_and_experience_are_required_for_this_operation..._-_NARA_-_532751.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f0/%22Beulah_Wilhelm%2C_205_Wanola_Street%2C_Kingsport%2C_Tennessee._Skill_and_experience_are_required_for_this_operation..._-_NARA_-_532751.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f0/%22Beulah_Wilhelm%2C_205_Wanola_Street%2C_Kingsport%2C_Tennessee._Skill_and_experience_are_required_for_this_operation..._-_NARA_-_532751.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/kingsport-press-1933-640.webp",
+        "width": 640,
+        "height": 445,
+        "bytes": 30588,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sarah-wilson-bulls-gap": {
+    "path": "/assets/photos/sarah-wilson-bulls-gap.webp",
+    "width": 893,
+    "height": 630,
+    "bytes": 84774,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Mrs._Sarah_J._Wilson_has_lived_ninety-one_years_on_a_farm_near_Bulls_Gap,_Tennessee._She_is_still_very_active_and..._-_NARA_-_532633.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%22Mrs._Sarah_J._Wilson_has_lived_ninety-one_years_on_a_farm_near_Bulls_Gap%2C_Tennessee._She_is_still_very_active_and..._-_NARA_-_532633.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%22Mrs._Sarah_J._Wilson_has_lived_ninety-one_years_on_a_farm_near_Bulls_Gap%2C_Tennessee._She_is_still_very_active_and..._-_NARA_-_532633.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sarah-wilson-bulls-gap-640.webp",
+        "width": 640,
+        "height": 452,
+        "bytes": 41120,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sevier-county-renter-1933": {
+    "path": "/assets/photos/sevier-county-renter-1933.webp",
+    "width": 893,
+    "height": 623,
+    "bytes": 157704,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Home_of_a_renter_on_a_small_farm_in_Sevier_County,_Tennessee._Note_the_attempt_to_beautify_the_place_with_potted..._-_NARA_-_532631.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%22Home_of_a_renter_on_a_small_farm_in_Sevier_County%2C_Tennessee._Note_the_attempt_to_beautify_the_place_with_potted..._-_NARA_-_532631.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%22Home_of_a_renter_on_a_small_farm_in_Sevier_County%2C_Tennessee._Note_the_attempt_to_beautify_the_place_with_potted..._-_NARA_-_532631.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sevier-county-renter-1933-640.webp",
+        "width": 640,
+        "height": 446,
+        "bytes": 74274,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "mchaffie-homestead-powell": {
+    "path": "/assets/photos/mchaffie-homestead-powell.webp",
+    "width": 893,
+    "height": 695,
+    "bytes": 161216,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Rear_view_of_the_McHaffie_homestead_at_Powell_Station,_Route_%5E1,_Knox_County,_Tennessee.%22_-_NARA_-_532627.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/56/%22Rear_view_of_the_McHaffie_homestead_at_Powell_Station%2C_Route_%5E1%2C_Knox_County%2C_Tennessee.%22_-_NARA_-_532627.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/56/%22Rear_view_of_the_McHaffie_homestead_at_Powell_Station%2C_Route_%5E1%2C_Knox_County%2C_Tennessee.%22_-_NARA_-_532627.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/mchaffie-homestead-powell-640.webp",
+        "width": 640,
+        "height": 498,
+        "bytes": 77724,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }
