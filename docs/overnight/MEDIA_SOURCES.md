@@ -136,6 +136,80 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | Carrick Hall, UT's three-named building that burned | Detroit Publishing Co., copyright claimant | No known restrictions | https://www.loc.gov/item/2016803206/ |
 | Before Clinton was called Clinton | B. H. Shinliver, via Library of Congress | Public domain (published 1907) | https://www.loc.gov/item/2024693338/ |
 | Wheat: the community displaced by the Manhattan Project | Highsmith, Carol M., 1946-, photographer | No known restrictions | https://www.loc.gov/item/2021756709/ |
+| The Alexander Bishop House at Forked Pine | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Bishop-ln-house-tn1.jpg |
+| The Leroy Keener House at Seven Islands | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Leroy-keener-house-tn1.jpg |
+| Murphy Springs Farm, a Knox County family farm since 1797 | JERRYE & ROY KLOTZ M.D. | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:MURPHY_SPRINGS_FARM,_KNOXVILLE,_KNOX_COUNTY,_TN.jpg |
+| What the Gibbs family ate on Beaver Creek | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Nicholas-gibbs-house-knox-tn1.jpg |
+| Riverdale Mill | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Riverdale-mill-knox-tn1.jpg |
+| Riverdale School, a Depression-era survivor | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Riverdale-school-knox-tn1.jpg |
+| The Carnival's Negro Building | Unknown, University of Tennessee, Knoxville. Special Collections, Volunteer Voices | Public domain | https://commons.wikimedia.org/wiki/File:Appalachian_Exposition_Negro_Building_(1910).png |
+| Old Knoxville High School and generations of city students | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Knoxville-high-school-tn1.jpg |
+| Park Junior High School on Bertrand Street | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Park-city-junior-high-knox-tn1.jpg |
+| The doctor's townhouse on Church Avenue | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Keyhole-building-knoxville-tn1.jpg |
+| Cal Johnson: from slavery to enterprise | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Cal-johnson-building-tn1.jpg |
+| East Towne Mall and Knoxville Center | Mike Kalasnik from Charlotte, USA | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:East_Town_Mall_(Knoxville_Center)_Knoxville,_TN_March_2018_(40584807152).jpg |
+| The Farragut Hotel: a crossroads of culture | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Farragut-hotel-knoxville-tn1.jpg |
+| The Lamar House, a Gay Street hotel of many names | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Bijou-theater-lamar-house-tn1.jpg |
+| The Candoro Marble Building in Vestal | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Candoro-marble-works-showroom-tn2.jpg |
+| Albert Milani's marble eagles | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Milani-eagle-sculpture-tn1.jpg |
+| Red Clay and the Trail of Tears in East Tennessee | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Council-house-red-clay-tn1.jpg |
+| The Gatlinburg wildfires of November 2016 | The National Guard | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Building_burned_down_by_wildfires,_Gatlinburg,_Tennessee,_November_2016.jpg |
+| Mechanics' Bank and the men who bankrolled Knoxville | Cebtopp | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mechanics_banks_and_trust_facade_.jpg |
+| When Knoxville had the tallest structure in the world | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:WBIR-sharps-ridge-tn1.jpg |
+| The Buffat Homestead and the Swiss mill at Spring Place | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Buffat-homestead-knoxville-tn1.jpg |
+| Ebenezer Mill on Sinking Creek | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Ebenezer-mill-tn1.jpg |
+| Fire Station No. 5, built for horse-drawn engines | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Fire-station-5-knoxville-tn2.jpg |
+| Knollwood, Longstreet's headquarters at Bearden | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Knollwood-bearden-hill-knoxville-tn1.jpg |
+| The Samuel McCammon House and James White's second house | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Samuel-mccammon-house-tn1.jpg |
+| The Benjamin Morton House on Kingston Pike | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Ben-morton-house-knox-tn1.jpg |
+| The Westmoreland Water Wheel | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Westmoreland-waterwheel-tn1.jpg |
+| Savage Garden in Fountain City | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Savage-garden-knox-tn1.jpg |
+| Ivan Racheff House and Gardens | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Ivan-racheff-house-tn1.jpg |
+| Lincoln Park Methodist Church and its marble-chip columns | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Lincoln-park-methodist-church-tn1.jpg |
+| The Medical Arts Building, a Gothic tower for doctors | Antony-22 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Medical_Arts_Building_Knoxville_2025a.jpg |
+| The Holston National Bank tower on Gay Street | Antony-22 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:The_Holston_2025a.jpg |
+| The Daylight Building, where TVA engineers drew dams | Antony-22 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Daylight_Building_Knoxville_2025a.jpg |
+| Hopecote, the English cottage on Melrose Avenue | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Hopecote-utk-tn1.jpg |
+| Tyson House: a private residence within today’s university campus | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Tyson-alumni-house-tn1.jpg |
+| The Indigenous mound on the University of Tennessee campus | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Ut-ag-farm-mound-tn1.jpg |
+| Major E.C. Camp: a street shooting and Greystone | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Greystone-camp-house-tn1.jpg |
+| The Village of Concord, a railroad and marble town | Tenn Red at en.wikipedia | Public domain | https://commons.wikimedia.org/wiki/File:Concord_TN.jpg |
+| National Campground, Greenback's union camp meeting | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:National-campground-greenback-tn1.jpg |
+| Post Oak Springs, the Disciples' "mother church" | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Post-oak-springs-christian-church-tn1.jpg |
+| Walker Mill, the little dam that lit Sevierville | Skye Marthaler | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Walker_Mill_Hydroelectric_Station.JPG |
+| Perry's Camp, a 1930s cabin camp on the road to the Smokies | Lcmarsh | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Perry%27s_Camp_April_2012.JPG |
+| Shults Grove Methodist Church near Cosby | Matthew1782 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Shults_Grove_Methodist_Church.jpg |
+| Lewis Buckner, Sevier County's master builder | Generic1139 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Riley_H._Andes_House.jpg |
+| Nancy Ward (Nanyehi), Beloved Woman of the Cherokee | Jamie Hargis | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nancy_Ward_Tomb_Polk_County_Tennessee_1.JPG |
+| The Hiwassee Loop and Knoxville's railroad to Atlanta | Jamie Hargis | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Knoxville_Southern_Railroad_Historic_District_1_Polk_County_Tennessee.jpg |
+| The Overhill Cherokee towns of the Little Tennessee | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Citico-creek-mouth-tennessee.jpg |
+| Henry Timberlake among the Overhill Cherokees | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Tomotley-tennessee-site1.jpg |
+| Tellico Dam and the snail darter | Tennessee Valley Authority | Public domain | https://commons.wikimedia.org/wiki/File:Tellico_Dam.jpg |
+| Athens and the many names of Tennessee Wesleyan | Nyttend | Public domain | https://commons.wikimedia.org/wiki/File:Old_College,_Tennessee_Wesleyan_College.jpg |
+| Englewood Mills and the McMinn County mill town | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Englewood-chestnutt-house-tn1.jpg |
+| LaFollette, the iron town at Big Creek Gap | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:LaFollette-House-tn1.jpg |
+| The Clinchfield Railroad and the town of Erwin | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Clinchfield-depot-erwin-tn1.jpg |
+| Jonesborough: Tennessee’s oldest incorporated town tradition | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Jonesborough-chester-inn1.jpg |
+| The Free and Independent State of Scott | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Old-scott-county-jail-tn1.jpg |
+| Wartburg: a German and Swiss colony on the plateau | Brian Stansberry | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Wartburg-Presbyterian-Church-tn1.jpg |
+| Briceville Community Church | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Briceville-community-church-tn1.jpg |
+| The Ritz Theatre and Hoskins Rexall in Clinton | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Clinton-ritz-hoskins-tn1.jpg |
+| Fort Anderson on Militia Hill | Harper's Weekly | Public domain | https://commons.wikimedia.org/wiki/File:Fort-anderson-coal-creek-tn1.jpg |
+| The Fraterville mine disaster | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Fraterville-miners-circle-tn1.jpg |
+| The J.B. Jones House: an Oak Ridge farmhouse the Army spared | Orlady | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Jones1-crop.jpg |
+| Clover Hill Mill | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Clover-hill-mill-tn1.jpg |
+| Calderwood, ALCOA's village on the Little Tennessee | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Calderwood-dam-tn1.jpg |
+| The Southern Railroad Bridge at Rockford | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Southern-railroad-bridge-rockford-tn1.jpg |
+| The old Walland bridge, three arches over the Little River | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Walland-bridge-tn1.jpg |
+| Walland Power Plant | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Walland-power-plant-ruins-tn1.jpg |
+| Snakey Martin's mills on Hesse Creek and Crooked Creek | Blastoids | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:John_Martin_Mill.JPG |
+| York Institute in Jamestown | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:York-institute-old-section-tn1.jpg |
+| Colditz Cove, Northrup Falls and Allardt | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Gernt-office-allardt-tn1.jpg |
+| The Wilder-Davidson coal strike | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Davidson-school-fentress-tn1.jpg |
+| Montvale Springs and Tate's Springs | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Tate-Springs-Springhouse-tn1.jpg |
+| The Bat Creek Stone | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Bat-creek-tennessee1.jpg |
+| The Lost Sea at Craighead Caverns | Brenda | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:The_Lost_Sea_(6931688408).jpg |
+| The 1929 Elizabethton rayon strikes | Securehope | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Downtown_Elizabethton_02.jpg |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".
