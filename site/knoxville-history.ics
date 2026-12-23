@@ -864,6 +864,17 @@ URL:https://knoxlore.com/stories/y-12-break-in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-19-1804-lorenzo-dow-jerks-1804@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240219
+RRULE:FREQ=YEARLY
+SUMMARY:1804: Lorenzo Dow\, who had come to see the jerks\, preached at t
+ he courthouse in Knoxville.
+DESCRIPTION:https://knoxlore.com/stories/lorenzo-dow-jerks-1804/
+URL:https://knoxlore.com/stories/lorenzo-dow-jerks-1804/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-19-1923-edward-terry-sanford@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240219
@@ -1983,6 +1994,17 @@ URL:https://knoxlore.com/stories/hensley-settlement/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:05-06-1810-tennessee-college-lottery-1810@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240506
+RRULE:FREQ=YEARLY
+SUMMARY:1810: Thomas Jefferson wrote to say that he would not sell lotter
+ y tickets for the college in Knoxville.
+DESCRIPTION:https://knoxlore.com/stories/tennessee-college-lottery-1810/
+URL:https://knoxlore.com/stories/tennessee-college-lottery-1810/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:05-07-1918-science-hall-ut@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240507
@@ -2505,6 +2527,17 @@ SUMMARY:1960: Sit-ins began at Knoxville's segregated downtown lunch coun
  ters.
 DESCRIPTION:https://knoxlore.com/stories/kress-building/
 URL:https://knoxlore.com/stories/kress-building/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-10-1889-june-music-festival-1889@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240610
+RRULE:FREQ=YEARLY
+SUMMARY:1889: Forty men from the Boston Symphony got off the train for th
+ e June Festival.
+DESCRIPTION:https://knoxlore.com/stories/june-music-festival-1889/
+URL:https://knoxlore.com/stories/june-music-festival-1889/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3341,6 +3374,18 @@ URL:https://knoxlore.com/stories/samuel-doak/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:08-01-1904-skeleton-swindoll-wall-avenue-1904@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240801
+RRULE:FREQ=YEARLY
+SUMMARY:1904: Men digging a foundation off Wall Avenue found a leg bone\,
+  and then the rest of somebody.
+DESCRIPTION:https://knoxlore.com/stories/skeleton-swindoll-wall-avenue-19
+ 04/
+URL:https://knoxlore.com/stories/skeleton-swindoll-wall-avenue-1904/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:08-01-1936-rhea-springs@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240801
@@ -3371,6 +3416,17 @@ SUMMARY:1947: Knoxville's last twelve streetcars made a final procession
  down Gay Street.
 DESCRIPTION:https://knoxlore.com/stories/william-gibbs-mcadoo/
 URL:https://knoxlore.com/stories/william-gibbs-mcadoo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-02-1860-gay-street-meteor-1860@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240802
+RRULE:FREQ=YEARLY
+SUMMARY:1860: A red meteor came up Gay Street at ten o'clock at night\, a
+ nd John Crozier made up his mind to catch it.
+DESCRIPTION:https://knoxlore.com/stories/gay-street-meteor-1860/
+URL:https://knoxlore.com/stories/gay-street-meteor-1860/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

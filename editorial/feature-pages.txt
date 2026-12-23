@@ -3,7 +3,7 @@
 = unsolved | Unsolved Knoxville | case-records
 > Some of these questions belong to historians, such as what became of the people in Leola Manning’s songs. Others are open police cases about people whose families are still waiting. Those pages carry only what officials have published. If you know something, call the investigating agency, not us.
 + Questions for historians
-manning cavetts lost-in-the-smokies signor-grimaldi gallows
+manning cavetts lost-in-the-smokies signor-grimaldi gallows skeleton-swindoll-wall-avenue-1904
 + Open cases and public appeals
 quarry-case brown-case fox-case sanderson-case missing
 = after-dark | Knoxville after dark | folklore
@@ -11,7 +11,7 @@ quarry-case brown-case fox-case sanderson-case missing
 + Said to be haunted
 courthouse-spirit bijou mabry-apparition presbyterian-ghost baker-peters strong-hall-ghost lady-in-white gallows-reanimation
 + Strange but documented
-hank-williams-last-night carnicus knoxville-halloween-history baroness-zollner-christmas-1917 george-went-hensley
+hank-williams-last-night carnicus knoxville-halloween-history baroness-zollner-christmas-1917 george-went-hensley middlebrook-ghost-1894 gay-street-meteor-1860
 = beneath | Beneath Knoxville | hidden-city
 > Knoxville has real rooms under its sidewalks, a creek under its streets and caves under its hills. It does not have a proven network of secret tunnels. Caves and old basements here are private or protected, so read about them rather than looking for a way in.
 gay-street tunnels sullivan-street-old-city first-creek caves andy-holt-tower ella-gurus gibbs-house-bones ut-indian-mound sanborn
@@ -20,7 +20,7 @@ gay-street tunnels sullivan-street-old-city first-creek caves andy-holt-tower el
 + Racial violence and displacement
 riot jail-riot-1921 mountain-view-school-fight urb-renewal mountain-view-morningside-renewal scarboro clinton-twelve red-clay-cherokee-removal oak-ridge-85 ebb-cade louis-armstrong-1957-bombing inner-city-church-fire goss-v-board-of-education
 + Fires, floods and epidemics
-great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill april-1974-tornadoes i-75-fog-disaster new-market-train-wreck spring-city-bus-train-collision
+great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill april-1974-tornadoes i-75-fog-disaster new-market-train-wreck spring-city-bus-train-collision tightrope-cholera-1873
 + Work and its dangers
 fraterville-mine-disaster coal-creek-war wilder-davidson-mine-strike harriman-hosiery-strike brushy-mountain-penitentiary cross-mountain-mine-disaster eastman-aniline-explosion
 + Feuds and crimes
@@ -42,7 +42,7 @@ town-of-west-knoxville ben-hur-avenue mountain-view-morningside-renewal bearden
 fouche-block wnox-auditorium clifftop-park sharps-ridge palmyra-plan knoxville-1927-major-street-plan l-and-n-depot-1970-reuse-study richs-store-of-tomorrow state-of-franklin clinch-river-breeder-reactor phipps-bend-nuclear-plant
 = appalachian-lore | Appalachian lore | folklore
 > Creatures, cures and tall tales from the mountains. Some began as Cherokee stories and changed when other people retold them; we say so where the sources do.
-spearfinger wampus apple-devil wildman white-mule cumberland-creature conjure knoxville-girl marshal-carlos murderous-mary-erwin bat-creek-stone upper-cumberland-burial-traditions christmas-stump uktena-ulunsuti cherokee-little-people tsali mahala-mullins george-went-hensley thunder-road-kingston-pike wiley-oakley planting-by-the-signs apple-stack-cake ginseng-digging-smokies buncombe-volcano-hoax
+spearfinger wampus apple-devil wildman white-mule cumberland-creature conjure knoxville-girl marshal-carlos murderous-mary-erwin bat-creek-stone upper-cumberland-burial-traditions christmas-stump uktena-ulunsuti cherokee-little-people tsali mahala-mullins george-went-hensley thunder-road-kingston-pike wiley-oakley planting-by-the-signs apple-stack-cake ginseng-digging-smokies buncombe-volcano-hoax lorenzo-dow-jerks-1804 middlebrook-ghost-1894
 = vintage | Vintage Knoxville | nostalgia
 > Lunch counters, picture palaces, drive-ins and department stores. Most are gone, and a few you can still walk into.
 + Eating out
