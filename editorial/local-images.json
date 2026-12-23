@@ -12323,5 +12323,314 @@
       }
     ],
     "reuse_of": "sullivan-street-old-city"
+  },
+  "estes-kefauver": {
+    "path": "/assets/photos/estes-kefauver.webp",
+    "width": 883,
+    "height": 1079,
+    "bytes": 58262,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Harris & Ewing",
+    "source": "https://commons.wikimedia.org/wiki/File:Rep._Estes_Kefauver_LCCN2016876311.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Rep._Estes_Kefauver_LCCN2016876311.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Rep._Estes_Kefauver_LCCN2016876311.jpg/960px-Rep._Estes_Kefauver_LCCN2016876311.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/estes-kefauver-640.webp",
+        "width": 640,
+        "height": 782,
+        "bytes": 31496,
+        "modifications": "Downscaled from the 883px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sentinel-newsboys": {
+    "path": "/assets/photos/sentinel-newsboys.webp",
+    "width": 849,
+    "height": 858,
+    "bytes": 60804,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Esther Bubley",
+    "source": "https://www.loc.gov/item/2017862284/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d33000/8d33500/8d33540v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d33000/8d33500/8d33540v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sentinel-newsboys-640.webp",
+        "width": 640,
+        "height": 647,
+        "bytes": 30048,
+        "modifications": "Downscaled from the 849px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "edward-meeman-knoxville-news": {
+    "path": "/assets/photos/sentinel-newsboys.webp",
+    "width": 849,
+    "height": 858,
+    "bytes": 60804,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Esther Bubley",
+    "source": "https://www.loc.gov/item/2017862284/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d33000/8d33500/8d33540v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/fsa/8d33000/8d33500/8d33540v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sentinel-newsboys-640.webp",
+        "width": 640,
+        "height": 647,
+        "bytes": 30048,
+        "modifications": "Downscaled from the 849px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "sentinel-newsboys"
+  },
+  "johnson-bible-college": {
+    "path": "/assets/photos/johnson-bible-college.webp",
+    "width": 893,
+    "height": 500,
+    "bytes": 164786,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Asheville Post Card Co.",
+    "source": "https://commons.wikimedia.org/wiki/File:Air_view_of_Johnson_Bible_College,_Kimberlin_Heights,_Tenn_(90765).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Air_view_of_Johnson_Bible_College%2C_Kimberlin_Heights%2C_Tenn_%2890765%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Air_view_of_Johnson_Bible_College%2C_Kimberlin_Heights%2C_Tenn_%2890765%29.jpg/960px-Air_view_of_Johnson_Bible_College%2C_Kimberlin_Heights%2C_Tenn_%2890765%29.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/johnson-bible-college-640.webp",
+        "width": 640,
+        "height": 358,
+        "bytes": 67340,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "johnson-bible-college-entrance": {
+    "path": "/assets/photos/johnson-bible-college-entrance.webp",
+    "width": 893,
+    "height": 501,
+    "bytes": 157096,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Asheville Post Card Co.",
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Johnson_Bible_College,_Kimberlin_Heights,_Tenn_(90766).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Entrance_to_Johnson_Bible_College%2C_Kimberlin_Heights%2C_Tenn_%2890766%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Entrance_to_Johnson_Bible_College%2C_Kimberlin_Heights%2C_Tenn_%2890766%29.jpg/960px-Entrance_to_Johnson_Bible_College%2C_Kimberlin_Heights%2C_Tenn_%2890766%29.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/johnson-bible-college-entrance-640.webp",
+        "width": 640,
+        "height": 359,
+        "bytes": 66756,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "johnson-bible-college-procession": {
+    "path": "/assets/photos/johnson-bible-college-procession.webp",
+    "width": 893,
+    "height": 498,
+    "bytes": 163786,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Asheville Post Card Co.",
+    "source": "https://commons.wikimedia.org/wiki/File:Academic_Procession,_Johnson_Bible_College,_Kimberlin_Heights,_Tenn_(90767).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Academic_Procession%2C_Johnson_Bible_College%2C_Kimberlin_Heights%2C_Tenn_%2890767%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Academic_Procession%2C_Johnson_Bible_College%2C_Kimberlin_Heights%2C_Tenn_%2890767%29.jpg/960px-Academic_Procession%2C_Johnson_Bible_College%2C_Kimberlin_Heights%2C_Tenn_%2890767%29.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/johnson-bible-college-procession-640.webp",
+        "width": 640,
+        "height": 357,
+        "bytes": 67844,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "scarboro": {
+    "path": "/assets/photos/scarboro.webp",
+    "width": 960,
+    "height": 770,
+    "bytes": 123414,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ed Westcott",
+    "source": "https://commons.wikimedia.org/wiki/File:White_and_Colored_privies_X-10_plant.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/98/White_and_Colored_privies_X-10_plant.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/White_and_Colored_privies_X-10_plant.jpg/960px-White_and_Colored_privies_X-10_plant.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/scarboro-640.webp",
+        "width": 640,
+        "height": 513,
+        "bytes": 53738,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "girl-scouts-wwii-knoxville": {
+    "path": "/assets/photos/girl-scouts-wwii-knoxville.webp",
+    "width": 960,
+    "height": 1309,
+    "bytes": 131054,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ed Westcott",
+    "source": "https://commons.wikimedia.org/wiki/File:Girl_Scouts_at_Oak_Ridge.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Girl_Scouts_at_Oak_Ridge.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Girl_Scouts_at_Oak_Ridge.jpg/960px-Girl_Scouts_at_Oak_Ridge.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/girl-scouts-wwii-knoxville-640.webp",
+        "width": 640,
+        "height": 873,
+        "bytes": 65198,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "happy-valley": {
+    "path": "/assets/photos/happy-valley.webp",
+    "width": 902,
+    "height": 702,
+    "bytes": 109728,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Department of Energy",
+    "source": "https://commons.wikimedia.org/wiki/File:HD.30.831_(35229426330).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a6/HD.30.831_%2835229426330%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/HD.30.831_%2835229426330%29.jpg/960px-HD.30.831_%2835229426330%29.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/happy-valley-640.webp",
+        "width": 640,
+        "height": 498,
+        "bytes": 51598,
+        "modifications": "Downscaled from the 902px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "robertsville": {
+    "path": "/assets/photos/robertsville.webp",
+    "width": 960,
+    "height": 751,
+    "bytes": 144716,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ENERGY.GOV",
+    "source": "https://commons.wikimedia.org/wiki/File:HD.30.251_(10424261755).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b2/HD.30.251_%2810424261755%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/HD.30.251_%2810424261755%29.jpg/960px-HD.30.251_%2810424261755%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/robertsville-640.webp",
+        "width": 640,
+        "height": 501,
+        "bytes": 70534,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "wheat-store-post-office": {
+    "path": "/assets/photos/wheat-store-post-office.webp",
+    "width": 960,
+    "height": 737,
+    "bytes": 133876,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Department of Energy",
+    "source": "https://commons.wikimedia.org/wiki/File:HD.30.227_(10424189833).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/da/HD.30.227_%2810424189833%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/HD.30.227_%2810424189833%29.jpg/960px-HD.30.227_%2810424189833%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/wheat-store-post-office-640.webp",
+        "width": 640,
+        "height": 491,
+        "bytes": 67748,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "wheat-crawford-church": {
+    "path": "/assets/photos/wheat-crawford-church.webp",
+    "width": 960,
+    "height": 622,
+    "bytes": 80930,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ENERGY.GOV",
+    "source": "https://commons.wikimedia.org/wiki/File:HD.30.223_(10424144923).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/46/HD.30.223_%2810424144923%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/HD.30.223_%2810424144923%29.jpg/960px-HD.30.223_%2810424144923%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/wheat-crawford-church-640.webp",
+        "width": 640,
+        "height": 415,
+        "bytes": 39550,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "new-hope": {
+    "path": "/assets/photos/new-hope.webp",
+    "width": 960,
+    "height": 1218,
+    "bytes": 169820,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Department of Energy",
+    "source": "https://commons.wikimedia.org/wiki/File:HD.30.234_(10424107465).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/fd/HD.30.234_%2810424107465%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/HD.30.234_%2810424107465%29.jpg/960px-HD.30.234_%2810424107465%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/new-hope-640.webp",
+        "width": 640,
+        "height": 812,
+        "bytes": 86234,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "wheat-girls-team-1940": {
+    "path": "/assets/photos/wheat-girls-team-1940.webp",
+    "width": 960,
+    "height": 741,
+    "bytes": 59154,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Department of Energy",
+    "source": "https://commons.wikimedia.org/wiki/File:HD.30.249_(10424231035).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2d/HD.30.249_%2810424231035%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/HD.30.249_%2810424231035%29.jpg/960px-HD.30.249_%2810424231035%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/wheat-girls-team-1940-640.webp",
+        "width": 640,
+        "height": 494,
+        "bytes": 32366,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }

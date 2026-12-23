@@ -3,17 +3,22 @@
 Stopped early at Matt's request. This lists what was added, where we searched, and what is left.
 
 
-## Update, December 23, 2026 (branch `claude/modest-allen-nph9f3`, not merged)
+## Update, December 23, 2026 (live)
 - 135 stories gained a lead photo, plus 8 extra photos (rows in `editorial/new-photos-v10.tsv`). 341 of 808 stories still have none.
 - 2 new Then & Now pairs: Morristown Main Street (1904-06 vs 2020) and Tellico Dam (construction vs finished).
 - What worked: reading the file lists of English Wikipedia articles (county National Register lists, towns, people), then checking each file's own Commons page for licence and description. Wikipedia was used only to find filenames, never for facts.
 - Wikimedia limits: ask for 960px thumbnails in batches of 50 titles. Originals under 960px wide answer with a 600-second wait.
 - Rejected on rights: Estes Kefauver portrait traced to Getty/Bettmann, Chet Atkins (Gretsch site), Flatt and Scruggs (radio-station site), The Wilderness Society founders (GFDL only), LoC items marked "may be restricted" or "not evaluated" (Highlander, Kefauver, Ochs, 1942 army-blouse photo). Not the right person: the Commons "Joseph Delaney" is a French-market book author photo, not the Knoxville painter.
 
+### Second round, same day
+- 47 more lead photos, 18 extra photos, and 11 stories that reuse a photo already in the archive. 283 of 808 stories still have no photo.
+- Best new sources: the 1922 UT yearbook (Internet Archive `volunteer1922univ`), Esther Bubley's 1943 Knoxville bus station series (LoC, FSA/OWI), the Commons category "University of Tennessee at Knoxville buildings", and "Oak Ridge before 1940 (Tennessee)".
+- That Oak Ridge category holds about 80 Energy Department photos captioned only "Early settlers at Oak Ridge". Zoom in: signs in the pictures identified the Wheat store and post office, the Crawford Cumberland Presbyterian Church and a Wheat girls' team. Do not guess a place where no sign shows one.
+
 ### Found, not imported yet
-- Commons, under 960px wide (slow): Beauford Delaney 1952/1953 (Van Vechten), Catherine Wiley self-portrait and Lady with Parasol, Sam-houston-school-maryville.jpg, Daugherty Furniture Building on Main Street.jpg, Oldmillpf2.jpg, Pittmancenter-cityhall1.jpg, EtowahDepot.jpg, Battle-of-athens-tennessee-marker1.jpg, John Noble Wilford 1955.jpg, Gideon Blackburn (1884), Fulton-company-sylphon-ad-1919.jpg, Englewood-tennessee-1907.jpg, The-cherokees-are-coming-tn1.jpg (for cavetts), Dollywood train.jpg (credit Stevan Sheets, CC BY 2.0).
-- Library of Congress, no known restrictions: 2016803204 Sevier Monument, 2016811019 YMCA/fire & police HQ, 2016811013 Broadway & Fifth, 2016795635 Fifth Ave from Deery, 2001705887 W. L. Smith grocer 1899, 2001705863 Mr. Dodson jeweller 1899, 2001705799 and 2001705888 (two homes, 1899), 2005685955 and 2005686759 Mary Anderson. Van Vechten portraits (see LoC's page on Lots 12735 and 12736): Delaney 2004662791, Grace Moore 2004663367/9.
-- Internet Archive `volunteer1922univ` (UT yearbook, 1922, public domain): n321 Estabrook Hall (sideways), n315 Ag Club, n165 Athletic Council, n183/n153 football, n289 carnival, n39 the farm. `guidetosummerres00east` (1880): resort engravings.
+- Commons, under 960px wide (each needs a 600-second wait, and most were still refused after it): Oldmillpf2.jpg (pigeon-forge-old-mill), Daugherty Furniture Building on Main Street.jpg, Sam-houston-school-maryville.jpg, Gideon Blackburn (1884), Fulton-company-sylphon-ad-1919.jpg, 1930 advertisement for Stokely Vegetables.png (check rights), John Noble Wilford 1955.jpg, Copeland-store-scarboro-tn1.jpg, Nathan-dougherty-tennessee-1909.png.
+- Library of Congress, no known restrictions: the rest of the Bubley bus trip (2017862243, 2017862273, 2017862241, 2017862267, 2017862279). No story about the bus station yet.
+- Not used: Catherine Wiley's Lady with Parasol (1915 painting, publication date unclear).
 
 ## Added and live
 - 23 new image files in all; 17 are new lead photos (records in `editorial/local-images.json`, files in `site/assets/photos/`): aloha-oe-ceremony, boyd-harvey-house, brownie-mcghee, brushy-mountain-penitentiary, carmichael-inn, chesterfield-mascot, civic-coliseum, coal-creek-museum (Lewis Hine, Cross Mountain Mine 1910, LoC), daniel-house, kingsport-model-city, lloyd-branson (his 1915 painting), obed-river-and-nemo-bridge, oliver-perry-temple, parson-brownlow (Brady-Handy portrait, LoC), pressmens-home, rocky-top-song (Gatlinburg Inn postcard), sharps-ridge.

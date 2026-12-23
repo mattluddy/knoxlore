@@ -331,6 +331,19 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | Alvin Nielsen and UT physics | w_lemay | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Nielsen_Physics_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg |
 | Andy Holt, UT's growth-era president | w_lemay | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Austin_Peay_Memorial_Administration_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg |
 | How UT homecoming began | Standard Souvenirs & Novelties, Knoxville | Public domain | https://commons.wikimedia.org/wiki/File:Shields-Watkins_Stadium,_University_of_Tennessee,_Knoxville,_Tenn_(81279).jpg |
+| Estes Kefauver and the coonskin cap | Harris & Ewing | Public domain | https://commons.wikimedia.org/wiki/File:Rep._Estes_Kefauver_LCCN2016876311.jpg |
+| From the Sentinel to the News-Sentinel | Esther Bubley | No known restrictions | https://www.loc.gov/item/2017862284/ |
+| Johnson Bible College at Kimberlin Heights | Asheville Post Card Co. | Public domain | https://commons.wikimedia.org/wiki/File:Air_view_of_Johnson_Bible_College,_Kimberlin_Heights,_Tenn_(90765).jpg |
+| Johnson Bible College at Kimberlin Heights | Asheville Post Card Co. | Public domain | https://commons.wikimedia.org/wiki/File:Entrance_to_Johnson_Bible_College,_Kimberlin_Heights,_Tenn_(90766).jpg |
+| Johnson Bible College at Kimberlin Heights | Asheville Post Card Co. | Public domain | https://commons.wikimedia.org/wiki/File:Academic_Procession,_Johnson_Bible_College,_Kimberlin_Heights,_Tenn_(90767).jpg |
+| Kattie Strickland and segregation in wartime Oak Ridge | Ed Westcott | Public domain | https://commons.wikimedia.org/wiki/File:White_and_Colored_privies_X-10_plant.jpg |
+| Knoxville's Girl Scouts on the home front | Ed Westcott | Public domain | https://commons.wikimedia.org/wiki/File:Girl_Scouts_at_Oak_Ridge.jpg |
+| Happy Valley: a wartime community | U.S. Department of Energy | Public domain | https://commons.wikimedia.org/wiki/File:HD.30.831_(35229426330).jpg |
+| Robertsville before the Secret City | ENERGY.GOV | Public domain | https://commons.wikimedia.org/wiki/File:HD.30.251_(10424261755).jpg |
+| Wheat: the community displaced by the Manhattan Project | U.S. Department of Energy | Public domain | https://commons.wikimedia.org/wiki/File:HD.30.227_(10424189833).jpg |
+| Wheat: the community displaced by the Manhattan Project | ENERGY.GOV | Public domain | https://commons.wikimedia.org/wiki/File:HD.30.223_(10424144923).jpg |
+| New Hope before Oak Ridge | U.S. Department of Energy | Public domain | https://commons.wikimedia.org/wiki/File:HD.30.234_(10424107465).jpg |
+| Wheat: the community displaced by the Manhattan Project | U.S. Department of Energy | Public domain | https://commons.wikimedia.org/wiki/File:HD.30.249_(10424231035).jpg |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".
