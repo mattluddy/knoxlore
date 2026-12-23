@@ -11007,5 +11007,526 @@
         "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "estabrook-hall": {
+    "path": "/assets/photos/estabrook-hall.webp",
+    "width": 1280,
+    "height": 905,
+    "bytes": 227168,
+    "license": "Public domain (published 1922)",
+    "license_url": "",
+    "artist": "The Volunteer, University of Tennessee yearbook, 1922",
+    "source": "https://archive.org/details/volunteer1922univ/page/n321",
+    "remote": "https://archive.org/download/volunteer1922univ/page/n321_w1800.jpg",
+    "thumbnail": "https://archive.org/download/volunteer1922univ/page/n321_w1800.jpg",
+    "modifications": "Rotated, Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/estabrook-hall-640.webp",
+        "width": 640,
+        "height": 453,
+        "bytes": 45136,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/estabrook-hall.webp",
+      "width": 1600,
+      "height": 1131,
+      "bytes": 480956,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "barnwarmin-dance": {
+    "path": "/assets/photos/barnwarmin-dance.webp",
+    "width": 960,
+    "height": 1348,
+    "bytes": 260730,
+    "license": "Public domain (published 1922)",
+    "license_url": "",
+    "artist": "The Volunteer, University of Tennessee yearbook, 1922",
+    "source": "https://archive.org/details/volunteer1922univ/page/n315",
+    "remote": "https://archive.org/download/volunteer1922univ/page/n315_w1800.jpg",
+    "thumbnail": "https://archive.org/download/volunteer1922univ/page/n315_w1800.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/barnwarmin-dance-640.webp",
+        "width": 640,
+        "height": 899,
+        "bytes": 112222,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/barnwarmin-dance.webp",
+      "width": 1600,
+      "height": 2247,
+      "bytes": 1220560,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "ut-creamery": {
+    "path": "/assets/photos/ut-creamery.webp",
+    "width": 1280,
+    "height": 977,
+    "bytes": 251860,
+    "license": "Public domain (published 1922)",
+    "license_url": "",
+    "artist": "The Volunteer, University of Tennessee yearbook, 1922",
+    "source": "https://archive.org/details/volunteer1922univ/page/n39",
+    "remote": "https://archive.org/download/volunteer1922univ/page/n39_w1800.jpg",
+    "thumbnail": "https://archive.org/download/volunteer1922univ/page/n39_w1800.jpg",
+    "modifications": "Rotated, Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-creamery-640.webp",
+        "width": 640,
+        "height": 488,
+        "bytes": 47812,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/ut-creamery.webp",
+      "width": 1600,
+      "height": 1221,
+      "bytes": 514978,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "strong-hall-ghost": {
+    "path": "/assets/photos/strong-hall-ghost.webp",
+    "width": 960,
+    "height": 1182,
+    "bytes": 273850,
+    "license": "Public domain (published 1922)",
+    "license_url": "",
+    "artist": "The Volunteer, University of Tennessee yearbook, 1922",
+    "source": "https://archive.org/details/volunteer1922univ/page/n37",
+    "remote": "https://archive.org/download/volunteer1922univ/page/n37_w1800.jpg",
+    "thumbnail": "https://archive.org/download/volunteer1922univ/page/n37_w1800.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/strong-hall-ghost-640.webp",
+        "width": 640,
+        "height": 788,
+        "bytes": 113810,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/strong-hall-ghost.webp",
+      "width": 1600,
+      "height": 1970,
+      "bytes": 815226,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "ut-college-of-law": {
+    "path": "/assets/photos/ut-college-of-law.webp",
+    "width": 960,
+    "height": 1222,
+    "bytes": 327342,
+    "license": "Public domain (published 1922)",
+    "license_url": "",
+    "artist": "The Volunteer, University of Tennessee yearbook, 1922",
+    "source": "https://archive.org/details/volunteer1922univ/page/n120",
+    "remote": "https://archive.org/download/volunteer1922univ/page/n120_w1800.jpg",
+    "thumbnail": "https://archive.org/download/volunteer1922univ/page/n120_w1800.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-college-of-law-640.webp",
+        "width": 640,
+        "height": 815,
+        "bytes": 132278,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/ut-college-of-law.webp",
+      "width": 1600,
+      "height": 2036,
+      "bytes": 1090210,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "carnicus": {
+    "path": "/assets/photos/carnicus.webp",
+    "width": 960,
+    "height": 1329,
+    "bytes": 285244,
+    "license": "Public domain (published 1922)",
+    "license_url": "",
+    "artist": "The Volunteer, University of Tennessee yearbook, 1922",
+    "source": "https://archive.org/details/volunteer1922univ/page/n289",
+    "remote": "https://archive.org/download/volunteer1922univ/page/n289_w1800.jpg",
+    "thumbnail": "https://archive.org/download/volunteer1922univ/page/n289_w1800.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/carnicus-640.webp",
+        "width": 640,
+        "height": 886,
+        "bytes": 102260,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/carnicus.webp",
+      "width": 1600,
+      "height": 2216,
+      "bytes": 1031900,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "ghosts-of-the-hill": {
+    "path": "/assets/photos/ghosts-of-the-hill.webp",
+    "width": 1280,
+    "height": 983,
+    "bytes": 306960,
+    "license": "Public domain (published 1922)",
+    "license_url": "",
+    "artist": "The Volunteer, University of Tennessee yearbook, 1922",
+    "source": "https://archive.org/details/volunteer1922univ/page/n40",
+    "remote": "https://archive.org/download/volunteer1922univ/page/n40_w1800.jpg",
+    "thumbnail": "https://archive.org/download/volunteer1922univ/page/n40_w1800.jpg",
+    "modifications": "Rotated, Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ghosts-of-the-hill-640.webp",
+        "width": 640,
+        "height": 491,
+        "bytes": 80828,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/ghosts-of-the-hill.webp",
+      "width": 1600,
+      "height": 1229,
+      "bytes": 575820,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "knoxville-1927-major-street-plan": {
+    "path": "/assets/photos/knoxville-1927-major-street-plan.webp",
+    "width": 1280,
+    "height": 913,
+    "bytes": 300458,
+    "license": "Public domain (published 1922)",
+    "license_url": "",
+    "artist": "The Volunteer, University of Tennessee yearbook, 1922",
+    "source": "https://archive.org/details/volunteer1922univ/page/n16",
+    "remote": "https://archive.org/download/volunteer1922univ/page/n16_w1800.jpg",
+    "thumbnail": "https://archive.org/download/volunteer1922univ/page/n16_w1800.jpg",
+    "modifications": "Rotated, Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-1927-major-street-plan-640.webp",
+        "width": 640,
+        "height": 457,
+        "bytes": 99308,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/knoxville-1927-major-street-plan.webp",
+      "width": 1600,
+      "height": 1142,
+      "bytes": 633310,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "colonial-hotel": {
+    "path": "/assets/photos/colonial-hotel.webp",
+    "width": 968,
+    "height": 753,
+    "bytes": 128822,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016811012/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19716v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19716v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/colonial-hotel-640.webp",
+        "width": 640,
+        "height": 498,
+        "bytes": 51572,
+        "modifications": "Downscaled from the 968px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "shakespeare-at-staubs": {
+    "path": "/assets/photos/shakespeare-at-staubs.webp",
+    "width": 355,
+    "height": 538,
+    "bytes": 29304,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Vander Weyde",
+    "source": "https://www.loc.gov/item/2005685955/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3b00000/3b08000/3b08700/3b08731r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3b00000/3b08000/3b08700/3b08731r.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "grace-moore": {
+    "path": "/assets/photos/grace-moore.webp",
+    "width": 676,
+    "height": 958,
+    "bytes": 58108,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Carl Van Vechten",
+    "source": "https://www.loc.gov/item/2004663367/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c21000/3c21300/3c21311v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3c20000/3c21000/3c21300/3c21311v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "c-c-dodson-jeweler-1899": {
+    "path": "/assets/photos/c-c-dodson-jeweler-1899.webp",
+    "width": 783,
+    "height": 1024,
+    "bytes": 117570,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "W. E. B. Du Bois collection",
+    "source": "https://www.loc.gov/item/2001705863/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3b00000/3b01000/3b01400/3b01478v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3b00000/3b01000/3b01400/3b01478v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/c-c-dodson-jeweler-1899-640.webp",
+        "width": 640,
+        "height": 837,
+        "bytes": 67388,
+        "modifications": "Downscaled from the 783px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "w-l-smith-grocer-1899": {
+    "path": "/assets/photos/w-l-smith-grocer-1899.webp",
+    "width": 475,
+    "height": 615,
+    "bytes": 69804,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Unknown photographer",
+    "source": "https://www.loc.gov/item/2001705887/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3b10000/3b19000/3b19700/3b19798r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3b10000/3b19000/3b19700/3b19798r.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "dodson-home-1899": {
+    "path": "/assets/photos/dodson-home-1899.webp",
+    "width": 624,
+    "height": 445,
+    "bytes": 81994,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Unknown photographer",
+    "source": "https://www.loc.gov/item/2001705799/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a49000/3a49500/3a49583r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a49000/3a49500/3a49583r.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "manning-home-1899": {
+    "path": "/assets/photos/manning-home-1899.webp",
+    "width": 478,
+    "height": 618,
+    "bytes": 56656,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Unknown photographer",
+    "source": "https://www.loc.gov/item/2001705888/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3b20000/3b23000/3b23400/3b23427r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3b20000/3b23000/3b23400/3b23427r.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "sevier-monument-1900s": {
+    "path": "/assets/photos/sevier-monument-1900s.webp",
+    "width": 749,
+    "height": 937,
+    "bytes": 96464,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016803204/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10880v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10880v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sevier-monument-1900s-640.webp",
+        "width": 640,
+        "height": 801,
+        "bytes": 61616,
+        "modifications": "Downscaled from the 749px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "fire-memorial": {
+    "path": "/assets/photos/fire-memorial.webp",
+    "width": 948,
+    "height": 748,
+    "bytes": 123024,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016811019/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19724v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19724v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/fire-memorial-640.webp",
+        "width": 640,
+        "height": 505,
+        "bytes": 50986,
+        "modifications": "Downscaled from the 948px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "fifth-avenue-1900s": {
+    "path": "/assets/photos/fifth-avenue-1900s.webp",
+    "width": 968,
+    "height": 754,
+    "bytes": 188354,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016795635/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19717v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19717v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/fifth-avenue-1900s-640.webp",
+        "width": 640,
+        "height": 499,
+        "bytes": 76168,
+        "modifications": "Downscaled from the 968px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "broadway-fifth-1900s": {
+    "path": "/assets/photos/broadway-fifth-1900s.webp",
+    "width": 753,
+    "height": 850,
+    "bytes": 127350,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016811013/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19718v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19718v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/broadway-fifth-1900s-640.webp",
+        "width": 640,
+        "height": 722,
+        "bytes": 80934,
+        "modifications": "Downscaled from the 753px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "gay-street-clinch-1900s": {
+    "path": "/assets/photos/gay-street-clinch-1900s.webp",
+    "width": 968,
+    "height": 759,
+    "bytes": 134916,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016811011/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19715v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19715v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/gay-street-clinch-1900s-640.webp",
+        "width": 640,
+        "height": 502,
+        "bytes": 54286,
+        "modifications": "Downscaled from the 968px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "cherokee-country-club-1908": {
+    "path": "/assets/photos/cherokee-country-club-1908.webp",
+    "width": 973,
+    "height": 771,
+    "bytes": 164138,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016795880/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a22000/4a22200/4a22297v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a22000/4a22200/4a22297v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/cherokee-country-club-1908-640.webp",
+        "width": 640,
+        "height": 507,
+        "bytes": 62732,
+        "modifications": "Downscaled from the 973px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "delaney": {
+    "path": "/assets/photos/delaney.webp",
+    "width": 662,
+    "height": 933,
+    "bytes": 25974,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Carl Van Vechten",
+    "source": "https://commons.wikimedia.org/wiki/File:BeaufordDelaney1952.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/0c/BeaufordDelaney1952.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/0c/BeaufordDelaney1952.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "dollywood-origins": {
+    "path": "/assets/photos/dollywood-origins.webp",
+    "width": 640,
+    "height": 480,
+    "bytes": 51810,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Stevan Sheets",
+    "source": "https://commons.wikimedia.org/wiki/File:Dollywood_train.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dollywood_train.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Dollywood_train.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "battle-of-athens": {
+    "path": "/assets/photos/battle-of-athens.webp",
+    "width": 851,
+    "height": 1017,
+    "bytes": 190554,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Battle-of-athens-tennessee-marker1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Battle-of-athens-tennessee-marker1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Battle-of-athens-tennessee-marker1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/battle-of-athens-640.webp",
+        "width": 640,
+        "height": 765,
+        "bytes": 122654,
+        "modifications": "Downscaled from the 851px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }

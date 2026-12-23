@@ -279,6 +279,30 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | Henry Timberlake among the Overhill Cherokees | Henry Timberlake | Public domain | https://commons.wikimedia.org/wiki/File:Draught_of_the_Cherokee_Country.jpg |
 | The Bat Creek Stone | HuMcCulloch | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bat_Creek_Stone_at_the_Museum_of_the_Cherokee_Indian,_Cherokee_NC.jpg |
 | Who led East Tennessee's Confederates | Richardson and Cox, engravers | Public domain | https://commons.wikimedia.org/wiki/File:March-knoxville-tuscaloosa-1861.jpg |
+| Estabrook Hall, UT's mechanical building | The Volunteer, University of Tennessee yearbook, 1922 | Public domain (published 1922) | https://archive.org/details/volunteer1922univ/page/n321 |
+| The Barnwarmin' Dance and its corncob invitations | The Volunteer, University of Tennessee yearbook, 1922 | Public domain (published 1922) | https://archive.org/details/volunteer1922univ/page/n315 |
+| The UT Creamery and Knoxville's dairy century | The Volunteer, University of Tennessee yearbook, 1922 | Public domain (published 1922) | https://archive.org/details/volunteer1922univ/page/n39 |
+| Sophie of Strong Hall | The Volunteer, University of Tennessee yearbook, 1922 | Public domain (published 1922) | https://archive.org/details/volunteer1922univ/page/n37 |
+| Nine students and a former justice: UT law begins | The Volunteer, University of Tennessee yearbook, 1922 | Public domain (published 1922) | https://archive.org/details/volunteer1922univ/page/n120 |
+| Carnicus: UT's carnival-circus | The Volunteer, University of Tennessee yearbook, 1922 | Public domain (published 1922) | https://archive.org/details/volunteer1922univ/page/n289 |
+| Ghosts of the Hill: a dog, a walker and Ralph | The Volunteer, University of Tennessee yearbook, 1922 | Public domain (published 1922) | https://archive.org/details/volunteer1922univ/page/n40 |
+| Jogs, dead ends and Knoxville's 1927 street plan | The Volunteer, University of Tennessee yearbook, 1922 | Public domain (published 1922) | https://archive.org/details/volunteer1922univ/page/n16 |
+| The Colonial Hotel on the 800 block of Gay | Detroit Publishing Co. | No known restrictions | https://www.loc.gov/item/2016811012/ |
+| Shakespeare at Staub's | Vander Weyde | No known restrictions | https://www.loc.gov/item/2005685955/ |
+| Grace Moore, Jellico's opera star | Carl Van Vechten | Public domain | https://www.loc.gov/item/2004663367/ |
+| The Carnival's Negro Building | W. E. B. Du Bois collection | No known restrictions | https://www.loc.gov/item/2001705863/ |
+| The Carnival's Negro Building | Unknown photographer | No known restrictions | https://www.loc.gov/item/2001705887/ |
+| The Carnival's Negro Building | Unknown photographer | No known restrictions | https://www.loc.gov/item/2001705799/ |
+| The Carnival's Negro Building | Unknown photographer | No known restrictions | https://www.loc.gov/item/2001705888/ |
+| John Sevier and Tennessee's first governorship | Detroit Publishing Co. | No known restrictions | https://www.loc.gov/item/2016803204/ |
+| The fallen firefighters' memorial | Detroit Publishing Co. | No known restrictions | https://www.loc.gov/item/2016811019/ |
+| Fourth and Gill | Detroit Publishing Co. | No known restrictions | https://www.loc.gov/item/2016795635/ |
+| Emory Place and the northern market | Detroit Publishing Co. | No known restrictions | https://www.loc.gov/item/2016811013/ |
+| Underground Gay Street | Detroit Publishing Co. | No known restrictions | https://www.loc.gov/item/2016811011/ |
+| Sequoyah Hills and Looney's Bend | Detroit Publishing Co. | No known restrictions | https://www.loc.gov/item/2016795880/ |
+| Beauford Delaney: Knoxville to Paris | Carl Van Vechten | Public domain | https://commons.wikimedia.org/wiki/File:BeaufordDelaney1952.jpg |
+| Rebel Railroad to Dollywood | Stevan Sheets | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Dollywood_train.jpg |
+| The Battle of Athens, 1946 | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Battle-of-athens-tennessee-marker1.jpg |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".
