@@ -15419,5 +15419,83 @@
     "remote": "https://archive.org/download/mythsofcherokee00moon/page/n268_w1600.jpg",
     "thumbnail": "https://archive.org/download/mythsofcherokee00moon/page/n268_w1600.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "jail-riot-1921": {
+    "path": "/assets/photos/jail-riot-1921.webp",
+    "width": 1023,
+    "height": 1280,
+    "bytes": 99580,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Co., 1917",
+    "source": "https://www.loc.gov/item/sanborn08331_004/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0003/full/pct:100/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0003/full/pct:100/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "knoxville-giants": {
+    "path": "/assets/photos/knoxville-giants.webp",
+    "width": 452,
+    "height": 1030,
+    "bytes": 115704,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Knoxville Journal, 1920",
+    "source": "https://oldknoxvillebaseball.blogspot.com/search/label/Knoxville%20Giants",
+    "remote": "https://oldknoxvillebaseball.blogspot.com/search/label/Knoxville%20Giants",
+    "thumbnail": "https://oldknoxvillebaseball.blogspot.com/search/label/Knoxville%20Giants",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "knoxville-bicycle-boom": {
+    "path": "/assets/photos/knoxville-bicycle-boom.webp",
+    "width": 1280,
+    "height": 1004,
+    "bytes": 190398,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Detroit Photographic Co., 1903",
+    "source": "https://www.loc.gov/item/2016803197/",
+    "remote": "https://tile.loc.gov/storage-services/master/pnp/det/4a10000/4a10000/4a10800/4a10872u.tif",
+    "thumbnail": "https://tile.loc.gov/storage-services/master/pnp/det/4a10000/4a10000/4a10800/4a10872u.tif",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "bearden-airfield": {
+    "path": "/assets/photos/bearden-airfield.webp",
+    "width": 1280,
+    "height": 853,
+    "bytes": 233168,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USGS and Tennessee Valley Authority, 1936",
+    "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Knoxville_147952_1936_24000_geo.pdf",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Knoxville_147952_1936_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Knoxville_147952_1936_24000_geo.pdf",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "weston-fulton-infirmary": {
+    "path": "/assets/photos/weston-fulton-infirmary.webp",
+    "width": 895,
+    "height": 1280,
+    "bytes": 192692,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee, the Volunteer State, 1923",
+    "source": "https://archive.org/details/tennesseevolunte03moor",
+    "remote": "https://archive.org/download/tennesseevolunte03moor/page/n800.jpg",
+    "thumbnail": "https://archive.org/download/tennesseevolunte03moor/page/n800.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "rugby-baseball-1882": {
+    "path": "/assets/photos/rugby-baseball-1882.webp",
+    "width": 1280,
+    "height": 1175,
+    "bytes": 379096,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Harper’s Weekly, 1880",
+    "source": "https://archive.org/details/rugbyhandbookofe00rugb",
+    "remote": "https://archive.org/download/rugbyhandbookofe00rugb/page/n29.jpg",
+    "thumbnail": "https://archive.org/download/rugbyhandbookofe00rugb/page/n29.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   }
 }
