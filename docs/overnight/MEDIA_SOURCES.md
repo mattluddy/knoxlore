@@ -303,6 +303,34 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | Beauford Delaney: Knoxville to Paris | Carl Van Vechten | Public domain | https://commons.wikimedia.org/wiki/File:BeaufordDelaney1952.jpg |
 | Rebel Railroad to Dollywood | Stevan Sheets | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Dollywood_train.jpg |
 | The Battle of Athens, 1946 | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Battle-of-athens-tennessee-marker1.jpg |
+| Mayo's: a seed store since 1878 | D. R. Mayo, Seedsman, Knoxville | Public domain (published 1928) | https://archive.org/details/CAT31328071 |
+| Mayo's: a seed store since 1878 | D. R. Mayo, Seedsman, Knoxville | Public domain (published 1926) | https://archive.org/details/CAT31322546 |
+| Mayo's: a seed store since 1878 | D. R. Mayo, Seedsman, Knoxville | Public domain (published 1927) | https://archive.org/details/CAT31325596 |
+| Chet Atkins, from a Luttrell fiddle to a WNOX guitar | Jack de Nijs for Anefo / Anefo | CC0 | https://commons.wikimedia.org/wiki/File:Chet_Atkins_(1965).jpg |
+| Bum McClung and the birth of Tennessee football | Unknown photographer | Public domain | https://commons.wikimedia.org/wiki/File:Lee_McClung,_1870-1914_LCCN2003681223.jpg |
+| The McGhee mansion inside the Masonic Temple | Unknown photographer | Public domain | https://commons.wikimedia.org/wiki/File:McGhee_House.jpg |
+| The Body Farm: UT's outdoor laboratory of decomposition | TKincade | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:BillBass_cropped.png |
+| From Knoxville General to UT Medical Center | Harrison Keely | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:The_University_of_Tennessee_Medical_Center_in_Knoxville,_Tennessee,_and_U.S._Route_129.jpg |
+| Knoxville's forgotten city flag | Dkitts | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Flag_of_Knoxville,_Tennessee.jpg |
+| The great flood of 1867 | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Second-creek-knox-tn1.jpg |
+| Knaffl House on Speedway Circle | Knaffl & Bro. | Public domain | https://commons.wikimedia.org/wiki/File:Sunday_morning_LCCN2006680172.jpg |
+| Parson Brownlow and his Knoxville Whig | Theodore R. Davis | Public domain | https://commons.wikimedia.org/wiki/File:Office_Brownlow%27s_Knoxville_Whig_-_The_War_in_Tennessee_-_Views_at_Knoxville_and_Vicinity_-_Theodore_R._Davis_-_Harper%27s_Weekly_1864-04-09.jpg |
+| The family name behind McGhee Tyson Airport | Tennessee Valley Authority | Public domain | https://commons.wikimedia.org/wiki/File:Airport_office_and_hangar_-_NARA_-_281011.jpg |
+| Dickens and Knoxville's first Merry Christmas | Charles A. Barry | Public domain | https://commons.wikimedia.org/wiki/File:Charles_Dickens,_public_reading,_1867.jpg |
+| Adolph Ochs, Knoxville's printer's devil | Aimé Dupont | Public domain | https://commons.wikimedia.org/wiki/File:Adolph-and-iphigene-ochs-1902.jpg |
+| The Clarence Brown Theatre's long road to opening night | Freulich (?) | Public domain | https://commons.wikimedia.org/wiki/File:Clarence_Brown_1921.jpg |
+| Pittman Center in the Smokies | Brian Stansberry | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Pittmancenter-cityhall1.jpg |
+| UT's Black Cultural Center and the 1980 occupation | Nightryder84 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Black_Cultural_CTR_UTK1.jpg |
+| Melrose, the mansion beneath Hess Hall | Nightryder84 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Hess_Hall_UTK1.jpg |
+| The Clarence Brown Theatre's long road to opening night | Nightryder84 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Clarence_Brown_Theater_UTK1.jpg |
+| Hoskins Library and the growth of UT’s collections | Brian Stansberry | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Hoskins-library-ut-tn1.jpg |
+| The Art and Architecture Building and its long construction | Bruce McCarty | Public domain | https://commons.wikimedia.org/wiki/File:UT_Arch._Bldg_East_Elev_photo.jpg |
+| On a hallowed hill: the 1928 contest behind UT's Alma Mater | B1520 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Ayres_Hall_in_April_2016.jpg |
+| UT's speaker ban and the Dick Gregory case | w_lemay | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Alumni_Memorial_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg |
+| Otis Stephens, UT scholar and advocate for the blind | w_lemay | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:George_C._Taylor_Law_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg |
+| Alvin Nielsen and UT physics | w_lemay | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Nielsen_Physics_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg |
+| Andy Holt, UT's growth-era president | w_lemay | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Austin_Peay_Memorial_Administration_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg |
+| How UT homecoming began | Standard Souvenirs & Novelties, Knoxville | Public domain | https://commons.wikimedia.org/wiki/File:Shields-Watkins_Stadium,_University_of_Tennessee,_Knoxville,_Tenn_(81279).jpg |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".

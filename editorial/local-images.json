@@ -11528,5 +11528,800 @@
         "modifications": "Downscaled from the 851px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "mayo-seed-company": {
+    "path": "/assets/photos/mayo-seed-company.webp",
+    "width": 960,
+    "height": 1473,
+    "bytes": 257604,
+    "license": "Public domain (published 1928)",
+    "license_url": "",
+    "artist": "D. R. Mayo, Seedsman, Knoxville",
+    "source": "https://archive.org/details/CAT31328071",
+    "remote": "https://archive.org/download/CAT31328071/page/n2_w1400.jpg",
+    "thumbnail": "https://archive.org/download/CAT31328071/page/n2_w1400.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/mayo-seed-company-640.webp",
+        "width": 640,
+        "height": 982,
+        "bytes": 95840,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/mayo-seed-company.webp",
+      "width": 1575,
+      "height": 2416,
+      "bytes": 973992,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "mayo-seed-annual-1926": {
+    "path": "/assets/photos/mayo-seed-annual-1926.webp",
+    "width": 960,
+    "height": 1484,
+    "bytes": 196618,
+    "license": "Public domain (published 1926)",
+    "license_url": "",
+    "artist": "D. R. Mayo, Seedsman, Knoxville",
+    "source": "https://archive.org/details/CAT31322546",
+    "remote": "https://archive.org/download/CAT31322546/page/n2_w1400.jpg",
+    "thumbnail": "https://archive.org/download/CAT31322546/page/n2_w1400.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/mayo-seed-annual-1926-640.webp",
+        "width": 640,
+        "height": 989,
+        "bytes": 68564,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/mayo-seed-annual-1926.webp",
+      "width": 1600,
+      "height": 2473,
+      "bytes": 718538,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "mayo-seed-annual-1927": {
+    "path": "/assets/photos/mayo-seed-annual-1927.webp",
+    "width": 960,
+    "height": 1460,
+    "bytes": 207150,
+    "license": "Public domain (published 1927)",
+    "license_url": "",
+    "artist": "D. R. Mayo, Seedsman, Knoxville",
+    "source": "https://archive.org/details/CAT31325596",
+    "remote": "https://archive.org/download/CAT31325596/page/n2_w1400.jpg",
+    "thumbnail": "https://archive.org/download/CAT31325596/page/n2_w1400.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/mayo-seed-annual-1927-640.webp",
+        "width": 640,
+        "height": 974,
+        "bytes": 79990,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/mayo-seed-annual-1927.webp",
+      "width": 1600,
+      "height": 2434,
+      "bytes": 649890,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "chet-atkins": {
+    "path": "/assets/photos/chet-atkins.webp",
+    "width": 960,
+    "height": 1280,
+    "bytes": 175730,
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Jack de Nijs for Anefo / Anefo",
+    "source": "https://commons.wikimedia.org/wiki/File:Chet_Atkins_(1965).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Chet_Atkins_%281965%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Chet_Atkins_%281965%29.jpg/960px-Chet_Atkins_%281965%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/chet-atkins-640.webp",
+        "width": 640,
+        "height": 853,
+        "bytes": 64214,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lee-bum-mcclung-and-early-ut-football": {
+    "path": "/assets/photos/lee-bum-mcclung-and-early-ut-football.webp",
+    "width": 960,
+    "height": 1333,
+    "bytes": 62038,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown photographer",
+    "source": "https://commons.wikimedia.org/wiki/File:Lee_McClung,_1870-1914_LCCN2003681223.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/72/Lee_McClung%2C_1870-1914_LCCN2003681223.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Lee_McClung%2C_1870-1914_LCCN2003681223.jpg/960px-Lee_McClung%2C_1870-1914_LCCN2003681223.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lee-bum-mcclung-and-early-ut-football-640.webp",
+        "width": 640,
+        "height": 889,
+        "bytes": 28888,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "mcghee-house-masonic-temple": {
+    "path": "/assets/photos/mcghee-house-masonic-temple.webp",
+    "width": 960,
+    "height": 777,
+    "bytes": 194606,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown photographer",
+    "source": "https://commons.wikimedia.org/wiki/File:McGhee_House.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/20/McGhee_House.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/McGhee_House.jpg/960px-McGhee_House.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/mcghee-house-masonic-temple-640.webp",
+        "width": 640,
+        "height": 518,
+        "bytes": 91102,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "body-farm": {
+    "path": "/assets/photos/body-farm.webp",
+    "width": 960,
+    "height": 837,
+    "bytes": 115450,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "TKincade",
+    "source": "https://commons.wikimedia.org/wiki/File:BillBass_cropped.png",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5b/BillBass_cropped.png",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/BillBass_cropped.png/960px-BillBass_cropped.png",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/body-farm-640.webp",
+        "width": 640,
+        "height": 558,
+        "bytes": 62840,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ut-medical-center-knoxville": {
+    "path": "/assets/photos/ut-medical-center-knoxville.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 143748,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Harrison Keely",
+    "source": "https://commons.wikimedia.org/wiki/File:The_University_of_Tennessee_Medical_Center_in_Knoxville,_Tennessee,_and_U.S._Route_129.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/37/The_University_of_Tennessee_Medical_Center_in_Knoxville%2C_Tennessee%2C_and_U.S._Route_129.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_University_of_Tennessee_Medical_Center_in_Knoxville%2C_Tennessee%2C_and_U.S._Route_129.jpg/960px-The_University_of_Tennessee_Medical_Center_in_Knoxville%2C_Tennessee%2C_and_U.S._Route_129.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-medical-center-knoxville-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 57014,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "knoxville-city-flag": {
+    "path": "/assets/photos/knoxville-city-flag.webp",
+    "width": 437,
+    "height": 544,
+    "bytes": 21782,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dkitts",
+    "source": "https://commons.wikimedia.org/wiki/File:Flag_of_Knoxville,_Tennessee.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Flag_of_Knoxville%2C_Tennessee.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Flag_of_Knoxville%2C_Tennessee.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "knoxville-freshet": {
+    "path": "/assets/photos/knoxville-freshet.webp",
+    "width": 960,
+    "height": 689,
+    "bytes": 304158,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Second-creek-knox-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/44/Second-creek-knox-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Second-creek-knox-tn1.jpg/960px-Second-creek-knox-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-freshet-640.webp",
+        "width": 640,
+        "height": 459,
+        "bytes": 125424,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "knauffl": {
+    "path": "/assets/photos/knauffl.webp",
+    "width": 639,
+    "height": 483,
+    "bytes": 43238,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Knaffl & Bro.",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunday_morning_LCCN2006680172.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Sunday_morning_LCCN2006680172.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sunday_morning_LCCN2006680172.jpg/960px-Sunday_morning_LCCN2006680172.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "whig-office-1864": {
+    "path": "/assets/photos/whig-office-1864.webp",
+    "width": 960,
+    "height": 484,
+    "bytes": 174624,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Theodore R. Davis",
+    "source": "https://commons.wikimedia.org/wiki/File:Office_Brownlow%27s_Knoxville_Whig_-_The_War_in_Tennessee_-_Views_at_Knoxville_and_Vicinity_-_Theodore_R._Davis_-_Harper%27s_Weekly_1864-04-09.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Office_Brownlow%27s_Knoxville_Whig_-_The_War_in_Tennessee_-_Views_at_Knoxville_and_Vicinity_-_Theodore_R._Davis_-_Harper%27s_Weekly_1864-04-09.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Office_Brownlow%27s_Knoxville_Whig_-_The_War_in_Tennessee_-_Views_at_Knoxville_and_Vicinity_-_Theodore_R._Davis_-_Harper%27s_Weekly_1864-04-09.jpg/960px-Office_Brownlow%27s_Knoxville_Whig_-_The_War_in_Tennessee_-_Views_at_Knoxville_and_Vicinity_-_Theodore_R._Davis_-_Harper%27s_Weekly_1864-04-09.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/whig-office-1864-640.webp",
+        "width": 640,
+        "height": 323,
+        "bytes": 67662,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "mcghee-tyson": {
+    "path": "/assets/photos/mcghee-tyson.webp",
+    "width": 931,
+    "height": 540,
+    "bytes": 74958,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:Airport_office_and_hangar_-_NARA_-_281011.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Airport_office_and_hangar_-_NARA_-_281011.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Airport_office_and_hangar_-_NARA_-_281011.jpg/960px-Airport_office_and_hangar_-_NARA_-_281011.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/mcghee-tyson-640.webp",
+        "width": 640,
+        "height": 371,
+        "bytes": 30456,
+        "modifications": "Downscaled from the 931px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "dickens-knoxville-christmas": {
+    "path": "/assets/photos/dickens-knoxville-christmas.webp",
+    "width": 879,
+    "height": 660,
+    "bytes": 197744,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Charles A. Barry",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Dickens,_public_reading,_1867.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/24/Charles_Dickens%2C_public_reading%2C_1867.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/24/Charles_Dickens%2C_public_reading%2C_1867.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/dickens-knoxville-christmas-640.webp",
+        "width": 640,
+        "height": 481,
+        "bytes": 79208,
+        "modifications": "Downscaled from the 879px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "adolph-ochs-printers-devil": {
+    "path": "/assets/photos/adolph-ochs-printers-devil.webp",
+    "width": 960,
+    "height": 1207,
+    "bytes": 240302,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Aimé Dupont",
+    "source": "https://commons.wikimedia.org/wiki/File:Adolph-and-iphigene-ochs-1902.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/70/Adolph-and-iphigene-ochs-1902.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Adolph-and-iphigene-ochs-1902.jpg/960px-Adolph-and-iphigene-ochs-1902.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/adolph-ochs-printers-devil-640.webp",
+        "width": 640,
+        "height": 805,
+        "bytes": 54604,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "clarence-brown-theatre": {
+    "path": "/assets/photos/clarence-brown-theatre.webp",
+    "width": 960,
+    "height": 1279,
+    "bytes": 397546,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Freulich (?)",
+    "source": "https://commons.wikimedia.org/wiki/File:Clarence_Brown_1921.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Clarence_Brown_1921.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Clarence_Brown_1921.jpg/960px-Clarence_Brown_1921.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/clarence-brown-theatre-640.webp",
+        "width": 640,
+        "height": 853,
+        "bytes": 156798,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "pittman-center": {
+    "path": "/assets/photos/pittman-center.webp",
+    "width": 639,
+    "height": 479,
+    "bytes": 59810,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Pittmancenter-cityhall1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/be/Pittmancenter-cityhall1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/be/Pittmancenter-cityhall1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "ut-black-cultural-center": {
+    "path": "/assets/photos/ut-black-cultural-center.webp",
+    "width": 960,
+    "height": 633,
+    "bytes": 127424,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Nightryder84",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Cultural_CTR_UTK1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Black_Cultural_CTR_UTK1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Black_Cultural_CTR_UTK1.jpg/960px-Black_Cultural_CTR_UTK1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-black-cultural-center-640.webp",
+        "width": 640,
+        "height": 422,
+        "bytes": 55682,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "melrose-mansion-hess-hall": {
+    "path": "/assets/photos/melrose-mansion-hess-hall.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 182086,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Nightryder84",
+    "source": "https://commons.wikimedia.org/wiki/File:Hess_Hall_UTK1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hess_Hall_UTK1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Hess_Hall_UTK1.jpg/960px-Hess_Hall_UTK1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/melrose-mansion-hess-hall-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 76434,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "clarence-brown-theatre-2009": {
+    "path": "/assets/photos/clarence-brown-theatre-2009.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 195732,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Nightryder84",
+    "source": "https://commons.wikimedia.org/wiki/File:Clarence_Brown_Theater_UTK1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Clarence_Brown_Theater_UTK1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Clarence_Brown_Theater_UTK1.jpg/960px-Clarence_Brown_Theater_UTK1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/clarence-brown-theatre-2009-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 75448,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "hoskins-library": {
+    "path": "/assets/photos/hoskins-library.webp",
+    "width": 960,
+    "height": 610,
+    "bytes": 123316,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Hoskins-library-ut-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Hoskins-library-ut-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Hoskins-library-ut-tn1.jpg/960px-Hoskins-library-ut-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/hoskins-library-640.webp",
+        "width": 640,
+        "height": 407,
+        "bytes": 54384,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "art-and-architecture-building": {
+    "path": "/assets/photos/art-and-architecture-building.webp",
+    "width": 960,
+    "height": 760,
+    "bytes": 179790,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Bruce McCarty",
+    "source": "https://commons.wikimedia.org/wiki/File:UT_Arch._Bldg_East_Elev_photo.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/3b/UT_Arch._Bldg_East_Elev_photo.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/UT_Arch._Bldg_East_Elev_photo.jpg/960px-UT_Arch._Bldg_East_Elev_photo.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/art-and-architecture-building-640.webp",
+        "width": 640,
+        "height": 507,
+        "bytes": 63792,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ut-alma-mater": {
+    "path": "/assets/photos/ut-alma-mater.webp",
+    "width": 960,
+    "height": 960,
+    "bytes": 195126,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "B1520",
+    "source": "https://commons.wikimedia.org/wiki/File:Ayres_Hall_in_April_2016.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Ayres_Hall_in_April_2016.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ayres_Hall_in_April_2016.jpg/960px-Ayres_Hall_in_April_2016.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-alma-mater-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 74732,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ut-open-speaker-case": {
+    "path": "/assets/photos/ut-open-speaker-case.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 228678,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "w_lemay",
+    "source": "https://commons.wikimedia.org/wiki/File:Alumni_Memorial_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/be/Alumni_Memorial_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Alumni_Memorial_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg/960px-Alumni_Memorial_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-open-speaker-case-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 86810,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "otis-stephens": {
+    "path": "/assets/photos/otis-stephens.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 265598,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "w_lemay",
+    "source": "https://commons.wikimedia.org/wiki/File:George_C._Taylor_Law_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5e/George_C._Taylor_Law_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/George_C._Taylor_Law_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg/960px-George_C._Taylor_Law_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/otis-stephens-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 105902,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "alvin-nielsen": {
+    "path": "/assets/photos/alvin-nielsen.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 258336,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "w_lemay",
+    "source": "https://commons.wikimedia.org/wiki/File:Nielsen_Physics_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/68/Nielsen_Physics_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Nielsen_Physics_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg/960px-Nielsen_Physics_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/alvin-nielsen-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 97836,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "andrew-holt": {
+    "path": "/assets/photos/andrew-holt.webp",
+    "width": 960,
+    "height": 1280,
+    "bytes": 317538,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "w_lemay",
+    "source": "https://commons.wikimedia.org/wiki/File:Austin_Peay_Memorial_Administration_Building,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/34/Austin_Peay_Memorial_Administration_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Austin_Peay_Memorial_Administration_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg/960px-Austin_Peay_Memorial_Administration_Building%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/andrew-holt-640.webp",
+        "width": 640,
+        "height": 853,
+        "bytes": 163092,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ut-homecoming-origins": {
+    "path": "/assets/photos/ut-homecoming-origins.webp",
+    "width": 893,
+    "height": 507,
+    "bytes": 182336,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Standard Souvenirs & Novelties, Knoxville",
+    "source": "https://commons.wikimedia.org/wiki/File:Shields-Watkins_Stadium,_University_of_Tennessee,_Knoxville,_Tenn_(81279).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Shields-Watkins_Stadium%2C_University_of_Tennessee%2C_Knoxville%2C_Tenn_%2881279%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Shields-Watkins_Stadium%2C_University_of_Tennessee%2C_Knoxville%2C_Tenn_%2881279%29.jpg/960px-Shields-Watkins_Stadium%2C_University_of_Tennessee%2C_Knoxville%2C_Tenn_%2881279%29.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-homecoming-origins-640.webp",
+        "width": 640,
+        "height": 363,
+        "bytes": 78770,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "mabry-apparition": {
+    "path": "/assets/photos/mabry-house.webp",
+    "width": 960,
+    "height": 557,
+    "bytes": 167610,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Mabry-hazen-house-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Mabry-hazen-house-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Mabry-hazen-house-tn1.jpg/960px-Mabry-hazen-house-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "mabry-house"
+  },
+  "bill-snyder-organist": {
+    "path": "/assets/photos/tennessee-theatre.webp",
+    "width": 634,
+    "height": 1024,
+    "bytes": 151710,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Carol M. Highsmith",
+    "source": "https://www.loc.gov/item/2021756682/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68461v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68461v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "tennessee-theatre"
+  },
+  "mlk-knoxville-college-1960": {
+    "path": "/assets/photos/v10-photo-029.webp",
+    "width": 960,
+    "height": 573,
+    "bytes": 207958,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville-college-wallace-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Knoxville-college-wallace-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Knoxville-college-wallace-tn1.jpg/960px-Knoxville-college-wallace-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "v10-photo-029"
+  },
+  "flatt-scruggs-wrol": {
+    "path": "/assets/photos/holston-national-bank-building.webp",
+    "width": 960,
+    "height": 1339,
+    "bytes": 243972,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Antony-22",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Holston_2025a.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/65/The_Holston_2025a.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_Holston_2025a.jpg/960px-The_Holston_2025a.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/holston-national-bank-building-640.webp",
+        "width": 640,
+        "height": 893,
+        "bytes": 100022,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "holston-national-bank-building"
+  },
+  "palmyra-plan": {
+    "path": "/assets/photos/capital.webp",
+    "width": 1024,
+    "height": 683,
+    "bytes": 188574,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756677/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68456v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68456v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/capital-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 65628,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "capital"
+  },
+  "ewing-gallery": {
+    "path": "/assets/photos/art-and-architecture-building.webp",
+    "width": 960,
+    "height": 760,
+    "bytes": 179790,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Bruce McCarty",
+    "source": "https://commons.wikimedia.org/wiki/File:UT_Arch._Bldg_East_Elev_photo.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/3b/UT_Arch._Bldg_East_Elev_photo.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/UT_Arch._Bldg_East_Elev_photo.jpg/960px-UT_Arch._Bldg_East_Elev_photo.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/art-and-architecture-building-640.webp",
+        "width": 640,
+        "height": 507,
+        "bytes": 63792,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "art-and-architecture-building"
+  },
+  "petro-worlds-fair": {
+    "path": "/assets/photos/v10-photo-110.webp",
+    "width": 960,
+    "height": 685,
+    "bytes": 98430,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Gary Todd",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunsphere_View_of_Tennessee_River_%26_Amusement_Area.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sunsphere_View_of_Tennessee_River_%26_Amusement_Area.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sunsphere_View_of_Tennessee_River_%26_Amusement_Area.jpg/960px-Sunsphere_View_of_Tennessee_River_%26_Amusement_Area.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "v10-photo-110"
+  },
+  "mountain-view-morningside-renewal": {
+    "path": "/assets/photos/civic-coliseum.webp",
+    "width": 1267,
+    "height": 951,
+    "bytes": 169128,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Walker Kinsler",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville_Civic_Coliseum.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/64/Knoxville_Civic_Coliseum.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/64/Knoxville_Civic_Coliseum.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/civic-coliseum-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 45734,
+        "modifications": "Downscaled from the 1267px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "civic-coliseum"
+  },
+  "annies-lucilles": {
+    "path": "/assets/photos/old-city.webp",
+    "width": 646,
+    "height": 956,
+    "bytes": 62066,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Jack Boucher",
+    "source": "https://commons.wikimedia.org/wiki/File:Jackson-avenue-knoxville-habs-tn2.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jackson-avenue-knoxville-habs-tn2.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jackson-avenue-knoxville-habs-tn2.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "old-city"
+  },
+  "pilot-light": {
+    "path": "/assets/photos/sullivan-street-old-city.webp",
+    "width": 668,
+    "height": 932,
+    "bytes": 67508,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Historic American Buildings Survey, creator; McCown, Susan, historian; Boucher, Jack E, photographer; Cary, Brian, transmitter",
+    "source": "https://www.loc.gov/item/tn0090/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0000/tn0090/color/571314cv.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0000/tn0090/color/571314cv.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sullivan-street-old-city-640.webp",
+        "width": 640,
+        "height": 893,
+        "bytes": 60682,
+        "modifications": "Downscaled from the 668px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "sullivan-street-old-city"
   }
 }
