@@ -3503,7 +3503,14 @@
     "source": "https://www.loc.gov/item/2017871798/",
     "remote": "https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00500/8e00568v.jpg",
     "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00500/8e00568v.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/cove-lake-park.webp",
+      "width": 1024,
+      "height": 830,
+      "bytes": 256360,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "sevier-county-origins": {
     "path": "/assets/photos/sevier-county-origins.webp",
@@ -3555,7 +3562,14 @@
     "source": "https://www.loc.gov/item/2004672056/",
     "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28400/3a28453v.jpg",
     "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3a20000/3a28000/3a28400/3a28453v.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/jesse-owens-bandleader.webp",
+      "width": 829,
+      "height": 1024,
+      "bytes": 214968,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "k-25": {
     "path": "/assets/photos/k-25.webp",
@@ -3980,7 +3994,14 @@
         "bytes": 15584,
         "modifications": "Downscaled from the 666px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/horace-maynard.webp",
+      "width": 775,
+      "height": 1024,
+      "bytes": 48410,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "felix-zollicoffer": {
     "path": "/assets/photos/felix-zollicoffer.webp",
@@ -4002,7 +4023,14 @@
         "bytes": 15526,
         "modifications": "Downscaled from the 668px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/felix-zollicoffer.webp",
+      "width": 777,
+      "height": 1024,
+      "bytes": 48690,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "lawrence-tyson-general": {
     "path": "/assets/photos/lawrence-tyson-general.webp",
@@ -4068,7 +4096,14 @@
         "bytes": 42746,
         "modifications": "Downscaled from the 686px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/harcourt-morgan.webp",
+      "width": 827,
+      "height": 1024,
+      "bytes": 104698,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "william-hastie": {
     "path": "/assets/photos/william-hastie.webp",
@@ -4288,7 +4323,14 @@
         "bytes": 55054,
         "modifications": "Downscaled from the 808px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/copper-basin-ducktown.webp",
+      "width": 997,
+      "height": 1024,
+      "bytes": 139260,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "henry-knox-knoxville-name": {
     "path": "/assets/photos/henry-knox-knoxville-name.webp",
@@ -4644,7 +4686,14 @@
         "bytes": 67174,
         "modifications": "Downscaled from the 732px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/east-tennessee-historical-society.webp",
+      "width": 1024,
+      "height": 666,
+      "bytes": 149366,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "dan-lawson-place": {
     "path": "/assets/photos/dan-lawson-place.webp",
@@ -4666,7 +4715,14 @@
         "bytes": 64206,
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/dan-lawson-place.webp",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 490810,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "tipton-oliver-place": {
     "path": "/assets/photos/tipton-oliver-place.webp",
@@ -4732,7 +4788,14 @@
         "bytes": 107066,
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/carter-shields-cabin.webp",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 586254,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "tyson-mccarter-place": {
     "path": "/assets/photos/tyson-mccarter-place.webp",
@@ -4776,7 +4839,14 @@
         "bytes": 101434,
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/avent-cabin.webp",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 582648,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "last-buildings-sugarlands-greenbrier": {
     "path": "/assets/photos/last-buildings-sugarlands-greenbrier.webp",
@@ -5040,7 +5110,14 @@
         "bytes": 58398,
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/knoxville-boosters-1887.webp",
+      "width": 1600,
+      "height": 1126,
+      "bytes": 441100,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "east-tennessee-bridge-burning-1861": {
     "path": "/assets/photos/east-tennessee-bridge-burning-1861.webp",
@@ -5150,7 +5227,14 @@
         "bytes": 93134,
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/elkmont-synchronous-fireflies.webp",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 510982,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "norris": {
     "path": "/assets/photos/norris.webp",
@@ -5216,7 +5300,14 @@
         "bytes": 44030,
         "modifications": "Downscaled from the 881px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/jane-jacobs-earth-day-1970.webp",
+      "width": 1024,
+      "height": 810,
+      "bytes": 101042,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "thomas-hughes-knoxville-1880": {
     "path": "/assets/photos/thomas-hughes-knoxville-1880.webp",
@@ -5260,7 +5351,14 @@
         "bytes": 24016,
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/bristol-sessions-1927.webp",
+      "width": 1600,
+      "height": 1105,
+      "bytes": 103144,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "beaumont": {
     "path": "/assets/photos/beaumont.webp",
@@ -5387,7 +5485,14 @@
     "source": "https://www.loc.gov/item/2015648257/",
     "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10700/3g10735v.jpg",
     "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3g10000/3g10000/3g10700/3g10735v.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/gerald-ford-knoxville-1975.webp",
+      "width": 830,
+      "height": 1024,
+      "bytes": 39644,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "alvin-york-pall-mall": {
     "path": "/assets/photos/alvin-york-pall-mall.webp",
@@ -5890,7 +5995,14 @@
         "bytes": 61340,
         "modifications": "Downscaled from the 773px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/alfred-mullett.webp",
+      "width": 1024,
+      "height": 666,
+      "bytes": 149366,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "old-college-ut": {
     "path": "/assets/photos/old-college-ut.webp",
@@ -7450,7 +7562,14 @@
     "source": "https://npgallery.nps.gov/AssetDetail/3c2e7a6b-1dd8-b71c-07a1-6c51f48ee0e3",
     "remote": "https://npgallery.nps.gov/GetAsset/3c2e7a6b-1dd8-b71c-07a1-6c51f48ee0e3/original",
     "thumbnail": "https://npgallery.nps.gov/GetAsset/3c2e7a6b-1dd8-b71c-07a1-6c51f48ee0e3/proxyhires",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/charit-creek-lodge.webp",
+      "width": 1600,
+      "height": 1082,
+      "bytes": 206526,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "no-business-creek": {
     "path": "/assets/photos/no-business-creek.webp",
@@ -7476,7 +7595,14 @@
     "source": "https://npgallery.nps.gov/AssetDetail/883c1197-1dd8-b71c-0710-8aee8b6403c8",
     "remote": "https://npgallery.nps.gov/GetAsset/883c1197-1dd8-b71c-0710-8aee8b6403c8/original",
     "thumbnail": "https://npgallery.nps.gov/GetAsset/883c1197-1dd8-b71c-0710-8aee8b6403c8/proxyhires",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/hensley-settlement.webp",
+      "width": 1600,
+      "height": 1067,
+      "bytes": 383396,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "hubert-bebb": {
     "path": "/assets/photos/hubert-bebb.webp",

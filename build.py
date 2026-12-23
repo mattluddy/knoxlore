@@ -61,7 +61,8 @@ def image_data(k):
   f,p,a,l=images[k]; sz=auto_size(f,0); return (f'https://upload.wikimedia.org/wikipedia/commons/thumb/{p}/{f}/{sz}px-{f}' if sz else f'https://upload.wikimedia.org/wikipedia/commons/{p}/{f}'),a,l,f'https://commons.wikimedia.org/wiki/File:{f}'
  return None
 def original_url(url):
- if url in local_by_path:return local_by_path[url]['remote']
+ if url in local_by_path:
+  r=local_by_path[url];return (r.get('full') or {}).get('path') or url
  return re.sub(r'/thumb/([^/]+/[^/]+/[^/]+)/[^/]+$',r'/\1',url)
 def image_dimensions(url):
  r=local_by_path.get(url)
