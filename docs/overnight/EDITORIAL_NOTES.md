@@ -797,3 +797,5 @@ Not expanded:
 
 
 Carried over from the earlier versions and not reopened this time: the hospital as Nikki Giovanni's birthplace; at East Towne, the parking count, the Kinzel photograph and the anchor closing dates; Ruger and the printer of the 1871 view.
+- **christmas-1915, christmas-1918, christmas-1921, christmas-1926**: retold from the reopened Knoxville History Project articles, which are the only source for each. The 1926 story no longer covers the 1928 parade, which has its own page.
+- **inner-city-church-fire**: moved from the sports guide to the difficult history guide.
