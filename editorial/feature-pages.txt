@@ -11,7 +11,7 @@ quarry-case brown-case fox-case sanderson-case missing
 + Said to be haunted
 courthouse-spirit bijou mabry-apparition presbyterian-ghost baker-peters strong-hall-ghost lady-in-white gallows-reanimation holbrook-college-ghost-1902
 + Strange but documented
-hank-williams-last-night carnicus knoxville-halloween-history baroness-zollner-christmas-1917 george-went-hensley middlebrook-ghost-1894 gay-street-meteor-1860 voice-from-the-grave-1856 night-prowler-fountain-city-1918 dante-saucer-1957
+hank-williams-last-night carnicus knoxville-halloween-history baroness-zollner-christmas-1917 george-went-hensley middlebrook-ghost-1894 gay-street-meteor-1860 voice-from-the-grave-1856 night-prowler-fountain-city-1918 dante-saucer-1957 airship-over-knoxville-1910
 = beneath | Beneath Knoxville | hidden-city
 > Knoxville has real rooms under its sidewalks, a creek under its streets and caves under its hills. It does not have a proven network of secret tunnels. Caves and old basements here are private or protected, so read about them rather than looking for a way in.
 gay-street tunnels sullivan-street-old-city first-creek caves andy-holt-tower ella-gurus gibbs-house-bones ut-indian-mound sanborn
@@ -20,7 +20,7 @@ gay-street tunnels sullivan-street-old-city first-creek caves andy-holt-tower el
 + Racial violence and displacement
 riot jail-riot-1921 mountain-view-school-fight urb-renewal mountain-view-morningside-renewal scarboro clinton-twelve red-clay-cherokee-removal oak-ridge-85 ebb-cade louis-armstrong-1957-bombing inner-city-church-fire goss-v-board-of-education
 + Fires, floods and epidemics
-great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill april-1974-tornadoes i-75-fog-disaster new-market-train-wreck spring-city-bus-train-collision tightrope-cholera-1873 smallpox-camp-east-knoxville united-flight-823-1964 flat-creek-wreck-1889
+great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill april-1974-tornadoes i-75-fog-disaster new-market-train-wreck spring-city-bus-train-collision tightrope-cholera-1873 smallpox-camp-east-knoxville united-flight-823-1964 flat-creek-wreck-1889 great-flood-1867
 + Work and its dangers
 fraterville-mine-disaster coal-creek-war wilder-davidson-mine-strike harriman-hosiery-strike brushy-mountain-penitentiary cross-mountain-mine-disaster eastman-aniline-explosion
 + Feuds and crimes

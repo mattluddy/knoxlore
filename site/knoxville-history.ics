@@ -1918,6 +1918,17 @@ URL:https://knoxlore.com/stories/evelyn-bryan-johnson/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-29-1877-parson-brownlow-last-day-1877@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240429
+RRULE:FREQ=YEARLY
+SUMMARY:1877: Parson Brownlow had his daughter read him the Sunday paper\
+ , and he died a little after two.
+DESCRIPTION:https://knoxlore.com/stories/parson-brownlow-last-day-1877/
+URL:https://knoxlore.com/stories/parson-brownlow-last-day-1877/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-29-1877-parson-brownlow@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240429
@@ -4448,6 +4459,16 @@ SUMMARY:1964: Ground was broken for a new Music Building at the Universit
  y of Tennessee.
 DESCRIPTION:https://knoxlore.com/stories/haslam-music-center/
 URL:https://knoxlore.com/stories/haslam-music-center/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-22-1980-reagan-gay-street-1980@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240922
+RRULE:FREQ=YEARLY
+SUMMARY:1980: Ronald Reagan waved at a man with a sandwich on Gay Street.
+DESCRIPTION:https://knoxlore.com/stories/reagan-gay-street-1980/
+URL:https://knoxlore.com/stories/reagan-gay-street-1980/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
