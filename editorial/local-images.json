@@ -15148,5 +15148,137 @@
         "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "gatlinburg-sky-lift": {
+    "path": "/assets/photos/gatlinburg-sky-lift.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 231910,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Evan Nichols (Virtua…",
+    "source": "https://commons.wikimedia.org/wiki/File:On_the_Sky_Lift_-_panoramio.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/01/On_the_Sky_Lift_-_panoramio.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/01/On_the_Sky_Lift_-_panoramio.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/gatlinburg-sky-lift-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 90114,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "pigeon-forge-old-mill": {
+    "path": "/assets/photos/pigeon-forge-old-mill.webp",
+    "width": 960,
+    "height": 768,
+    "bytes": 109528,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Anna Leonidov",
+    "source": "https://commons.wikimedia.org/wiki/File:P9290014-2.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/80/P9290014-2.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/80/P9290014-2.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/pigeon-forge-old-mill-640.webp",
+        "width": 640,
+        "height": 512,
+        "bytes": 47068,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "pigeon-forge-old-mill-wheel": {
+    "path": "/assets/photos/pigeon-forge-old-mill-wheel.webp",
+    "width": 960,
+    "height": 541,
+    "bytes": 157702,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Stch2022",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Mill_Dam._(2021).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Old_Mill_Dam._%282021%29.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Old_Mill_Dam._%282021%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/pigeon-forge-old-mill-wheel-640.webp",
+        "width": 640,
+        "height": 361,
+        "bytes": 66598,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "wiley-oakley": {
+    "path": "/assets/photos/wiley-oakley.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 263852,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Scott Basford",
+    "source": "https://commons.wikimedia.org/wiki/File:White_Oak_Flats_Cemetery.JPG",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d0/White_Oak_Flats_Cemetery.JPG",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d0/White_Oak_Flats_Cemetery.JPG",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/wiley-oakley-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 101970,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "see-rock-city-sign": {
+    "path": "/assets/photos/see-rock-city-sign.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 62096,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Billy Hathorn",
+    "source": "https://commons.wikimedia.org/wiki/File:See_Rock_City_sign_IMG_4949.JPG",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d1/See_Rock_City_sign_IMG_4949.JPG",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d1/See_Rock_City_sign_IMG_4949.JPG",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/see-rock-city-sign-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 31608,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "treaty": {
+    "path": "/assets/photos/treaty.webp",
+    "width": 936,
+    "height": 847,
+    "bytes": 209472,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Royce, C. C.",
+    "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_former_territorial_limits_of_the_Cherokee_%22Nation_of%22_Indians_;_Map_showing_the_territory_originally_assigned_Cherokee_%22Nation_of%22_Indians._LOC_99446145.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Map_of_the_former_territorial_limits_of_the_Cherokee_%22Nation_of%22_Indians_%3B_Map_showing_the_territory_originally_assigned_Cherokee_%22Nation_of%22_Indians._LOC_99446145.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Map_of_the_former_territorial_limits_of_the_Cherokee_%22Nation_of%22_Indians_%3B_Map_showing_the_territory_originally_assigned_Cherokee_%22Nation_of%22_Indians._LOC_99446145.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/treaty-640.webp",
+        "width": 640,
+        "height": 579,
+        "bytes": 90804,
+        "modifications": "Downscaled from the 936px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }

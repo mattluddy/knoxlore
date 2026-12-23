@@ -27,6 +27,7 @@ Stopped early at Matt's request. This lists what was added, where we searched, a
 ### Commons categories
 - When Commons search is too busy, ask for the category by name (prop=categoryinfo with the story's title). That found 12 stories' first pictures in one pass.
 - Looked at and left out: "Gregg School damaged" (NARA 281341, in the Butler category, but nothing says where the school was), Homer Hickam with the governor of West Virginia, the Cherokee Country Club postcard (no story about the club).
+- Still worth getting: "Butcher and Mondale - Expo 82.jpg" (public domain, 949 px) for butcher-bank-collapse. Commons refused the download with a 429; try again later.
 
 ### Found, not imported yet
 - Commons, under 960px wide (each needs a 600-second wait, and most were still refused after it): Oldmillpf2.jpg (pigeon-forge-old-mill), Daugherty Furniture Building on Main Street.jpg, Sam-houston-school-maryville.jpg, Gideon Blackburn (1884), Fulton-company-sylphon-ad-1919.jpg, 1930 advertisement for Stokely Vegetables.png (check rights), John Noble Wilford 1955.jpg, Copeland-store-scarboro-tn1.jpg, Nathan-dougherty-tennessee-1909.png.

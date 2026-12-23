@@ -436,6 +436,12 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | The Ernie and Bernie Show | truthaboutit | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ernie_Grunfeld.jpg |
 | Ruby Tuesday began in an old house by the UT campus | Mike Mozart from Funny YouTube, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ruby_Tuesday_(13653597023).jpg |
 | Pilot: from a four-pump station to a truck-stop empire | Harrison Keely | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Fuel_pumps_at_a_Pilot_Flying_J_gas_station_in_Cleveland,_Tennessee.jpg |
+| The secondhand ski lift above Gatlinburg | Evan Nichols (Virtua… | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:On_the_Sky_Lift_-_panoramio.jpg |
+| Pigeon Forge’s Old Mill and the origin of the town’s name | Anna Leonidov | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:P9290014-2.jpg |
+| Pigeon Forge’s Old Mill and the origin of the town’s name | Stch2022 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Old_Mill_Dam._(2021).jpg |
+| Wiley Oakley, the Roamin' Man of the Mountains | Scott Basford | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:White_Oak_Flats_Cemetery.JPG |
+| Clark Byers, the man who painted See Rock City | Billy Hathorn | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:See_Rock_City_sign_IMG_4949.JPG |
+| Treaty of Holston | Royce, C. C. | Public domain | https://commons.wikimedia.org/wiki/File:Map_of_the_former_territorial_limits_of_the_Cherokee_%22Nation_of%22_Indians_;_Map_showing_the_territory_originally_assigned_Cherokee_%22Nation_of%22_Indians._LOC_99446145.jpg |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".

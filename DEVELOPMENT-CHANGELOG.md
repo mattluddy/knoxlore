@@ -5,6 +5,7 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 ## 2026-12-23 (part 7) — 18 photos from Commons categories (Claude, cloud session)
 
 - First pictures for tuckaleechee-caverns, tennessee-school-for-the-deaf, wdvx, old-butler, y-12-break-in, spring-city-bus-train-collision, eastman-aniline-explosion, bristol-speedway-1961, see-rock-city-barns, ernie-and-bernie-show, ruby-tuesday and pilot-company, plus 6 extras. Three are TVA photographs of Main Street in Butler in 1940 (National Archives).
+- Then first pictures for gatlinburg-sky-lift, pigeon-forge-old-mill, wiley-oakley and treaty (Royce's 1884 map), plus 2 extras.
 
 ## 2026-12-23 (part 6) — Summary check, 5 more Hine photos (Claude, cloud session)
 
