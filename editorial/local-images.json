@@ -7694,5 +7694,57 @@
     "remote": "https://tile.loc.gov/storage-services/master/pnp/det/4a10000/4a10000/4a10800/4a10878a.tif",
     "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10878v.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "craigs-chapel-ame-zion-church": {
+    "path": "/assets/photos/craigs-chapel-ame-zion-church.webp",
+    "width": 960,
+    "height": 663,
+    "bytes": 154842,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Craigs-chapel-ame-zion-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Craigs-chapel-ame-zion-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Craigs-chapel-ame-zion-tn1.jpg/960px-Craigs-chapel-ame-zion-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "dunbar-public-school-loudon": {
+    "path": "/assets/photos/dunbar-public-school-loudon.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 170128,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Dunbar-school-loudon-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/65/Dunbar-school-loudon-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Dunbar-school-loudon-tn1.jpg/960px-Dunbar-school-loudon-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "orme-wilson-storehouse": {
+    "path": "/assets/photos/orme-wilson-storehouse.webp",
+    "width": 960,
+    "height": 661,
+    "bytes": 177502,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Orme-wilson-storehouse-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/42/Orme-wilson-storehouse-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Orme-wilson-storehouse-tn1.jpg/960px-Orme-wilson-storehouse-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "robinson-mill-loudon": {
+    "path": "/assets/photos/robinson-mill-loudon.webp",
+    "width": 960,
+    "height": 573,
+    "bytes": 156510,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Robinson-mill-loudon-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Robinson-mill-loudon-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Robinson-mill-loudon-tn1.jpg/960px-Robinson-mill-loudon-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   }
 }
