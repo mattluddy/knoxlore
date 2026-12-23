@@ -34,6 +34,8 @@ Work in progress on `claude/exciting-johnson-u78m8b`, pushed at least hourly. No
 - New stories, thirteenth batch, same method: the 1867 flood, Brownlow's last day (his death date is now April 29 across the site), Martin Condon, Madison Drake (checked against his 1880 memoir), the 1910 airship, the Sphinx of Jackson Avenue, the Roxy, where Cedar Bluff is, Reagan on Gay Street, the Market Square bell, Dashiell Hammett.
 - New stories, fourteenth batch, same method: the Lynnhurst gate, Murderer's Hollow, William Walker's monument, Martin Parmelee, Jane Parker's scream, Christmas 1899, Sanford's arboretum, the Cherokee Boulevard mound, the Broadway Speedway, the Dodson house in Paris, the Worker's Club, the Old City ghost.
 - New collection page, /visitors/, for the famous people who came through.
+- New stories, fifteenth batch, same method: the 1913 earthquake, the 1958 Chattanooga riot, Lucille Thornburgh, the Bell house dig, James Weir, Agee at Knoxville High, William Swan, Judge Gibson, Labor Day 1889, Box of Moonlight, Captain Rule's vacation, Christmas 1898, Thanksgiving 1887.
+- Twenty-four older report-like stories retold from reopened sources (chestowee-1714 and parton-brothers-civil-war from fuller ones). The Masonic Temple stories now say that demolition began November 23, 2026.
 
 **Verified (actually run)**
 - build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.

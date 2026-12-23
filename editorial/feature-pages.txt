@@ -20,7 +20,7 @@ gay-street tunnels sullivan-street-old-city first-creek caves andy-holt-tower el
 + Racial violence and displacement
 riot jail-riot-1921 mountain-view-school-fight urb-renewal mountain-view-morningside-renewal scarboro clinton-twelve red-clay-cherokee-removal oak-ridge-85 ebb-cade louis-armstrong-1957-bombing inner-city-church-fire goss-v-board-of-education
 + Fires, floods and epidemics
-great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill april-1974-tornadoes i-75-fog-disaster new-market-train-wreck spring-city-bus-train-collision tightrope-cholera-1873 smallpox-camp-east-knoxville united-flight-823-1964 flat-creek-wreck-1889 great-flood-1867
+great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill april-1974-tornadoes i-75-fog-disaster new-market-train-wreck spring-city-bus-train-collision tightrope-cholera-1873 smallpox-camp-east-knoxville united-flight-823-1964 flat-creek-wreck-1889 great-flood-1867 earthquake-1913
 + Work and its dangers
 fraterville-mine-disaster coal-creek-war wilder-davidson-mine-strike harriman-hosiery-strike brushy-mountain-penitentiary cross-mountain-mine-disaster eastman-aniline-explosion
 + Feuds and crimes
@@ -116,7 +116,7 @@ powell-station halls-crossroads karns corryton-house-mountain harbisons-crossroa
 + How it started
 dickens-knoxville-christmas christmas-stump christmas-1914
 + One December at a time
-corbin-rowe-christmas-1903 christmas-1915 christmas-1916 baroness-zollner-christmas-1917 christmas-1918 christmas-1919 christmas-1920 christmas-1921 christmas-1924 christmas-1925 christmas-1926 usual-horrors-christmas-1899
+corbin-rowe-christmas-1903 christmas-1915 christmas-1916 baroness-zollner-christmas-1917 christmas-1918 christmas-1919 christmas-1920 christmas-1921 christmas-1924 christmas-1925 christmas-1926 usual-horrors-christmas-1899 knoxville-christmas-1898
 + Santa Claus
 chug-rigsby knoxville-christmas-parades miller-department-store
 = sports-history | Knoxville sports history | sports
@@ -124,7 +124,7 @@ chug-rigsby knoxville-christmas-parades miller-department-store
 + Baseball | Company teams, the Negro leagues and pasture diamonds.
 early-knoxville-baseball knoxville-reds-1879 caswell-baseball knoxville-giants negro-leagues-caswell-park fork-community-baseball rugby-baseball-1882
 + Football | The Vols, from the first losses to 1998.
-lee-bum-mcclung-and-early-ut-football bennett-jared-1915 ut-volunteers-nickname smokey-mascot shields-watkins-field neyland-stadium robert-neyland lester-mcclain condredge-holloway johnny-majors peyton-manning vols-1998-championship
+lee-bum-mcclung-and-early-ut-football bennett-jared-1915 ut-volunteers-nickname smokey-mascot shields-watkins-field neyland-stadium robert-neyland lester-mcclain condredge-holloway johnny-majors peyton-manning vols-1998-championship chattanooga-football-riot-1958
 + Basketball
 pat-summitt womens-basketball-hof ernie-and-bernie-show ray-mears ut-armory-field-house thompson-boling-arena
 + The ring, the track and the road
@@ -132,7 +132,7 @@ big-john-tate chilhowee-park-wrestling knoxville-footraces johnsons-south-side-r
 = movies | Knoxville at the movies | creative-knoxville
 > A lost picture from 1915, a love story that an innkeeper would not have in the building, and a West Virginia coal company with its name on a store in Oliver Springs. Also the theaters, and the people who left here and got into pictures.
 + Shot around here
-silent-film-knoxville thunder-road-kingston-pike walk-in-the-spring-rain all-the-way-home october-sky woman-in-hiding-knoxville-film jane-parker-scream-fool-killer
+silent-film-knoxville thunder-road-kingston-pike walk-in-the-spring-rain all-the-way-home october-sky woman-in-hiding-knoxville-film jane-parker-scream-fool-killer box-of-moonlight-knoxville
 + People who went to Hollywood
 clarence-brown patricia-neal grace-moore mary-costa john-cullum james-agee
 + Where you went to see them
@@ -144,6 +144,6 @@ lorenzo-dow-jerks-1804 santa-anna-knoxville-1876 carry-nation-depot-street-1902 
 + Musicians
 rachmaninoff-last-recital louis-armstrong-1957-bombing nina-simone-ut-1964 duke-ellington-senators-club-1969 james-brown-arrest-knoxville-1972 hank-williams-last-night gordons-town-house
 + Writers
-featherstonhaugh-knoxville-1834 thomas-hughes-knoxville-1880 dickens-knoxville-christmas dashiell-hammett-finsterwald hemingway-telegram-1933 odette-keun-knoxville-1937
+featherstonhaugh-knoxville-1834 thomas-hughes-knoxville-1880 dickens-knoxville-christmas dashiell-hammett-finsterwald hemingway-telegram-1933 odette-keun-knoxville-1937 james-weir-devil-in-knoxville
 + People on the run, or just passing through
 madison-drake-knoxville-1864 signor-grimaldi clifftop-park kid-curry ut-university-center-visitors
