@@ -2,6 +2,13 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-23 (part 12) — short stories, waves 2 and 3 (Claude, cloud session)
+
+- About 80 more stories under 600 words expanded or rewritten, then checked against sources by a second agent. Many of the later checks were time-limited spot checks, not line-by-line reads.
+- oakwood-store-shootout-1908 left as it was: the draft used a second site of the same publisher after the first showed a bot check.
+- Old claims that could not be re-verified (pages refused or bot-checked): much of belcaro, christmas-1925, neubert-springs, littons-fountain-city; parts of otis-stephens, knoxville-girl, george-reneau-blind-street-musician, the 1915 paragraph of christmas-1914, riviera-opening-1920.
+- Owner calls: bell-cabin-kingston-pike-dig uses a thesis from UT TRACE after an aggregator (core.ac.uk) refused; the Market House fire is 1959 in market-square-mall and 1960 elsewhere; the Arnstein Building is 1905 or 1907.
+
 ## 2026-12-23 (part 11) — 48 short stories worked on, wave 1 (Claude, cloud session)
 
 - The shortest stories under 600 words, each written by one agent and fact-checked by a second against the sources. Slugs: every article changed in this commit.
