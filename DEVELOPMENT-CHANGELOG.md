@@ -20,6 +20,8 @@ Work in progress on `claude/exciting-johnson-u78m8b`, pushed at least hourly. No
 - New stories, sixth batch, film and music: All the Way Home, October Sky, A Walk in the Spring Rain, the lost bars of the Strip, the Louvin Brothers, Superdrag and the V-Roys, Knoxville Opera, Kenny Chesney. New collection page: Knoxville at the movies (/movies/). The Bearden story no longer says Ingrid Bergman's cement slab is still there.
 - New stories, seventh batch, customs and the early frontier: the New Madrid earthquakes at Knoxville, the French Broad volcano hoax, the Cosby Ramp Festival, planting by the signs, Attakullakulla in London, apple stack cake, ginseng digging.
 - Also retold from reopened sources: Dugout Doug's, Norman Thomas, Toreador Ely, the Oakwood shootout, Gordon's Town House, the Cumberland creature, Ben Hur Avenue, Crooked Street, Rich's.
+- New stories, eighth batch, roadside: See Rock City barns, Bristol's first race, Christus Gardens, Knoxville's drive-ins, Magic World, the Tail of the Dragon, the American chestnut, the Gatlinburg Sky Lift. New "Roadside" group on /vintage/.
+- Also retold: Rocky Top (the song), the city flag, the 1982 European pavilion, Isaac Gammon, the Road of Remembrance, Speedway Circle, the first concrete highway. The Gatlinburg Space Needle story now notes the disputed Sky Lift date.
 
 **Verified (actually run)**
 - build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.

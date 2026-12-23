@@ -266,6 +266,17 @@ URL:https://knoxlore.com/stories/town-of-farragut/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:01-17-1961-bristol-speedway-1961@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240117
+RRULE:FREQ=YEARLY
+SUMMARY:1961: The plan for a speedway at Bristol was announced at a press
+  conference.
+DESCRIPTION:https://knoxlore.com/stories/bristol-speedway-1961/
+URL:https://knoxlore.com/stories/bristol-speedway-1961/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:01-18-1969-ut-airplanes@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240118
@@ -353,6 +364,17 @@ SUMMARY:1812: A second great New Madrid earthquake sent Knoxville people
 DESCRIPTION:https://knoxlore.com/stories/new-madrid-earthquakes-knoxville
  /
 URL:https://knoxlore.com/stories/new-madrid-earthquakes-knoxville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01-23-1961-bristol-speedway-1961@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240123
+RRULE:FREQ=YEARLY
+SUMMARY:1961: Work began on Bristol International Speedway\, by the track
+ 's own media guide.
+DESCRIPTION:https://knoxlore.com/stories/bristol-speedway-1961/
+URL:https://knoxlore.com/stories/bristol-speedway-1961/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3166,6 +3188,16 @@ URL:https://knoxlore.com/stories/knoxville-reds-1879/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:07-26-1948-knoxville-drive-ins@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240726
+RRULE:FREQ=YEARLY
+SUMMARY:1948: The Skyway Drive-In opened on Maynardville Pike at Halls.
+DESCRIPTION:https://knoxlore.com/stories/knoxville-drive-ins/
+URL:https://knoxlore.com/stories/knoxville-drive-ins/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-27-1944-david-chapman@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240727
@@ -3221,6 +3253,17 @@ URL:https://knoxlore.com/stories/gem-theatre-vine/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:07-28-1961-bristol-speedway-1961@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240728
+RRULE:FREQ=YEARLY
+SUMMARY:1961: The gates of Bristol International Speedway opened to the p
+ ublic for the first time.
+DESCRIPTION:https://knoxlore.com/stories/bristol-speedway-1961/
+URL:https://knoxlore.com/stories/bristol-speedway-1961/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-28-2012-y-12-break-in@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240728
@@ -3262,6 +3305,17 @@ SUMMARY:1938: The first two permanent campgrounds in the Smokies park\, C
  himneys and Smokemont\, open to the public.
 DESCRIPTION:https://knoxlore.com/stories/ccc-great-smokies/
 URL:https://knoxlore.com/stories/ccc-great-smokies/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07-30-1961-bristol-speedway-1961@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240730
+RRULE:FREQ=YEARLY
+SUMMARY:1961: The first Volunteer 500 was run at Bristol International Sp
+ eedway.
+DESCRIPTION:https://knoxlore.com/stories/bristol-speedway-1961/
+URL:https://knoxlore.com/stories/bristol-speedway-1961/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3486,6 +3540,17 @@ URL:https://knoxlore.com/stories/william-clift-seventh-east-tennessee/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:08-11-1948-knoxville-drive-ins@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240811
+RRULE:FREQ=YEARLY
+SUMMARY:1948: The Knoxville Drive-In opened off Kingston Pike with James 
+ Stewart in "Jimmy Steps Out."
+DESCRIPTION:https://knoxlore.com/stories/knoxville-drive-ins/
+URL:https://knoxlore.com/stories/knoxville-drive-ins/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:08-12-1973-tellico-dam-snail-darter@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240812
@@ -3494,6 +3559,16 @@ SUMMARY:1973: UT scientist David Etnier found the snail darter in the Lit
  tle Tennessee River.
 DESCRIPTION:https://knoxlore.com/stories/tellico-dam-snail-darter/
 URL:https://knoxlore.com/stories/tellico-dam-snail-darter/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-13-1960-christus-gardens@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240813
+RRULE:FREQ=YEARLY
+SUMMARY:1960: Christus Gardens opened in Gatlinburg.
+DESCRIPTION:https://knoxlore.com/stories/christus-gardens/
+URL:https://knoxlore.com/stories/christus-gardens/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3782,6 +3857,17 @@ URL:https://knoxlore.com/stories/free-state-of-scott/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:09-01-1950-knoxville-drive-ins@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240901
+RRULE:FREQ=YEARLY
+SUMMARY:1950: The Sunset Drive-In opened on Clinton Highway with a Roy Ro
+ gers western.
+DESCRIPTION:https://knoxlore.com/stories/knoxville-drive-ins/
+URL:https://knoxlore.com/stories/knoxville-drive-ins/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:09-02-1918-whittle-springs@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240902
@@ -3789,6 +3875,17 @@ RRULE:FREQ=YEARLY
 SUMMARY:1918: The Whittle Springs Hotel in Knoxville opened on Labor Day.
 DESCRIPTION:https://knoxlore.com/stories/whittle-springs/
 URL:https://knoxlore.com/stories/whittle-springs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-02-1940-american-chestnut-smokies@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240902
+RRULE:FREQ=YEARLY
+SUMMARY:1940: Franklin Roosevelt dedicated the national park\, where abou
+ t 85 percent of the chestnuts were dead or blighted.
+DESCRIPTION:https://knoxlore.com/stories/american-chestnut-smokies/
+URL:https://knoxlore.com/stories/american-chestnut-smokies/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3800,6 +3897,17 @@ SUMMARY:1940: President Franklin Roosevelt dedicated Great Smoky Mountain
  s National Park at Newfound Gap.
 DESCRIPTION:https://knoxlore.com/stories/gsmnp-dedication/
 URL:https://knoxlore.com/stories/gsmnp-dedication/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-02-1961-bristol-speedway-1961@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240902
+RRULE:FREQ=YEARLY
+SUMMARY:1961: The Philadelphia Eagles beat Washington 17-10 in a football
+  game at Bristol International Speedway.
+DESCRIPTION:https://knoxlore.com/stories/bristol-speedway-1961/
+URL:https://knoxlore.com/stories/bristol-speedway-1961/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3936,6 +4044,17 @@ URL:https://knoxlore.com/stories/george-went-hensley/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:09-08-1988-knoxville-drive-ins@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240908
+RRULE:FREQ=YEARLY
+SUMMARY:1988: The Twin Aire Drive-In on Clinton Highway closed after show
+ ing "Die Hard."
+DESCRIPTION:https://knoxlore.com/stories/knoxville-drive-ins/
+URL:https://knoxlore.com/stories/knoxville-drive-ins/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:09-09-1928-south-haven@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240909
@@ -3965,6 +4084,17 @@ SUMMARY:1794: The territorial assembly chartered Blount College\, forerun
  ner of the University of Tennessee.
 DESCRIPTION:https://knoxlore.com/stories/blount-college/
 URL:https://knoxlore.com/stories/blount-college/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-11-2009-christus-gardens@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240911
+RRULE:FREQ=YEARLY
+SUMMARY:2009: Christ in the Smokies opened in the former Christus Gardens
+  in Gatlinburg.
+DESCRIPTION:https://knoxlore.com/stories/christus-gardens/
+URL:https://knoxlore.com/stories/christus-gardens/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4556,6 +4686,16 @@ RRULE:FREQ=YEARLY
 SUMMARY:1976: The Obed River became part of the National Park Service.
 DESCRIPTION:https://knoxlore.com/stories/obed-river-and-nemo-bridge/
 URL:https://knoxlore.com/stories/obed-river-and-nemo-bridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-12-1980-knoxville-drive-ins@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241012
+RRULE:FREQ=YEARLY
+SUMMARY:1980: The River Breeze Drive-In showed its last film\, "The Fog."
+DESCRIPTION:https://knoxlore.com/stories/knoxville-drive-ins/
+URL:https://knoxlore.com/stories/knoxville-drive-ins/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5478,6 +5618,17 @@ SUMMARY:2016: Driven by high winds\, a wildfire from the national park re
  ached Gatlinburg\; 14 people died.
 DESCRIPTION:https://knoxlore.com/stories/gatlinburg-wildfires-2016/
 URL:https://knoxlore.com/stories/gatlinburg-wildfires-2016/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11-28-2016-gatlinburg-sky-lift@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241128
+RRULE:FREQ=YEARLY
+SUMMARY:2016: Wildfire burned the top of the Gatlinburg Sky Lift after em
+ ployees left it running as they fled.
+DESCRIPTION:https://knoxlore.com/stories/gatlinburg-sky-lift/
+URL:https://knoxlore.com/stories/gatlinburg-sky-lift/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
