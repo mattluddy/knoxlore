@@ -15280,5 +15280,53 @@
         "modifications": "Downscaled from the 936px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "wampus": {
+    "path": "/assets/photos/wampus.webp",
+    "width": 1280,
+    "height": 705,
+    "bytes": 113880,
+    "license": "Illustration",
+    "license_url": "",
+    "artist": "KnoxLore, 2026",
+    "source": "/sources/#photo-wampus",
+    "modifications": "New drawing made for KnoxLore; not a historical image.",
+    "illustration": true
+  },
+  "uktena-ulunsuti": {
+    "path": "/assets/photos/uktena-ulunsuti.webp",
+    "width": 1280,
+    "height": 705,
+    "bytes": 106108,
+    "license": "Illustration",
+    "license_url": "",
+    "artist": "KnoxLore, 2026",
+    "source": "/sources/#photo-uktena-ulunsuti",
+    "modifications": "New drawing made for KnoxLore; not a historical image.",
+    "illustration": true
+  },
+  "murderers-hollow-kingston-road": {
+    "path": "/assets/photos/murderers-hollow-kingston-road.webp",
+    "width": 1280,
+    "height": 705,
+    "bytes": 103836,
+    "license": "Illustration",
+    "license_url": "",
+    "artist": "KnoxLore, 2026",
+    "source": "/sources/#photo-murderers-hollow-kingston-road",
+    "modifications": "New drawing made for KnoxLore; not a historical image.",
+    "illustration": true
+  },
+  "red-dots-gay-street": {
+    "path": "/assets/photos/red-dots-gay-street.webp",
+    "width": 1280,
+    "height": 705,
+    "bytes": 43498,
+    "license": "Illustration",
+    "license_url": "",
+    "artist": "KnoxLore, 2026",
+    "source": "/sources/#photo-red-dots-gay-street",
+    "modifications": "New drawing made for KnoxLore; not a historical image.",
+    "illustration": true
   }
 }

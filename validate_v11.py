@@ -71,7 +71,7 @@ for c in archive.cards:
  if int(c['data-length'])!=lengths[c['data-slug']]:errors.append('wrong article length '+c['data-slug'])
 gallery=docs[(SITE/'gallery'/'index.html').resolve()]
 images=json.loads((ED/'images.json').read_text())
-_reused=sum(1 for r in json.loads((ED/'local-images.json').read_text()).values() if r.get('reuse_of'))
+_reused=sum(1 for r in json.loads((ED/'local-images.json').read_text()).values() if r.get('reuse_of') or r.get('illustration'))
 if len(gallery.photo_rows)!=len(images)+4-_reused:errors.append('gallery image count discrepancy')
 for r in gallery.photo_rows:
  if r.get('data-photo-license') not in ('pd','cc','other'):errors.append('missing gallery license filter')
