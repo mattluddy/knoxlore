@@ -2,6 +2,14 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-23 (part 11) — 48 short stories worked on, wave 1 (Claude, cloud session)
+
+- The shortest stories under 600 words, each written by one agent and fact-checked by a second against the sources. Slugs: every article changed in this commit.
+- 45 are now over 600 words. Still under: earl-terrell (495, no further source), neubert-springs (about 535), apple-devil (about 584).
+- Read before publishing: no-business-creek, 1933 section (names Jerome Boyatt, taken from jail and killed by a mob; relatives may be living).
+- Disagreements left open: Holbrook College fire (holbrook-college-ghost-1902 against fountain-city); Theodore Camp "acquitted" (crooked-street, gallows-reanimation) against "charge dropped"; night-prowler-fountain-city-1918 overlaps wampus.
+- Pages that refused access or showed bot checks: parts of neubert-springs, littons-fountain-city, rankin-restaurant and bruce-wheeler are carried over unverified.
+
 ## 2026-12-23 (part 10) — the five stories under 300 words expanded (Claude, cloud session)
 
 - quarry-case (125 words before), brown-case (255), sanderson-case (272), walland-bridge (273), fox-case (288). No story is now under 300 words.
