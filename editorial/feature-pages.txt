@@ -9,9 +9,9 @@ quarry-case brown-case fox-case sanderson-case missing
 = after-dark | Knoxville after dark | folklore
 > The ghost stories people tell about real Knoxville buildings, with what the records do and don’t say about each one. A story marked as legend is exactly that.
 + Said to be haunted
-courthouse-spirit bijou mabry-apparition presbyterian-ghost baker-peters strong-hall-ghost lady-in-white gallows-reanimation
+courthouse-spirit bijou mabry-apparition presbyterian-ghost baker-peters strong-hall-ghost lady-in-white gallows-reanimation holbrook-college-ghost-1902
 + Strange but documented
-hank-williams-last-night carnicus knoxville-halloween-history baroness-zollner-christmas-1917 george-went-hensley middlebrook-ghost-1894 gay-street-meteor-1860 voice-from-the-grave-1856 night-prowler-fountain-city-1918
+hank-williams-last-night carnicus knoxville-halloween-history baroness-zollner-christmas-1917 george-went-hensley middlebrook-ghost-1894 gay-street-meteor-1860 voice-from-the-grave-1856 night-prowler-fountain-city-1918 dante-saucer-1957
 = beneath | Beneath Knoxville | hidden-city
 > Knoxville has real rooms under its sidewalks, a creek under its streets and caves under its hills. It does not have a proven network of secret tunnels. Caves and old basements here are private or protected, so read about them rather than looking for a way in.
 gay-street tunnels sullivan-street-old-city first-creek caves andy-holt-tower ella-gurus gibbs-house-bones ut-indian-mound sanborn
@@ -20,11 +20,11 @@ gay-street tunnels sullivan-street-old-city first-creek caves andy-holt-tower el
 + Racial violence and displacement
 riot jail-riot-1921 mountain-view-school-fight urb-renewal mountain-view-morningside-renewal scarboro clinton-twelve red-clay-cherokee-removal oak-ridge-85 ebb-cade louis-armstrong-1957-bombing inner-city-church-fire goss-v-board-of-education
 + Fires, floods and epidemics
-great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill april-1974-tornadoes i-75-fog-disaster new-market-train-wreck spring-city-bus-train-collision tightrope-cholera-1873 smallpox-camp-east-knoxville united-flight-823-1964
+great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill april-1974-tornadoes i-75-fog-disaster new-market-train-wreck spring-city-bus-train-collision tightrope-cholera-1873 smallpox-camp-east-knoxville united-flight-823-1964 flat-creek-wreck-1889
 + Work and its dangers
 fraterville-mine-disaster coal-creek-war wilder-davidson-mine-strike harriman-hosiery-strike brushy-mountain-penitentiary cross-mountain-mine-disaster eastman-aniline-explosion
 + Feuds and crimes
-mabry-feud kid-curry oakwood-store-shootout-1908 butcher-bank-collapse xyz-column-church-shooting-1888 sam-luttrell-rush-strong-1916 professor-kane-trial-1931 potters-field-coffins-1903 tom-howard-shooting-gallery-1902 francis-baker-market-square-1892 lee-sellers-gay-street-bridge-1885
+mabry-feud kid-curry oakwood-store-shootout-1908 butcher-bank-collapse xyz-column-church-shooting-1888 sam-luttrell-rush-strong-1916 professor-kane-trial-1931 potters-field-coffins-1903 tom-howard-shooting-gallery-1902 francis-baker-market-square-1892 lee-sellers-gay-street-bridge-1885 john-mcpherson-hanging-1908
 = forgotten-towns | Forgotten towns | secret-city
 > Communities that were flooded by dams, fenced off for the atomic bomb, bought out for a national park or left behind when the mill closed.
 + Taken for Oak Ridge
@@ -124,7 +124,7 @@ chug-rigsby knoxville-christmas-parades miller-department-store
 + Baseball | Company teams, the Negro leagues and pasture diamonds.
 early-knoxville-baseball knoxville-reds-1879 caswell-baseball knoxville-giants negro-leagues-caswell-park fork-community-baseball rugby-baseball-1882
 + Football | The Vols, from the first losses to 1998.
-lee-bum-mcclung-and-early-ut-football ut-volunteers-nickname smokey-mascot shields-watkins-field neyland-stadium robert-neyland lester-mcclain condredge-holloway johnny-majors peyton-manning vols-1998-championship
+lee-bum-mcclung-and-early-ut-football bennett-jared-1915 ut-volunteers-nickname smokey-mascot shields-watkins-field neyland-stadium robert-neyland lester-mcclain condredge-holloway johnny-majors peyton-manning vols-1998-championship
 + Basketball
 pat-summitt womens-basketball-hof ernie-and-bernie-show ray-mears ut-armory-field-house thompson-boling-arena
 + The ring, the track and the road
@@ -132,7 +132,7 @@ big-john-tate chilhowee-park-wrestling knoxville-footraces johnsons-south-side-r
 = movies | Knoxville at the movies | creative-knoxville
 > A lost picture from 1915, a love story that an innkeeper would not have in the building, and a West Virginia coal company with its name on a store in Oliver Springs. Also the theaters, and the people who left here and got into pictures.
 + Shot around here
-silent-film-knoxville thunder-road-kingston-pike walk-in-the-spring-rain all-the-way-home october-sky
+silent-film-knoxville thunder-road-kingston-pike walk-in-the-spring-rain all-the-way-home october-sky woman-in-hiding-knoxville-film
 + People who went to Hollywood
 clarence-brown patricia-neal grace-moore mary-costa john-cullum james-agee
 + Where you went to see them

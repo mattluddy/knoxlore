@@ -1907,17 +1907,6 @@ URL:https://knoxlore.com/stories/sultana-monument/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:04-28-1877-parson-brownlow@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20240428
-RRULE:FREQ=YEARLY
-SUMMARY:1877: William G. Brownlow\, the Knoxville editor who became gover
- nor and a U.S. senator\, died.
-DESCRIPTION:https://knoxlore.com/stories/parson-brownlow/
-URL:https://knoxlore.com/stories/parson-brownlow/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:04-28-1958-evelyn-bryan-johnson@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240428
@@ -1926,6 +1915,17 @@ SUMMARY:1958: Flight instructor Evelyn Bryan crawled under a turning roto
  r at the Morristown airport to shut off a crashed helicopter.
 DESCRIPTION:https://knoxlore.com/stories/evelyn-bryan-johnson/
 URL:https://knoxlore.com/stories/evelyn-bryan-johnson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-29-1877-parson-brownlow@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240429
+RRULE:FREQ=YEARLY
+SUMMARY:1877: William G. Brownlow\, the Knoxville editor who became gover
+ nor and a U.S. senator\, died.
+DESCRIPTION:https://knoxlore.com/stories/parson-brownlow/
+URL:https://knoxlore.com/stories/parson-brownlow/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2200,6 +2200,18 @@ SUMMARY:1968: Ground was broken for the Clarence Brown Theatre at UT with
   the film director looking on.
 DESCRIPTION:https://knoxlore.com/stories/clarence-brown-theatre/
 URL:https://knoxlore.com/stories/clarence-brown-theatre/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-18-1916-agee-blacksmith-house-clinton-pike@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240518
+RRULE:FREQ=YEARLY
+SUMMARY:1916: James Agee's father was killed on the Clinton Pike\, by the
+  blacksmith's shop.
+DESCRIPTION:https://knoxlore.com/stories/agee-blacksmith-house-clinton-pi
+ ke/
+URL:https://knoxlore.com/stories/agee-blacksmith-house-clinton-pike/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2714,6 +2726,17 @@ SUMMARY:1863: Union raiders reached Lenoir's Station and burned the depot
   and the general store.
 DESCRIPTION:https://knoxlore.com/stories/lenoir-cotton-mill/
 URL:https://knoxlore.com/stories/lenoir-cotton-mill/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-19-1889-john-sevier-dug-up-1889@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240619
+RRULE:FREQ=YEARLY
+SUMMARY:1889: John Sevier came back to Knoxville in a new coffin\, and th
+ ere were three hours of speeches.
+DESCRIPTION:https://knoxlore.com/stories/john-sevier-dug-up-1889/
+URL:https://knoxlore.com/stories/john-sevier-dug-up-1889/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3846,6 +3869,17 @@ SUMMARY:1893: West Knoxville's streetcars switched from mules and horses
  to electric power.
 DESCRIPTION:https://knoxlore.com/stories/town-of-west-knoxville/
 URL:https://knoxlore.com/stories/town-of-west-knoxville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-22-1889-flat-creek-wreck-1889@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240822
+RRULE:FREQ=YEARLY
+SUMMARY:1889: A train full of important people went off the track at Flat
+  Creek.
+DESCRIPTION:https://knoxlore.com/stories/flat-creek-wreck-1889/
+URL:https://knoxlore.com/stories/flat-creek-wreck-1889/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5371,6 +5405,17 @@ URL:https://knoxlore.com/stories/early-knoxville-baseball/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:11-06-1957-dante-saucer-1957@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241106
+RRULE:FREQ=YEARLY
+SUMMARY:1957: Everett Clark\, who was twelve\, saw something in a cow pas
+ ture in Dante.
+DESCRIPTION:https://knoxlore.com/stories/dante-saucer-1957/
+URL:https://knoxlore.com/stories/dante-saucer-1957/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:11-06-1965-melrose-mansion-hess-hall@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241106
@@ -5534,6 +5579,17 @@ SUMMARY:1859: Editor William Brownlow left Knoxville by train to seek a N
  ew York surgeon for his throat.
 DESCRIPTION:https://knoxlore.com/stories/parson-brownlow/
 URL:https://knoxlore.com/stories/parson-brownlow/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11-14-1904-hodgson-brothers-old-gray@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241114
+RRULE:FREQ=YEARLY
+SUMMARY:1904: John Hodgson was buried in his mother's grave at Old Gray\,
+  and there is no sign of it on the stone.
+DESCRIPTION:https://knoxlore.com/stories/hodgson-brothers-old-gray/
+URL:https://knoxlore.com/stories/hodgson-brothers-old-gray/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
