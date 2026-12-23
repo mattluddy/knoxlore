@@ -45,6 +45,6 @@ A script looked for about 1,500 quotations from the changed stories in their sou
 - `wildman`: "as agile as a cat" (newspaper of December 15, 1869, loc.gov)
 
 ## Added December 23, 2026
-- Finish the 11 drafts in `held/unfinished-batch-8/`.
+- The 11 drafts in `held/unfinished-batch-8/` were finished and published on the work branch (December 23, later).
 - Facts to confirm are in `REPORT-2026-12-23.md`.
 - Still report-like: Lincoln Park Methodist, Starr family, UT land grant and Knoxville College, Morristown College, Burrville/Clinton, Robertsville, Norris Dam park, Mountain View and Morningside, Ewing Gallery.

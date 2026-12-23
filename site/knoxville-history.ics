@@ -521,6 +521,17 @@ URL:https://knoxlore.com/stories/y-12-beta-3/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-01-1945-sartre-knoxville-1945@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240201
+RRULE:FREQ=YEARLY
+SUMMARY:1945: Jean-Paul Sartre landed with a party of French journalists 
+ and checked into the Andrew Johnson Hotel to see the TVA.
+DESCRIPTION:https://knoxlore.com/stories/sartre-knoxville-1945/
+URL:https://knoxlore.com/stories/sartre-knoxville-1945/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-02-1904-fire-memorial@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240202
@@ -4928,6 +4939,17 @@ SUMMARY:1844: Cal Johnson\, later a wealthy Knoxville businessman\, was b
  orn into slavery.
 DESCRIPTION:https://knoxlore.com/stories/cal-johnson/
 URL:https://knoxlore.com/stories/cal-johnson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-15-1891-ring-tournament-1891@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241015
+RRULE:FREQ=YEARLY
+SUMMARY:1891: Sixteen mounted knights rode from the courthouse to the bal
+ l park for the Fourth Annual Tilt\, a contest of lances and brass rings.
+DESCRIPTION:https://knoxlore.com/stories/ring-tournament-1891/
+URL:https://knoxlore.com/stories/ring-tournament-1891/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
