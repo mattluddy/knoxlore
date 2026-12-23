@@ -2,6 +2,14 @@ They had a contest at Oak Ridge to see who could run the machines better, the ph
 
 The machines were at the Y-12 plant in Oak Ridge. There were 1,152 of them. They were called calutrons, and their job was to pull apart two kinds of uranium. The girls were told that they were making some kind of catalyst, and that it was important to the war. They sat in front of a panel of dials and turned the knobs.
 
+## Why Lawrence's way
+
+Nobody knew, in 1942, which way of separating the uranium would work best, so they tried several at once. That is in the Tennessee Encyclopedia's entry on Oak Ridge. General Leslie Groves came to East Tennessee that September to run the whole thing, and the place was given a name that did not tell anybody anything, the Clinton Engineering Works. Stone and Webster did most of the building.
+
+Lawrence had not yet separated even a few micrograms of the light uranium, according to the Atomic Heritage Foundation. But he was enthusiastic. At the end of December Groves decided to go with him, and that turned into Y-12. Over at K-25 they used a gas instead, which was another way.
+
+Bill Wilcox said that 864 of the calutrons were the big ones, about eight feet tall. The uranium went in as uranium tetrachloride, and was turned into vapor inside a tank with the air pumped out of it.
+
 ## A quarter of an inch
 
 Ernest Lawrence had thought of it, at the University of California, and that is where the "cal" comes from. You heated the uranium and gave it an electric charge, and sent it through a magnet. It went around in a half circle. The kind they wanted was a little lighter and made a slightly tighter turn. At the end there was about a quarter of an inch between the two, Bill Wilcox said, who worked there. You put a pocket in the right place and caught it.
@@ -24,4 +32,6 @@ It took more than 22,000 people to run Y-12. It used a fantastic amount of elect
 
 At the end of 1946 they turned them off, except for one building and a few in another. Beta 3 had 36 of the calutrons, and it turned out that they could separate other things besides uranium. From 1959 they made more than 200 kinds of stable isotopes, which were used to treat cancer, among other things, and to find out what was wrong with people. It ran until 1998.
 
-It is still there, and the control room is the way it was in 1945. When the Manhattan Project National Historical Park was being planned it was one of the places that the people from Washington came to see.
+After the war, the encyclopedia says, Union Carbide ran Y-12, and its main work became shaping parts for nuclear weapons.
+
+Beta 3 is still there, and the control room is the way it was in 1945. When the Manhattan Project National Historical Park was being planned it was one of the places that the people from Washington came to see.
