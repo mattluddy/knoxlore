@@ -80,6 +80,17 @@ URL:https://knoxlore.com/stories/theotis/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:01-04-1999-vols-1998-championship@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240104
+RRULE:FREQ=YEARLY
+SUMMARY:1999: Tennessee beats Florida State\, 23-16\, in the Fiesta Bowl 
+ for the national championship.
+DESCRIPTION:https://knoxlore.com/stories/vols-1998-championship/
+URL:https://knoxlore.com/stories/vols-1998-championship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:01-05-1966-haslam-music-center@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240105
@@ -124,6 +135,17 @@ URL:https://knoxlore.com/stories/riviera/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:01-08-1996-inner-city-church-fire@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240108
+RRULE:FREQ=YEARLY
+SUMMARY:1996: Fire destroys the sanctuary of the Inner City Church in Eas
+ t Knoxville.
+DESCRIPTION:https://knoxlore.com/stories/inner-city-church-fire/
+URL:https://knoxlore.com/stories/inner-city-church-fire/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:01-09-1910-smoky-mountain-railroad@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240109
@@ -154,6 +176,17 @@ SUMMARY:1796: Fifty-five delegates began meeting in Knoxville to write a
  constitution for Tennessee.
 DESCRIPTION:https://knoxlore.com/stories/blount/
 URL:https://knoxlore.com/stories/blount/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01-12-1977-ernie-and-bernie-show@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240112
+RRULE:FREQ=YEARLY
+SUMMARY:1977: Tennessee wins its first game at Rupp Arena\, 71-67 in over
+ time.
+DESCRIPTION:https://knoxlore.com/stories/ernie-and-bernie-show/
+URL:https://knoxlore.com/stories/ernie-and-bernie-show/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -297,6 +330,18 @@ SUMMARY:1898: The town of West Knoxville ceased to exist as a separate mu
  nicipality.
 DESCRIPTION:https://knoxlore.com/stories/town-of-west-knoxville/
 URL:https://knoxlore.com/stories/town-of-west-knoxville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01-25-1926-leconte-lodge@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240125
+RRULE:FREQ=YEARLY
+SUMMARY:1926: The New York Times prints Frank Bohn's article about the pr
+ oposed Smokies park\, including his visit to Paul Adams's camp on Mount 
+ Le Conte.
+DESCRIPTION:https://knoxlore.com/stories/leconte-lodge/
+URL:https://knoxlore.com/stories/leconte-lodge/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -565,6 +610,17 @@ URL:https://knoxlore.com/stories/art-and-architecture-building/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-13-2007-ernie-and-bernie-show@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240213
+RRULE:FREQ=YEARLY
+SUMMARY:2007: Tennessee retires Bernard King's number 53\, its first reti
+ red men's basketball number.
+DESCRIPTION:https://knoxlore.com/stories/ernie-and-bernie-show/
+URL:https://knoxlore.com/stories/ernie-and-bernie-show/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-14-1944-fort-loudoun-dam@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240214
@@ -595,6 +651,17 @@ SUMMARY:1960: Knoxville College students met and decided to hold sit-ins
  at downtown lunch counters.
 DESCRIPTION:https://knoxlore.com/stories/sit-ins/
 URL:https://knoxlore.com/stories/sit-ins/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-15-1975-ernie-and-bernie-show@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240215
+RRULE:FREQ=YEARLY
+SUMMARY:1975: Tennessee beats fourth-ranked Kentucky\, 103-98\, at Stokel
+ y Athletics Center behind Ernie Grunfeld and Bernard King.
+DESCRIPTION:https://knoxlore.com/stories/ernie-and-bernie-show/
+URL:https://knoxlore.com/stories/ernie-and-bernie-show/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -782,6 +849,17 @@ SUMMARY:1897: Police in Knoxville stopped a streetcar company from diggin
  g up Depot Street.
 DESCRIPTION:https://knoxlore.com/stories/streetcars/
 URL:https://knoxlore.com/stories/streetcars/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03-01-2006-ray-mears@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240301
+RRULE:FREQ=YEARLY
+SUMMARY:2006: A banner honoring coach Ray Mears is raised at Thompson-Bol
+ ing Arena.
+DESCRIPTION:https://knoxlore.com/stories/ray-mears/
+URL:https://knoxlore.com/stories/ray-mears/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1150,6 +1228,17 @@ URL:https://knoxlore.com/stories/welcome-home-parades-1919/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:03-31-1980-big-john-tate@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240331
+RRULE:FREQ=YEARLY
+SUMMARY:1980: John Tate loses the heavyweight title to Mike Weaver at Sto
+ kely Athletics Center.
+DESCRIPTION:https://knoxlore.com/stories/big-john-tate/
+URL:https://knoxlore.com/stories/big-john-tate/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-01-1950-ayres-hall-chimes@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240401
@@ -1282,6 +1371,17 @@ URL:https://knoxlore.com/stories/ut-open-speaker-case/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-09-1998-big-john-tate@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240409
+RRULE:FREQ=YEARLY
+SUMMARY:1998: Former heavyweight champion John Tate dies in a truck crash
+  on Asheville Highway.
+DESCRIPTION:https://knoxlore.com/stories/big-john-tate/
+URL:https://knoxlore.com/stories/big-john-tate/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-10-1840-hugh-white@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240410
@@ -1334,6 +1434,17 @@ SUMMARY:1920: Joseph Baumann\, one of Knoxville's best-known architects\,
   died at the age of 76.
 DESCRIPTION:https://knoxlore.com/stories/baumann-brothers-architects/
 URL:https://knoxlore.com/stories/baumann-brothers-architects/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-14-1967-lester-mcclain@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240414
+RRULE:FREQ=YEARLY
+SUMMARY:1967: Albert Davis of Alcoa signs with Tennessee\, the first Blac
+ k player to accept a football scholarship there.
+DESCRIPTION:https://knoxlore.com/stories/lester-mcclain/
+URL:https://knoxlore.com/stories/lester-mcclain/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1425,6 +1536,17 @@ URL:https://knoxlore.com/stories/crockett-birthplace-helene/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-21-2015-chilhowee-park-wrestling@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240421
+RRULE:FREQ=YEARLY
+SUMMARY:2015: Ron Wright\, the wrestling villain from Kingsport\, dies at
+  76.
+DESCRIPTION:https://knoxlore.com/stories/chilhowee-park-wrestling/
+URL:https://knoxlore.com/stories/chilhowee-park-wrestling/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-22-1898-horace-maynard@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240422
@@ -1469,6 +1591,16 @@ URL:https://knoxlore.com/stories/holy-ghost-church/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-25-2015-condredge-holloway@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240425
+RRULE:FREQ=YEARLY
+SUMMARY:2015: Tennessee retires Condredge Holloway's baseball number\, 1.
+DESCRIPTION:https://knoxlore.com/stories/condredge-holloway/
+URL:https://knoxlore.com/stories/condredge-holloway/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-26-1985-ewing-gallery@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240426
@@ -1510,6 +1642,17 @@ SUMMARY:1958: Flight instructor Evelyn Bryan crawled under a turning roto
  r at the Morristown airport to shut off a crashed helicopter.
 DESCRIPTION:https://knoxlore.com/stories/evelyn-bryan-johnson/
 URL:https://knoxlore.com/stories/evelyn-bryan-johnson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-29-1934-leconte-lodge@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240429
+RRULE:FREQ=YEARLY
+SUMMARY:1934: Jack Huff and Pauline Whaling are married at Myrtle Point o
+ n Mount Le Conte.
+DESCRIPTION:https://knoxlore.com/stories/leconte-lodge/
+URL:https://knoxlore.com/stories/leconte-lodge/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1929,6 +2072,16 @@ URL:https://knoxlore.com/stories/rockwood-harriman-christian-churches/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:06-03-2020-johnny-majors@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240603
+RRULE:FREQ=YEARLY
+SUMMARY:2020: Johnny Majors dies at his home in Knoxville at 85.
+DESCRIPTION:https://knoxlore.com/stories/johnny-majors/
+URL:https://knoxlore.com/stories/johnny-majors/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:06-04-1861-free-state-of-scott@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240604
@@ -2061,6 +2214,17 @@ URL:https://knoxlore.com/stories/cumberland-gap/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:06-11-2007-ray-mears@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240611
+RRULE:FREQ=YEARLY
+SUMMARY:2007: Ray Mears\, who made Tennessee basketball wear orange\, die
+ s in Knoxville at 80.
+DESCRIPTION:https://knoxlore.com/stories/ray-mears/
+URL:https://knoxlore.com/stories/ray-mears/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:06-12-1954-ijams@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240612
@@ -2091,6 +2255,17 @@ SUMMARY:1948: The TVA town of Norris was sold at public auction for $2.1
  million.
 DESCRIPTION:https://knoxlore.com/stories/norris/
 URL:https://knoxlore.com/stories/norris/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-15-1967-lester-mcclain@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240615
+RRULE:FREQ=YEARLY
+SUMMARY:1967: The University of Tennessee withdraws Albert Davis's footba
+ ll scholarship offer.
+DESCRIPTION:https://knoxlore.com/stories/lester-mcclain/
+URL:https://knoxlore.com/stories/lester-mcclain/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2631,6 +2806,17 @@ URL:https://knoxlore.com/stories/edward-terry-sanford/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:07-24-1955-george-went-hensley@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240724
+RRULE:FREQ=YEARLY
+SUMMARY:1955: George Went Hensley is bitten by a snake\; he is dead by th
+ e next morning.
+DESCRIPTION:https://knoxlore.com/stories/george-went-hensley/
+URL:https://knoxlore.com/stories/george-went-hensley/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-25-1984-east-towne-mall@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240725
@@ -2727,6 +2913,17 @@ SUMMARY:1887: Charles Dabney became president of the University of Tennes
  see.
 DESCRIPTION:https://knoxlore.com/stories/charles-dabney/
 URL:https://knoxlore.com/stories/charles-dabney/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07-30-1938-ccc-great-smokies@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240730
+RRULE:FREQ=YEARLY
+SUMMARY:1938: The first two permanent campgrounds in the Smokies park\, C
+ himneys and Smokemont\, open to the public.
+DESCRIPTION:https://knoxlore.com/stories/ccc-great-smokies/
+URL:https://knoxlore.com/stories/ccc-great-smokies/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2881,6 +3078,17 @@ SUMMARY:1760: The starving garrison of Fort Loudoun left the fort and set
   out for South Carolina.
 DESCRIPTION:https://knoxlore.com/stories/fort-loudoun/
 URL:https://knoxlore.com/stories/fort-loudoun/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-09-1947-george-went-hensley@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240809
+RRULE:FREQ=YEARLY
+SUMMARY:1947: Ten members of a Tennessee Holiness church handle two snake
+ s at a service and are later convicted under a new state law.
+DESCRIPTION:https://knoxlore.com/stories/george-went-hensley/
+URL:https://knoxlore.com/stories/george-went-hensley/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3106,6 +3314,17 @@ URL:https://knoxlore.com/stories/phipps-bend-nuclear-plant/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:08-25-1992-johnny-majors@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240825
+RRULE:FREQ=YEARLY
+SUMMARY:1992: Tennessee football coach Johnny Majors has quintuple bypass
+  surgery.
+DESCRIPTION:https://knoxlore.com/stories/johnny-majors/
+URL:https://knoxlore.com/stories/johnny-majors/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:08-25-2026-dolly-parton-knoxville@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240825
@@ -3313,6 +3532,17 @@ URL:https://knoxlore.com/stories/horace-kephart/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:09-08-1975-george-went-hensley@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240908
+RRULE:FREQ=YEARLY
+SUMMARY:1975: The Tennessee Supreme Court rules that handling snakes and 
+ drinking poison in worship can be banned as a public nuisance.
+DESCRIPTION:https://knoxlore.com/stories/george-went-hensley/
+URL:https://knoxlore.com/stories/george-went-hensley/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:09-09-1928-south-haven@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240909
@@ -3320,6 +3550,17 @@ RRULE:FREQ=YEARLY
 SUMMARY:1928: A new Giffin School building opened in South Knoxville.
 DESCRIPTION:https://knoxlore.com/stories/south-haven/
 URL:https://knoxlore.com/stories/south-haven/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-09-1972-condredge-holloway@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240909
+RRULE:FREQ=YEARLY
+SUMMARY:1972: Condredge Holloway starts at Georgia Tech\, the first Black
+  quarterback to start for an SEC team.
+DESCRIPTION:https://knoxlore.com/stories/condredge-holloway/
+URL:https://knoxlore.com/stories/condredge-holloway/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3342,6 +3583,16 @@ SUMMARY:1794: A militia force destroyed the Chickamauga towns of Nickajac
  k and Running Water.
 DESCRIPTION:https://knoxlore.com/stories/dragging-canoe/
 URL:https://knoxlore.com/stories/dragging-canoe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-12-1885-wiley-oakley@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240912
+RRULE:FREQ=YEARLY
+SUMMARY:1885: Wiley Oakley is born at the foot of Mount Le Conte.
+DESCRIPTION:https://knoxlore.com/stories/wiley-oakley/
+URL:https://knoxlore.com/stories/wiley-oakley/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3375,6 +3626,17 @@ SUMMARY:1916: Mary\, a circus elephant that had killed a handler\, was ha
  nged at the railroad yard in Erwin.
 DESCRIPTION:https://knoxlore.com/stories/murderous-mary-erwin/
 URL:https://knoxlore.com/stories/murderous-mary-erwin/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-14-1968-lester-mcclain@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240914
+RRULE:FREQ=YEARLY
+SUMMARY:1968: Lester McClain enters the Georgia game at Neyland Stadium\,
+  the first Black player to appear for the Vols.
+DESCRIPTION:https://knoxlore.com/stories/lester-mcclain/
+URL:https://knoxlore.com/stories/lester-mcclain/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3562,6 +3824,18 @@ SUMMARY:1780: Samuel Doak prayed with the Overmountain Men as they left S
  ycamore Shoals for battle.
 DESCRIPTION:https://knoxlore.com/stories/sycamore-shoals-muster-1780/
 URL:https://knoxlore.com/stories/sycamore-shoals-muster-1780/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-26-1813-mahala-mullins@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240926
+RRULE:FREQ=YEARLY
+SUMMARY:1813: The minutes of the Stony Creek Baptist Church in Scott Coun
+ ty\, Virginia\, record the earliest known written use of the word Melung
+ eon.
+DESCRIPTION:https://knoxlore.com/stories/mahala-mullins/
+URL:https://knoxlore.com/stories/mahala-mullins/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3958,6 +4232,17 @@ URL:https://knoxlore.com/stories/jackson-sevier-feud/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-16-1982-johnny-majors@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241016
+RRULE:FREQ=YEARLY
+SUMMARY:1982: Tennessee beats Alabama\, 35-28\, ending eleven straight lo
+ sses in the series.
+DESCRIPTION:https://knoxlore.com/stories/johnny-majors/
+URL:https://knoxlore.com/stories/johnny-majors/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-17-1803-jackson-sevier-feud@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241017
@@ -4020,6 +4305,17 @@ SUMMARY:1948: Beaver Dam Baptist Church in Halls burned before the Wednes
  day evening service.
 DESCRIPTION:https://knoxlore.com/stories/halls-crossroads/
 URL:https://knoxlore.com/stories/halls-crossroads/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-20-1979-big-john-tate@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241020
+RRULE:FREQ=YEARLY
+SUMMARY:1979: Knoxville's John Tate wins the WBA heavyweight title in Pre
+ toria\, South Africa.
+DESCRIPTION:https://knoxlore.com/stories/big-john-tate/
+URL:https://knoxlore.com/stories/big-john-tate/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4178,6 +4474,18 @@ URL:https://knoxlore.com/stories/worlds-fair/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:11-01-1838-tsali@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241101
+RRULE:FREQ=YEARLY
+SUMMARY:1838: Soldiers under Lt. A. J. Smith capture Tsali's party in the
+  North Carolina mountains\; some of the prisoners attack them and escape
+ .
+DESCRIPTION:https://knoxlore.com/stories/tsali/
+URL:https://knoxlore.com/stories/tsali/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:11-01-1907-knoxville-prohibition-1907@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241101
@@ -4273,6 +4581,16 @@ SUMMARY:1943: The X-10 Graphite Reactor at Oak Ridge went critical at fiv
  e in the morning.
 DESCRIPTION:https://knoxlore.com/stories/x-10-graphite-reactor/
 URL:https://knoxlore.com/stories/x-10-graphite-reactor/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11-04-1985-leconte-lodge@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241104
+RRULE:FREQ=YEARLY
+SUMMARY:1985: Jack Huff\, who built LeConte Lodge\, dies at 82.
+DESCRIPTION:https://knoxlore.com/stories/leconte-lodge/
+URL:https://knoxlore.com/stories/leconte-lodge/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4441,6 +4759,17 @@ URL:https://knoxlore.com/stories/parson-brownlow/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:11-14-1998-vols-1998-championship@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241114
+RRULE:FREQ=YEARLY
+SUMMARY:1998: Tennessee recovers a late Arkansas fumble and wins\, 28-24\
+ , to stay undefeated.
+DESCRIPTION:https://knoxlore.com/stories/vols-1998-championship/
+URL:https://knoxlore.com/stories/vols-1998-championship/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:11-15-1925-howard-baker@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241115
@@ -4503,6 +4832,16 @@ SUMMARY:1863: Union General William Sanders was shot along Kingston Pike
  while covering a retreat to Knoxville.
 DESCRIPTION:https://knoxlore.com/stories/bleak-house/
 URL:https://knoxlore.com/stories/bleak-house/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11-18-1954-wiley-oakley@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241118
+RRULE:FREQ=YEARLY
+SUMMARY:1954: Wiley Oakley\, the Roamin' Man of the Mountains\, dies.
+DESCRIPTION:https://knoxlore.com/stories/wiley-oakley/
+URL:https://knoxlore.com/stories/wiley-oakley/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4602,6 +4941,17 @@ SUMMARY:1935: The Knoxville Symphony gave its first official concert at C
  hurch Street Methodist Church.
 DESCRIPTION:https://knoxlore.com/stories/knoxville-symphony/
 URL:https://knoxlore.com/stories/knoxville-symphony/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11-25-1838-tsali@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241125
+RRULE:FREQ=YEARLY
+SUMMARY:1838: Tsali is executed by other Cherokees after Col. William S. 
+ Foster has left the mountains.
+DESCRIPTION:https://knoxlore.com/stories/tsali/
+URL:https://knoxlore.com/stories/tsali/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4854,6 +5204,17 @@ SUMMARY:1934: Fire destroyed a Civilian Conservation Corps camp at what i
  s now Norris Dam State Park.
 DESCRIPTION:https://knoxlore.com/stories/norris-dam-park/
 URL:https://knoxlore.com/stories/norris-dam-park/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-11-1948-george-went-hensley@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241211
+RRULE:FREQ=YEARLY
+SUMMARY:1948: The Tennessee Supreme Court upholds the state's ban on hand
+ ling poisonous snakes in Harden v. State.
+DESCRIPTION:https://knoxlore.com/stories/george-went-hensley/
+URL:https://knoxlore.com/stories/george-went-hensley/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
