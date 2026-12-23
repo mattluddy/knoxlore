@@ -36,6 +36,7 @@ Work in progress on `claude/exciting-johnson-u78m8b`, pushed at least hourly. No
 - New collection page, /visitors/, for the famous people who came through.
 - New stories, fifteenth batch, same method: the 1913 earthquake, the 1958 Chattanooga riot, Lucille Thornburgh, the Bell house dig, James Weir, Agee at Knoxville High, William Swan, Judge Gibson, Labor Day 1889, Box of Moonlight, Captain Rule's vacation, Christmas 1898, Thanksgiving 1887.
 - Twenty-four older report-like stories retold from reopened sources (chestowee-1714 and parton-brothers-civil-war from fuller ones). The Masonic Temple stories now say that demolition began November 23, 2026.
+- Those twenty-four were then checked line by line against their sources by separate reviewers and corrected (92 changes), and given new summaries.
 
 **Verified (actually run)**
 - build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.

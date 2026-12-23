@@ -895,3 +895,18 @@ Carried over from the earlier versions and not reopened this time: the hospital 
 - **southern-station**: Changes: opens on Bryan's funeral train. Maggie Lattimore kept to two sentences because she has her own story. Doubt: the clock tower date is worked out from an undated piece saying "about 75 years ago". The station is dated 1903 by the Knoxville History Project and about 1904 by the National Register; 1903 used. Two sources spell or list "Al Johnson" among visitors; left out.
 - **baumann-brothers-architects**: Changes: rests on the full 1993 dissertation; opens on the lost plans. Adds the demolition of the Masonic Temple beginning November 23, 2026 (News Sentinel by way of Yahoo, already saved in sources/masonic-demolition). The Van Deventer attribution note was cut. "Eighty percent of the handsomest buildings" comes from a 1910 promotional book, so it is given as "it was said".
 
+## Recheck of 24 retellings, December 23, 2026
+Corrected, where an earlier note may say otherwise:
+- `headless-sevier-statue`: Sevier was reburied in Knoxville in 1889. Volopedia's 1897 and the Tennessee Encyclopedia's 1887 are not followed. The claim that both wives were moved is cut; only Bonny Kate (1922) is supported.
+- `southern-station`: Bryan's train stopped in Knoxville on July 29, 1925. It reached Washington at 7:40 a.m. on July 30. A Knoxville History Project caption says July 30.
+- `knoxville-cookbook-1900`: 1893 is no longer the earliest known "hot dog"; uses from 1891 and 1892 have been found.
+- `tyson-park`: whether McGhee Tyson's plane hit another is disputed. The catalog year is now 1898, the documented year of the golf course.
+- `parton-brothers-civil-war`: Moses's pension was approved in 1891, withdrawn, and approved again in 1895.
+- `mcclung-survey`: McClung as designer of the state seal is one account; another says no design was asked for until 1801.
+Still open:
+- `southern-station`: whether the winery remains; the second building is 1907 or 1904.
+- `caswell-baseball`: his house was on Fifth or Sixth Avenue.
+- `knoxville-business-college-building`: built 1893 or about 1900.
+- `riverdale-school`, `giffin-grammar-school`: whether the planned apartments and assisted living were built.
+- `archie-campbell`: whether the Bulls Gap museum is open.
+- `big-ridge-state-park`: whether the Norris reunions continue; "around 2000" is inferred from an undated article.
