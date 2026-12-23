@@ -484,6 +484,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-21"
  },
+ "camp-crossville": {
+  "hash": "663b0ba65350",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "campbells-station-battle": {
   "hash": "d2180665dc11",
   "published": "2026-12-21",
@@ -983,6 +988,11 @@
   "hash": "b716c5f31b45",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "dragging-canoe": {
+  "hash": "ea50093332ff",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
  },
  "dugout-doug": {
   "hash": "efe3f2cf41af",
@@ -3249,6 +3259,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "scruffy-little-city": {
+  "hash": "87f897c748d3",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "sentinel-newsboys": {
   "hash": "7de1aaedbdf7",
   "published": "2026-12-21",
@@ -3643,6 +3658,11 @@
   "hash": "33d82bb7c513",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "tuckaleechee-caverns": {
+  "hash": "bad02b5241a5",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
  },
  "tunnels": {
   "hash": "27bdaa2f1305",

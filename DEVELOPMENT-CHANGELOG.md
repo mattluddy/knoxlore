@@ -7,7 +7,7 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 Work in progress on `claude/exciting-johnson-u78m8b`, pushed at least hourly. Not merged to main.
 
 **Done**
-- New stories: Elvis on Market Square, Evelyn Bryan Johnson, the 1957 Louis Armstrong bombing, Little Switzerland, red wolves in the Smokies.
+- New stories: Elvis on Market Square, Evelyn Bryan Johnson, the 1957 Louis Armstrong bombing, Little Switzerland, red wolves in the Smokies, Camp Crossville, Dragging Canoe, the Scruffy City nickname, Tuckaleechee Caverns.
 
 **Verified (actually run)**
 - build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.

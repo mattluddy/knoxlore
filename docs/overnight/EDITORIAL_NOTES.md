@@ -615,3 +615,7 @@ Sources ran out or could not be opened from this environment.
 - **elvis-market-square**: Records sold: hundreds (city plaque) vs thousands (KHP). RCA signing "several months later" vs the next year. Bandleader's name spelled McCuen and McKuen.
 - **evelyn-bryan-johnson**: Students 3,000 vs 5,000. Airport manager from 1953 vs 1962. Howard Baker's checkride plane: a Debonair (her account) vs a Bonanza.
 - **red-wolves-smokies**: About 30 pups (Federal Register) vs about 40 (WBIR). End of the project 1998 vs 1999.
+- **camp-crossville**: The escaped captain was caught near Lexington, Kentucky (Kupsky, citing newspapers) or in Texas (Volopedia). The granny story is told as unproven. Gräf's fatal injury is Cooper's own account.
+- **dragging-canoe**: Death Feb. 29 (encyclopedia, Chickamaugas) vs March 1, 1792. The "dark and bloody ground" warning is his in the encyclopedia; Ramsey gives a similar warning to Oconostota. Casualties of the 1779 raid: few (encyclopedia) vs more than 40 (Ramsey).
+- **scruffy-little-city**: Paul Harvey credited the phrase to Gunther; Neely shows it was Susan Harrigan, 1980.
+- **tuckaleechee-caverns**: Big Room size: 400 x 300 x 150 ft (caverns) vs 180 x 108 x 72 (showcaves.com). Seismic station: when TVA's dams were built (caverns) vs 1978 (showcaves.com).

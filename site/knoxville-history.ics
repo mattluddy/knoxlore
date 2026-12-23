@@ -1183,6 +1183,17 @@ URL:https://knoxlore.com/stories/elvis-market-square/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-09-1958-tuckaleechee-caverns@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240409
+RRULE:FREQ=YEARLY
+SUMMARY:1958: About 65 cavers sat down to dinner on white tablecloths in 
+ Tuckaleechee Caverns.
+DESCRIPTION:https://knoxlore.com/stories/tuckaleechee-caverns/
+URL:https://knoxlore.com/stories/tuckaleechee-caverns/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-09-1970-ut-open-speaker-case@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240409
@@ -3082,6 +3093,17 @@ URL:https://knoxlore.com/stories/blount-college/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:09-12-1794-dragging-canoe@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240912
+RRULE:FREQ=YEARLY
+SUMMARY:1794: A militia force destroyed the Chickamauga towns of Nickajac
+ k and Running Water.
+DESCRIPTION:https://knoxlore.com/stories/dragging-canoe/
+URL:https://knoxlore.com/stories/dragging-canoe/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:09-12-1910-appalachian-exposition@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240912
@@ -3726,6 +3748,17 @@ SUMMARY:1901: The U.S. Supreme Court ruled against the Knoxville Iron Com
 DESCRIPTION:https://knoxlore.com/stories/knoxville-iron-company-v-harbiso
  n/
 URL:https://knoxlore.com/stories/knoxville-iron-company-v-harbison/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-23-1943-camp-crossville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241023
+RRULE:FREQ=YEARLY
+SUMMARY:1943: Captain Wolfgang Hellfritsch was found missing from the pri
+ soner-of-war camp at Crossville.
+DESCRIPTION:https://knoxlore.com/stories/camp-crossville/
+URL:https://knoxlore.com/stories/camp-crossville/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4376,6 +4409,16 @@ URL:https://knoxlore.com/stories/clinton-twelve/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12-05-1945-camp-crossville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241205
+RRULE:FREQ=YEARLY
+SUMMARY:1945: The last prisoners left the camp at Crossville.
+DESCRIPTION:https://knoxlore.com/stories/camp-crossville/
+URL:https://knoxlore.com/stories/camp-crossville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12-05-1982-hobos-on-the-strip@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241205
@@ -4607,6 +4650,17 @@ SUMMARY:1862: The Union army disbanded William Clift's Seventh East Tenne
 DESCRIPTION:https://knoxlore.com/stories/william-clift-seventh-east-tenne
  ssee/
 URL:https://knoxlore.com/stories/william-clift-seventh-east-tennessee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-29-1980-scruffy-little-city@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241229
+RRULE:FREQ=YEARLY
+SUMMARY:1980: The Wall Street Journal called Knoxville a “scruffy littl
+ e city” on its front page.
+DESCRIPTION:https://knoxlore.com/stories/scruffy-little-city/
+URL:https://knoxlore.com/stories/scruffy-little-city/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
