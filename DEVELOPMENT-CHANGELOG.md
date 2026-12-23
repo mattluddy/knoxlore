@@ -2,6 +2,15 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-23 (part 10) — the five stories under 300 words expanded (Claude, cloud session)
+
+- quarry-case (125 words before), brown-case (255), sanderson-case (272), walland-bridge (273), fox-case (288). No story is now under 300 words.
+- New sources: East Tennessee Valley Crime Stoppers and a WATE report carried by Yahoo (quarry); the county's release as printed by Forensic magazine (Sanderson); the Walland Bridge National Register form, the Blount County survey and TDOT's bridge-company chapter.
+- Fox is still short (about 320 words). The sheriff publishes three sentences on the case.
+- Not opened: the city's 1960s unsolved list and wate.com (both refused). The city link is kept from the earlier version.
+- Open points: the Luten firm's Knoxville office dates from 1915 (Register form) or is first listed in 1921 (TDOT survey); the story gives both. The quarry details rest on the Crime Stoppers account and one WATE interview.
+- Checked against the sources by the writer only, not independently.
+
 ## 2026-12-23 (part 9) — 16 new stories, 70 rewritten, site pages improved (Claude, cloud session)
 
 - **Pick up from here:** `docs/overnight/PICKUP-2026-12-23.md`.
