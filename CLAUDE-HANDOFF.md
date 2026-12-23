@@ -1,5 +1,5 @@
 # KnoxLore handoff (current status)
-Updated December 22, 2026. Read this first, then `docs/overnight/MORNING_REPORT.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
+Updated December 23, 2026. Read this first, then `docs/overnight/PICKUP-2026-12-23.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
 
 ## Rules
 - Edit `editorial/` and the generator scripts, never the HTML in `site/`. Hand-maintained assets: `site/assets/style-v11.css`, `app-v11.js`, `explore-v10.js`, `story-map.js`, `almanac.js`.

@@ -2,6 +2,15 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-23 (part 9) — 16 new stories, 70 rewritten, site pages improved (Claude, cloud session)
+
+- **Pick up from here:** `docs/overnight/PICKUP-2026-12-23.md`.
+- 16 new stories (1,021 now): wivk-radio, tennessee-valley-church-2008, knoxville-22, j-allen-smith-house, todd-helton, covenant-health-park, sarah-moore-greene, dave-thomas-knoxville, jellico-dynamite-explosion-1906, webb-mountain-cloudburst-1938, mascot-zinc-mines, carl-smith-maynardville, mossy-creek-jefferson-city, burning-of-maryville-1864, elihu-embree-emancipator, embreeville-mines.
+- 70 older stories rewritten from newly opened sources. Lists and corrections by group are in `docs/overnight/session-notes/`.
+- Out-of-date facts corrected: the Brannon House burned in 2014; most of Morristown College was demolished by 2017; Andy Smalls (Marshal Andy) died March 1, 2026; Nikki Giovanni died December 9, 2024; the Carousel Theatre has been replaced.
+- Verified: build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors. 98 pages (every changed story and 12 hub pages) opened in Chromium at 390px and 1200px: no broken images, script errors or sideways scrolling. Not tested: Safari, Firefox, a screen reader. 18 rewritten stories have had no independent fact-check; see the pickup note.
+- Short history expanded to about 2,300 words, 15 more common questions, 25 more quiz questions, about 200 search terms, and most page introductions rewritten.
+
 ## 2026-12-23 (part 8) — 121 short stories restored, 11 held drafts published (Claude, cloud session)
 
 - 121 stories that fell under 500 words in retelling got their dropped names, dates, figures, quotations and source disagreements back. The plain voice is kept. Checked against the two earlier versions; sources not reopened.

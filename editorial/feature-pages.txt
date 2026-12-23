@@ -18,11 +18,11 @@ gay-street tunnels sullivan-street-old-city first-creek caves andy-holt-tower el
 = dark-history | Knoxville’s difficult history | difficult-history
 > A white mob broke into the county jail in August 1919. Influenza sickened more than 10,000 people in the city in the fall of 1918. Urban renewal moved thousands of people out of their homes. These stories keep to what is documented, and many of the people in them have descendants living here.
 + Racial violence and displacement | From the removal of the Cherokee to the school cases of the 1960s.
-riot jail-riot-1921 mountain-view-school-fight urb-renewal mountain-view-morningside-renewal scarboro clinton-twelve red-clay-cherokee-removal oak-ridge-85 ebb-cade louis-armstrong-1957-bombing inner-city-church-fire goss-v-board-of-education
+riot jail-riot-1921 mountain-view-school-fight urb-renewal mountain-view-morningside-renewal scarboro clinton-twelve red-clay-cherokee-removal oak-ridge-85 ebb-cade louis-armstrong-1957-bombing inner-city-church-fire tennessee-valley-church-2008 goss-v-board-of-education
 + Fires, floods and epidemics | The river crested 33 feet above normal in 1867, and the Million Dollar Fire burned most of a block of Gay Street in 1897.
-great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill april-1974-tornadoes i-75-fog-disaster new-market-train-wreck spring-city-bus-train-collision tightrope-cholera-1873 smallpox-camp-east-knoxville united-flight-823-1964 flat-creek-wreck-1889 great-flood-1867 earthquake-1913
+great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill april-1974-tornadoes i-75-fog-disaster new-market-train-wreck spring-city-bus-train-collision tightrope-cholera-1873 smallpox-camp-east-knoxville united-flight-823-1964 flat-creek-wreck-1889 great-flood-1867 earthquake-1913 webb-mountain-cloudburst-1938 burning-of-maryville-1864
 + Work and its dangers | Coal mines, a stocking mill, a chemical plant and a prison.
-fraterville-mine-disaster coal-creek-war wilder-davidson-mine-strike harriman-hosiery-strike brushy-mountain-penitentiary cross-mountain-mine-disaster eastman-aniline-explosion
+fraterville-mine-disaster coal-creek-war wilder-davidson-mine-strike harriman-hosiery-strike brushy-mountain-penitentiary cross-mountain-mine-disaster eastman-aniline-explosion jellico-dynamite-explosion-1906
 + Feuds and crimes | Shootings, trials and one bank collapse.
 mabry-feud kid-curry oakwood-store-shootout-1908 butcher-bank-collapse xyz-column-church-shooting-1888 sam-luttrell-rush-strong-1916 professor-kane-trial-1931 potters-field-coffins-1903 tom-howard-shooting-gallery-1902 francis-baker-market-square-1892 lee-sellers-gay-street-bridge-1885 john-mcpherson-hanging-1908 murderers-hollow-kingston-road
 = forgotten-towns | Forgotten towns | secret-city
@@ -46,7 +46,7 @@ spearfinger wampus apple-devil wildman white-mule cumberland-creature conjure kn
 = vintage | Vintage Knoxville | nostalgia
 > The S&W Cafeteria had brass rails, Kay’s put big ice cream cones outside its shops, and Miller’s filled three buildings side by side on Gay Street. Most of these places have closed. The Tennessee Theatre is one you can still walk into.
 + Eating out
-sw-cafeteria regas-restaurant louis-drive-in pizza-palace rankin-restaurant charlies-pie-shop chandlers-deli longs-drugstore kay-ice-cream
+sw-cafeteria regas-restaurant dave-thomas-knoxville louis-drive-in pizza-palace rankin-restaurant charlies-pie-shop chandlers-deli longs-drugstore kay-ice-cream
 + Going to the show | Picture palaces, a theater on Vine Avenue, bowling alleys and drive-ins.
 tennessee-theatre riviera queen-theatre gem-theatre-vine staubs silent-film-knoxville downtown-bowling-alleys chilhowee knoxville-drive-ins
 + Shopping | From the Market House to the mall.
@@ -122,7 +122,7 @@ chug-rigsby knoxville-christmas-parades miller-department-store
 = sports-history | Knoxville sports history | sports
 > Baseball came first, in 1867, on a weedy lot east of Gay Street. The university played its first football game in 1891 and lost to Sewanee, 24-0. Robert Neyland’s teams later went 71 straight quarters without giving up a point, Pat Summitt won 1,098 basketball games, and John Tate, who trained in an East Knoxville pool hall turned gym, held a world heavyweight title for five months.
 + Baseball | Company teams, the Negro leagues and pasture diamonds.
-early-knoxville-baseball knoxville-reds-1879 caswell-baseball knoxville-giants negro-leagues-caswell-park fork-community-baseball rugby-baseball-1882
+early-knoxville-baseball knoxville-reds-1879 caswell-baseball knoxville-giants negro-leagues-caswell-park fork-community-baseball rugby-baseball-1882 covenant-health-park todd-helton
 + Football | The Vols, from the first losses to 1998.
 lee-bum-mcclung-and-early-ut-football bennett-jared-1915 ut-volunteers-nickname smokey-mascot shields-watkins-field neyland-stadium robert-neyland lester-mcclain condredge-holloway johnny-majors peyton-manning vols-1998-championship chattanooga-football-riot-1958
 + Basketball | Eight women’s championships, Ernie and Bernie, and the coach who dressed the town in orange.

@@ -245,14 +245,14 @@ URL:https://knoxlore.com/stories/old-harrison/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:01-15-1970-austin-peay-building@knoxlore.com
+UID:01-15-1970-knoxville-22@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240115
 RRULE:FREQ=YEARLY
 SUMMARY:1970: Police arrested 22 people at a UT protest against the choic
  e of Edward Boling as president.
-DESCRIPTION:https://knoxlore.com/stories/austin-peay-building/
-URL:https://knoxlore.com/stories/austin-peay-building/
+DESCRIPTION:https://knoxlore.com/stories/knoxville-22/
+URL:https://knoxlore.com/stories/knoxville-22/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -607,6 +607,17 @@ SUMMARY:1812: The third great New Madrid earthquake shook Knoxville befor
 DESCRIPTION:https://knoxlore.com/stories/new-madrid-earthquakes-knoxville
  /
 URL:https://knoxlore.com/stories/new-madrid-earthquakes-knoxville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-07-1901-mossy-creek-jefferson-city@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240207
+RRULE:FREQ=YEARLY
+SUMMARY:1901: Mossy Creek and two neighboring communities were incorporat
+ ed as Jefferson City.
+DESCRIPTION:https://knoxlore.com/stories/mossy-creek-jefferson-city/
+URL:https://knoxlore.com/stories/mossy-creek-jefferson-city/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1236,6 +1247,16 @@ URL:https://knoxlore.com/stories/hiram-chamberlain/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:03-15-1927-carl-smith-maynardville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240315
+RRULE:FREQ=YEARLY
+SUMMARY:1927: Country singer Carl Smith was born in Maynardville.
+DESCRIPTION:https://knoxlore.com/stories/carl-smith-maynardville/
+URL:https://knoxlore.com/stories/carl-smith-maynardville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:03-16-1921-shields-watkins-field@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240316
@@ -1719,6 +1740,17 @@ SUMMARY:1964: Federal regulators allowed the Smoky Mountain Railroad to a
  bandon its entire line.
 DESCRIPTION:https://knoxlore.com/stories/smoky-mountain-railroad/
 URL:https://knoxlore.com/stories/smoky-mountain-railroad/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-15-2025-covenant-health-park@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240415
+RRULE:FREQ=YEARLY
+SUMMARY:2025: The Smokies beat Chattanooga 5-4 in their first game at Cov
+ enant Health Park.
+DESCRIPTION:https://knoxlore.com/stories/covenant-health-park/
+URL:https://knoxlore.com/stories/covenant-health-park/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3386,6 +3418,17 @@ URL:https://knoxlore.com/stories/clarence-brown-theatre/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:07-27-2008-tennessee-valley-church-2008@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240727
+RRULE:FREQ=YEARLY
+SUMMARY:2008: Greg McKendry and Linda Kraeger were killed at Tennessee Va
+ lley Unitarian Universalist Church in Knoxville.
+DESCRIPTION:https://knoxlore.com/stories/tennessee-valley-church-2008/
+URL:https://knoxlore.com/stories/tennessee-valley-church-2008/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-28-1835-albert-miller-lea@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240728
@@ -3593,6 +3636,17 @@ SUMMARY:1987: The first book\, a Harbrace College Handbook\, was shelved
  in UT's enlarged Hodges Library.
 DESCRIPTION:https://knoxlore.com/stories/hodges-library/
 URL:https://knoxlore.com/stories/hodges-library/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-04-1938-webb-mountain-cloudburst-1938@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240804
+RRULE:FREQ=YEARLY
+SUMMARY:1938: A cloudburst on Webb Mountain in Sevier County killed eight
+  people in Ball Hollow.
+DESCRIPTION:https://knoxlore.com/stories/webb-mountain-cloudburst-1938/
+URL:https://knoxlore.com/stories/webb-mountain-cloudburst-1938/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3880,6 +3934,17 @@ SUMMARY:1960: Judge Robert L. Taylor approved a plan to desegregate Knoxv
  ille's schools one grade a year\, starting with the first grade.
 DESCRIPTION:https://knoxlore.com/stories/goss-v-board-of-education/
 URL:https://knoxlore.com/stories/goss-v-board-of-education/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-20-1973-todd-helton@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240820
+RRULE:FREQ=YEARLY
+SUMMARY:1973: Todd Helton\, who played quarterback at Tennessee and reach
+ ed the Baseball Hall of Fame\, was born in Knoxville.
+DESCRIPTION:https://knoxlore.com/stories/todd-helton/
+URL:https://knoxlore.com/stories/todd-helton/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4448,6 +4513,17 @@ SUMMARY:1807: Kingston served as the capital of Tennessee for a single da
  y.
 DESCRIPTION:https://knoxlore.com/stories/kingston/
 URL:https://knoxlore.com/stories/kingston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-21-1906-jellico-dynamite-explosion-1906@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240921
+RRULE:FREQ=YEARLY
+SUMMARY:1906: A freight car of dynamite exploded in the railroad yard at 
+ Jellico.
+DESCRIPTION:https://knoxlore.com/stories/jellico-dynamite-explosion-1906/
+URL:https://knoxlore.com/stories/jellico-dynamite-explosion-1906/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6128,6 +6204,17 @@ URL:https://knoxlore.com/stories/coal-creek-museum/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12-10-2004-j-allen-smith-house@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241210
+RRULE:FREQ=YEARLY
+SUMMARY:2004: Cherokee Country Club demolished the J. Allen Smith house o
+ n Lyons View Pike.
+DESCRIPTION:https://knoxlore.com/stories/j-allen-smith-house/
+URL:https://knoxlore.com/stories/j-allen-smith-house/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12-11-1934-norris-dam-park@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241211
@@ -6180,6 +6267,17 @@ SUMMARY:1830: Samuel Doak\, the pioneer minister and teacher\, died after
   years at Tusculum Academy.
 DESCRIPTION:https://knoxlore.com/stories/samuel-doak/
 URL:https://knoxlore.com/stories/samuel-doak/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-12-1898-embreeville-mines@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241212
+RRULE:FREQ=YEARLY
+SUMMARY:1898: The U.S. Supreme Court ruled in Blake v. McClung\, a fight 
+ over the debts of a failed company town at Embreeville.
+DESCRIPTION:https://knoxlore.com/stories/embreeville-mines/
+URL:https://knoxlore.com/stories/embreeville-mines/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
