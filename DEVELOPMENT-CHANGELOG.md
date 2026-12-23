@@ -8,6 +8,7 @@ Work in progress on `claude/exciting-johnson-u78m8b`, pushed at least hourly. No
 
 **Done**
 - New stories: Elvis on Market Square, Evelyn Bryan Johnson, the 1957 Louis Armstrong bombing, Little Switzerland, red wolves in the Smokies, Camp Crossville, Dragging Canoe, the Scruffy City nickname, Tuckaleechee Caverns.
+- New stories, second batch: the elk's return, Bonny Kate Sevier, David Chapman; Rachmaninoff's last recital, Ida Cox, Howard Baker, Joseph Wood Krutch, Mary Costa, John Cullum, Tennessee Ernie Ford, Carl and Pearl Butler; the New Market wreck, Cross Mountain, the Spring City bus collision, the I-75 fog disaster, the Eastman explosion, the Clinch River breeder reactor, Phipps Bend, the April 1974 tornadoes; the Calutron Girls, George Koval, Ebb Cade, the Oak Ridge 85, the Y-12 break-in, Alvin Weinberg, the Friendship Bell, the Treasury silver. A second agent checked the last 24 against their saved sources.
 
 **Verified (actually run)**
 - build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.

@@ -102,6 +102,17 @@ URL:https://knoxlore.com/stories/rogersville/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:01-06-1964-mary-costa@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240106
+RRULE:FREQ=YEARLY
+SUMMARY:1964: Mary Costa of Knoxville made her debut at the Metropolitan 
+ Opera\, in La Traviata.
+DESCRIPTION:https://knoxlore.com/stories/mary-costa/
+URL:https://knoxlore.com/stories/mary-costa/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:01-07-1976-riviera@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240107
@@ -253,6 +264,17 @@ SUMMARY:1836: Tennessee chartered a railroad company meant to link Charle
 DESCRIPTION:https://knoxlore.com/stories/knoxville-railroad-convention-18
  36/
 URL:https://knoxlore.com/stories/knoxville-railroad-convention-1836/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01-21-1925-rachmaninoff-last-recital@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240121
+RRULE:FREQ=YEARLY
+SUMMARY:1925: Sergei Rachmaninoff played in Knoxville for the first time\
+ , at the Lyric Theater.
+DESCRIPTION:https://knoxlore.com/stories/rachmaninoff-last-recital/
+URL:https://knoxlore.com/stories/rachmaninoff-last-recital/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -609,6 +631,17 @@ URL:https://knoxlore.com/stories/alumni-memorial-building/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-17-1943-rachmaninoff-last-recital@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240217
+RRULE:FREQ=YEARLY
+SUMMARY:1943: Sergei Rachmaninoff played his last recital\, at the Univer
+ sity of Tennessee\, before more than 3\,000 people.
+DESCRIPTION:https://knoxlore.com/stories/rachmaninoff-last-recital/
+URL:https://knoxlore.com/stories/rachmaninoff-last-recital/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-18-1890-ut-college-of-law@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240218
@@ -628,6 +661,17 @@ SUMMARY:1894: A cable car over the Tennessee River broke loose at Knoxvil
  le\, killing one passenger and stranding six.
 DESCRIPTION:https://knoxlore.com/stories/clifftop-park/
 URL:https://knoxlore.com/stories/clifftop-park/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-18-2014-y-12-break-in@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240218
+RRULE:FREQ=YEARLY
+SUMMARY:2014: Megan Rice\, Michael Walli and Greg Boertje-Obed were sente
+ nced for the Y-12 break-in.
+DESCRIPTION:https://knoxlore.com/stories/y-12-break-in/
+URL:https://knoxlore.com/stories/y-12-break-in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -738,6 +782,17 @@ SUMMARY:1897: Police in Knoxville stopped a streetcar company from diggin
  g up Depot Street.
 DESCRIPTION:https://knoxlore.com/stories/streetcars/
 URL:https://knoxlore.com/stories/streetcars/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03-02-1930-john-cullum@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240302
+RRULE:FREQ=YEARLY
+SUMMARY:1930: John Cullum\, who won two Tony Awards\, was born in Knoxvil
+ le.
+DESCRIPTION:https://knoxlore.com/stories/john-cullum/
+URL:https://knoxlore.com/stories/john-cullum/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1139,6 +1194,17 @@ URL:https://knoxlore.com/stories/science-hall-ut/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-03-1974-april-1974-tornadoes@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240403
+RRULE:FREQ=YEARLY
+SUMMARY:1974: Tornadoes struck Cleveland\, Etowah\, the Jamestown area an
+ d other parts of East Tennessee.
+DESCRIPTION:https://knoxlore.com/stories/april-1974-tornadoes/
+URL:https://knoxlore.com/stories/april-1974-tornadoes/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-04-1919-welcome-home-parades-1919@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240404
@@ -1147,6 +1213,17 @@ SUMMARY:1919: The 115th Artillery\, home from World War I\, paraded throu
  gh Knoxville in the rain.
 DESCRIPTION:https://knoxlore.com/stories/welcome-home-parades-1919/
 URL:https://knoxlore.com/stories/welcome-home-parades-1919/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-05-1930-mary-costa@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240405
+RRULE:FREQ=YEARLY
+SUMMARY:1930: Mary Costa\, the voice of Princess Aurora in Sleeping Beaut
+ y\, was born in Knoxville.
+DESCRIPTION:https://knoxlore.com/stories/mary-costa/
+URL:https://knoxlore.com/stories/mary-costa/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1227,6 +1304,28 @@ URL:https://knoxlore.com/stories/l-and-n-station/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-10-1945-ebb-cade@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240410
+RRULE:FREQ=YEARLY
+SUMMARY:1945: Doctors at the Oak Ridge army hospital injected Ebb Cade\, 
+ an injured construction worker\, with plutonium.
+DESCRIPTION:https://knoxlore.com/stories/ebb-cade/
+URL:https://knoxlore.com/stories/ebb-cade/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-13-1953-ebb-cade@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240413
+RRULE:FREQ=YEARLY
+SUMMARY:1953: Ebb Cade\, the first person injected with plutonium by the 
+ Manhattan Project\, died in Greensboro\, North Carolina.
+DESCRIPTION:https://knoxlore.com/stories/ebb-cade/
+URL:https://knoxlore.com/stories/ebb-cade/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-14-1920-baumann-brothers-architects@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240414
@@ -1291,6 +1390,17 @@ SUMMARY:1875: Peabody School opened in Knoxville after a procession of th
  e mayor\, aldermen\, teachers and pupils.
 DESCRIPTION:https://knoxlore.com/stories/peabody/
 URL:https://knoxlore.com/stories/peabody/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-20-1915-alvin-weinberg@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240420
+RRULE:FREQ=YEARLY
+SUMMARY:1915: Alvin Weinberg\, later director of Oak Ridge National Labor
+ atory\, was born in Chicago.
+DESCRIPTION:https://knoxlore.com/stories/alvin-weinberg/
+URL:https://knoxlore.com/stories/alvin-weinberg/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1490,6 +1600,17 @@ URL:https://knoxlore.com/stories/science-hall-ut/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:05-07-2001-friendship-bell@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240507
+RRULE:FREQ=YEARLY
+SUMMARY:2001: The Oak Ridge city council lifted its limits on ringing the
+  Friendship Bell.
+DESCRIPTION:https://knoxlore.com/stories/friendship-bell/
+URL:https://knoxlore.com/stories/friendship-bell/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:05-08-1904-staubs@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240508
@@ -1498,6 +1619,17 @@ SUMMARY:1904: Peter Staub\, former mayor and theater builder\, died in an
   accident with a runaway horse.
 DESCRIPTION:https://knoxlore.com/stories/staubs/
 URL:https://knoxlore.com/stories/staubs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-08-2015-y-12-break-in@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240508
+RRULE:FREQ=YEARLY
+SUMMARY:2015: A federal appeals court threw out the sabotage convictions 
+ of the three Y-12 protesters.
+DESCRIPTION:https://knoxlore.com/stories/y-12-break-in/
+URL:https://knoxlore.com/stories/y-12-break-in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2062,6 +2194,16 @@ URL:https://knoxlore.com/stories/treaty/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:06-26-2014-howard-baker@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240626
+RRULE:FREQ=YEARLY
+SUMMARY:2014: Howard Baker died at his home in Tennessee at 88.
+DESCRIPTION:https://knoxlore.com/stories/howard-baker/
+URL:https://knoxlore.com/stories/howard-baker/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:06-27-1903-kid-curry@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240627
@@ -2358,6 +2500,17 @@ URL:https://knoxlore.com/stories/coal-creek-war/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:07-14-1993-friendship-bell@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240714
+RRULE:FREQ=YEARLY
+SUMMARY:1993: The Oak Ridge Friendship Bell was cast in Kyoto while 14 pe
+ ople from Oak Ridge watched.
+DESCRIPTION:https://knoxlore.com/stories/friendship-bell/
+URL:https://knoxlore.com/stories/friendship-bell/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-15-1851-wayland-stereographs@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240715
@@ -2434,6 +2587,17 @@ URL:https://knoxlore.com/stories/battle-of-island-flats-1776/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:07-21-1776-bonny-kate-sevier@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240721
+RRULE:FREQ=YEARLY
+SUMMARY:1776: Cherokee fighters attacked Fort Watauga while women were ou
+ tside milking\, the day of the Bonny Kate story.
+DESCRIPTION:https://knoxlore.com/stories/bonny-kate-sevier/
+URL:https://knoxlore.com/stories/bonny-kate-sevier/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-22-1927-bristol-sessions-1927@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240722
@@ -2489,6 +2653,17 @@ URL:https://knoxlore.com/stories/knoxville-reds-1879/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:07-27-1944-david-chapman@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240727
+RRULE:FREQ=YEARLY
+SUMMARY:1944: Col. David Chapman\, called the father of the national park
+  in the Smokies\, died in Knoxville.
+DESCRIPTION:https://knoxlore.com/stories/david-chapman/
+URL:https://knoxlore.com/stories/david-chapman/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-27-1983-clarence-brown-theatre@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240727
@@ -2530,6 +2705,17 @@ SUMMARY:1942: Lightning struck the Gem Theatre in Knoxville\, and fire gu
  tted much of the building.
 DESCRIPTION:https://knoxlore.com/stories/gem-theatre-vine/
 URL:https://knoxlore.com/stories/gem-theatre-vine/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07-28-2012-y-12-break-in@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240728
+RRULE:FREQ=YEARLY
+SUMMARY:2012: Three protesters cut through the fences at Y-12 and reached
+  the building that stores highly enriched uranium.
+DESCRIPTION:https://knoxlore.com/stories/y-12-break-in/
+URL:https://knoxlore.com/stories/y-12-break-in/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2876,6 +3062,17 @@ URL:https://knoxlore.com/stories/national-cemetery/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:08-22-1955-spring-city-bus-train-collision@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240822
+RRULE:FREQ=YEARLY
+SUMMARY:1955: A freight train struck a school bus in Spring City\, killin
+ g 11 children.
+DESCRIPTION:https://knoxlore.com/stories/spring-city-bus-train-collision/
+URL:https://knoxlore.com/stories/spring-city-bus-train-collision/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:08-23-1961-civic-coliseum@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240823
@@ -2895,6 +3092,17 @@ SUMMARY:1929: Lawrence Tyson of Knoxville\, World War I general and U.S.
  senator\, died.
 DESCRIPTION:https://knoxlore.com/stories/lawrence-tyson-general/
 URL:https://knoxlore.com/stories/lawrence-tyson-general/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-25-1982-phipps-bend-nuclear-plant@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240825
+RRULE:FREQ=YEARLY
+SUMMARY:1982: TVA canceled the Phipps Bend nuclear plant in Hawkins Count
+ y.
+DESCRIPTION:https://knoxlore.com/stories/phipps-bend-nuclear-plant/
+URL:https://knoxlore.com/stories/phipps-bend-nuclear-plant/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3005,6 +3213,17 @@ URL:https://knoxlore.com/stories/harvey-broome/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:09-03-2026-oak-ridge-85@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240903
+RRULE:FREQ=YEARLY
+SUMMARY:2026: Ground was broken in A.K. Bissell Park for the Scarboro 85 
+ Monument.
+DESCRIPTION:https://knoxlore.com/stories/oak-ridge-85/
+URL:https://knoxlore.com/stories/oak-ridge-85/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:09-04-1864-greeneville@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240904
@@ -3024,6 +3243,17 @@ SUMMARY:1876: Knoxville College dedicated a new building on a hill northw
  est of downtown.
 DESCRIPTION:https://knoxlore.com/stories/knox-college/
 URL:https://knoxlore.com/stories/knox-college/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-04-1992-carl-and-pearl-butler@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240904
+RRULE:FREQ=YEARLY
+SUMMARY:1992: Carl Butler\, the country singer from Happy Holler\, died o
+ f a heart attack.
+DESCRIPTION:https://knoxlore.com/stories/carl-and-pearl-butler/
+URL:https://knoxlore.com/stories/carl-and-pearl-butler/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3047,6 +3277,17 @@ SUMMARY:1955: Eighty-five Black students from Scarboro began classes at O
 DESCRIPTION:https://knoxlore.com/stories/woodland-scarboro-historic-distr
  ict/
 URL:https://knoxlore.com/stories/woodland-scarboro-historic-district/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-06-1955-oak-ridge-85@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240906
+RRULE:FREQ=YEARLY
+SUMMARY:1955: Eighty-five Black students from Scarboro entered Oak Ridge 
+ High School and Robertsville Junior High.
+DESCRIPTION:https://knoxlore.com/stories/oak-ridge-85/
+URL:https://knoxlore.com/stories/oak-ridge-85/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3203,6 +3444,17 @@ URL:https://knoxlore.com/stories/shields-watkins-field/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:09-20-2018-friendship-bell@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240920
+RRULE:FREQ=YEARLY
+SUMMARY:2018: The Peace Pavilion for the Friendship Bell was dedicated in
+  Bissell Park.
+DESCRIPTION:https://knoxlore.com/stories/friendship-bell/
+URL:https://knoxlore.com/stories/friendship-bell/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:09-21-1807-kingston@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240921
@@ -3244,6 +3496,17 @@ SUMMARY:1815: John Sevier\, Tennessee's first governor\, died of a fever
  while on a mission in Alabama.
 DESCRIPTION:https://knoxlore.com/stories/john-sevier/
 URL:https://knoxlore.com/stories/john-sevier/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-24-1904-new-market-train-wreck@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240924
+RRULE:FREQ=YEARLY
+SUMMARY:1904: Two Southern Railway passenger trains collided head-on near
+  New Market in Jefferson County.
+DESCRIPTION:https://knoxlore.com/stories/new-market-train-wreck/
+URL:https://knoxlore.com/stories/new-market-train-wreck/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3443,6 +3706,17 @@ URL:https://knoxlore.com/stories/harriman-hosiery-strike/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-04-1960-eastman-aniline-explosion@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241004
+RRULE:FREQ=YEARLY
+SUMMARY:1960: The aniline plant at Tennessee Eastman in Kingsport explode
+ d.
+DESCRIPTION:https://knoxlore.com/stories/eastman-aniline-explosion/
+URL:https://knoxlore.com/stories/eastman-aniline-explosion/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-05-1880-rugby@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241005
@@ -3495,6 +3769,17 @@ SUMMARY:1904: Knoxville's council made it an offense for women to wear un
  belted Mother Hubbard dresses in public.
 DESCRIPTION:https://knoxlore.com/stories/friendly-town/
 URL:https://knoxlore.com/stories/friendly-town/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-07-1931-david-chapman@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241007
+RRULE:FREQ=YEARLY
+SUMMARY:1931: A peak in the Smokies was officially named Mount Chapman\, 
+ for the druggist who led the park campaign.
+DESCRIPTION:https://knoxlore.com/stories/david-chapman/
+URL:https://knoxlore.com/stories/david-chapman/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3695,6 +3980,16 @@ URL:https://knoxlore.com/stories/cumberland-gap/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-18-2006-alvin-weinberg@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241018
+RRULE:FREQ=YEARLY
+SUMMARY:2006: Alvin Weinberg died at home in Oak Ridge.
+DESCRIPTION:https://knoxlore.com/stories/alvin-weinberg/
+URL:https://knoxlore.com/stories/alvin-weinberg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-19-1882-mabry-feud@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241019
@@ -3781,6 +4076,28 @@ SUMMARY:1928: Mary Fleming Meek sang her new UT Alma Mater in public for
  the first time.
 DESCRIPTION:https://knoxlore.com/stories/ut-alma-mater/
 URL:https://knoxlore.com/stories/ut-alma-mater/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-26-1983-clinch-river-breeder-reactor@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241026
+RRULE:FREQ=YEARLY
+SUMMARY:1983: The Senate voted 56 to 40 against more money for the Clinch
+  River Breeder Reactor.
+DESCRIPTION:https://knoxlore.com/stories/clinch-river-breeder-reactor/
+URL:https://knoxlore.com/stories/clinch-river-breeder-reactor/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-26-1983-alvin-weinberg@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241026
+RRULE:FREQ=YEARLY
+SUMMARY:1983: The Senate voted 56 to 40 to cut off money for the Clinch R
+ iver breeder reactor.
+DESCRIPTION:https://knoxlore.com/stories/alvin-weinberg/
+URL:https://knoxlore.com/stories/alvin-weinberg/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3926,6 +4243,17 @@ URL:https://knoxlore.com/stories/oliver-perry-temple/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:11-02-2007-george-koval@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241102
+RRULE:FREQ=YEARLY
+SUMMARY:2007: Russia posthumously honored George Koval\, who had spied on
+  Oak Ridge while serving in the U.S. Army.
+DESCRIPTION:https://knoxlore.com/stories/george-koval/
+URL:https://knoxlore.com/stories/george-koval/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:11-03-1994-alvin-nielsen@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241103
@@ -4047,6 +4375,17 @@ URL:https://knoxlore.com/stories/mcclung-museum-ut/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:11-10-1967-ida-cox@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241110
+RRULE:FREQ=YEARLY
+SUMMARY:1967: Ida Cox\, the blues singer\, died in Knoxville\, where she 
+ had lived with her daughter for 18 years.
+DESCRIPTION:https://knoxlore.com/stories/ida-cox/
+URL:https://knoxlore.com/stories/ida-cox/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:11-10-1982-hobos-on-the-strip@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241110
@@ -4099,6 +4438,17 @@ SUMMARY:1859: Editor William Brownlow left Knoxville by train to seek a N
  ew York surgeon for his throat.
 DESCRIPTION:https://knoxlore.com/stories/parson-brownlow/
 URL:https://knoxlore.com/stories/parson-brownlow/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11-15-1925-howard-baker@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241115
+RRULE:FREQ=YEARLY
+SUMMARY:1925: Howard H. Baker Jr.\, later a senator and White House chief
+  of staff\, was born in Huntsville\, Tennessee.
+DESCRIPTION:https://knoxlore.com/stories/howard-baker/
+URL:https://knoxlore.com/stories/howard-baker/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4365,6 +4715,17 @@ URL:https://knoxlore.com/stories/ut-armory-field-house/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12-03-1955-oak-ridge-85@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241203
+RRULE:FREQ=YEARLY
+SUMMARY:1955: Fred Guinn and Lawrence Graham played for Oak Ridge High ag
+ ainst Powell Valley\, which won 53 to 51.
+DESCRIPTION:https://knoxlore.com/stories/oak-ridge-85/
+URL:https://knoxlore.com/stories/oak-ridge-85/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12-03-1987-thompson-boling-arena@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241203
@@ -4452,6 +4813,28 @@ URL:https://knoxlore.com/stories/grace-moore/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12-07-1941-tennessee-ernie-ford@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241207
+RRULE:FREQ=YEARLY
+SUMMARY:1941: Ernest Jennings Ford\, later called Tennessee Ernie\, read 
+ the news of Pearl Harbor on Knoxville's WROL.
+DESCRIPTION:https://knoxlore.com/stories/tennessee-ernie-ford/
+URL:https://knoxlore.com/stories/tennessee-ernie-ford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-09-1911-cross-mountain-mine-disaster@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241209
+RRULE:FREQ=YEARLY
+SUMMARY:1911: An explosion at the Cross Mountain mine in Briceville kille
+ d 84 miners.
+DESCRIPTION:https://knoxlore.com/stories/cross-mountain-mine-disaster/
+URL:https://knoxlore.com/stories/cross-mountain-mine-disaster/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12-09-1911-coal-creek-museum@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241209
@@ -4471,6 +4854,17 @@ SUMMARY:1934: Fire destroyed a Civilian Conservation Corps camp at what i
  s now Norris Dam State Park.
 DESCRIPTION:https://knoxlore.com/stories/norris-dam-park/
 URL:https://knoxlore.com/stories/norris-dam-park/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-11-1990-i-75-fog-disaster@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241211
+RRULE:FREQ=YEARLY
+SUMMARY:1990: A 99-vehicle pileup in fog on Interstate 75 near Calhoun ki
+ lled 12 people.
+DESCRIPTION:https://knoxlore.com/stories/i-75-fog-disaster/
+URL:https://knoxlore.com/stories/i-75-fog-disaster/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
