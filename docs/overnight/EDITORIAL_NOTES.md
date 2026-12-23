@@ -712,3 +712,88 @@ Not expanded:
 - harriman-hosiery-strike: nothing openable on the strike beyond the present source. Newspaper hosts did not answer.
 - earl-terrell: only the two sources already used.
 - park-junior-high-school: added words would be filler. One fact worth adding to the present text: by November 2012 a local history blog (savingtnhistory.blogspot.com/2012/11/) listed it as Park Place condominiums.
+
+### Expanded stories, second group
+
+#### knoxville-general-hospital
+- Rosenwald Wing date: KnoxTNToday (Kinnane, July 2026) built 1932, opened 1933; KHP driving tour says 1935. Old text said 1935 flatly. Both given.
+- Beds: KHP says 285 at opening; a 1917 overview says about 100 in the wards (plus 27 private rooms); Polk's 1917 directory says 125. All given.
+- Closing: 1956 (Volopedia, News-Sentinel 1961) vs "early 1950s" (KHP).
+- Giovanni birth at KGH: kept from old text; pages opened this session give Knoxville and 1943 but not the hospital (a Johns Hopkins press chronology and the Beck Center, seen only as search results, do).
+- Women's fund-raising figures are from a speech reported in the Journal and Tribune, April 1902 (transcribed at kgh.knoxcotn.org); a 1917 overview gives building cost as $44,000.
+
+#### barber-mcmurry
+- Corrected: Sequoyah School is in Sequoyah Hills, not "out in the country".
+- Craig house date: 1926 (Tenn. Encyclopedia, YMCA nomination) vs 1928 (Candoro nomination). Birth 1887 (KHP) vs 1888 (NRHP). Hoskins 1930 (Encyclopedia) vs 1931 (KHP). Westmoreland wheelhouse attributed to Barber himself.
+
+#### tellico-blockhouse
+- CORRECTED: Louis Philippe's visit was May 1797 (his diary, per American Heritage 1969: Knoxville April 30, Nashville May 10). TVA/NRHP form says 1798 and Tenn. Encyclopedia says 1799; both are wrong. Old text gave "1798 or 1799".
+- Start of building: 1793 (TVA/NRHP) vs 1794-95 (Encyclopedia). Both given. "Red ink map" is tradition.
+
+#### hawkins-county-marble
+- The 1838 company, Rice, Mooresburg/Dougherty quarry and "half the ornamental work" come from an old unsigned county account reposted at savingtnhistory.blogspot.com (probably Goodspeed 1887, not confirmed).
+- Encyclopedia says Hawkins marble was used in construction of the Washington Monument; USGS says the 1848-54 shaft is faced with Maryland marble. Story says so.
+
+#### giffin-pool
+- Closing: 1976 (chlorine tank, a commenter) vs 1969 (another commenter) vs torn down late 1970s/80s (Barry). Much of the story is oral history and reader comments.
+
+#### gallows-reanimation
+- No contemporary evidence found for the tale. The podcaster's guess that "Foster" was a New England professor is only a guess. Dropped the old book plug; the "few flickering seconds" quotation is now a paraphrase.
+
+#### east-towne-mall
+- NOT RE-VERIFIED, kept from the old text: everything credited to Beth Kinnane, the 5,000 parking spots, the Kinzel farm photograph, and the exact closing dates of JCPenney (Sept 17 2017), Sears (Sept 2 2018) and Belk (Nov 16 2019; WBIR says only mid-November). The KnoxTNToday "playground" page returned 403 this session, and "Kinzel" is not in the text pulled from the Knox Heritage PDF (it may be in an image caption). Both URLs kept in sources.tsv for that reason.
+- Seller 2016: WP Glimcher (WVLT) vs Simon (KnoxTNToday). Stores ready on opening day: 95 (WBIR) vs 100 (old text).
+
+#### johnson-bible-college
+- Age at death 67 (KHP) vs 68 (Christian Standard). Founded 1893, classes 1894.
+
+#### freels-cabin
+- Built 1810 (state marker, NRHP) vs 1844 (Oak Ridge Today). NRHP dates the porch to the late 1940s.
+
+#### brynyffynon
+- The hanging story is undated and second-hand (Shepperson via O'Neal). Spelling varies: Brynyffynon / Brynyfynnon; Nancy's / Nance's Creek. Corrected the impression that Roberts alone founded it.
+
+#### carnicus
+- Volopedia credits the name to George Abernathy and does not mention Victor Davis; Nelson (2018 UT student paper) credits the merger to Davis and does not mention Abernathy. Both given.
+- Volopedia puts the circus in both spring and January.
+
+#### haywire-mac
+- Birth: Ohio 1884 (census) vs Knoxville 1882 (his own claim, 1941 certificate). Father's age at death 59 vs 49; left out.
+
+#### ut-alma-mater
+- Dropped the old "Rocky Top" aside (not in sources). "Blount College, which the university grew out of" rests on our own Blount College story.
+
+#### fork-community-baseball
+- One family's memoir on the ETHS site; nothing else found to check it against.
+
+#### afro-american-league-1891
+- Wallace incident: two accounts of the waiting room and of how it ended; both given. Date of the Free Colored Library: KHP says a year after January 1917, old text said 1917; new text gives no year.
+
+#### rugby-baseball-1882
+- 1885: the Red Rovers won 11-10. That Young America = the Americans is the ETHS writer's inference.
+
+#### knoxville-mardi-gras
+- Single source (Neely). The 1858 description of New Orleans came to the Knoxville paper from a Cincinnati correspondent.
+
+#### map1871
+- loc.gov returned 403: "A. Ruger", "Merchants Lithograph Company" and the 1886 second view are carried from the old text, NOT RE-VERIFIED. Dropped the Iron Company stock figure (not found in the saved text of Rule).
+- Whether the Alfred Anderson stabbed near Louisville in Nov 1871 was the minister is unknown.
+
+#### polo-field
+- Little new fact; retold from the same two sources.
+
+#### weather-kiosk
+- Return to Market Street: 2005 (theweatherkiosk.com) vs 2007 (NOAA). "Sold in 1933" is from theweatherkiosk.com.
+
+#### nances-ferry
+- No closing date found. Thesis is by Tyrel Gilce Moore Jr., December 1975; fieldwork Aug-Sept 1974.
+
+#### oldtown-odell-house
+- NEW SOURCE: Ruth W. O'Dell, Over the Misty Blue Hills (1950), read as poor OCR. It has the $10,000 sale, Cameron and the bridge, the 1874 Supreme Court ruling, and the executed grandmother (O'Dell's telling; no court record seen).
+- Final courthouse: 1884 (Encyclopedia) vs 1886 (O'Dell). Land donor: John the settler (NRHP) vs his son John (Encyclopedia).
+
+#### Skipped
+- neubert-springs: only repeats of what we have. jesse-owens-bandleader: already full; new pages (Ohio State, Case Western, Encyclopedia of Alabama, PBS) add nothing about Knoxville.
+
+
+Carried over from the earlier versions and not reopened this time: the hospital as Nikki Giovanni's birthplace; at East Towne, the parking count, the Kinzel photograph and the anchor closing dates; Ruger and the printer of the 1871 view.

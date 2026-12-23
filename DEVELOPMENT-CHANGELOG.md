@@ -14,6 +14,8 @@ Work in progress on `claude/exciting-johnson-u78m8b`, pushed at least hourly. No
 - New stories, fourth batch: the Airplane Filling Station, Boomsday, the Dogwood Arts Festival, Goss v. Board of Education, Greek Knoxville, Jewish Knoxville, the Love Kitchen, St. Mary's Hospital, James Mason and the schools for the deaf.
 - New stories, fifth batch, drowned and vanished towns: Loyston, Old Butler, Proctor on Hazel Creek, the Road to Nowhere, Bean Station, Rhea Springs, Tremont, Old Harrison.
 - Twenty thin stories expanded with new sources, several of them corrected: Buddy's, Blue Circle, Litton's, Goody's, Ruby Tuesday, Mayo's, House-Hasson, the WBIR tower, the Wampus, George Masa, steamed hoagies, Henry Timberlake, WDVX, the Pilot Light, Fire Station No. 5, Clover Hill Mill, Kress, the Rockford bridge, the J.B. Jones house, Hensley Settlement. What changed in each is in EDITORIAL_NOTES.
+- Twenty-two more expanded: Knoxville General Hospital, Barber and McMurry, Tellico Blockhouse, Hawkins County marble, Giffin's pool, Freels Cabin, Johnson Bible College, Gallows Hill, Brynyffynon, East Towne Mall, Haywire Mac, UT's alma mater, baseball in the Fork, Mardi Gras, the weather kiosk, the 1891 convention, Nance's Ferry, Carnicus, Oldtown, baseball at Rugby, the 1871 view, the Polo Field.
+- Also retold: Louis' Drive-In, Knoxville's suffrage delegation, Death in 1900, Calderwood, the Christmas Stump, King's Alley, Townsend, legal moonshine.
 
 **Verified (actually run)**
 - build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.
