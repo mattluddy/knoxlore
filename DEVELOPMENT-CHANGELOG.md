@@ -446,3 +446,10 @@ Full account: `docs/overnight/MORNING_REPORT.md` and `docs/overnight/OVERNIGHT_P
 - Forms: email through a private Worker with visitor Reply-To. Mock-tested only; needs one live test after publishing.
 - `typography.py` curls quotation marks in visible text at build time. Keep typing straight quotes in `editorial/`.
 - Correction: detail added to 52 stories without its sources open was withdrawn, checked, and restored only where supported.
+
+## 2026-12-22 (late evening) — three rewrites and one correction
+
+- Rewrote Walland Bridge, Walker Mill and the Apple Devil in the site's narrative style, with added sources for the last two.
+- Otis Stephens: his obituary gives his law degree as UT, 1983; the page now states this beside the Harvard claim.
+- Drafts of six other stories were dropped because main already held newer expansions of the same pages.
+- The build removed 43 generated text share cards for stories that now have photographs. No page refers to them.
