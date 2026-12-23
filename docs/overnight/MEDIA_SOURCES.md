@@ -344,6 +344,13 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | Wheat: the community displaced by the Manhattan Project | ENERGY.GOV | Public domain | https://commons.wikimedia.org/wiki/File:HD.30.223_(10424144923).jpg |
 | New Hope before Oak Ridge | U.S. Department of Energy | Public domain | https://commons.wikimedia.org/wiki/File:HD.30.234_(10424107465).jpg |
 | Wheat: the community displaced by the Manhattan Project | U.S. Department of Energy | Public domain | https://commons.wikimedia.org/wiki/File:HD.30.249_(10424231035).jpg |
+| President Taft has waffles in Knoxville, 1911 | Unknown photographer | No known restrictions | https://www.loc.gov/item/2002697889/ |
+| Howard Baker of Huntsville | Warren K. Leffler | No known restrictions | https://www.loc.gov/item/2021638519/ |
+| Carl Sandburg gives a talk, 1957 | New York World-Telegram | No known restrictions | https://www.loc.gov/item/95517271/ |
+| Carry Nation gets off the train, 1902 | Bain News Service | No known restrictions | https://www.loc.gov/item/2014685633/ |
+| Rachmaninoff's last recital, and the statue upstairs | Bain News Service | No known restrictions | https://www.loc.gov/item/2014714120/ |
+| General Santa Anna’s visit to Knoxville, 1876 | Unknown photographer | No known restrictions | https://www.loc.gov/item/2005683078/ |
+| Duke Ellington at the Senators Club, 1969 | William P. Gottlieb | Public domain | https://www.loc.gov/item/2023867643/ |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".

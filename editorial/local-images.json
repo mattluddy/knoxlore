@@ -12632,5 +12632,241 @@
         "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "taft-knoxville-1911": {
+    "path": "/assets/photos/taft-knoxville-1911.webp",
+    "width": 931,
+    "height": 689,
+    "bytes": 201916,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Unknown photographer",
+    "source": "https://www.loc.gov/item/2002697889/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30600/3c30632v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c30000/3c30600/3c30632v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/taft-knoxville-1911-640.webp",
+        "width": 640,
+        "height": 474,
+        "bytes": 90510,
+        "modifications": "Downscaled from the 931px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "howard-baker": {
+    "path": "/assets/photos/howard-baker.webp",
+    "width": 993,
+    "height": 660,
+    "bytes": 83722,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Warren K. Leffler",
+    "source": "https://www.loc.gov/item/2021638519/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56600/56618v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/56600/56618v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/howard-baker-640.webp",
+        "width": 640,
+        "height": 425,
+        "bytes": 21450,
+        "modifications": "Downscaled from the 993px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "carl-sandburg-ut-1957": {
+    "path": "/assets/photos/carl-sandburg-ut-1957.webp",
+    "width": 458,
+    "height": 566,
+    "bytes": 14620,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Al Ravenna",
+    "source": "https://www.loc.gov/item/95517271/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c15000/3c15000/3c15064r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c15000/3c15000/3c15064r.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "carry-nation-depot-street-1902": {
+    "path": "/assets/photos/carry-nation-depot-street-1902.webp",
+    "width": 632,
+    "height": 906,
+    "bytes": 69356,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Bain News Service",
+    "source": "https://www.loc.gov/item/2014685633/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/ggbain/05600/05640v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/ggbain/05600/05640v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "rachmaninoff-last-recital": {
+    "path": "/assets/photos/rachmaninoff-last-recital.webp",
+    "width": 628,
+    "height": 922,
+    "bytes": 35212,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Bain News Service",
+    "source": "https://www.loc.gov/item/2014714120/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/ggbain/33900/33968v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/ggbain/33900/33968v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "santa-anna-knoxville-1876": {
+    "path": "/assets/photos/santa-anna-knoxville-1876.webp",
+    "width": 535,
+    "height": 727,
+    "bytes": 51532,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Unknown photographer",
+    "source": "https://www.loc.gov/item/2005683078/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c31000/3c31300/3c31344v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c31000/3c31300/3c31344v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "duke-ellington-senators-club-1969": {
+    "path": "/assets/photos/duke-ellington-senators-club-1969.webp",
+    "width": 960,
+    "height": 1280,
+    "bytes": 99798,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "William P. Gottlieb",
+    "source": "https://www.loc.gov/item/2023867643/",
+    "remote": "https://tile.loc.gov/image-services/iiif/public:music:musgottlieb-02291-001:0001/full/pct:100.0/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/public:music:musgottlieb-02291-001:0001/full/pct:100.0/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/duke-ellington-senators-club-1969-640.webp",
+        "width": 640,
+        "height": 854,
+        "bytes": 54430,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/duke-ellington-senators-club-1969.webp",
+      "width": 1600,
+      "height": 2134,
+      "bytes": 208938,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "dodson-house-paris-1900": {
+    "path": "/assets/photos/dodson-home-1899.webp",
+    "width": 624,
+    "height": 445,
+    "bytes": 81994,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Unknown photographer",
+    "source": "https://www.loc.gov/item/2001705799/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a49000/3a49500/3a49583r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3a40000/3a49000/3a49500/3a49583r.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "dodson-home-1899"
+  },
+  "calutron-girls": {
+    "path": "/assets/photos/y-12-beta-3.webp",
+    "width": 960,
+    "height": 761,
+    "bytes": 130038,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ed Westcott / Manhattan Engineer District (US Army)",
+    "source": "https://commons.wikimedia.org/wiki/File:Y12_Calutron_Operators.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/47/Y12_Calutron_Operators.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/47/Y12_Calutron_Operators.jpg",
+    "modifications": "Resized and converted to WebP",
+    "reuse_of": "y-12-beta-3"
+  },
+  "cross-mountain-mine-disaster": {
+    "path": "/assets/photos/coal-creek-museum.webp",
+    "width": 1024,
+    "height": 716,
+    "bytes": 89134,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/item/2018676200/",
+    "artist": "Lewis Wickes Hine (National Child Labor Committee)",
+    "source": "https://www.loc.gov/item/2018676200/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/nclc/01100/01105v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/nclc/01100/01105v.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/coal-creek-museum-640.webp",
+        "width": 640,
+        "height": 448,
+        "bytes": 40550,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "coal-creek-museum"
+  },
+  "parson-brownlow-last-day-1877": {
+    "path": "/assets/photos/parson-brownlow.webp",
+    "width": 768,
+    "height": 992,
+    "bytes": 64808,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/item/2017893832/",
+    "artist": "Brady-Handy photograph collection, Library of Congress",
+    "source": "https://www.loc.gov/item/2017893832/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cwpbh/00100/00157v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cwpbh/00100/00157v.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/parson-brownlow-640.webp",
+        "width": 640,
+        "height": 827,
+        "bytes": 45856,
+        "modifications": "Downscaled from the 768px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "parson-brownlow"
+  },
+  "john-sevier-dug-up-1889": {
+    "path": "/assets/photos/sevier-monument-1900s.webp",
+    "width": 749,
+    "height": 937,
+    "bytes": 96464,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016803204/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10880v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10880v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sevier-monument-1900s-640.webp",
+        "width": 640,
+        "height": 801,
+        "bytes": 61616,
+        "modifications": "Downscaled from the 749px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "sevier-monument-1900s"
+  },
+  "roxy-theatre-burlesque": {
+    "path": "/assets/photos/roxy.webp",
+    "width": 960,
+    "height": 1017,
+    "bytes": 81572,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Barbara Wright",
+    "source": "https://commons.wikimedia.org/wiki/File:Roxy-theater-knoxville-1941-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Roxy-theater-knoxville-1941-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Roxy-theater-knoxville-1941-tn1.jpg/960px-Roxy-theater-knoxville-1941-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "roxy"
   }
 }

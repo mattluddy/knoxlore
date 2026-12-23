@@ -5,12 +5,13 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 ## 2026-12-23 (part 2) — 65 more photos (Claude, cloud session)
 
 **Done**
-- 47 lead photos and 18 extra photos from the Library of Congress, the 1922 UT yearbook, the Energy Department and Wikimedia Commons. 11 more stories reuse a photo already in the archive (`reuse_of`). After merging the new overnight stories, 469 of 994 stories have no photo.
+- 47 lead photos and 18 extra photos from the Library of Congress, the 1922 UT yearbook, the Energy Department and Wikimedia Commons. 11 more stories reuse a photo already in the archive (`reuse_of`). After merging the new overnight stories, 456 of 994 stories have no photo.
+- After the merge, 7 more lead photos (Taft, Howard Baker, Sandburg, Carry Nation, Rachmaninoff, Santa Anna, Ellington, all Library of Congress) and 6 more archive reuses for the new stories.
 - `docs/photo-sourcing-handoff.md` lists the sources that worked and what is still waiting.
 
 **Verified (actually run)**
 - build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.
-- All 66 changed story pages opened in Chromium at 390px and 1200px: no broken images, no sideways scrolling.
+- All 79 changed story pages opened in Chromium at 390px and 1200px: no broken images, no sideways scrolling.
 - Not tested: Safari, Firefox, a screen reader.
 
 ## 2026-12-23 (part 21) — New stories and expansions, overnight (Claude, cloud session)
