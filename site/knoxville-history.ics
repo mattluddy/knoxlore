@@ -223,6 +223,17 @@ URL:https://knoxlore.com/stories/alumni-memorial-building/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:01-15-1940-old-harrison@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240115
+RRULE:FREQ=YEARLY
+SUMMARY:1940: Chickamauga Lake begins to fill\, covering the old county s
+ eat of Harrison.
+DESCRIPTION:https://knoxlore.com/stories/old-harrison/
+URL:https://knoxlore.com/stories/old-harrison/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:01-15-1970-austin-peay-building@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240115
@@ -507,6 +518,17 @@ SUMMARY:2010: A settlement ended the fight over the Road to Nowhere at Fo
  ntana Lake.
 DESCRIPTION:https://knoxlore.com/stories/fontana-dam/
 URL:https://knoxlore.com/stories/fontana-dam/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-06-2010-north-shore-road@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240206
+RRULE:FREQ=YEARLY
+SUMMARY:2010: Swain County signs a $52 million settlement in place of the
+  unbuilt North Shore Road.
+DESCRIPTION:https://knoxlore.com/stories/north-shore-road/
+URL:https://knoxlore.com/stories/north-shore-road/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -860,6 +882,17 @@ SUMMARY:1890: Three thousand people gathered in a muddy field to buy lots
   in the new town of Harriman.
 DESCRIPTION:https://knoxlore.com/stories/harriman-temperance-town/
 URL:https://knoxlore.com/stories/harriman-temperance-town/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-26-1940-old-harrison@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240226
+RRULE:FREQ=YEARLY
+SUMMARY:1940: The navigation lock opens at Chickamauga Dam\; a large turt
+ le is said to have been the first through.
+DESCRIPTION:https://knoxlore.com/stories/old-harrison/
+URL:https://knoxlore.com/stories/old-harrison/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2564,6 +2597,17 @@ URL:https://knoxlore.com/stories/weather-kiosk/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:06-30-2018-north-shore-road@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240630
+RRULE:FREQ=YEARLY
+SUMMARY:2018: A $35.2 million check for Swain County closes out the North
+  Shore Road settlement.
+DESCRIPTION:https://knoxlore.com/stories/north-shore-road/
+URL:https://knoxlore.com/stories/north-shore-road/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-01-1933-harriman-hosiery-strike@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240701
@@ -3080,6 +3124,17 @@ URL:https://knoxlore.com/stories/samuel-doak/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:08-01-1936-rhea-springs@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240801
+RRULE:FREQ=YEARLY
+SUMMARY:1936: TVA writes to Rhea Springs landowners that it may need to a
+ cquire their land.
+DESCRIPTION:https://knoxlore.com/stories/rhea-springs/
+URL:https://knoxlore.com/stories/rhea-springs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:08-01-1946-battle-of-athens@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240801
@@ -3154,6 +3209,17 @@ SUMMARY:1973: The aerial tramway from downtown Gatlinburg to the Ober ski
   area opened.
 DESCRIPTION:https://knoxlore.com/stories/ober-gatlinburg/
 URL:https://knoxlore.com/stories/ober-gatlinburg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-05-2008-loyston@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240805
+RRULE:FREQ=YEARLY
+SUMMARY:2008: The Museum of Appalachia accepts a playhouse that had been 
+ moved out of Loyston ahead of Norris Lake.
+DESCRIPTION:https://knoxlore.com/stories/loyston/
+URL:https://knoxlore.com/stories/loyston/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4616,6 +4682,18 @@ URL:https://knoxlore.com/stories/carmichael-inn/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-29-1933-loyston@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241029
+RRULE:FREQ=YEARLY
+SUMMARY:1933: Lewis Hine photographs the congregation leaving Sharps Stat
+ ion Methodist Episcopal Church near Loyston\, on ground Norris Lake woul
+ d cover.
+DESCRIPTION:https://knoxlore.com/stories/loyston/
+URL:https://knoxlore.com/stories/loyston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-30-1773-hugh-white@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241030
@@ -4690,6 +4768,17 @@ SUMMARY:1919: The cornerstone was laid for the UT agriculture building no
  w called Morgan Hall.
 DESCRIPTION:https://knoxlore.com/stories/barnwarmin-dance/
 URL:https://knoxlore.com/stories/barnwarmin-dance/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11-01-1944-hazel-creek-proctor@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241101
+RRULE:FREQ=YEARLY
+SUMMARY:1944: The final deadline for surrendering land in the Fontana pur
+ chase area\, including Proctor on Hazel Creek.
+DESCRIPTION:https://knoxlore.com/stories/hazel-creek-proctor/
+URL:https://knoxlore.com/stories/hazel-creek-proctor/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5108,6 +5197,17 @@ URL:https://knoxlore.com/stories/blizzard-1993/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:11-23-1933-loyston@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241123
+RRULE:FREQ=YEARLY
+SUMMARY:1933: Lewis Hine photographs Mrs. Jacob Stooksbury at her spinnin
+ g wheel in Loyston.
+DESCRIPTION:https://knoxlore.com/stories/loyston/
+URL:https://knoxlore.com/stories/loyston/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:11-23-1992-roy-acuff@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241123
@@ -5251,6 +5351,17 @@ URL:https://knoxlore.com/stories/wheat/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12-01-1948-old-butler@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241201
+RRULE:FREQ=YEARLY
+SUMMARY:1948: The gates of Watauga Dam close at noon\, without ceremony\,
+  and the lake begins to rise toward Butler.
+DESCRIPTION:https://knoxlore.com/stories/old-butler/
+URL:https://knoxlore.com/stories/old-butler/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12-02-1958-ut-armory-field-house@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241202
@@ -5314,6 +5425,17 @@ SUMMARY:1956: The Rev. Paul Turner and two others walked with Black stude
  nts to Clinton High School.
 DESCRIPTION:https://knoxlore.com/stories/clinton-twelve/
 URL:https://knoxlore.com/stories/clinton-twelve/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-05-1941-old-bean-station@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241205
+RRULE:FREQ=YEARLY
+SUMMARY:1941: Cherokee Dam closes and the reservoir begins to fill over t
+ he old crossroads at Bean Station.
+DESCRIPTION:https://knoxlore.com/stories/old-bean-station/
+URL:https://knoxlore.com/stories/old-bean-station/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5470,6 +5592,17 @@ URL:https://knoxlore.com/stories/battle-of-beans-station/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12-14-1863-old-bean-station@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241214
+RRULE:FREQ=YEARLY
+SUMMARY:1863: Union and Confederate guns trade hundreds of rounds around 
+ the tavern at Bean Station.
+DESCRIPTION:https://knoxlore.com/stories/old-bean-station/
+URL:https://knoxlore.com/stories/old-bean-station/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12-15-1896-knox-college@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241215
@@ -5536,6 +5669,17 @@ URL:https://knoxlore.com/stories/ut-jefferson-hall/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12-20-1942-old-butler@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241220
+RRULE:FREQ=YEARLY
+SUMMARY:1942: Work stops on Watauga Dam under a wartime order\, leaving t
+ he town of Butler waiting.
+DESCRIPTION:https://knoxlore.com/stories/old-butler/
+URL:https://knoxlore.com/stories/old-butler/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12-21-1923-smoky-mountain-conservation-association-1923@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241221
@@ -5593,6 +5737,17 @@ URL:https://knoxlore.com/stories/dickens-knoxville-christmas/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12-25-1886-old-bean-station@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241225
+RRULE:FREQ=YEARLY
+SUMMARY:1886: Fire on Christmas night destroys the main part of Bean Stat
+ ion Tavern\, probably started by a firecracker.
+DESCRIPTION:https://knoxlore.com/stories/old-bean-station/
+URL:https://knoxlore.com/stories/old-bean-station/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12-25-1967-rocky-top-song@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241225
@@ -5634,6 +5789,28 @@ SUMMARY:1980: The Wall Street Journal called Knoxville a “scruffy littl
  e city” on its front page.
 DESCRIPTION:https://knoxlore.com/stories/scruffy-little-city/
 URL:https://knoxlore.com/stories/scruffy-little-city/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-30-1915-rhea-springs@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241230
+RRULE:FREQ=YEARLY
+SUMMARY:1915: A disastrous fire hits the Rhea Springs Inn\, which reopens
+  by the following June.
+DESCRIPTION:https://knoxlore.com/stories/rhea-springs/
+URL:https://knoxlore.com/stories/rhea-springs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-31-1938-rhea-springs@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241231
+RRULE:FREQ=YEARLY
+SUMMARY:1938: The date by which Rhea Springs landowners had surrendered t
+ heir property to TVA.
+DESCRIPTION:https://knoxlore.com/stories/rhea-springs/
+URL:https://knoxlore.com/stories/rhea-springs/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
