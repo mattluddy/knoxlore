@@ -2257,6 +2257,17 @@ URL:https://knoxlore.com/stories/new-bethel/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:05-30-1874-decoration-day-1874-flags@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240530
+RRULE:FREQ=YEARLY
+SUMMARY:1874: By an old Knoxville story\, Laura Richardson put a small fl
+ ag on every grave at the National Cemetery.
+DESCRIPTION:https://knoxlore.com/stories/decoration-day-1874-flags/
+URL:https://knoxlore.com/stories/decoration-day-1874-flags/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:05-30-1910-alvin-nielsen@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240530
