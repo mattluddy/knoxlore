@@ -9,6 +9,9 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 - Old claims that could not be re-verified (pages refused or bot-checked): much of belcaro, christmas-1925, neubert-springs, littons-fountain-city; parts of otis-stephens, knoxville-girl, george-reneau-blind-street-musician, the 1915 paragraph of christmas-1914, riviera-opening-1920.
 - Owner calls: bell-cabin-kingston-pike-dig uses a thesis from UT TRACE after an aggregator (core.ac.uk) refused; the Market House fire is 1959 in market-square-mall and 1960 elsewhere; the Arnstein Building is 1905 or 1907.
 
+- Then seven more: first-methodist, fire-station-no-5, snakey-martin-mills, forest-avenue-lonsdale-christian-churches, ella-gurus, federal-whiskey-tax-book, john-eck-letters-fort-summit-1864.
+- All 136 changed story pages opened at 390px and 1200px (external requests blocked): no load, script, local-image or sideways-scrolling problems.
+
 ## 2026-12-23 (part 11) — 48 short stories worked on, wave 1 (Claude, cloud session)
 
 - The shortest stories under 600 words, each written by one agent and fact-checked by a second against the sources. Slugs: every article changed in this commit.
