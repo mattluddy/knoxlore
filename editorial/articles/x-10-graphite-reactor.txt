@@ -1,33 +1,45 @@
-They loaded it by hand. On the afternoon of November 3, 1943, a crew at Oak Ridge began to push slugs of uranium into holes in a wall, with Enrico Fermi watching. They worked in shifts all night. At five in the morning on November 4 the reactor was running by itself.
+At half past four on the afternoon of November 3, 1943, a crew in a new building southwest of Oak Ridge began pushing slugs of uranium into holes in a wall. Each slug was about four inches long and an inch thick, sealed in an aluminum can. Enrico Fermi was in charge. It was thought that they would need 50 or 60 tons, all of it to be put in by hand, so there were two crews, and they took turns all night.
 
-There had been only small experiments before. This was the first one built to keep going, and hardly anyone in Tennessee was allowed to know.
+They did not need nearly so much. At five in the morning, with about 30 tons in, the thing was running.
 
-## A block of graphite
+The first nuclear reactor had been made to work in Chicago, eleven months earlier, and had run for a few minutes. This was the first one meant to go on running. It went on for 20 years.
 
-It is a cube of graphite 24 feet on a side, which is the stuff in pencils, inside seven feet of concrete. There are 1,248 holes through the front of it. The men stood on a platform like a window washer's and went up and down. Big fans blew air through to keep it cool, and it went out of a stack 200 feet high.
+## What the wall was
 
-Uranium that has been in a reactor for a while has a little plutonium in it. The chemists had to find out how to get it out. X-10 was there, said Bill Wilcox, who worked at Oak Ridge in the war and later became its historian, to make "teaspoon-sized quantities." The first of it was shipped in January 1944. Once they knew how, they built the great reactors at Hanford, in Washington State, that made the plutonium for the bomb.
+Behind the wall was a cube of graphite 24 feet on a side, built up out of blocks four inches square, with seven feet of concrete around it. There were 1,248 holes in the front, and the men reached them from a platform with a railing that went up and down. Only 800 were ever used.
 
-It had cost $27 million by the end of the war, to build and to run, and more than 1,500 people worked there. The first uranium was taken out of it on December 20, 1943, and sent to the chemical plant next door. Du Pont built the place, and the University of Chicago ran it with them.
+Fermi had shown in Chicago that a pile of graphite and uranium would keep a chain reaction going. What was wanted from it now was plutonium for a bomb. X-10 was built to give the chemists "teaspoon-sized quantities," as Bill Wilcox put it, a Manhattan Project veteran who became the city historian of Oak Ridge. With that they could learn how to get it out of the used uranium before the giant reactors at Hanford, in Washington State, were ready.
 
-Warren Nyer had come in May, to test the graphite. He said that most people called the thing the Clinton Pile. X-10 was only its designation.
+There was no time to do it in the ordinary order, a small plant first and then a large one. They went up at the same time. Du Pont broke ground for X-10 in February 1943 and had it finished in October.
 
-Nyer gave the credit for the design to Alvin Weinberg. He said that Eugene Wigner did too.
+Warren Nyer, who had been with Fermi in Chicago, came down in May to test the graphite, and had to live in Knoxville at first, because there were no houses in Oak Ridge yet. The place was called X-10, he said, but people called the reactor the Clinton Pile.
 
-## Popcorn
+## How it worked
 
-When the war was over nobody turned it off. On August 2, 1946, the laboratory sent a tiny package of carbon-14 to a cancer hospital in St. Louis. It was the first time that a reactor had made a radioactive isotope for medicine. There were a great many more.
+It was cooled with wind. Two big fans pulled outside air through the holes, over the hot metal, through a filter house and up a stack. It could be run harder on a cold day than on a warm one.
 
-They put other things in as well, to see what would happen. They put in soybeans, and peanuts, and popcorn. They put in piston rings, to study how fast they wore.
+When a batch of uranium had been in long enough, men with long rods pushed it out the back. The slugs dropped onto a rubber slab and down a chute into 20 feet of water, and lay there until they were safe enough to move to the chemical building next door.
 
-## November 4
+If anything went wrong, there were three steel rods hanging over the top on cables, held up by electric clutches. If the power failed they would fall in and stop it. Four more rods went in from the side, two of them moved by hydraulic pistons, and there was a reserve for those too in case of a power failure, in tanks filled with sand.
 
-They shut it down on November 4, 1963. That was 20 years to the day.
+The first batch went to the chemists on December 20. It was 65 slugs, and what they got out of it was about six milligrams. On February 26, 1944, between one and two grams went to Los Alamos, for the scientists who were designing the bomb. Hanford was to make the plutonium that went into it.
 
-They made it a National Historic Landmark, and changed the ladders for stairs, and in 1968 they let people in. There were mannequins on the platform, pushing in the slugs. You could stand in front of the wall and look at all the holes.
+By the end of the war X-10 had cost $27 million to build and run, and 1,513 people worked there. Alvin Weinberg, whom Nyer credited with the design, and who later directed the laboratory, tried to explain once what it was like. "It is hard for us old timers to convey the wonderment of the time," he said. "It was an unreal aspect to us."
 
-You will see it called different things. The Atomic Heritage Foundation says that it was a pilot plant, and the first reactor designed to run continuously. The report that made it a landmark says "the world's first full-scale nuclear reactor." It depends on what you mean by full. Only 800 of the holes were ever used.
+## Popcorn and piston rings
 
-It was the only one in the country, in 1968, that the public could go into on a regular basis. In 2008 the chemists made it a landmark of theirs as well.
+Nobody turned it off when the war ended. There were openings where you could slide things in, and leave them to become radioactive.
 
-It is on some of the tours of the laboratory. Those have to be arranged ahead of time, so ask before you go.
+On August 2, 1946, the laboratory sent some carbon-14 to a cancer hospital in St. Louis. It was the first time that a reactor had made a radioactive material for use in medicine. The lead boxes that they pulled the samples out in were called coffins.
+
+They irradiated piston rings, to find out how quickly they wore down. They had a tunnel kept at room temperature for living things. They put in soybeans, peanuts and popcorn, to see what sort of plants would come up.
+
+## Twenty years to the day
+
+They shut it down on November 4, 1963.
+
+It was not taken apart. The metal ladders were changed for stairs, for the sake of visitors, and mannequins were stood on the platform, pushing in slugs. In August 1968 the public was let in, on weekday afternoons and Saturdays, and for a time it was the only reactor belonging to the Atomic Energy Commission where anyone could walk in and look.
+
+The report that made it a National Historic Landmark calls it "the world's first full-scale nuclear reactor." The Atomic Heritage Foundation says that it was a pilot plant, and the first designed for continuous operation. Both are describing the same block of graphite. In 2008 it was made a National Historic Chemical Landmark as well.
+
+It used to be a stop on the tours of the laboratory. The National Park Service said in 2025 that no public access was being offered, and it sent people to the American Museum of Science and Energy instead.

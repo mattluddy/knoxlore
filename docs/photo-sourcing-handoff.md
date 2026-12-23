@@ -11,7 +11,7 @@ Stopped early at Matt's request. This lists what was added, where we searched, a
 - Rejected on rights: Estes Kefauver portrait traced to Getty/Bettmann, Chet Atkins (Gretsch site), Flatt and Scruggs (radio-station site), The Wilderness Society founders (GFDL only), LoC items marked "may be restricted" or "not evaluated" (Highlander, Kefauver, Ochs, 1942 army-blouse photo). Not the right person: the Commons "Joseph Delaney" is a French-market book author photo, not the Knoxville painter.
 
 ### Second round, same day
-- 47 more lead photos, 18 extra photos, and 11 stories that reuse a photo already in the archive. 283 of 808 stories still have no photo.
+- 47 more lead photos, 18 extra photos, and 11 stories that reuse a photo already in the archive. 283 of the 808 stories then on this branch still had no photo; after merging the overnight stories it is 469 of 994.
 - Best new sources: the 1922 UT yearbook (Internet Archive `volunteer1922univ`), Esther Bubley's 1943 Knoxville bus station series (LoC, FSA/OWI), the Commons category "University of Tennessee at Knoxville buildings", and "Oak Ridge before 1940 (Tennessee)".
 - That Oak Ridge category holds about 80 Energy Department photos captioned only "Early settlers at Oak Ridge". Zoom in: signs in the pictures identified the Wheat store and post office, the Crawford Cumberland Presbyterian Church and a Wheat girls' team. Do not guess a place where no sign shows one.
 

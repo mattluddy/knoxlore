@@ -5,13 +5,52 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 ## 2026-12-23 (part 2) — 65 more photos (Claude, cloud session)
 
 **Done**
-- 47 lead photos and 18 extra photos from the Library of Congress, the 1922 UT yearbook, the Energy Department and Wikimedia Commons. 11 more stories reuse a photo already in the archive (`reuse_of`). 283 stories still have no photo.
+- 47 lead photos and 18 extra photos from the Library of Congress, the 1922 UT yearbook, the Energy Department and Wikimedia Commons. 11 more stories reuse a photo already in the archive (`reuse_of`). After merging the new overnight stories, 469 of 994 stories have no photo.
 - `docs/photo-sourcing-handoff.md` lists the sources that worked and what is still waiting.
 
 **Verified (actually run)**
 - build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.
 - All 66 changed story pages opened in Chromium at 390px and 1200px: no broken images, no sideways scrolling.
 - Not tested: Safari, Firefox, a screen reader.
+
+## 2026-12-23 (part 21) — New stories and expansions, overnight (Claude, cloud session)
+
+Work in progress on `claude/exciting-johnson-u78m8b`, pushed at least hourly. Not merged to main.
+
+**Done**
+- New stories: Elvis on Market Square, Evelyn Bryan Johnson, the 1957 Louis Armstrong bombing, Little Switzerland, red wolves in the Smokies, Camp Crossville, Dragging Canoe, the Scruffy City nickname, Tuckaleechee Caverns.
+- New stories, second batch: the elk's return, Bonny Kate Sevier, David Chapman; Rachmaninoff's last recital, Ida Cox, Howard Baker, Joseph Wood Krutch, Mary Costa, John Cullum, Tennessee Ernie Ford, Carl and Pearl Butler; the New Market wreck, Cross Mountain, the Spring City bus collision, the I-75 fog disaster, the Eastman explosion, the Clinch River breeder reactor, Phipps Bend, the April 1974 tornadoes; the Calutron Girls, George Koval, Ebb Cade, the Oak Ridge 85, the Y-12 break-in, Alvin Weinberg, the Friendship Bell, the Treasury silver. A second agent checked the last 24 against their saved sources.
+- New stories, third batch: Lester McClain, Condredge Holloway, Ernie and Bernie, Ray Mears, Johnny Majors, the Inner City Church fire, the 1998 championship, Big John Tate, wrestling at Chilhowee Park; Mahala Mullins, LeConte Lodge, Wiley Oakley, Tsali, Russell Gregory, the Uktena, the Little People, George Went Hensley, the CCC, Thunder Road. All checked the same way.
+- Rewritten from the same sources so they read as stories: Vestal, Lindbergh Forest, Russell Briscoe, Berry Hall, the 1927 street plan, Carrick Hall, Melrose, International House, the Armory Field House.
+- New stories, fourth batch: the Airplane Filling Station, Boomsday, the Dogwood Arts Festival, Goss v. Board of Education, Greek Knoxville, Jewish Knoxville, the Love Kitchen, St. Mary's Hospital, James Mason and the schools for the deaf.
+- New stories, fifth batch, drowned and vanished towns: Loyston, Old Butler, Proctor on Hazel Creek, the Road to Nowhere, Bean Station, Rhea Springs, Tremont, Old Harrison.
+- Twenty thin stories expanded with new sources, several of them corrected: Buddy's, Blue Circle, Litton's, Goody's, Ruby Tuesday, Mayo's, House-Hasson, the WBIR tower, the Wampus, George Masa, steamed hoagies, Henry Timberlake, WDVX, the Pilot Light, Fire Station No. 5, Clover Hill Mill, Kress, the Rockford bridge, the J.B. Jones house, Hensley Settlement. What changed in each is in EDITORIAL_NOTES.
+- Twenty-two more expanded: Knoxville General Hospital, Barber and McMurry, Tellico Blockhouse, Hawkins County marble, Giffin's pool, Freels Cabin, Johnson Bible College, Gallows Hill, Brynyffynon, East Towne Mall, Haywire Mac, UT's alma mater, baseball in the Fork, Mardi Gras, the weather kiosk, the 1891 convention, Nance's Ferry, Carnicus, Oldtown, baseball at Rugby, the 1871 view, the Polo Field.
+- Also retold: Louis' Drive-In, Knoxville's suffrage delegation, Death in 1900, Calderwood, the Christmas Stump, King's Alley, Townsend, legal moonshine.
+- New collection pages: Christmas in Knoxville (/christmas/) and Knoxville sports history (/sports-history/). The Christmases of 1915, 1918, 1921 and 1926 were retold from the reopened sources.
+- New stories, sixth batch, film and music: All the Way Home, October Sky, A Walk in the Spring Rain, the lost bars of the Strip, the Louvin Brothers, Superdrag and the V-Roys, Knoxville Opera, Kenny Chesney. New collection page: Knoxville at the movies (/movies/). The Bearden story no longer says Ingrid Bergman's cement slab is still there.
+- New stories, seventh batch, customs and the early frontier: the New Madrid earthquakes at Knoxville, the French Broad volcano hoax, the Cosby Ramp Festival, planting by the signs, Attakullakulla in London, apple stack cake, ginseng digging.
+- Also retold from reopened sources: Dugout Doug's, Norman Thomas, Toreador Ely, the Oakwood shootout, Gordon's Town House, the Cumberland creature, Ben Hur Avenue, Crooked Street, Rich's.
+- New stories, eighth batch, roadside: See Rock City barns, Bristol's first race, Christus Gardens, Knoxville's drive-ins, Magic World, the Tail of the Dragon, the American chestnut, the Gatlinburg Sky Lift. New "Roadside" group on /vintage/.
+- Also retold: Rocky Top (the song), the city flag, the 1982 European pavilion, Isaac Gammon, the Road of Remembrance, Speedway Circle, the first concrete highway. The Gatlinburg Space Needle story now notes the disputed Sky Lift date.
+- **Out-of-date fact corrected:** the Masonic Temple on Locust Street (the McGhee mansion) was still described as standing. Demolition began on November 23, 2026 (News Sentinel, WBIR). The story, summary, map status and the Lawson McGhee Library story now say so.
+- New story: Mrs. Richardson and the first cemetery flags (1874).
+- Twenty-nine report-style stories expanded or retold with new sources and independently fact-checked: Hank Williams's last night, the Mabry feud, the Graphite Reactor, the Overmountain Men, the WNOX auditorium, the Conservation Exposition, Shields-Watkins Field, Fulton Sylphon, Bush's beans, Mayfield, Pilot, Regal, Kay's, Long's; the Savage garden, Clinch River ferries, Charles Dabney, Perry's Camp, Shakespeare at Staub's, William Gibbs McAdoo, singing conventions, Snakey Martin's mills, Riverdale Mill, the Walland power plant, the Orme Wilson storehouse, the Briceville church, Craig's Chapel, Dunbar School, the Ritz in Clinton.
+- Also retold: Loo's laundry and Greenlee's, the KUB building, the department stores, Ali Akbar, the Philharmonic Society, the University Center, the newcomers of the 1790s, Carolyn P. Brown, Pryor Brown's garage, the city stables, the Lyceum, the Paper Box building, the 1867 flood, the Boyd arch, the Swan Silvertones, Matilda, Brownie McGhee, Catherine Wiley.
+- Fifteen more retold and checked: the Tennessee Theatre, how Dollywood began, the Body Farm, the ghosts of the Hill, Nixon at Neyland, the Holston bank building, the Medical Arts Building, the Fulton infirmary, Jefferson Hall, Perkins Hall, the Orange and White and the Beacon, the UT law school, First Christian Church, the Racheff house, the Daugherty building.
+- New stories, ninth batch, mostly from Jack Neely's "Secret History" columns in Metro Pulse (1997 to 2002), each checked line by line against the column: the Oliver King, the Middlebrook ghost, the Dorsey Brothers at Deane Hill, Jefferson and the college lottery, Lorenzo Dow and the jerks, Featherstonhaugh's hour in Knoxville, the meteor on Gay Street, the tightrope in the cholera summer, Carry Nation, the skeleton on Wall Avenue, the June Festival of 1889, Hugh Heiskell, Sinatra at UT (marked Disputed: the year is not settled).
+- New stories, tenth batch, same method: Santa Anna's visit in 1876, the hijacked plane over Oak Ridge in 1972, the Dolly Parton statue in Sevierville, the 1856 Whig rally, Duke Ellington at the Senators Club, the smallpox camp, Edward Maynard, the XYZ shooting at St. John's, Idonia Nelson's diary, Sam Luttrell and Rush Strong, Professor Kane's trial.
+- New stories, eleventh batch, same method: John Nevin of Ballymoney, Gay Street at three in the morning, Francis Baker, President Taft in 1911, Odette Keun, Tom Howard, the Fourth of July in 1902, Potter's Field, Lee Sellers, Admiral Kimmel, the box in the river, United Flight 823 (checked against the Civil Aeronautics Board report), the red dots on Gay Street, laughing gas in 1823, the Night Prowler, Corbin Rowe.
+- New stories, twelfth batch, same method: the thing in the Dante pasture, James Brown's arrest, Hemingway's telegram, digging up John Sevier, the Flat Creek wreck, John McPherson, Holbrook College, Bennett Jared, Woman in Hiding, Shacktown and Vanntown, the Hodgson brothers, John Mitchel, Carl Sandburg, the blacksmith's house on Clinton Pike.
+- New stories, thirteenth batch, same method: the 1867 flood, Brownlow's last day (his death date is now April 29 across the site), Martin Condon, Madison Drake (checked against his 1880 memoir), the 1910 airship, the Sphinx of Jackson Avenue, the Roxy, where Cedar Bluff is, Reagan on Gay Street, the Market Square bell, Dashiell Hammett.
+- New stories, fourteenth batch, same method: the Lynnhurst gate, Murderer's Hollow, William Walker's monument, Martin Parmelee, Jane Parker's scream, Christmas 1899, Sanford's arboretum, the Cherokee Boulevard mound, the Broadway Speedway, the Dodson house in Paris, the Worker's Club, the Old City ghost.
+- New collection page, /visitors/, for the famous people who came through.
+- New stories, fifteenth batch, same method: the 1913 earthquake, the 1958 Chattanooga riot, Lucille Thornburgh, the Bell house dig, James Weir, Agee at Knoxville High, William Swan, Judge Gibson, Labor Day 1889, Box of Moonlight, Captain Rule's vacation, Christmas 1898, Thanksgiving 1887.
+- Twenty-four older report-like stories retold from reopened sources (chestowee-1714 and parton-brothers-civil-war from fuller ones). The Masonic Temple stories now say that demolition began November 23, 2026.
+- Those twenty-four were then checked line by line against their sources by separate reviewers and corrected (92 changes), and given new summaries.
+
+**Verified (actually run)**
+- build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.
 
 ## 2026-12-23 — Lead photos for 135 stories (Claude, cloud session, branch `claude/modest-allen-nph9f3`)
 
