@@ -7438,5 +7438,83 @@
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Church-street-methodist-knox-tn1.jpg/960px-Church-street-methodist-knox-tn1.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added.",
     "reuse_of": "church-street-methodist"
+  },
+  "charit-creek-lodge": {
+    "path": "/assets/photos/charit-creek-lodge.webp",
+    "width": 960,
+    "height": 649,
+    "bytes": 89852,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/3c2e7a6b-1dd8-b71c-07a1-6c51f48ee0e3",
+    "remote": "https://npgallery.nps.gov/GetAsset/3c2e7a6b-1dd8-b71c-07a1-6c51f48ee0e3/original",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/3c2e7a6b-1dd8-b71c-07a1-6c51f48ee0e3/proxyhires",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "no-business-creek": {
+    "path": "/assets/photos/no-business-creek.webp",
+    "width": 960,
+    "height": 649,
+    "bytes": 199558,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/3a34c6ea-1dd8-b71c-0702-a7311b6a0df5",
+    "remote": "https://npgallery.nps.gov/GetAsset/3a34c6ea-1dd8-b71c-0702-a7311b6a0df5/original",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/3a34c6ea-1dd8-b71c-0702-a7311b6a0df5/proxyhires",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "hensley-settlement": {
+    "path": "/assets/photos/hensley-settlement.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 142262,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/883c1197-1dd8-b71c-0710-8aee8b6403c8",
+    "remote": "https://npgallery.nps.gov/GetAsset/883c1197-1dd8-b71c-0710-8aee8b6403c8/original",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/883c1197-1dd8-b71c-0710-8aee8b6403c8/proxyhires",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "hubert-bebb": {
+    "path": "/assets/photos/hubert-bebb.webp",
+    "width": 810,
+    "height": 1024,
+    "bytes": 143318,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Carol M. Highsmith",
+    "source": "https://www.loc.gov/item/2021756686/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68465v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68465v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "ayres-hall-chimes": {
+    "path": "/assets/photos/ayres-hall-chimes.webp",
+    "width": 960,
+    "height": 862,
+    "bytes": 163308,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Carol M. Highsmith",
+    "source": "https://www.loc.gov/item/2021756695/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68474v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68474v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "isaac-dockery": {
+    "path": "/assets/photos/isaac-dockery.webp",
+    "width": 960,
+    "height": 603,
+    "bytes": 129590,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Carol M. Highsmith",
+    "source": "https://www.loc.gov/item/2021756538/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68317v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68317v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   }
 }
