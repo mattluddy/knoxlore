@@ -2,6 +2,14 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-23 (part 5) — 20 Lewis Hine photos from 1933, 12 more stories retold (Claude, cloud session)
+
+- 20 photographs that Lewis Hine made for TVA in October and November 1933 (National Archives, public domain): 7 for loyston, which had none, and 13 for norris, norris-dam, tva, kingsport-model-city, clinchfield-railroad-erwin, pi-beta-phi-settlement-school, gatlinburg-white-oak-flats, bulls-gap, powell-station and sevierville.
+- 4 National Park Service photos: apple-stack-cake (2), leconte-lodge, smoky-mountain-conservation-association-1923.
+- 12 more stories retold, and 10 more summaries rewritten.
+- File names with double quotes break the row parser in new-photos-v10.tsv, so the quotes were dropped from the names there and in images.json.
+- Verified: build and all validators, no errors. Every changed story page opened at 390px and 1200px in Chromium: no broken images, no sideways scrolling. Not tested: Safari, Firefox, a screen reader.
+
 ## 2026-12-23 (part 4) — 55 more stories retold, 9 more photos (Claude, cloud session)
 
 - 55 report-style stories and their summaries retold. List in `docs/overnight/EDITORIAL_NOTES.md`.
