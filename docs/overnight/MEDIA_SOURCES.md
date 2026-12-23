@@ -375,6 +375,15 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | Ernest Hemingway sends a telegram | Lloyd Arnold | No known restrictions | https://www.loc.gov/item/2002736785/ |
 | The night someone threw dynamite at Louis Armstrong’s concert | Herman Hiller, New York World-Telegram and Sun | No known restrictions | https://www.loc.gov/item/97518323/ |
 | The Dorsey Brothers make up at Deane Hill | William P. Gottlieb | Public domain | https://www.loc.gov/item/2023867624/ |
+| Alvin Weinberg and the reactor that jumped | doe-oakridge | Public domain | https://commons.wikimedia.org/wiki/File:Sen._John_F._Kennedy,_ORNL_Lab_Dir._Alvin_Weinberg_and_Sen._Gore_visiting_Oak_Ridge_(7097018361).jpg |
+| The Tail of the Dragon and its 318 curves | William Klos from Mason, US | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Tail_of_the_Dragon_2.jpg |
+| When red wolves came back to the Smokies, and why they left | Steve Maslowski | Public domain | https://commons.wikimedia.org/wiki/File:Canis_rufus_standing.jpg |
+| John Mitchel, who called his house Nowhere Else | Chris Light | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:John_Mitchel_P9060452.jpg |
+| Admiral Kimmel and First Creek | U.S. Navy | Public domain | https://commons.wikimedia.org/wiki/File:NH_57100_Admiral_Husband_E._Kimmel,_USN,_Commander_in_Chief,_U.S._Fleet_and_Pacific_Fleet.jpg |
+| The Clinch River Breeder Reactor: A Very Large Hole | ENERGY.GOV | Public domain | https://commons.wikimedia.org/wiki/File:HD.16.049_(14928778355).jpg |
+| Kenny Chesney, from Luttrell to Neyland Stadium | Craig ONeal | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Kenny_Chesney_20080830.jpg |
+| Truman Said He Would Not Eat a Ramp | Fritzflohrreynolds | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Allium_tricoccum_-_Ramps.jpg |
+| An Englishman has an hour in Knoxville, 1834 | Miscellaneous Items in High Demand, PPOC, Library of Congress | Public domain | https://commons.wikimedia.org/wiki/File:George_William_Featherstonhaugh,_three-quarter_length_portrait,_seated,_facing_front_LCCN95507879_(cropped).jpg |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".

@@ -2,6 +2,12 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-23 (part 4) — 55 more stories retold, 9 more photos (Claude, cloud session)
+
+- 55 report-style stories and their summaries retold. List in `docs/overnight/EDITORIAL_NOTES.md`.
+- 9 lead photos from Wikimedia Commons: alvin-weinberg, tail-of-the-dragon, red-wolves-smokies, john-mitchel-nowhere-else, admiral-kimmel-first-creek-1947, clinch-river-breeder-reactor, kenny-chesney, cosby-ramp-festival, featherstonhaugh-knoxville-1834.
+- Verified: the same validators as part 3, no errors. Every changed story page opened in Chromium at 390px and 1200px: no broken images, no sideways scrolling. Not tested: Safari, Firefox, a screen reader.
+
 ## 2026-12-23 (part 3) — 80 stories retold, 47 more stories with photos (Claude, cloud session)
 
 **Done**

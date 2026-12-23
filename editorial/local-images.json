@@ -13789,5 +13789,203 @@
         "modifications": "Downscaled from the 1213px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "alvin-weinberg": {
+    "path": "/assets/photos/alvin-weinberg.webp",
+    "width": 960,
+    "height": 707,
+    "bytes": 67564,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "doe-oakridge",
+    "source": "https://commons.wikimedia.org/wiki/File:Sen._John_F._Kennedy,_ORNL_Lab_Dir._Alvin_Weinberg_and_Sen._Gore_visiting_Oak_Ridge_(7097018361).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sen._John_F._Kennedy%2C_ORNL_Lab_Dir._Alvin_Weinberg_and_Sen._Gore_visiting_Oak_Ridge_%287097018361%29.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sen._John_F._Kennedy%2C_ORNL_Lab_Dir._Alvin_Weinberg_and_Sen._Gore_visiting_Oak_Ridge_%287097018361%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/alvin-weinberg-640.webp",
+        "width": 640,
+        "height": 471,
+        "bytes": 31172,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tail-of-the-dragon": {
+    "path": "/assets/photos/tail-of-the-dragon.webp",
+    "width": 960,
+    "height": 638,
+    "bytes": 160218,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "William Klos from Mason, US",
+    "source": "https://commons.wikimedia.org/wiki/File:Tail_of_the_Dragon_2.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Tail_of_the_Dragon_2.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Tail_of_the_Dragon_2.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tail-of-the-dragon-640.webp",
+        "width": 640,
+        "height": 425,
+        "bytes": 63504,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "red-wolves-smokies": {
+    "path": "/assets/photos/red-wolves-smokies.webp",
+    "width": 960,
+    "height": 1436,
+    "bytes": 124832,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Steve Maslowski",
+    "source": "https://commons.wikimedia.org/wiki/File:Canis_rufus_standing.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/98/Canis_rufus_standing.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/98/Canis_rufus_standing.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/red-wolves-smokies-640.webp",
+        "width": 640,
+        "height": 957,
+        "bytes": 38344,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "john-mitchel-nowhere-else": {
+    "path": "/assets/photos/john-mitchel-nowhere-else.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 108382,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Chris Light",
+    "source": "https://commons.wikimedia.org/wiki/File:John_Mitchel_P9060452.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2f/John_Mitchel_P9060452.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/2f/John_Mitchel_P9060452.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/john-mitchel-nowhere-else-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 54930,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "admiral-kimmel-first-creek-1947": {
+    "path": "/assets/photos/admiral-kimmel-first-creek-1947.webp",
+    "width": 960,
+    "height": 768,
+    "bytes": 42330,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Navy",
+    "source": "https://commons.wikimedia.org/wiki/File:NH_57100_Admiral_Husband_E._Kimmel,_USN,_Commander_in_Chief,_U.S._Fleet_and_Pacific_Fleet.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/68/NH_57100_Admiral_Husband_E._Kimmel%2C_USN%2C_Commander_in_Chief%2C_U.S._Fleet_and_Pacific_Fleet.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/68/NH_57100_Admiral_Husband_E._Kimmel%2C_USN%2C_Commander_in_Chief%2C_U.S._Fleet_and_Pacific_Fleet.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/admiral-kimmel-first-creek-1947-640.webp",
+        "width": 640,
+        "height": 512,
+        "bytes": 24286,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "clinch-river-breeder-reactor": {
+    "path": "/assets/photos/clinch-river-breeder-reactor.webp",
+    "width": 960,
+    "height": 1198,
+    "bytes": 272698,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "ENERGY.GOV",
+    "source": "https://commons.wikimedia.org/wiki/File:HD.16.049_(14928778355).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/81/HD.16.049_%2814928778355%29.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/81/HD.16.049_%2814928778355%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/clinch-river-breeder-reactor-640.webp",
+        "width": 640,
+        "height": 799,
+        "bytes": 124158,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "kenny-chesney": {
+    "path": "/assets/photos/kenny-chesney.webp",
+    "width": 960,
+    "height": 1003,
+    "bytes": 117832,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Craig ONeal",
+    "source": "https://commons.wikimedia.org/wiki/File:Kenny_Chesney_20080830.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kenny_Chesney_20080830.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kenny_Chesney_20080830.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/kenny-chesney-640.webp",
+        "width": 640,
+        "height": 669,
+        "bytes": 49326,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "cosby-ramp-festival": {
+    "path": "/assets/photos/cosby-ramp-festival.webp",
+    "width": 960,
+    "height": 1280,
+    "bytes": 131366,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Fritzflohrreynolds",
+    "source": "https://commons.wikimedia.org/wiki/File:Allium_tricoccum_-_Ramps.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Allium_tricoccum_-_Ramps.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Allium_tricoccum_-_Ramps.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/cosby-ramp-festival-640.webp",
+        "width": 640,
+        "height": 853,
+        "bytes": 47270,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "featherstonhaugh-knoxville-1834": {
+    "path": "/assets/photos/featherstonhaugh-knoxville-1834.webp",
+    "width": 960,
+    "height": 1294,
+    "bytes": 248970,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+    "source": "https://commons.wikimedia.org/wiki/File:George_William_Featherstonhaugh,_three-quarter_length_portrait,_seated,_facing_front_LCCN95507879_(cropped).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/95/George_William_Featherstonhaugh%2C_three-quarter_length_portrait%2C_seated%2C_facing_front_LCCN95507879_%28cropped%29.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/95/George_William_Featherstonhaugh%2C_three-quarter_length_portrait%2C_seated%2C_facing_front_LCCN95507879_%28cropped%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/featherstonhaugh-knoxville-1834-640.webp",
+        "width": 640,
+        "height": 863,
+        "bytes": 53160,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }

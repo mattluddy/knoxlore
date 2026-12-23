@@ -1,5 +1,16 @@
 # Editorial notes from the overnight research
 
+## Retold on December 23, 2026, later the same day (55 more stories)
+
+Same method as the 80 below: retold from their own earlier text, no facts added, some detail dropped. The earlier versions are in git at commit ce9a2de4.
+
+knoxville-shotgun-houses, knoxville-boosters-1887, knoxville-brickmakers, civil-war-knoxville-economy, mechanics-bank-knoxville, edward-meeman-knoxville-news, unionist-women-couriers-and-home-guard, cleveland-city-beautiful-club, forest-avenue-lonsdale-christian-churches, l-and-n-depot-1970-reuse-study, gibbs-house-bones, girl-scouts-wwii-knoxville, welcome-home-parades-1919, double-v-knoxville-homefront, sunday-movies-knoxville, privies-pigs-public-health, mabry-apparition, knoxville-prohibition-1907, friendly-town, french-broad-ferries, smoky-mountain-railroad, tellico-iron-works, post-oak-springs-church, thomas-blanchard-traveling-carpenter, citizens-cemetery, brainerd-mission-mill, gatlinburg-spaceneedle, first-methodist, knoxville-metaphysical-library, wall-avenue, riviera-opening-1920, postwar-knoxville-1865-1870, burrville-clinton, robertsville, knoxville-confederate-women-home-front, knoxville-national-banks-1864-1913, suttree-landing, sullivan-street-old-city, jens-jensen-van-deventer-garden, jackson-sevier-feud, oakwood-magic-suburb, nancy-ward-nanyehi, john-sevier, marble-springs, market, tennessee-marble-national-gallery-grand-central, blount-college, tusculum-greeneville-colleges, fort-anderson-militia-hill, englewood-mills, from-parlor-to-funeral-home, earl-henry-bird-artist, knoxville-southern-hiwassee-loop, oak-ridge-checking-stations, hobos-on-the-strip
+
+- The summaries of the same stories in topics.tsv were rewritten too.
+- **john-sevier**: the reburial is given as 1887, 1889 or 1897 depending on the source. All three are in the story.
+- **oak-ridge-checking-stations**: two National Register reports say 1947 and one says 1949. Both given.
+- **red-wolves-smokies**, **cosby-ramp-festival**: the photos were not taken in Tennessee, and the captions say so.
+
 ## Retold on December 23, 2026 (80 stories)
 
 These read like reports and were retold as plain stories from their own earlier text. No facts were added. Most are 20 to 50 percent shorter, so some detail was dropped; the earlier versions are in git at commit 696cb98e.
