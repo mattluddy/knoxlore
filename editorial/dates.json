@@ -4,6 +4,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "admiral-kimmel-first-creek-1947": {
+  "hash": "8c1ef4555fe4",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "adolph-ochs-printers-devil": {
   "hash": "8b8b0ac78e23",
   "published": "2026-12-21",
@@ -397,6 +402,11 @@
  "body-farm": {
   "hash": "70fd8868dae5",
   "published": "2026-12-22",
+  "updated": "2026-12-23"
+ },
+ "body-in-the-box-1904": {
+  "hash": "9d48222d7858",
+  "published": "2026-12-23",
   "updated": "2026-12-23"
  },
  "bonny-kate-sevier": {
@@ -949,6 +959,11 @@
   "published": "2026-12-22",
   "updated": "2026-12-22"
  },
+ "corbin-rowe-christmas-1903": {
+  "hash": "e2453f375a72",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "cormac": {
   "hash": "65b360d2bbc9",
   "published": "2026-12-21",
@@ -1329,6 +1344,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-21"
  },
+ "exhilarating-gas-1823": {
+  "hash": "e70adeab95ac",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "fairmont-emoriland": {
   "hash": "9c357c151979",
   "published": "2026-12-21",
@@ -1474,10 +1494,20 @@
   "published": "2026-12-21",
   "updated": "2026-12-21"
  },
+ "fourth-of-july-1902": {
+  "hash": "4d5b14d87392",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "fox-case": {
   "hash": "0db2be1b536d",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "francis-baker-market-square-1892": {
+  "hash": "fe497c05d499",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
  },
  "fraterville-mine-disaster": {
   "hash": "a50d2fac6cb2",
@@ -1586,6 +1616,11 @@
  },
  "gay-street-meteor-1860": {
   "hash": "13e48301580f",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
+ "gay-street-three-in-the-morning-1901": {
+  "hash": "b9272e50fa16",
   "published": "2026-12-23",
   "updated": "2026-12-23"
  },
@@ -2074,6 +2109,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "john-nevin-irish-rebel-1806": {
+  "hash": "855d83b09aae",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "john-noble-wilford": {
   "hash": "97fd3523c4d9",
   "published": "2026-12-22",
@@ -2554,6 +2594,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "lee-sellers-gay-street-bridge-1885": {
+  "hash": "f828286dc435",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "legal-moonshine-east-tennessee": {
   "hash": "9a9f20ac5150",
   "published": "2026-12-21",
@@ -3024,6 +3069,11 @@
   "published": "2026-12-22",
   "updated": "2026-12-22"
  },
+ "night-prowler-fountain-city-1918": {
+  "hash": "51fbe52f1c6b",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "nikki": {
   "hash": "1fe4f5974614",
   "published": "2026-12-21",
@@ -3156,6 +3206,11 @@
  },
  "october-sky": {
   "hash": "3fcffc60ca5f",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
+ "odette-keun-knoxville-1937": {
+  "hash": "f678164cb189",
   "published": "2026-12-23",
   "updated": "2026-12-23"
  },
@@ -3404,6 +3459,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-21"
  },
+ "potters-field-coffins-1903": {
+  "hash": "433a9eeaa5eb",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "powell-station": {
   "hash": "9a8a6fb6056b",
   "published": "2026-12-22",
@@ -3488,6 +3548,11 @@
   "hash": "a138ac45bf40",
   "published": "2026-12-22",
   "updated": "2026-12-22"
+ },
+ "red-dots-gay-street": {
+  "hash": "e576ddef101f",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
  },
  "red-wolves-smokies": {
   "hash": "5d1208ad13ac",
@@ -4009,6 +4074,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "taft-knoxville-1911": {
+  "hash": "34c538eafcef",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "tail-of-the-dragon": {
   "hash": "39391984a00e",
   "published": "2026-12-23",
@@ -4113,6 +4183,11 @@
   "hash": "d0fe7b5e8d55",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "tom-howard-shooting-gallery-1902": {
+  "hash": "b4d7247d6ef2",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
  },
  "toreador-ely-bull-ride": {
   "hash": "c5e1787ae12f",
@@ -4228,6 +4303,11 @@
   "hash": "c7e35e7ae15e",
   "published": "2026-12-21",
   "updated": "2026-12-21"
+ },
+ "united-flight-823-1964": {
+  "hash": "a4991cdc8150",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
  },
  "upper-cumberland-burial-traditions": {
   "hash": "445f723a8977",

@@ -2214,6 +2214,17 @@ URL:https://knoxlore.com/stories/tva/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:05-19-1806-john-nevin-irish-rebel-1806@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240519
+RRULE:FREQ=YEARLY
+SUMMARY:1806: John Nevin\, an Irish rebel\, died in Knoxville. The jug th
+ ey made for him says Knoxfield.
+DESCRIPTION:https://knoxlore.com/stories/john-nevin-irish-rebel-1806/
+URL:https://knoxlore.com/stories/john-nevin-irish-rebel-1806/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:05-19-1902-fraterville-mine-disaster@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240519
@@ -2969,6 +2980,17 @@ URL:https://knoxlore.com/stories/santa-anna-knoxville-1876/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:07-04-1902-fourth-of-july-1902@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240704
+RRULE:FREQ=YEARLY
+SUMMARY:1902: The world's champion swimmer ate a meal under the lake at C
+ hilhowee Park.
+DESCRIPTION:https://knoxlore.com/stories/fourth-of-july-1902/
+URL:https://knoxlore.com/stories/fourth-of-july-1902/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-04-1916-sultana-monument@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240704
@@ -3032,6 +3054,17 @@ SUMMARY:1932: A coal miners' strike began at Wilder and spread through th
  e whole Wilder-Davidson field.
 DESCRIPTION:https://knoxlore.com/stories/wilder-davidson-mine-strike/
 URL:https://knoxlore.com/stories/wilder-davidson-mine-strike/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07-09-1964-united-flight-823-1964@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240709
+RRULE:FREQ=YEARLY
+SUMMARY:1964: United Flight 823\, on the way to Knoxville\, crashed near 
+ Parrottsville. There were 39 people on it.
+DESCRIPTION:https://knoxlore.com/stories/united-flight-823-1964/
+URL:https://knoxlore.com/stories/united-flight-823-1964/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5426,6 +5459,17 @@ URL:https://knoxlore.com/stories/hobos-on-the-strip/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:11-11-1911-taft-knoxville-1911@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241111
+RRULE:FREQ=YEARLY
+SUMMARY:1911: President Taft had waffles at the Hotel Atkin\, and went ou
+ t to the exposition in the rain.
+DESCRIPTION:https://knoxlore.com/stories/taft-knoxville-1911/
+URL:https://knoxlore.com/stories/taft-knoxville-1911/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:11-11-1918-armistice-day-knoxville@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241111
@@ -5884,6 +5928,17 @@ SUMMARY:1956: The Rev. Paul Turner and two others walked with Black stude
  nts to Clinton High School.
 DESCRIPTION:https://knoxlore.com/stories/clinton-twelve/
 URL:https://knoxlore.com/stories/clinton-twelve/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-05-1823-exhilarating-gas-1823@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241205
+RRULE:FREQ=YEARLY
+SUMMARY:1823: You could breathe laughing gas at Humes's ballroom for fift
+ y cents.
+DESCRIPTION:https://knoxlore.com/stories/exhilarating-gas-1823/
+URL:https://knoxlore.com/stories/exhilarating-gas-1823/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
