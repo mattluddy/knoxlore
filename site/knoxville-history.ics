@@ -135,6 +135,17 @@ URL:https://knoxlore.com/stories/riviera/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:01-07-2023-greek-knoxville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240107
+RRULE:FREQ=YEARLY
+SUMMARY:2023: St. George Greek Orthodox Church blessed the Tennessee Rive
+ r for the first time.
+DESCRIPTION:https://knoxlore.com/stories/greek-knoxville/
+URL:https://knoxlore.com/stories/greek-knoxville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:01-08-1996-inner-city-church-fire@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240108
@@ -621,6 +632,17 @@ URL:https://knoxlore.com/stories/ernie-and-bernie-show/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-13-2018-love-kitchen@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240213
+RRULE:FREQ=YEARLY
+SUMMARY:2018: Helen Ashe\, co-founder of the Love Kitchen\, died at 89\, 
+ a day before its 32nd anniversary.
+DESCRIPTION:https://knoxlore.com/stories/love-kitchen/
+URL:https://knoxlore.com/stories/love-kitchen/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-14-1944-fort-loudoun-dam@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240214
@@ -640,6 +662,17 @@ SUMMARY:1983: United American Bank\, the center of Jake Butcher's Knoxvil
  le banking empire\, failed.
 DESCRIPTION:https://knoxlore.com/stories/butcher-bank-collapse/
 URL:https://knoxlore.com/stories/butcher-bank-collapse/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-14-1986-love-kitchen@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240214
+RRULE:FREQ=YEARLY
+SUMMARY:1986: Twin sisters Helen Ashe and Ellen Turner opened the Love Ki
+ tchen in the basement of Bethel A.M.E. Zion Church and served 22 people.
+DESCRIPTION:https://knoxlore.com/stories/love-kitchen/
+URL:https://knoxlore.com/stories/love-kitchen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -805,6 +838,17 @@ SUMMARY:1887: Tennessee architects organized\, with J. F. Baumann of Knox
  ville as a vice-president.
 DESCRIPTION:https://knoxlore.com/stories/baumann-brothers-architects/
 URL:https://knoxlore.com/stories/baumann-brothers-architects/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-24-1929-st-marys-hospital@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240224
+RRULE:FREQ=YEARLY
+SUMMARY:1929: Ground was broken for St. Mary's Memorial Hospital in North
+  Knoxville.
+DESCRIPTION:https://knoxlore.com/stories/st-marys-hospital/
+URL:https://knoxlore.com/stories/st-marys-hospital/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1294,6 +1338,17 @@ URL:https://knoxlore.com/stories/april-1974-tornadoes/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-04-1881-tennessee-school-for-the-deaf@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240404
+RRULE:FREQ=YEARLY
+SUMMARY:1881: The legislature passed a bill providing $2\,500 for a schoo
+ l for Black deaf children\, founded by James Mason in Knoxville.
+DESCRIPTION:https://knoxlore.com/stories/tennessee-school-for-the-deaf/
+URL:https://knoxlore.com/stories/tennessee-school-for-the-deaf/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-04-1919-welcome-home-parades-1919@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240404
@@ -1412,6 +1467,17 @@ SUMMARY:1945: Doctors at the Oak Ridge army hospital injected Ebb Cade\,
  an injured construction worker\, with plutonium.
 DESCRIPTION:https://knoxlore.com/stories/ebb-cade/
 URL:https://knoxlore.com/stories/ebb-cade/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-12-2015-greek-knoxville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240412
+RRULE:FREQ=YEARLY
+SUMMARY:2015: Fire destroyed the inside of St. George Greek Orthodox Chur
+ ch on Orthodox Easter.
+DESCRIPTION:https://knoxlore.com/stories/greek-knoxville/
+URL:https://knoxlore.com/stories/greek-knoxville/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1558,6 +1624,17 @@ URL:https://knoxlore.com/stories/horace-maynard/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-22-1930-st-marys-hospital@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240422
+RRULE:FREQ=YEARLY
+SUMMARY:1930: St. Mary's Memorial Hospital was dedicated and took in its 
+ first patient\, a six-year-old girl.
+DESCRIPTION:https://knoxlore.com/stories/st-marys-hospital/
+URL:https://knoxlore.com/stories/st-marys-hospital/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-22-1970-jane-jacobs-earth-day-1970@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240422
@@ -1566,6 +1643,16 @@ SUMMARY:1970: Urban writer Jane Jacobs visited the University of Tennesse
  e for Knoxville's first Earth Day.
 DESCRIPTION:https://knoxlore.com/stories/jane-jacobs-earth-day-1970/
 URL:https://knoxlore.com/stories/jane-jacobs-earth-day-1970/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-22-2015-love-kitchen@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240422
+RRULE:FREQ=YEARLY
+SUMMARY:2015: Ellen Turner\, co-founder of the Love Kitchen\, died at 87.
+DESCRIPTION:https://knoxlore.com/stories/love-kitchen/
+URL:https://knoxlore.com/stories/love-kitchen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1817,6 +1904,17 @@ SUMMARY:1944: The Birmingham Black Barons played the St. Louis Stars unde
  r the lights at Caswell Park.
 DESCRIPTION:https://knoxlore.com/stories/negro-leagues-caswell-park/
 URL:https://knoxlore.com/stories/negro-leagues-caswell-park/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-11-1964-goss-v-board-of-education@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240511
+RRULE:FREQ=YEARLY
+SUMMARY:1964: The Knoxville school board adopted a plan to end segregatio
+ n in every grade that September.
+DESCRIPTION:https://knoxlore.com/stories/goss-v-board-of-education/
+URL:https://knoxlore.com/stories/goss-v-board-of-education/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2072,6 +2170,17 @@ URL:https://knoxlore.com/stories/rockwood-harriman-christian-churches/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:06-03-1963-goss-v-board-of-education@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240603
+RRULE:FREQ=YEARLY
+SUMMARY:1963: The Supreme Court struck down the race-based transfers in K
+ noxville's school desegregation plan.
+DESCRIPTION:https://knoxlore.com/stories/goss-v-board-of-education/
+URL:https://knoxlore.com/stories/goss-v-board-of-education/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:06-03-2020-johnny-majors@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240603
@@ -2156,6 +2265,17 @@ SUMMARY:1999: Karl Z. Morgan\, the Oak Ridge radiation safety scientist w
  ho became a critic of nuclear power\, died.
 DESCRIPTION:https://knoxlore.com/stories/karl-z-morgan/
 URL:https://knoxlore.com/stories/karl-z-morgan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-08-2019-greek-knoxville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240608
+RRULE:FREQ=YEARLY
+SUMMARY:2019: St. George Greek Orthodox Church on Kingston Pike reopened 
+ four years after its fire.
+DESCRIPTION:https://knoxlore.com/stories/greek-knoxville/
+URL:https://knoxlore.com/stories/greek-knoxville/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2740,6 +2860,17 @@ URL:https://knoxlore.com/stories/sit-ins/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:07-18-1973-goss-v-board-of-education@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240718
+RRULE:FREQ=YEARLY
+SUMMARY:1973: The full Sixth Circuit affirmed the ruling for the Knoxvill
+ e school board after more than 13 years of litigation.
+DESCRIPTION:https://knoxlore.com/stories/goss-v-board-of-education/
+URL:https://knoxlore.com/stories/goss-v-board-of-education/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-19-1954-maryville-six@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240719
@@ -2902,6 +3033,17 @@ SUMMARY:2012: Three protesters cut through the fences at Y-12 and reached
   the building that stores highly enriched uranium.
 DESCRIPTION:https://knoxlore.com/stories/y-12-break-in/
 URL:https://knoxlore.com/stories/y-12-break-in/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07-28-2015-boomsday@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240728
+RRULE:FREQ=YEARLY
+SUMMARY:2015: Visit Knoxville announced that the coming Boomsday\, the ci
+ ty's Labor Day fireworks\, would be the last.
+DESCRIPTION:https://knoxlore.com/stories/boomsday/
+URL:https://knoxlore.com/stories/boomsday/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3248,6 +3390,17 @@ URL:https://knoxlore.com/stories/jail-riot-1921/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:08-19-1960-goss-v-board-of-education@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240819
+RRULE:FREQ=YEARLY
+SUMMARY:1960: Judge Robert L. Taylor approved a plan to desegregate Knoxv
+ ille's schools one grade a year\, starting with the first grade.
+DESCRIPTION:https://knoxlore.com/stories/goss-v-board-of-education/
+URL:https://knoxlore.com/stories/goss-v-board-of-education/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:08-21-1893-town-of-west-knoxville@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240821
@@ -3375,6 +3528,17 @@ SUMMARY:1814: Horace Maynard\, the Unionist congressman from Knoxville\,
  was born in Massachusetts.
 DESCRIPTION:https://knoxlore.com/stories/horace-maynard/
 URL:https://knoxlore.com/stories/horace-maynard/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:08-30-2014-boomsday@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240830
+RRULE:FREQ=YEARLY
+SUMMARY:2014: Boomsday moved to a Saturday to make way for a University o
+ f Tennessee football opener.
+DESCRIPTION:https://knoxlore.com/stories/boomsday/
+URL:https://knoxlore.com/stories/boomsday/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3507,6 +3671,17 @@ SUMMARY:1955: Eighty-five Black students from Scarboro entered Oak Ridge
  High School and Robertsville Junior High.
 DESCRIPTION:https://knoxlore.com/stories/oak-ridge-85/
 URL:https://knoxlore.com/stories/oak-ridge-85/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-06-2015-boomsday@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240906
+RRULE:FREQ=YEARLY
+SUMMARY:2015: Knoxville held its last Boomsday fireworks show on the Tenn
+ essee River.
+DESCRIPTION:https://knoxlore.com/stories/boomsday/
+URL:https://knoxlore.com/stories/boomsday/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4397,6 +4572,17 @@ URL:https://knoxlore.com/stories/alvin-weinberg/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-26-2018-st-marys-hospital@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241026
+RRULE:FREQ=YEARLY
+SUMMARY:2018: Tennova announced that the former St. Mary's Hospital would
+  close by the end of the year.
+DESCRIPTION:https://knoxlore.com/stories/st-marys-hospital/
+URL:https://knoxlore.com/stories/st-marys-hospital/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-27-1916-mcghee-house-masonic-temple@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241027
@@ -4723,6 +4909,17 @@ SUMMARY:1918: Thousands gathered under the Hope Clock on Gay Street to ch
  eer the end of World War I.
 DESCRIPTION:https://knoxlore.com/stories/armistice-day-knoxville/
 URL:https://knoxlore.com/stories/armistice-day-knoxville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11-12-1924-tennessee-school-for-the-deaf@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241112
+RRULE:FREQ=YEARLY
+SUMMARY:1924: The Tennessee School for the Deaf dedicated its new Island 
+ Home campus\, with Governor Austin Peay presiding.
+DESCRIPTION:https://knoxlore.com/stories/tennessee-school-for-the-deaf/
+URL:https://knoxlore.com/stories/tennessee-school-for-the-deaf/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5218,6 +5415,17 @@ URL:https://knoxlore.com/stories/george-went-hensley/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12-11-1959-goss-v-board-of-education@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241211
+RRULE:FREQ=YEARLY
+SUMMARY:1959: Seventeen Black students and their parents sued the Knoxvil
+ le Board of Education to end school segregation.
+DESCRIPTION:https://knoxlore.com/stories/goss-v-board-of-education/
+URL:https://knoxlore.com/stories/goss-v-board-of-education/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12-11-1990-i-75-fog-disaster@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241211
@@ -5405,6 +5613,16 @@ SUMMARY:1862: The Union army disbanded William Clift's Seventh East Tenne
 DESCRIPTION:https://knoxlore.com/stories/william-clift-seventh-east-tenne
  ssee/
 URL:https://knoxlore.com/stories/william-clift-seventh-east-tennessee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-28-2018-st-marys-hospital@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241228
+RRULE:FREQ=YEARLY
+SUMMARY:2018: The former St. Mary's Hospital closed after 88 years.
+DESCRIPTION:https://knoxlore.com/stories/st-marys-hospital/
+URL:https://knoxlore.com/stories/st-marys-hospital/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
