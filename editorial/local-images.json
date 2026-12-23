@@ -3373,7 +3373,14 @@
     "source": "https://www.loc.gov/item/sanborn08331_003/",
     "remote": "https://tile.loc.gov/storage-services/master/gmd/gmd396m/g3964m/g3964km/g3964km_g083311903/08331_1903-0000.tif",
     "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311903:08331_1903-0000/full/pct:25/0/default.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/sanborn.webp",
+      "width": 1600,
+      "height": 1929,
+      "bytes": 579908,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "kay-ice-cream": {
     "path": "/assets/photos/kay-ice-cream.webp",
@@ -3399,7 +3406,14 @@
     "source": "https://www.loc.gov/item/2017877282/",
     "remote": "https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00600/8e00620v.jpg",
     "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/fsa/8e00000/8e00600/8e00620v.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/norris-freeway.webp",
+      "width": 1024,
+      "height": 820,
+      "bytes": 163736,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "roaring-fork": {
     "path": "/assets/photos/roaring-fork.webp",
@@ -3549,7 +3563,14 @@
     "source": "https://www.loc.gov/item/2011632237/",
     "remote": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:14000:14043/full/pct:100/0/default.jpg",
     "thumbnail": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:14000:14043/full/pct:25/0/default.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/old-city-saloon-era.webp",
+      "width": 1600,
+      "height": 1247,
+      "bytes": 219508,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "jesse-owens-bandleader": {
     "path": "/assets/photos/jesse-owens-bandleader.webp",
@@ -4620,7 +4641,14 @@
         "bytes": 76554,
         "modifications": "Downscaled from the 819px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/tennessee-marble-national-gallery-grand-central.webp",
+      "width": 1024,
+      "height": 812,
+      "bytes": 173048,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "capital": {
     "path": "/assets/photos/capital.webp",
@@ -4744,7 +4772,14 @@
         "bytes": 101274,
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/tipton-oliver-place.webp",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 562928,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "elijah-oliver-place": {
     "path": "/assets/photos/elijah-oliver-place.webp",
@@ -4766,7 +4801,14 @@
         "bytes": 105890,
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/elijah-oliver-place.webp",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 592900,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "carter-shields-cabin": {
     "path": "/assets/photos/carter-shields-cabin.webp",
@@ -4868,7 +4910,14 @@
         "bytes": 95900,
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/last-buildings-sugarlands-greenbrier.webp",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 599488,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "knoxville-suffrage-delegation-1920": {
     "path": "/assets/photos/knoxville-suffrage-delegation-1920.webp",
@@ -4890,7 +4939,14 @@
         "bytes": 40486,
         "modifications": "Downscaled from the 1010px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/knoxville-suffrage-delegation-1920.webp",
+      "width": 1600,
+      "height": 2195,
+      "bytes": 221220,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "leonidas-houk": {
     "path": "/assets/photos/leonidas-houk.webp",
@@ -4912,7 +4968,14 @@
         "bytes": 63760,
         "modifications": "Downscaled from the 712px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/leonidas-houk.webp",
+      "width": 819,
+      "height": 1024,
+      "bytes": 98170,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "civil-war-knoxville-economy": {
     "path": "/assets/photos/civil-war-knoxville-economy.webp",
@@ -5022,7 +5085,14 @@
         "bytes": 77240,
         "modifications": "Downscaled from the 758px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/railroads.webp",
+      "width": 1024,
+      "height": 823,
+      "bytes": 204838,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "knoxville-rosies": {
     "path": "/assets/photos/knoxville-rosies.webp",
@@ -5088,7 +5158,14 @@
         "bytes": 70526,
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/postwar-knoxville-1865-1870.webp",
+      "width": 1600,
+      "height": 1279,
+      "bytes": 483918,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "knoxville-boosters-1887": {
     "path": "/assets/photos/knoxville-boosters-1887.webp",
@@ -5256,7 +5333,14 @@
         "bytes": 80996,
         "modifications": "Downscaled from the 850px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/norris.webp",
+      "width": 1024,
+      "height": 809,
+      "bytes": 220712,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "sultana-monument": {
     "path": "/assets/photos/sultana-monument.webp",
@@ -5278,7 +5362,14 @@
         "bytes": 36952,
         "modifications": "Downscaled from the 747px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/sultana-monument.webp",
+      "width": 1024,
+      "height": 638,
+      "bytes": 115430,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "jane-jacobs-earth-day-1970": {
     "path": "/assets/photos/jane-jacobs-earth-day-1970.webp",
@@ -5329,7 +5420,14 @@
         "bytes": 88510,
         "modifications": "Downscaled from the 667px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/thomas-hughes-knoxville-1880.webp",
+      "width": 824,
+      "height": 1024,
+      "bytes": 123438,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "bristol-sessions-1927": {
     "path": "/assets/photos/bristol-sessions-1927.webp",
@@ -6638,7 +6736,14 @@
         "bytes": 41006,
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "full": {
+      "path": "/assets/photos/full/lone-tree-saloon.webp",
+      "width": 1600,
+      "height": 1247,
+      "bytes": 207886,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "mcclung-company": {
     "path": "/assets/photos/mcclung-company.webp",
@@ -7582,7 +7687,14 @@
     "source": "https://npgallery.nps.gov/AssetDetail/3a34c6ea-1dd8-b71c-0702-a7311b6a0df5",
     "remote": "https://npgallery.nps.gov/GetAsset/3a34c6ea-1dd8-b71c-0702-a7311b6a0df5/original",
     "thumbnail": "https://npgallery.nps.gov/GetAsset/3a34c6ea-1dd8-b71c-0702-a7311b6a0df5/proxyhires",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/no-business-creek.webp",
+      "width": 1600,
+      "height": 1081,
+      "bytes": 489332,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "hensley-settlement": {
     "path": "/assets/photos/hensley-settlement.webp",
@@ -7654,7 +7766,14 @@
     "source": "https://www.loc.gov/item/tn0112/",
     "remote": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0100/tn0112/photos/153954pv.jpg",
     "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0100/tn0112/photos/153954pv.jpg",
-    "modifications": "Cropped to match the paired view, resized and encoded as WebP; no historical content added."
+    "modifications": "Cropped to match the paired view, resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/roane-courthouse-habs.webp",
+      "width": 1024,
+      "height": 740,
+      "bytes": 107802,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "roane-courthouse-2021": {
     "path": "/assets/photos/roane-courthouse-2021.webp",
@@ -7667,7 +7786,14 @@
     "source": "https://www.loc.gov/item/2021756728/",
     "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68500/68507v.jpg",
     "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68500/68507v.jpg",
-    "modifications": "Cropped to match the paired view, resized and encoded as WebP; no historical content added."
+    "modifications": "Cropped to match the paired view, resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/roane-courthouse-2021.webp",
+      "width": 1024,
+      "height": 700,
+      "bytes": 254572,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "welcome-home-parades-1919": {
     "path": "/assets/photos/welcome-home-parades-1919.webp",
@@ -7680,7 +7806,14 @@
     "source": "https://www.loc.gov/item/2017675102/",
     "remote": "https://tile.loc.gov/storage-services/master/pnp/anrc/09300/09325u.tif",
     "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/anrc/09300/09325v.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/welcome-home-parades-1919.webp",
+      "width": 1600,
+      "height": 1157,
+      "bytes": 132076,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "maggie-lattimore": {
     "path": "/assets/photos/maggie-lattimore.webp",
