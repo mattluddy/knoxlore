@@ -2,6 +2,18 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-23 (part 3) — 80 stories retold, 47 more stories with photos (Claude, cloud session)
+
+**Done**
+- 80 report-style stories retold as plain stories, and about 110 summaries rewritten. List in `docs/overnight/EDITORIAL_NOTES.md`.
+- 24 new photos (21 National Park Service, 3 Library of Congress) and 23 archive reuses.
+- Source links checked by request (still running when this was written). Four dead so far, listed in `docs/overnight/EDITORIAL_NOTES.md`.
+
+**Verified (actually run)**
+- build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.
+- Every changed story page opened in Chromium at 390px and 1200px: no broken images, no sideways scrolling.
+- Not tested: Safari, Firefox, a screen reader.
+
 ## 2026-12-23 (part 2) — 65 more photos (Claude, cloud session)
 
 **Done**

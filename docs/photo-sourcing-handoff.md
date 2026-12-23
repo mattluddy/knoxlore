@@ -17,6 +17,10 @@ Stopped early at Matt's request. This lists what was added, where we searched, a
 
 - The new stories about famous visitors are the easiest next targets: search loc.gov/photos by name and check each item's rights line.
 
+### Third round, same day
+- 21 National Park Service photos, 3 Library of Congress portraits and 23 archive photos reused, for stories that had none.
+- New source: NPGallery (npgallery.nps.gov). `api/search?unit=GRSM&PageSize=500&page=N` lists a park's items; the `q=` argument is ignored, so filter the list yourself. Download with `GetAsset/<id>`. Check each item's rights line. Titles can be wrong: the file called "Scarborough School" shows women in a line at a shop, and was not used.
+
 ### Found, not imported yet
 - Commons, under 960px wide (each needs a 600-second wait, and most were still refused after it): Oldmillpf2.jpg (pigeon-forge-old-mill), Daugherty Furniture Building on Main Street.jpg, Sam-houston-school-maryville.jpg, Gideon Blackburn (1884), Fulton-company-sylphon-ad-1919.jpg, 1930 advertisement for Stokely Vegetables.png (check rights), John Noble Wilford 1955.jpg, Copeland-store-scarboro-tn1.jpg, Nathan-dougherty-tennessee-1909.png.
 - Library of Congress, no known restrictions: the rest of the Bubley bus trip (2017862243, 2017862273, 2017862241, 2017862267, 2017862279). No story about the bus station yet.

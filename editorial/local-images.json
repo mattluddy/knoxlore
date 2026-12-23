@@ -12868,5 +12868,926 @@
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Roxy-theater-knoxville-1941-tn1.jpg/960px-Roxy-theater-knoxville-1941-tn1.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added.",
     "reuse_of": "roxy"
+  },
+  "agee-knoxville-high-jenkinsville": {
+    "path": "/assets/photos/knoxville-high-school.webp",
+    "width": 960,
+    "height": 442,
+    "bytes": 87370,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville-high-school-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/61/Knoxville-high-school-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Knoxville-high-school-tn1.jpg/960px-Knoxville-high-school-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-high-school-640.webp",
+        "width": 640,
+        "height": 295,
+        "bytes": 37158,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "knoxville-high-school"
+  },
+  "voice-from-the-grave-1856": {
+    "path": "/assets/photos/hugh-white.webp",
+    "width": 381,
+    "height": 453,
+    "bytes": 16734,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Emanuel Leutze",
+    "source": "https://commons.wikimedia.org/wiki/File:Hugh-lawson-white-leutze1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/09/Hugh-lawson-white-leutze1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/09/Hugh-lawson-white-leutze1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "hugh-white"
+  },
+  "dolly-parton-statue-sevierville": {
+    "path": "/assets/photos/dolly-parton-knoxville.webp",
+    "width": 1024,
+    "height": 852,
+    "bytes": 218418,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2021756536/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68315v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68315v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/dolly-parton-knoxville-640.webp",
+        "width": 640,
+        "height": 532,
+        "bytes": 81414,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "dolly-parton-knoxville"
+  },
+  "fourth-of-july-1902": {
+    "path": "/assets/photos/chilhowee.webp",
+    "width": 921,
+    "height": 731,
+    "bytes": 286496,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://commons.wikimedia.org/wiki/File:Chilhowee-park-knoxville-1915-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/86/Chilhowee-park-knoxville-1915-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/86/Chilhowee-park-knoxville-1915-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "chilhowee"
+  },
+  "gay-street-three-in-the-morning-1901": {
+    "path": "/assets/photos/knoxville-downtown-goes-vertical.webp",
+    "width": 953,
+    "height": 745,
+    "bytes": 113994,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co., publisher",
+    "source": "https://www.loc.gov/item/2016811014/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19719v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19719v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-downtown-goes-vertical-640.webp",
+        "width": 640,
+        "height": 500,
+        "bytes": 50340,
+        "modifications": "Downscaled from the 953px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "knoxville-downtown-goes-vertical"
+  },
+  "great-flood-1867": {
+    "path": "/assets/photos/civil-war-knoxville-economy.webp",
+    "width": 953,
+    "height": 675,
+    "bytes": 85064,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Unknown",
+    "source": "https://www.loc.gov/item/2014646024/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/35000/35074v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/35000/35074v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/civil-war-knoxville-economy-640.webp",
+        "width": 640,
+        "height": 453,
+        "bytes": 37320,
+        "modifications": "Downscaled from the 953px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "civil-war-knoxville-economy"
+  },
+  "holbrook-college-ghost-1902": {
+    "path": "/assets/photos/fountain-city.webp",
+    "width": 915,
+    "height": 695,
+    "bytes": 233832,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Detroit Publishing Company",
+    "source": "https://commons.wikimedia.org/wiki/File:Fountain-city-spring-and-hotel-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/97/Fountain-city-spring-and-hotel-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/97/Fountain-city-spring-and-hotel-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "fountain-city"
+  },
+  "odette-keun-knoxville-1937": {
+    "path": "/assets/photos/street-name-etymology.webp",
+    "width": 1280,
+    "height": 828,
+    "bytes": 258510,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d029x",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d029x",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d030p/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d030p/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/street-name-etymology-640.webp",
+        "width": 640,
+        "height": 414,
+        "bytes": 55684,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "street-name-etymology"
+  },
+  "elvis-market-square": {
+    "path": "/assets/photos/market1941.webp",
+    "width": 494,
+    "height": 514,
+    "bytes": 34800,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Barbara Wright",
+    "source": "https://commons.wikimedia.org/wiki/File:Market-house-knoxville-1941-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Market-house-knoxville-1941-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Market-house-knoxville-1941-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "market1941"
+  },
+  "market-square-bell": {
+    "path": "/assets/photos/market1941.webp",
+    "width": 494,
+    "height": 514,
+    "bytes": 34800,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Barbara Wright",
+    "source": "https://commons.wikimedia.org/wiki/File:Market-house-knoxville-1941-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Market-house-knoxville-1941-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Market-house-knoxville-1941-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "market1941"
+  },
+  "francis-baker-market-square-1892": {
+    "path": "/assets/photos/market1889.webp",
+    "width": 800,
+    "height": 518,
+    "bytes": 40392,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown photographer",
+    "source": "https://commons.wikimedia.org/wiki/File:Market-square-1889-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/98/Market-square-1889-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/98/Market-square-1889-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "market1889"
+  },
+  "gay-street-meteor-1860": {
+    "path": "/assets/photos/streetcars.webp",
+    "width": 960,
+    "height": 600,
+    "bytes": 131778,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Attributed to Theodore M. Schleier",
+    "source": "https://commons.wikimedia.org/wiki/File:Gay-street-knoxville-tn-1869.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/11/Gay-street-knoxville-tn-1869.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gay-street-knoxville-tn-1869.jpg/960px-Gay-street-knoxville-tn-1869.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "streetcars"
+  },
+  "oak-ridge-85": {
+    "path": "/assets/photos/v10-photo-098.webp",
+    "width": 960,
+    "height": 751,
+    "bytes": 172990,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "doe-oakridge",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_of_Oak_Ridge_High_School_1947_(23165018362).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Aerial_of_Oak_Ridge_High_School_1947_%2823165018362%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Aerial_of_Oak_Ridge_High_School_1947_%2823165018362%29.jpg/960px-Aerial_of_Oak_Ridge_High_School_1947_%2823165018362%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "v10-photo-098"
+  },
+  "lee-sellers-gay-street-bridge-1885": {
+    "path": "/assets/photos/gay-bridge.webp",
+    "width": 521,
+    "height": 349,
+    "bytes": 52096,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "H. Wellge (drawing); Beck & Pauli (lithograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:Old-gay-street-bridge-1886-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Old-gay-street-bridge-1886-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Old-gay-street-bridge-1886-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "gay-bridge"
+  },
+  "skeleton-swindoll-wall-avenue-1904": {
+    "path": "/assets/photos/wall-avenue.webp",
+    "width": 766,
+    "height": 891,
+    "bytes": 104702,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co., publisher",
+    "source": "https://www.loc.gov/item/2016815236/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23500/4a23529v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23500/4a23529v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/wall-avenue-640.webp",
+        "width": 640,
+        "height": 744,
+        "bytes": 69860,
+        "modifications": "Downscaled from the 766px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "wall-avenue"
+  },
+  "north-shore-road": {
+    "path": "/assets/photos/fontana-dam.webp",
+    "width": 960,
+    "height": 556,
+    "bytes": 162210,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Acroterion",
+    "source": "https://commons.wikimedia.org/wiki/File:Fontana_Dam_NC1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Fontana_Dam_NC1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Fontana_Dam_NC1.jpg/960px-Fontana_Dam_NC1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "fontana-dam"
+  },
+  "old-bean-station": {
+    "path": "/assets/photos/cherokee-dam.webp",
+    "width": 960,
+    "height": 724,
+    "bytes": 185150,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AppalachianCentrist",
+    "source": "https://commons.wikimedia.org/wiki/File:Cherokeedam-tn-2018.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Cherokeedam-tn-2018.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Cherokeedam-tn-2018.jpg/960px-Cherokeedam-tn-2018.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "cherokee-dam"
+  },
+  "rhea-springs": {
+    "path": "/assets/photos/watts-bar-dam.webp",
+    "width": 960,
+    "height": 638,
+    "bytes": 146094,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "TVA Web Team",
+    "source": "https://commons.wikimedia.org/wiki/File:Watts_Bar_Dam_(9258202492).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Watts_Bar_Dam_%289258202492%29.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Watts_Bar_Dam_%289258202492%29.jpg/960px-Watts_Bar_Dam_%289258202492%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "watts-bar-dam"
+  },
+  "james-brown-arrest-knoxville-1972": {
+    "path": "/assets/photos/civic-coliseum.webp",
+    "width": 1267,
+    "height": 951,
+    "bytes": 169128,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Walker Kinsler",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville_Civic_Coliseum.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/64/Knoxville_Civic_Coliseum.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/64/Knoxville_Civic_Coliseum.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/civic-coliseum-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 45734,
+        "modifications": "Downscaled from the 1267px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "civic-coliseum"
+  },
+  "edward-maynard-grand-turk": {
+    "path": "/assets/photos/old-gray.webp",
+    "width": 960,
+    "height": 519,
+    "bytes": 156976,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Old-gray-cemetery-roadway-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/31/Old-gray-cemetery-roadway-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Old-gray-cemetery-roadway-tn1.jpg/960px-Old-gray-cemetery-roadway-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "old-gray"
+  },
+  "thunder-road-kingston-pike": {
+    "path": "/assets/photos/bearden.webp",
+    "width": 1280,
+    "height": 813,
+    "bytes": 271084,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d055j",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d055j",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d056t/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d056t/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bearden-640.webp",
+        "width": 640,
+        "height": 406,
+        "bytes": 49336,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "bearden"
+  },
+  "william-swan-umbrella": {
+    "path": "/assets/photos/market1889.webp",
+    "width": 800,
+    "height": 518,
+    "bytes": 40392,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown photographer",
+    "source": "https://commons.wikimedia.org/wiki/File:Market-square-1889-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/98/Market-square-1889-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/98/Market-square-1889-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "market1889"
+  },
+  "walk-in-the-spring-rain": {
+    "path": "/assets/photos/cades-cove.webp",
+    "width": 638,
+    "height": 478,
+    "bytes": 86476,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Johnolivercabin2.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Johnolivercabin2.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Johnolivercabin2.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "cades-cove"
+  },
+  "emancipation-day": {
+    "path": "/assets/photos/emancipation-day.webp",
+    "width": 666,
+    "height": 999,
+    "bytes": 79452,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/36642a7a-1dd8-b71c-07a9-97739f798604",
+    "remote": "https://npgallery.nps.gov/GetAsset/36642a7a-1dd8-b71c-07a9-97739f798604",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/36642a7a-1dd8-b71c-07a9-97739f798604",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "elk-return": {
+    "path": "/assets/photos/elk-return.webp",
+    "width": 1024,
+    "height": 682,
+    "bytes": 47914,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/3e3d8f05-cb47-4544-b1ec-2b9bb3827c0f",
+    "remote": "https://npgallery.nps.gov/GetAsset/3e3d8f05-cb47-4544-b1ec-2b9bb3827c0f",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/3e3d8f05-cb47-4544-b1ec-2b9bb3827c0f",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/elk-return-640.webp",
+        "width": 640,
+        "height": 426,
+        "bytes": 22730,
+        "modifications": "Downscaled from the 1024px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "twin-creeks-voorheis-estate": {
+    "path": "/assets/photos/twin-creeks-voorheis-estate.webp",
+    "width": 1280,
+    "height": 844,
+    "bytes": 327038,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/0bd3c42f-c934-4bc3-8f4f-c81e7d0f9368",
+    "remote": "https://npgallery.nps.gov/GetAsset/0bd3c42f-c934-4bc3-8f4f-c81e7d0f9368",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/0bd3c42f-c934-4bc3-8f4f-c81e7d0f9368",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/twin-creeks-voorheis-estate-640.webp",
+        "width": 640,
+        "height": 422,
+        "bytes": 90092,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/twin-creeks-voorheis-estate.webp",
+      "width": 1600,
+      "height": 1056,
+      "bytes": 658486,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "twin-creeks-apple-barn": {
+    "path": "/assets/photos/twin-creeks-apple-barn.webp",
+    "width": 1280,
+    "height": 858,
+    "bytes": 277568,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/14a609f1-dae2-4b26-994f-bb492f3cc518",
+    "remote": "https://npgallery.nps.gov/GetAsset/14a609f1-dae2-4b26-994f-bb492f3cc518",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/14a609f1-dae2-4b26-994f-bb492f3cc518",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/twin-creeks-apple-barn-640.webp",
+        "width": 640,
+        "height": 429,
+        "bytes": 55156,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/twin-creeks-apple-barn.webp",
+      "width": 1600,
+      "height": 1073,
+      "bytes": 494632,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "jim-thompson-photographer": {
+    "path": "/assets/photos/jim-thompson-photographer.webp",
+    "width": 648,
+    "height": 359,
+    "bytes": 16452,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/bc582eb1-1dd8-b71c-07d6-012b616889fd",
+    "remote": "https://npgallery.nps.gov/GetAsset/bc582eb1-1dd8-b71c-07d6-012b616889fd",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/bc582eb1-1dd8-b71c-07d6-012b616889fd",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "laura-thornborough": {
+    "path": "/assets/photos/laura-thornborough.webp",
+    "width": 647,
+    "height": 820,
+    "bytes": 115476,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Laura Thornburgh",
+    "source": "https://npgallery.nps.gov/AssetDetail/bcab7b49-1dd8-b71c-076a-9f07f8d131c0",
+    "remote": "https://npgallery.nps.gov/GetAsset/bcab7b49-1dd8-b71c-076a-9f07f8d131c0",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/bcab7b49-1dd8-b71c-076a-9f07f8d131c0",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "tremont": {
+    "path": "/assets/photos/tremont.webp",
+    "width": 842,
+    "height": 1250,
+    "bytes": 64514,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Willis King",
+    "source": "https://npgallery.nps.gov/AssetDetail/b2c53ae8-91fa-40fe-83fd-34900b14ef7b",
+    "remote": "https://npgallery.nps.gov/GetAsset/b2c53ae8-91fa-40fe-83fd-34900b14ef7b",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/b2c53ae8-91fa-40fe-83fd-34900b14ef7b",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tremont-640.webp",
+        "width": 640,
+        "height": 950,
+        "bytes": 41454,
+        "modifications": "Downscaled from the 842px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lost-in-the-smokies": {
+    "path": "/assets/photos/lost-in-the-smokies.webp",
+    "width": 1280,
+    "height": 739,
+    "bytes": 28588,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Willis King",
+    "source": "https://npgallery.nps.gov/AssetDetail/eee23ea9-f7ae-466c-a058-f8e521121e14",
+    "remote": "https://npgallery.nps.gov/GetAsset/eee23ea9-f7ae-466c-a058-f8e521121e14",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/eee23ea9-f7ae-466c-a058-f8e521121e14",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lost-in-the-smokies-640.webp",
+        "width": 640,
+        "height": 370,
+        "bytes": 9886,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "russell-gregory": {
+    "path": "/assets/photos/russell-gregory.webp",
+    "width": 1125,
+    "height": 696,
+    "bytes": 31014,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Willis King",
+    "source": "https://npgallery.nps.gov/AssetDetail/9a3a8ee4-8b8f-4a7f-8337-3c4df50d4653",
+    "remote": "https://npgallery.nps.gov/GetAsset/9a3a8ee4-8b8f-4a7f-8337-3c4df50d4653",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/9a3a8ee4-8b8f-4a7f-8337-3c4df50d4653",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/russell-gregory-640.webp",
+        "width": 640,
+        "height": 396,
+        "bytes": 11834,
+        "modifications": "Downscaled from the 1125px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "american-chestnut-smokies": {
+    "path": "/assets/photos/american-chestnut-smokies.webp",
+    "width": 1280,
+    "height": 867,
+    "bytes": 102574,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Willis King",
+    "source": "https://npgallery.nps.gov/AssetDetail/705aef97-0144-45f0-a0d3-fae2247073a3",
+    "remote": "https://npgallery.nps.gov/GetAsset/705aef97-0144-45f0-a0d3-fae2247073a3",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/705aef97-0144-45f0-a0d3-fae2247073a3",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/american-chestnut-smokies-640.webp",
+        "width": 640,
+        "height": 434,
+        "bytes": 42220,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/american-chestnut-smokies.webp",
+      "width": 1600,
+      "height": 1084,
+      "bytes": 144302,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "ccc-great-smokies": {
+    "path": "/assets/photos/ccc-great-smokies.webp",
+    "width": 1000,
+    "height": 662,
+    "bytes": 65952,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/c29e16a7-1dd8-b71c-075f-2a68016d679d",
+    "remote": "https://npgallery.nps.gov/GetAsset/c29e16a7-1dd8-b71c-075f-2a68016d679d",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/c29e16a7-1dd8-b71c-075f-2a68016d679d",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ccc-great-smokies-640.webp",
+        "width": 640,
+        "height": 424,
+        "bytes": 35656,
+        "modifications": "Downscaled from the 1000px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ccc-stone-masons": {
+    "path": "/assets/photos/ccc-stone-masons.webp",
+    "width": 999,
+    "height": 680,
+    "bytes": 87806,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/c38864c7-1dd8-b71c-07b5-aacc8cc6233c",
+    "remote": "https://npgallery.nps.gov/GetAsset/c38864c7-1dd8-b71c-07b5-aacc8cc6233c",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/c38864c7-1dd8-b71c-07b5-aacc8cc6233c",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ccc-stone-masons-640.webp",
+        "width": 640,
+        "height": 436,
+        "bytes": 48516,
+        "modifications": "Downscaled from the 999px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "oscar-blevins-farmstead": {
+    "path": "/assets/photos/oscar-blevins-farmstead.webp",
+    "width": 999,
+    "height": 659,
+    "bytes": 104138,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/3c22b782-1dd8-b71c-07a6-c41ab5d9fa63",
+    "remote": "https://npgallery.nps.gov/GetAsset/3c22b782-1dd8-b71c-07a6-c41ab5d9fa63",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/3c22b782-1dd8-b71c-07a6-c41ab5d9fa63",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/oscar-blevins-farmstead-640.webp",
+        "width": 640,
+        "height": 422,
+        "bytes": 47800,
+        "modifications": "Downscaled from the 999px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "oscar-blevins-barn": {
+    "path": "/assets/photos/oscar-blevins-barn.webp",
+    "width": 1000,
+    "height": 664,
+    "bytes": 98608,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/3c3596bc-1dd8-b71c-0719-d0fd08f38689",
+    "remote": "https://npgallery.nps.gov/GetAsset/3c3596bc-1dd8-b71c-0719-d0fd08f38689",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/3c3596bc-1dd8-b71c-0719-d0fd08f38689",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/oscar-blevins-barn-640.webp",
+        "width": 640,
+        "height": 425,
+        "bytes": 50450,
+        "modifications": "Downscaled from the 1000px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lora-blevins-farmstead": {
+    "path": "/assets/photos/lora-blevins-farmstead.webp",
+    "width": 1000,
+    "height": 668,
+    "bytes": 74536,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/3c29f4db-1dd8-b71c-0750-4e94ee32edc9",
+    "remote": "https://npgallery.nps.gov/GetAsset/3c29f4db-1dd8-b71c-0750-4e94ee32edc9",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/3c29f4db-1dd8-b71c-0750-4e94ee32edc9",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lora-blevins-farmstead-640.webp",
+        "width": 640,
+        "height": 428,
+        "bytes": 40674,
+        "modifications": "Downscaled from the 1000px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "friendship-bell": {
+    "path": "/assets/photos/friendship-bell.webp",
+    "width": 1280,
+    "height": 845,
+    "bytes": 183764,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/dcd3ef97-beac-4067-abc8-5dadf31381e2",
+    "remote": "https://npgallery.nps.gov/GetAsset/dcd3ef97-beac-4067-abc8-5dadf31381e2",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/dcd3ef97-beac-4067-abc8-5dadf31381e2",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/friendship-bell-640.webp",
+        "width": 640,
+        "height": 423,
+        "bytes": 47536,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/friendship-bell.webp",
+      "width": 1600,
+      "height": 1057,
+      "bytes": 296974,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "woodland-scarboro-historic-district": {
+    "path": "/assets/photos/woodland-scarboro-historic-district.webp",
+    "width": 1280,
+    "height": 1022,
+    "bytes": 106438,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/cb75a416-82f7-48ec-97ed-d90079419c80",
+    "remote": "https://npgallery.nps.gov/GetAsset/cb75a416-82f7-48ec-97ed-d90079419c80",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/cb75a416-82f7-48ec-97ed-d90079419c80",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/woodland-scarboro-historic-district-640.webp",
+        "width": 640,
+        "height": 511,
+        "bytes": 36652,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/woodland-scarboro-historic-district.webp",
+      "width": 1600,
+      "height": 1277,
+      "bytes": 155424,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "treasury-silver": {
+    "path": "/assets/photos/treasury-silver.webp",
+    "width": 1103,
+    "height": 1127,
+    "bytes": 159028,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/65d2b2bd-e05f-4ceb-8bcf-912a71245aaf",
+    "remote": "https://npgallery.nps.gov/GetAsset/65d2b2bd-e05f-4ceb-8bcf-912a71245aaf",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/65d2b2bd-e05f-4ceb-8bcf-912a71245aaf",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/treasury-silver-640.webp",
+        "width": 640,
+        "height": 654,
+        "bytes": 64100,
+        "modifications": "Downscaled from the 1103px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "black-history-upper-cumberland-plateau": {
+    "path": "/assets/photos/black-history-upper-cumberland-plateau.webp",
+    "width": 999,
+    "height": 702,
+    "bytes": 153242,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/39e8fcf9-1dd8-b71c-076d-28bb2ae1f67a",
+    "remote": "https://npgallery.nps.gov/GetAsset/39e8fcf9-1dd8-b71c-076d-28bb2ae1f67a",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/39e8fcf9-1dd8-b71c-076d-28bb2ae1f67a",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/black-history-upper-cumberland-plateau-640.webp",
+        "width": 640,
+        "height": 450,
+        "bytes": 63774,
+        "modifications": "Downscaled from the 999px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "little-river-steam-shovel": {
+    "path": "/assets/photos/little-river-steam-shovel.webp",
+    "width": 935,
+    "height": 551,
+    "bytes": 120168,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/bf57073e-1dd8-b71c-0702-4f4a8ca7cfd3",
+    "remote": "https://npgallery.nps.gov/GetAsset/bf57073e-1dd8-b71c-0702-4f4a8ca7cfd3",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/bf57073e-1dd8-b71c-0702-4f4a8ca7cfd3",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/little-river-steam-shovel-640.webp",
+        "width": 640,
+        "height": 377,
+        "bytes": 61186,
+        "modifications": "Downscaled from the 935px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "captured-still": {
+    "path": "/assets/photos/captured-still.webp",
+    "width": 1000,
+    "height": 692,
+    "bytes": 159154,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/efc9da9d-1dd8-b71c-07b3-d67bdad25d4b",
+    "remote": "https://npgallery.nps.gov/GetAsset/efc9da9d-1dd8-b71c-07b3-d67bdad25d4b",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/efc9da9d-1dd8-b71c-07b3-d67bdad25d4b",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/captured-still-640.webp",
+        "width": 640,
+        "height": 443,
+        "bytes": 75840,
+        "modifications": "Downscaled from the 1000px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "hemingway-telegram-1933": {
+    "path": "/assets/photos/hemingway-telegram-1933.webp",
+    "width": 497,
+    "height": 624,
+    "bytes": 47756,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Lloyd Arnold",
+    "source": "https://www.loc.gov/item/2002736785/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3a00000/3a02000/3a02800/3a02860r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3a00000/3a02000/3a02800/3a02860r.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "louis-armstrong-1957-bombing": {
+    "path": "/assets/photos/louis-armstrong-1957-bombing.webp",
+    "width": 755,
+    "height": 942,
+    "bytes": 47200,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Herman Hiller, New York World-Telegram and Sun",
+    "source": "https://www.loc.gov/item/97518323/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c18000/3c18700/3c18720v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3c10000/3c18000/3c18700/3c18720v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/louis-armstrong-1957-bombing-640.webp",
+        "width": 640,
+        "height": 799,
+        "bytes": 34802,
+        "modifications": "Downscaled from the 755px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "dorsey-brothers-deane-hill-1953": {
+    "path": "/assets/photos/dorsey-brothers-deane-hill-1953.webp",
+    "width": 1213,
+    "height": 1276,
+    "bytes": 109036,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "William P. Gottlieb",
+    "source": "https://www.loc.gov/item/2023867624/",
+    "remote": "https://tile.loc.gov/image-services/iiif/public:music:musgottlieb-02111:0001/full/pct:50.0/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/public:music:musgottlieb-02111:0001/full/pct:50.0/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/dorsey-brothers-deane-hill-1953-640.webp",
+        "width": 640,
+        "height": 673,
+        "bytes": 33424,
+        "modifications": "Downscaled from the 1213px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }

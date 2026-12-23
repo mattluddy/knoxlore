@@ -1,5 +1,26 @@
 # Editorial notes from the overnight research
 
+## Retold on December 23, 2026 (80 stories)
+
+These read like reports and were retold as plain stories from their own earlier text. No facts were added. Most are 20 to 50 percent shorter, so some detail was dropped; the earlier versions are in git at commit 696cb98e.
+
+alfred-anderson, alfred-mullett, aloha-oe-ceremony, armistice-day-knoxville, battle-of-island-flats-1776, bicentennial-park, big-south-fork-country-churches, bijou-second-balcony, black-history-upper-cumberland-plateau, board-of-aldermen-1816, bruce-wheeler, cable-mill, cades-cove-churches, carmichael-inn, carnival-negro-building, carter-shields-cabin, chapel-on-the-hill, charit-creek-lodge, church-street-methodist, crockett-birthplace-helene, dan-lawson-place, east-tennessee-bridge-burning-1861, east-tennessee-confederate-officers-1861, eldad-camp-greystone, elijah-oliver-place, estabrook-hall, ewing-gallery, fort-sanders-monuments, fouche-block, fountain-city, frontier-congregations, gem-theatre-vine, henry-stuart-letter-1776, henry-whitehead-place, hicks-family-ballad-singers, holy-ghost-church, howell-nurseries, john-litton-farmsteads, john-noble-wilford, johnsons-south-side-racetrack, julia-marcum, knoxville-confederate-exiles, knoxville-downtown-goes-vertical, knoxville-fifteen-reeves-roost, knoxville-high-school, knoxville-reds-1879, knoxville-rosies, lincoln-park-methodist-church, lone-tree-saloon, marshal-andy, marshal-carlos, morristown-college, mountain-view-morningside-renewal, mountain-view-school-fight, national-campground-greenback, neubert-springs, new-bethel, no-business-creek, oliver-perry-temple, owen-davis-ut, peyton-manning, quarry-case, rankin-restaurant, robinson-mill-loudon, scenic-drive-blows-ferry, shults-grove-methodist-church, siege-supply-boats-french-broad, splinter-hall-postwar-barracks, starr-family-cherokee, street-name-etymology, sultana-monument, tipton-oliver-place, town-of-west-knoxville, townsend-archaeological-sites, treaty-long-island-holston-1777, ut-land-grant-knoxville-college, ut-open-speaker-case, ut-volunteers-nickname, white-lily-factory, william-clift-seventh-east-tennessee
+
+- **harbisons-crossroads-gibbs**: its public summary was an internal working note. Replaced.
+- **quarry-case**: keeps only what the city's list says: the names, the year, and that it is unsolved.
+- **east-tennessee-bridge-burning-1861**: the Strawberry Plains guard is James Keelan in Whelan's thesis and Edward Keelan in Garrett's. Both given. The "no matches" account is Whelan's, from the Knoxville Register.
+- **siege-supply-boats-french-broad**: the wrong-map explanation is disputed, and the story says so.
+- About 110 flat summaries in topics.tsv were rewritten in the same way.
+
+## Dead source links found December 23, 2026
+
+These answer 404. The stories still rest on their other sources, but each needs a live copy of the same article.
+
+- colored-high-school: aol.com "legacy-austin-east-magnet-high"
+- womens-basketball-hof: aol.com "no-place-more-fitting-knoxville"
+- knoxville-girl: aol.com "knoxville-girl-murder-ballad-resonated"
+- strong-hall-ghost: news.utk.edu/2016/10/31/haunted-spots-ut/
+
 ## Sources that disagree (349)
 
 Both versions are given in the story unless noted.

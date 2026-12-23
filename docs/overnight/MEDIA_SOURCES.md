@@ -351,6 +351,30 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | Rachmaninoff's last recital, and the statue upstairs | Bain News Service | No known restrictions | https://www.loc.gov/item/2014714120/ |
 | General Santa Anna’s visit to Knoxville, 1876 | Unknown photographer | No known restrictions | https://www.loc.gov/item/2005683078/ |
 | Duke Ellington at the Senators Club, 1969 | William P. Gottlieb | Public domain | https://www.loc.gov/item/2023867643/ |
+| Emancipation Day and the Eighth of August | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/36642a7a-1dd8-b71c-07a9-97739f798604 |
+| How the elk came back to the Smokies | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/3e3d8f05-cb47-4544-b1ec-2b9bb3827c0f |
+| Twin Creeks: Louis Voorheis's estate near Gatlinburg | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/0bd3c42f-c934-4bc3-8f4f-c81e7d0f9368 |
+| Twin Creeks: Louis Voorheis's estate near Gatlinburg | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/14a609f1-dae2-4b26-994f-bb492f3cc518 |
+| Jim Thompson, the photographer who pictured the Smokies | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/bc582eb1-1dd8-b71c-07d6-012b616889fd |
+| Laura Thornborough, writer of the Smokies | Laura Thornburgh | Public domain | https://npgallery.nps.gov/AssetDetail/bcab7b49-1dd8-b71c-076a-9f07f8d131c0 |
+| Tremont, a lumber camp, then a scout camp, then a school | Willis King | Public domain | https://npgallery.nps.gov/AssetDetail/b2c53ae8-91fa-40fe-83fd-34900b14ef7b |
+| Lost in the Smokies: Dennis Martin and Trenny Gibson | Willis King | Public domain | https://npgallery.nps.gov/AssetDetail/eee23ea9-f7ae-466c-a058-f8e521121e14 |
+| Russell Gregory of Gregory Bald | Willis King | Public domain | https://npgallery.nps.gov/AssetDetail/9a3a8ee4-8b8f-4a7f-8337-3c4df50d4653 |
+| How the Smokies lost the American chestnut | Willis King | Public domain | https://npgallery.nps.gov/AssetDetail/705aef97-0144-45f0-a0d3-fae2247073a3 |
+| The Civilian Conservation Corps in the Smokies | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/c29e16a7-1dd8-b71c-075f-2a68016d679d |
+| The Civilian Conservation Corps in the Smokies | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/c38864c7-1dd8-b71c-07b5-aacc8cc6233c |
+| The Oscar Blevins Farmstead in Big South Fork | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/3c22b782-1dd8-b71c-07a6-c41ab5d9fa63 |
+| The Oscar Blevins Farmstead in Big South Fork | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/3c3596bc-1dd8-b71c-0719-d0fd08f38689 |
+| The Lora Blevins Farmstead in Big South Fork | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/3c29f4db-1dd8-b71c-0750-4e94ee32edc9 |
+| The Friendship Bell that Oak Ridge kept locked | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/dcd3ef97-beac-4067-abc8-5dadf31381e2 |
+| Woodland and Scarboro: Oak Ridge's first permanent neighborhoods | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/cb75a416-82f7-48ec-97ed-d90079419c80 |
+| The 14,700 tons of silver the Treasury lent to Oak Ridge | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/65d2b2bd-e05f-4ceb-8bcf-912a71245aaf |
+| Invisible people: Black history on the Upper Cumberland Plateau | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/39e8fcf9-1dd8-b71c-076d-28bb2ae1f67a |
+| The Little River Railroad and Townsend's lumber economy | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/bf57073e-1dd8-b71c-0702-4f4a8ca7cfd3 |
+| When moonshine went legal in East Tennessee | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/efc9da9d-1dd8-b71c-07b3-d67bdad25d4b |
+| Ernest Hemingway sends a telegram | Lloyd Arnold | No known restrictions | https://www.loc.gov/item/2002736785/ |
+| The night someone threw dynamite at Louis Armstrong’s concert | Herman Hiller, New York World-Telegram and Sun | No known restrictions | https://www.loc.gov/item/97518323/ |
+| The Dorsey Brothers make up at Deane Hill | William P. Gottlieb | Public domain | https://www.loc.gov/item/2023867624/ |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".
