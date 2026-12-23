@@ -43,3 +43,9 @@ George Masa's cause of death; who negotiated for Watauga; the death toll in 1919
 A script looked for about 1,500 quotations from the changed stories in their sources and in the texts read overnight. Those it missed among tonight's additions were then looked up by hand. Two are still untraced because the sources are scans that could not be searched here:
 - `elizabethton-rayon-strikes-1929`: "partisan in their peace efforts, favoring the plants." (Holly thesis, trace.tennessee.edu)
 - `wildman`: "as agile as a cat" (newspaper of December 15, 1869, loc.gov)
+
+## Added December 23, 2026
+- Finish the 11 drafts in `held/unfinished-batch-8/`.
+- Fact-check the last 24 retellings against their sources: archie-campbell, dolly-parton-knoxville, parton-brothers-civil-war, big-ears, early-knoxville-baseball, caswell-baseball, sandy-mcnabb, headless-sevier-statue, sw-cafeteria, knoxville-cookbook-1900, chestowee-1714, tyson-park, fourth-gill, giffin-grammar-school, riverdale-school, park-junior-high-school, haslam-music-center, knoxville-business-college-building, murphy-springs-farm, gay-and-union, big-ridge-state-park, mcclung-survey, southern-station, baumann-brothers-architects.
+- Facts to confirm are in `REPORT-2026-12-23.md`.
+- Still report-like: Lincoln Park Methodist, Starr family, UT land grant and Knoxville College, Morristown College, Burrville/Clinton, Robertsville, Norris Dam park, Mountain View and Morningside, Ewing Gallery.
