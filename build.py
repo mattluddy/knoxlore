@@ -17,7 +17,7 @@ images={
 more_images=json.loads((ED/'images.json').read_text())
 local_images=json.loads((ED/'local-images.json').read_text()) if (ED/'local-images.json').exists() else {}
 local_by_path={r['path']:r for r in local_images.values() if not r.get('reuse_of')}
-REUSED={k for k,r in local_images.items() if r.get('reuse_of')}  # a story's lead photo that repeats an archive image; listed once in the gallery and museum
+REUSED={k for k,r in local_images.items() if r.get('reuse_of') or r.get('illustration')}  # a story's lead photo that repeats an archive image; listed once in the gallery and museum
 image_meta=json.loads((ED/'image-meta.json').read_text()) if (ED/'image-meta.json').exists() else {}
 import thumbs
 from typography import curl,curl_html
@@ -71,10 +71,10 @@ def license_details(k,credit):
  r=local_images.get(k,{})
  lic=re.search(r'CC (BY(?:-SA)?) ([0-9.]+)',credit)
  url=r.get('license_url') or ('https://creativecommons.org/licenses/'+lic.group(1).lower()+'/'+lic.group(2)+'/') if lic else r.get('license_url') or ('https://creativecommons.org/publicdomain/zero/1.0/' if 'CC0' in credit else '')
- return (f' · <a href="{E(url,quote=True)}">License</a>' if url else '')+(' · Resized/WebP copy' if r else '')
+ return (f' · <a href="{E(url,quote=True)}">License</a>' if url else '')+(' · Resized/WebP copy' if r and not r.get('illustration') else '')
 def credit_record(k):
  url,title,credit,source=image_data(k)
- return f'<li class="credit-record" id="photo-{E(k,quote=True)}"><strong>{E(title)}</strong><span>{E(credit)}{license_details(k,credit)}</span><a href="{E(source,quote=True)}">Original source record ↗</a> · <a href="{E(url,quote=True)}">View image</a></li>'
+ return f'<li class="credit-record" id="photo-{E(k,quote=True)}"><strong>{E(title)}</strong><span>{E(credit)}{license_details(k,credit)}</span>{"" if local_images.get(k,{}).get("illustration") else f'<a href="{E(source,quote=True)}">Original source record ↗</a> · '}<a href="{E(url,quote=True)}">View image</a></li>'
 def srcset(url,sizes):
  r=local_by_path.get(url)
  return f' srcset="{small[url]} 480w, {url} {r["width"]}w" sizes="{sizes}"' if r and url in small else ''
