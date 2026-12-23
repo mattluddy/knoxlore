@@ -207,9 +207,78 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | Colditz Cove, Northrup Falls and Allardt | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Gernt-office-allardt-tn1.jpg |
 | The Wilder-Davidson coal strike | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Davidson-school-fentress-tn1.jpg |
 | Montvale Springs and Tate's Springs | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Tate-Springs-Springhouse-tn1.jpg |
-| The Bat Creek Stone | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Bat-creek-tennessee1.jpg |
 | The Lost Sea at Craighead Caverns | Brenda | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:The_Lost_Sea_(6931688408).jpg |
 | The 1929 Elizabethton rayon strikes | Securehope | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Downtown_Elizabethton_02.jpg |
+| Bulls Gap, a stage stop turned railroad town | Steven C. Price | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Bulls-Gap-Gilley-Hotel.jpg |
+| Etowah, the town the L&N built | Brian Stansberry | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Etowah-US411-tn2.jpg |
+| James Agee and the Knoxville of memory | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:James-agee-park-knoxville-tn1.jpg |
+| The Kingston coal ash spill of 2008 | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Kingston-plant-spill-swanpond-tn2.jpg |
+| Morristown’s Skymart and the overhead sidewalk experiment | AppalachianCentrist | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:MorristownMainSt.jpg |
+| Morristown College | Bravidos | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Remnants_of_Morristown_College.jpg |
+| Nikki Giovanni and Mulvaney Street | Brett Weinstein | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Nikki_Giovanni_speaking_at_Emory_University_2008.jpg |
+| Nina Simone's 1964 show at UT | Ron Kroon for Anefo Restored by Bammesk | CC0 | https://commons.wikimedia.org/wiki/File:Nina_Simone_1965_-_restoration1.jpg |
+| The Everly Brothers' Knoxville years | Cadence | Public domain | https://commons.wikimedia.org/wiki/File:The_Everly_Brothers_-_Cash_Box_1957.jpg |
+| The Battle of Bean's Station | Tennessee Valley Authority | Public domain | https://commons.wikimedia.org/wiki/File:Old_Bean_Station_Inn,_now_a_tourist_home._Reportedly,_Abraham_Lincoln%27s_mother_worked_here_as_a_waitress._-_NARA_-_281460.jpg |
+| The Coal Creek labor conflict and convict leasing | Harper's Weekly | Public domain | https://commons.wikimedia.org/wiki/File:Coal-creek-miners-meeting-tn1.jpg |
+| Corryton, the town that did not sell, and House Mountain | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Corryton-intersection-tn2.jpg |
+| Friendsville's Quakers and the fight against slavery | Brian Stansberry | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Friendsville-Homecoming-tn.jpg |
+| Halls Crossroads and the family behind its name | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Halls-Crossroads-view-tn1.jpg |
+| The Harriman Hosiery Mills strike | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Roane-street-commercial-block-tn1.jpg |
+| Rockwood and Harriman's Christian Churches | Brian Stansberry | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Rockwood-Street-tn3.jpg |
+| Mark Twain's family in Fentress County | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Mark-twain-family-cabin-tn1.jpg |
+| How Beaver Ridge became Karns | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Karns-highway62-tn1.jpg |
+| Pigeon Forge before the attractions | J654567 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Pigeonforgeandmountleconte.jpg |
+| The State of Franklin | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Capitol-replica-greeneville-tn1.jpg |
+| The muster at Sycamore Shoals | JERRYE & ROY KLOTZ MD | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:SYCAMORE_SHOALS_(STATE_HISTORIC_PARK).jpg |
+| The Tellico Iron Works | Tennessee Valley Authority | Public domain | https://commons.wikimedia.org/wiki/File:View_of_town_-_NARA_-_280602.jpg |
+| The Brainerd Mission's troublesome mill | Andrew Jameson | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Brainerd_Mission_Cemetery_Chattanooga_TN_B.jpg |
+| Champ Ferguson and Tinker Dave Beatty | Federal Goverment | Public domain | https://commons.wikimedia.org/wiki/File:Champ_Ferguson_sitting.jpg |
+| The Cherokee National Forest and its CCC landscape | Necropolis Hill | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:BaldRiverFallsMonroeCouty.jpg |
+| Frozen Head: from prison coal lands to natural area | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Bird-mountain-frozenhead-tn1.jpg |
+| Highlander Center: from Knoxville to New Market | Mike Alewitz | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Highlander_Education_Center_Mural.jpg |
+| The Museum of Appalachia near Norris | Willmeyer1020 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Museum_of_Appalachia.jpg |
+| Big Ears and Knoxville’s experimental music identity | The Art Gallery of Knoxville from USA | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Big_Ears_Festival_09,_Matmos_(3268187481).jpg |
+| Cas Walker: groceries, politics, and radio | Brian Stansberry | Public domain | https://commons.wikimedia.org/wiki/File:Cas-walker-display-moa-tn1.jpg |
+| The Smoky Mountain Railroad, Knoxville to Sevierville | Edward C. Denny | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:DollyWood_Express_3.jpg |
+| Howard "Louie Bluie" Armstrong and the Tennessee Chocolate Drops | Jan Shepherd, via Elijahwald | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Howard_Armstrong_at_Jazzfest.jpg |
+| The Knoxville Symphony's hotel-ballroom origins | AppalachianCentrist | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:KSO_performing_in_Morristown,_TN_-_2021.jpg |
+| Peyton Manning's Tennessee years | All-Pro Reels | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Peyton_Manning_(51665689271).jpg |
+| Stick McGhee and the early sound of rock and roll | U.S. Department of Veterans Affairs | Public domain | https://commons.wikimedia.org/wiki/File:Grave_of_Granville_Henry_McGhee.jpg |
+| Ober Gatlinburg and the growth of East Tennessee skiing | Chris Hagerman | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Ober_Gatlinburg.jpg |
+| Emory Place and the northern market | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Green-and-co-grocery-tn1.jpg |
+| J. G. M. Ramsey, historian of Mecklenburg | Lloyd Branson (painter) | Public domain | https://commons.wikimedia.org/wiki/File:James-gettys-mccready-ramsey-tn1.jpg |
+| Karl Z. Morgan, Oak Ridge's father of health physics | Center for Oak Ridge Oral History | Public domain | https://commons.wikimedia.org/wiki/File:Karl_Z_Morgan.jpg |
+| The McClung Museum and The Vine | Walker Kinsler | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:McClung_Museum_of_Natural_History_%26_Culture.jpg |
+| The Lady in White of Old Gray Cemetery | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Old-gray-autumn-tn1.jpg |
+| Old North Knoxville | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Dunn-mansion-onk-tn1.jpg |
+| How the Pride of the Southland Band got its name | The Pride of the Southland Band | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:PrideAndAlumni2022.jpg |
+| Knoxville's 1919 racial violence | Newspapers.com | Public domain | https://commons.wikimedia.org/wiki/File:The_Journal_and_Tribune_1919_08_31_page_1.jpg |
+| West Town Mall and the move from downtown shopping | Asdaiang14453 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Main_entrance_of_West_Town_Mall_(Knoxville,_TN).jpg |
+| Kid Curry in Knoxville | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Annie_Rogers_and_Harvey_Logan.jpg |
+| Bush Brothers and the beans from Chestnut Hill | Dwight Burdette | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Bush_Brothers_Visitor_Center_Chestnut_Hill_Tennessee_1.JPG |
+| Andrew Jackson, John Sevier and the duel that never happened | Charles Willson Peale | Public domain | https://commons.wikimedia.org/wiki/File:Portrait_of_Governor_John_Sevier.jpg |
+| Weigel’s: from Powell-area dairy to drive-through stores | AppalachianCentrist | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Weigel%E2%80%99s_Location_68_Morristown,_TN.jpg |
+| Goody's Family Clothing | Cculber007 at English Wikipedia | Public domain | https://commons.wikimedia.org/wiki/File:Goodysstore.jpg |
+| Regal: the movie giant that grew up in Halls | Philroc | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Regal_Cinemas_No._14.jpg |
+| Malfunction Junction: how the interstates cut through Knoxville | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Knoxville-hall-of-fame-drive-tn1.jpg |
+| Cormac McCarthy's Knoxville | David Styles | Public domain | https://commons.wikimedia.org/wiki/File:Cormac_McCarthy_(Child_of_God_author_portrait_-_high-res).jpg |
+| George Masa and the campaign to preserve the Smokies | JJonahJackalope | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:George_Masa_historic_marker,_Asheville,_North_Carolina.jpg |
+| James Tanner and the Ivory-billed woodpecker | Arthur A. Allen | Public domain | https://commons.wikimedia.org/wiki/File:Ivory-bill_pair.jpg |
+| What was Frederick Law Olmsted doing in Knoxville in 1893? | James Notman, Boston; engraving of image later published in Century Magazine ( source ) | Public domain | https://commons.wikimedia.org/wiki/File:Portrait_of_Frederick_Law_Olmsted.jpg |
+| When moonshine went legal in East Tennessee | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Whiskey-still-moa-tn1.jpg |
+| The Lenoir Car Works | Tennessee Valley Authority | Public domain | https://commons.wikimedia.org/wiki/File:Business_section_-_NARA_-_281362.jpg |
+| Nixon, Billy Graham and the Neyland Stadium protest | Warren K. Leffler | Public domain | https://commons.wikimedia.org/wiki/File:Billy_Graham_bw_photo,_April_11,_1966.jpg |
+| Mary Love, the Loyal Ladies and Susan Brownlow | Harper's Weekly | Public domain | https://commons.wikimedia.org/wiki/File:Reception-of-burnside-knoxville-1863-tn1.jpg |
+| Murderous Mary, the elephant hanged at Erwin | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Erwin-Main-Street-tn1.jpg |
+| The Free and Independent State of Scott | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Huntsville-scott-sign-tn1.jpg |
+| Montvale Springs and Tate's Springs | Tennessee Valley Authority | Public domain | https://commons.wikimedia.org/wiki/File:Tate_Spring_Hotel_-_NARA_-_281360.jpg |
+| Tellico Dam and the snail darter | Tennessee Valley Authority | Public domain | https://commons.wikimedia.org/wiki/File:Early_Tellico_Dam_Construction.jpg |
+| Morristown’s Skymart and the overhead sidewalk experiment | Unknown author | Public domain | https://commons.wikimedia.org/wiki/File:Morristown,_Tennessee_(circa_1904-1906).jpg |
+| The Coal Creek labor conflict and convict leasing | Harper's Weekly | Public domain | https://commons.wikimedia.org/wiki/File:Coal-creek-war-miners-shooting-tn1.jpg |
+| The Kingston coal ash spill of 2008 | TVA | Public domain | https://commons.wikimedia.org/wiki/File:Aerial_view_of_ash_slide_site_Dec_23_2008_TVA.gov_123002.jpg |
+| Henry Timberlake among the Overhill Cherokees | Henry Timberlake | Public domain | https://commons.wikimedia.org/wiki/File:Draught_of_the_Cherokee_Country.jpg |
+| The Bat Creek Stone | HuMcCulloch | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bat_Creek_Stone_at_the_Museum_of_the_Cherokee_Indian,_Cherokee_NC.jpg |
+| Who led East Tennessee's Confederates | Richardson and Cox, engravers | Public domain | https://commons.wikimedia.org/wiki/File:March-knoxville-tuscaloosa-1861.jpg |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".

@@ -886,7 +886,7 @@
     "bytes": 75822,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Unknown author Unknown author",
+    "artist": "Unknown author",
     "source": "https://commons.wikimedia.org/wiki/File:First_State_Capitol_of_Tennessee,_Knoxville_(NBY_429682).jpg",
     "remote": "https://upload.wikimedia.org/wikipedia/commons/7/74/First_State_Capitol_of_Tennessee%2C_Knoxville_%28NBY_429682%29.jpg",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/74/First_State_Capitol_of_Tennessee%2C_Knoxville_%28NBY_429682%29.jpg",
@@ -938,7 +938,7 @@
     "bytes": 63994,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Unknown author Unknown author",
+    "artist": "Unknown author",
     "source": "https://commons.wikimedia.org/wiki/File:Court_HOuse,_Knoxville,_Tenn_(NBY_429696).jpg",
     "remote": "https://upload.wikimedia.org/wikipedia/commons/8/80/Court_HOuse%2C_Knoxville%2C_Tenn_%28NBY_429696%29.jpg",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/80/Court_HOuse%2C_Knoxville%2C_Tenn_%28NBY_429696%29.jpg",
@@ -1068,7 +1068,7 @@
     "bytes": 335676,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Unknown author Unknown author",
+    "artist": "Unknown author",
     "source": "https://commons.wikimedia.org/wiki/File:Horace_Kephart_cooking.jpg",
     "remote": "https://upload.wikimedia.org/wikipedia/commons/b/be/Horace_Kephart_cooking.jpg",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Horace_Kephart_cooking.jpg/960px-Horace_Kephart_cooking.jpg",
@@ -1094,7 +1094,7 @@
     "bytes": 69046,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Unknown author Unknown author",
+    "artist": "Unknown author",
     "source": "https://commons.wikimedia.org/wiki/File:Film_director_Clarence_Brown_(SAYRE_13096).jpg",
     "remote": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Film_director_Clarence_Brown_%28SAYRE_13096%29.jpg",
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Film_director_Clarence_Brown_%28SAYRE_13096%29.jpg/960px-Film_director_Clarence_Brown_%28SAYRE_13096%29.jpg",
@@ -1224,7 +1224,7 @@
     "bytes": 35504,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Unknown author Unknown author",
+    "artist": "Unknown author",
     "source": "https://commons.wikimedia.org/wiki/File:Roy_Acuff.jpg",
     "remote": "https://upload.wikimedia.org/wikipedia/commons/4/44/Roy_Acuff.jpg",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/44/Roy_Acuff.jpg",
@@ -9071,21 +9071,21 @@
   "free-state-of-scott": {
     "path": "/assets/photos/free-state-of-scott.webp",
     "width": 960,
-    "height": 664,
-    "bytes": 124020,
+    "height": 714,
+    "bytes": 206896,
     "license": "CC BY 3.0",
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "artist": "Brian Stansberry",
-    "source": "https://commons.wikimedia.org/wiki/File:Old-scott-county-jail-tn1.jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Old-scott-county-jail-tn1.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Old-scott-county-jail-tn1.jpg/960px-Old-scott-county-jail-tn1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Huntsville-scott-sign-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Huntsville-scott-sign-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Huntsville-scott-sign-tn1.jpg/960px-Huntsville-scott-sign-tn1.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
         "path": "/assets/photos/free-state-of-scott-640.webp",
         "width": 640,
-        "height": 443,
-        "bytes": 52402,
+        "height": 476,
+        "bytes": 80922,
         "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
       }
     ]
@@ -9445,21 +9445,21 @@
   "bat-creek-stone": {
     "path": "/assets/photos/bat-creek-stone.webp",
     "width": 960,
-    "height": 578,
-    "bytes": 32624,
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "artist": "Brian Stansberry",
-    "source": "https://commons.wikimedia.org/wiki/File:Bat-creek-tennessee1.jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Bat-creek-tennessee1.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Bat-creek-tennessee1.jpg/960px-Bat-creek-tennessee1.jpg",
+    "height": 720,
+    "bytes": 130102,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "HuMcCulloch",
+    "source": "https://commons.wikimedia.org/wiki/File:Bat_Creek_Stone_at_the_Museum_of_the_Cherokee_Indian,_Cherokee_NC.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/04/Bat_Creek_Stone_at_the_Museum_of_the_Cherokee_Indian%2C_Cherokee_NC.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Bat_Creek_Stone_at_the_Museum_of_the_Cherokee_Indian%2C_Cherokee_NC.jpg/960px-Bat_Creek_Stone_at_the_Museum_of_the_Cherokee_Indian%2C_Cherokee_NC.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
         "path": "/assets/photos/bat-creek-stone-640.webp",
         "width": 640,
-        "height": 385,
-        "bytes": 11996,
+        "height": 480,
+        "bytes": 47374,
         "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
       }
     ]
@@ -9504,6 +9504,1506 @@
         "width": 640,
         "height": 480,
         "bytes": 56170,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bulls-gap": {
+    "path": "/assets/photos/bulls-gap.webp",
+    "width": 960,
+    "height": 710,
+    "bytes": 183724,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Steven C. Price",
+    "source": "https://commons.wikimedia.org/wiki/File:Bulls-Gap-Gilley-Hotel.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/12/Bulls-Gap-Gilley-Hotel.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Bulls-Gap-Gilley-Hotel.jpg/960px-Bulls-Gap-Gilley-Hotel.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bulls-gap-640.webp",
+        "width": 640,
+        "height": 473,
+        "bytes": 76824,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "etowah-railroad-town": {
+    "path": "/assets/photos/etowah-railroad-town.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 89482,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Etowah-US411-tn2.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Etowah-US411-tn2.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Etowah-US411-tn2.jpg/960px-Etowah-US411-tn2.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/etowah-railroad-town-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 30838,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "james-agee": {
+    "path": "/assets/photos/james-agee.webp",
+    "width": 960,
+    "height": 550,
+    "bytes": 202826,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:James-agee-park-knoxville-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/ef/James-agee-park-knoxville-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/James-agee-park-knoxville-tn1.jpg/960px-James-agee-park-knoxville-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/james-agee-640.webp",
+        "width": 640,
+        "height": 367,
+        "bytes": 85244,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "kingston-coal-ash-spill": {
+    "path": "/assets/photos/kingston-coal-ash-spill.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 144898,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Kingston-plant-spill-swanpond-tn2.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Kingston-plant-spill-swanpond-tn2.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Kingston-plant-spill-swanpond-tn2.jpg/960px-Kingston-plant-spill-swanpond-tn2.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/kingston-coal-ash-spill-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 61254,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "morristown": {
+    "path": "/assets/photos/morristown.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 184176,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AppalachianCentrist",
+    "source": "https://commons.wikimedia.org/wiki/File:MorristownMainSt.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c0/MorristownMainSt.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/MorristownMainSt.jpg/960px-MorristownMainSt.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/morristown-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 76016,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "morristown-college": {
+    "path": "/assets/photos/morristown-college.webp",
+    "width": 960,
+    "height": 585,
+    "bytes": 120162,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Bravidos",
+    "source": "https://commons.wikimedia.org/wiki/File:Remnants_of_Morristown_College.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/94/Remnants_of_Morristown_College.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Remnants_of_Morristown_College.jpg/960px-Remnants_of_Morristown_College.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/morristown-college-640.webp",
+        "width": 640,
+        "height": 390,
+        "bytes": 45646,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "nikki": {
+    "path": "/assets/photos/nikki.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 55396,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Brett Weinstein",
+    "source": "https://commons.wikimedia.org/wiki/File:Nikki_Giovanni_speaking_at_Emory_University_2008.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Nikki_Giovanni_speaking_at_Emory_University_2008.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Nikki_Giovanni_speaking_at_Emory_University_2008.jpg/960px-Nikki_Giovanni_speaking_at_Emory_University_2008.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/nikki-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 21270,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "nina-simone-ut-1964": {
+    "path": "/assets/photos/nina-simone-ut-1964.webp",
+    "width": 960,
+    "height": 1202,
+    "bytes": 216788,
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Ron Kroon for Anefo Restored by Bammesk",
+    "source": "https://commons.wikimedia.org/wiki/File:Nina_Simone_1965_-_restoration1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/83/Nina_Simone_1965_-_restoration1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Nina_Simone_1965_-_restoration1.jpg/960px-Nina_Simone_1965_-_restoration1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/nina-simone-ut-1964-640.webp",
+        "width": 640,
+        "height": 801,
+        "bytes": 72190,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "everly-brothers": {
+    "path": "/assets/photos/everly-brothers.webp",
+    "width": 960,
+    "height": 1203,
+    "bytes": 132794,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Cadence",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Everly_Brothers_-_Cash_Box_1957.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/94/The_Everly_Brothers_-_Cash_Box_1957.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Everly_Brothers_-_Cash_Box_1957.jpg/960px-The_Everly_Brothers_-_Cash_Box_1957.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/everly-brothers-640.webp",
+        "width": 640,
+        "height": 802,
+        "bytes": 50668,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "battle-of-beans-station": {
+    "path": "/assets/photos/battle-of-beans-station.webp",
+    "width": 941,
+    "height": 696,
+    "bytes": 149874,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Bean_Station_Inn,_now_a_tourist_home._Reportedly,_Abraham_Lincoln%27s_mother_worked_here_as_a_waitress._-_NARA_-_281460.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/69/Old_Bean_Station_Inn%2C_now_a_tourist_home._Reportedly%2C_Abraham_Lincoln%27s_mother_worked_here_as_a_waitress._-_NARA_-_281460.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Old_Bean_Station_Inn%2C_now_a_tourist_home._Reportedly%2C_Abraham_Lincoln%27s_mother_worked_here_as_a_waitress._-_NARA_-_281460.jpg/960px-Old_Bean_Station_Inn%2C_now_a_tourist_home._Reportedly%2C_Abraham_Lincoln%27s_mother_worked_here_as_a_waitress._-_NARA_-_281460.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/battle-of-beans-station-640.webp",
+        "width": 640,
+        "height": 473,
+        "bytes": 56898,
+        "modifications": "Downscaled from the 941px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "coal-creek-war": {
+    "path": "/assets/photos/coal-creek-war.webp",
+    "width": 960,
+    "height": 723,
+    "bytes": 236412,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Harper's Weekly",
+    "source": "https://commons.wikimedia.org/wiki/File:Coal-creek-miners-meeting-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Coal-creek-miners-meeting-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Coal-creek-miners-meeting-tn1.jpg/960px-Coal-creek-miners-meeting-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/coal-creek-war-640.webp",
+        "width": 640,
+        "height": 482,
+        "bytes": 91718,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "corryton-house-mountain": {
+    "path": "/assets/photos/corryton-house-mountain.webp",
+    "width": 960,
+    "height": 599,
+    "bytes": 93798,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Corryton-intersection-tn2.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/67/Corryton-intersection-tn2.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Corryton-intersection-tn2.jpg/960px-Corryton-intersection-tn2.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/corryton-house-mountain-640.webp",
+        "width": 640,
+        "height": 399,
+        "bytes": 33242,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "friendsville-quakers-antislavery": {
+    "path": "/assets/photos/friendsville-quakers-antislavery.webp",
+    "width": 960,
+    "height": 732,
+    "bytes": 168744,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Friendsville-Homecoming-tn.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Friendsville-Homecoming-tn.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Friendsville-Homecoming-tn.jpg/960px-Friendsville-Homecoming-tn.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/friendsville-quakers-antislavery-640.webp",
+        "width": 640,
+        "height": 488,
+        "bytes": 65208,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "halls-crossroads": {
+    "path": "/assets/photos/halls-crossroads.webp",
+    "width": 960,
+    "height": 612,
+    "bytes": 104350,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Halls-Crossroads-view-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Halls-Crossroads-view-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Halls-Crossroads-view-tn1.jpg/960px-Halls-Crossroads-view-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/halls-crossroads-640.webp",
+        "width": 640,
+        "height": 408,
+        "bytes": 41502,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "harriman-hosiery-strike": {
+    "path": "/assets/photos/harriman-hosiery-strike.webp",
+    "width": 960,
+    "height": 584,
+    "bytes": 74126,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Roane-street-commercial-block-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Roane-street-commercial-block-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Roane-street-commercial-block-tn1.jpg/960px-Roane-street-commercial-block-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/harriman-hosiery-strike-640.webp",
+        "width": 640,
+        "height": 389,
+        "bytes": 31036,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "rockwood-harriman-christian-churches": {
+    "path": "/assets/photos/rockwood-harriman-christian-churches.webp",
+    "width": 960,
+    "height": 763,
+    "bytes": 96640,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Rockwood-Street-tn3.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Rockwood-Street-tn3.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Rockwood-Street-tn3.jpg/960px-Rockwood-Street-tn3.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/rockwood-harriman-christian-churches-640.webp",
+        "width": 640,
+        "height": 509,
+        "bytes": 39222,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "clemens-family-fentress-county": {
+    "path": "/assets/photos/clemens-family-fentress-county.webp",
+    "width": 960,
+    "height": 719,
+    "bytes": 230514,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Mark-twain-family-cabin-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/67/Mark-twain-family-cabin-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Mark-twain-family-cabin-tn1.jpg/960px-Mark-twain-family-cabin-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/clemens-family-fentress-county-640.webp",
+        "width": 640,
+        "height": 479,
+        "bytes": 97032,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "karns": {
+    "path": "/assets/photos/karns.webp",
+    "width": 960,
+    "height": 657,
+    "bytes": 129926,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Karns-highway62-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Karns-highway62-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Karns-highway62-tn1.jpg/960px-Karns-highway62-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/karns-640.webp",
+        "width": 640,
+        "height": 438,
+        "bytes": 48550,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "pigeon-forge-before-attractions": {
+    "path": "/assets/photos/pigeon-forge-before-attractions.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 69392,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "J654567",
+    "source": "https://commons.wikimedia.org/wiki/File:Pigeonforgeandmountleconte.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Pigeonforgeandmountleconte.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Pigeonforgeandmountleconte.jpg/960px-Pigeonforgeandmountleconte.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/pigeon-forge-before-attractions-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 32594,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "state-of-franklin": {
+    "path": "/assets/photos/state-of-franklin.webp",
+    "width": 960,
+    "height": 717,
+    "bytes": 182934,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Capitol-replica-greeneville-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/83/Capitol-replica-greeneville-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Capitol-replica-greeneville-tn1.jpg/960px-Capitol-replica-greeneville-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/state-of-franklin-640.webp",
+        "width": 640,
+        "height": 478,
+        "bytes": 73716,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sycamore-shoals-muster-1780": {
+    "path": "/assets/photos/sycamore-shoals-muster-1780.webp",
+    "width": 960,
+    "height": 635,
+    "bytes": 67156,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "JERRYE & ROY KLOTZ MD",
+    "source": "https://commons.wikimedia.org/wiki/File:SYCAMORE_SHOALS_(STATE_HISTORIC_PARK).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/35/SYCAMORE_SHOALS_%28STATE_HISTORIC_PARK%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/SYCAMORE_SHOALS_%28STATE_HISTORIC_PARK%29.jpg/960px-SYCAMORE_SHOALS_%28STATE_HISTORIC_PARK%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sycamore-shoals-muster-1780-640.webp",
+        "width": 640,
+        "height": 423,
+        "bytes": 29728,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tellico-iron-works": {
+    "path": "/assets/photos/tellico-iron-works.webp",
+    "width": 941,
+    "height": 547,
+    "bytes": 107654,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_town_-_NARA_-_280602.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/65/View_of_town_-_NARA_-_280602.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/View_of_town_-_NARA_-_280602.jpg/960px-View_of_town_-_NARA_-_280602.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tellico-iron-works-640.webp",
+        "width": 640,
+        "height": 372,
+        "bytes": 43914,
+        "modifications": "Downscaled from the 941px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "brainerd-mission-mill": {
+    "path": "/assets/photos/brainerd-mission-mill.webp",
+    "width": 960,
+    "height": 427,
+    "bytes": 177400,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Andrew Jameson",
+    "source": "https://commons.wikimedia.org/wiki/File:Brainerd_Mission_Cemetery_Chattanooga_TN_B.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/12/Brainerd_Mission_Cemetery_Chattanooga_TN_B.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Brainerd_Mission_Cemetery_Chattanooga_TN_B.jpg/960px-Brainerd_Mission_Cemetery_Chattanooga_TN_B.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/brainerd-mission-mill-640.webp",
+        "width": 640,
+        "height": 285,
+        "bytes": 71446,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "champ-ferguson-tinker-dave-beatty": {
+    "path": "/assets/photos/champ-ferguson-tinker-dave-beatty.webp",
+    "width": 381,
+    "height": 600,
+    "bytes": 41048,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Federal Goverment",
+    "source": "https://commons.wikimedia.org/wiki/File:Champ_Ferguson_sitting.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/38/Champ_Ferguson_sitting.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/38/Champ_Ferguson_sitting.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "cherokee-national-forest": {
+    "path": "/assets/photos/cherokee-national-forest.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 119684,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Necropolis Hill",
+    "source": "https://commons.wikimedia.org/wiki/File:BaldRiverFallsMonroeCouty.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/01/BaldRiverFallsMonroeCouty.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/01/BaldRiverFallsMonroeCouty.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/cherokee-national-forest-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 58346,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "frozen-head-brushy-mountain": {
+    "path": "/assets/photos/frozen-head-brushy-mountain.webp",
+    "width": 960,
+    "height": 563,
+    "bytes": 86806,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Bird-mountain-frozenhead-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Bird-mountain-frozenhead-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Bird-mountain-frozenhead-tn1.jpg/960px-Bird-mountain-frozenhead-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/frozen-head-brushy-mountain-640.webp",
+        "width": 640,
+        "height": 375,
+        "bytes": 30960,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "highlander-center-new-market": {
+    "path": "/assets/photos/highlander-center-new-market.webp",
+    "width": 866,
+    "height": 960,
+    "bytes": 162986,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mike Alewitz",
+    "source": "https://commons.wikimedia.org/wiki/File:Highlander_Education_Center_Mural.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Highlander_Education_Center_Mural.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Highlander_Education_Center_Mural.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/highlander-center-new-market-640.webp",
+        "width": 640,
+        "height": 709,
+        "bytes": 106782,
+        "modifications": "Downscaled from the 866px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "museum-of-appalachia": {
+    "path": "/assets/photos/museum-of-appalachia.webp",
+    "width": 960,
+    "height": 636,
+    "bytes": 215940,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Willmeyer1020",
+    "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Appalachia.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Museum_of_Appalachia.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Museum_of_Appalachia.jpg/960px-Museum_of_Appalachia.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/museum-of-appalachia-640.webp",
+        "width": 640,
+        "height": 424,
+        "bytes": 89454,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "big-ears": {
+    "path": "/assets/photos/big-ears.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 52670,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "The Art Gallery of Knoxville from USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Big_Ears_Festival_09,_Matmos_(3268187481).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Big_Ears_Festival_09%2C_Matmos_%283268187481%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Big_Ears_Festival_09%2C_Matmos_%283268187481%29.jpg/960px-Big_Ears_Festival_09%2C_Matmos_%283268187481%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/big-ears-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 29222,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "cas-walker": {
+    "path": "/assets/photos/cas-walker.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 97450,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Cas-walker-display-moa-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Cas-walker-display-moa-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Cas-walker-display-moa-tn1.jpg/960px-Cas-walker-display-moa-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/cas-walker-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 45066,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "smoky-mountain-railroad": {
+    "path": "/assets/photos/smoky-mountain-railroad.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 206702,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Edward C. Denny",
+    "source": "https://commons.wikimedia.org/wiki/File:DollyWood_Express_3.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/87/DollyWood_Express_3.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/DollyWood_Express_3.jpg/960px-DollyWood_Express_3.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/smoky-mountain-railroad-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 81108,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "howard-armstrong-louie-bluie": {
+    "path": "/assets/photos/howard-armstrong-louie-bluie.webp",
+    "width": 960,
+    "height": 1126,
+    "bytes": 155396,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Jan Shepherd, via Elijahwald",
+    "source": "https://commons.wikimedia.org/wiki/File:Howard_Armstrong_at_Jazzfest.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/16/Howard_Armstrong_at_Jazzfest.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Howard_Armstrong_at_Jazzfest.jpg/960px-Howard_Armstrong_at_Jazzfest.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/howard-armstrong-louie-bluie-640.webp",
+        "width": 640,
+        "height": 751,
+        "bytes": 55774,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "knoxville-symphony": {
+    "path": "/assets/photos/knoxville-symphony.webp",
+    "width": 960,
+    "height": 641,
+    "bytes": 186624,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AppalachianCentrist",
+    "source": "https://commons.wikimedia.org/wiki/File:KSO_performing_in_Morristown,_TN_-_2021.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/1e/KSO_performing_in_Morristown%2C_TN_-_2021.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/KSO_performing_in_Morristown%2C_TN_-_2021.jpg/960px-KSO_performing_in_Morristown%2C_TN_-_2021.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-symphony-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 84504,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "peyton-manning": {
+    "path": "/assets/photos/peyton-manning.webp",
+    "width": 960,
+    "height": 1296,
+    "bytes": 99046,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "All-Pro Reels",
+    "source": "https://commons.wikimedia.org/wiki/File:Peyton_Manning_(51665689271).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Peyton_Manning_%2851665689271%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Peyton_Manning_%2851665689271%29.jpg/960px-Peyton_Manning_%2851665689271%29.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/peyton-manning-640.webp",
+        "width": 640,
+        "height": 864,
+        "bytes": 39624,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "stick-mcghee": {
+    "path": "/assets/photos/stick-mcghee.webp",
+    "width": 960,
+    "height": 1358,
+    "bytes": 115478,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Department of Veterans Affairs",
+    "source": "https://commons.wikimedia.org/wiki/File:Grave_of_Granville_Henry_McGhee.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Grave_of_Granville_Henry_McGhee.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Grave_of_Granville_Henry_McGhee.jpg/960px-Grave_of_Granville_Henry_McGhee.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/stick-mcghee-640.webp",
+        "width": 640,
+        "height": 905,
+        "bytes": 65208,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ober-gatlinburg": {
+    "path": "/assets/photos/ober-gatlinburg.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 84042,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Chris Hagerman",
+    "source": "https://commons.wikimedia.org/wiki/File:Ober_Gatlinburg.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/84/Ober_Gatlinburg.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ober_Gatlinburg.jpg/960px-Ober_Gatlinburg.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ober-gatlinburg-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 35610,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "emory-place": {
+    "path": "/assets/photos/emory-place.webp",
+    "width": 960,
+    "height": 690,
+    "bytes": 162090,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Green-and-co-grocery-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/67/Green-and-co-grocery-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Green-and-co-grocery-tn1.jpg/960px-Green-and-co-grocery-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/emory-place-640.webp",
+        "width": 640,
+        "height": 460,
+        "bytes": 69126,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "jgm-ramsey": {
+    "path": "/assets/photos/jgm-ramsey.webp",
+    "width": 960,
+    "height": 1431,
+    "bytes": 416068,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lloyd Branson (painter)",
+    "source": "https://commons.wikimedia.org/wiki/File:James-gettys-mccready-ramsey-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d9/James-gettys-mccready-ramsey-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/James-gettys-mccready-ramsey-tn1.jpg/960px-James-gettys-mccready-ramsey-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/jgm-ramsey-640.webp",
+        "width": 640,
+        "height": 954,
+        "bytes": 107514,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "karl-z-morgan": {
+    "path": "/assets/photos/karl-z-morgan.webp",
+    "width": 960,
+    "height": 1200,
+    "bytes": 88696,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Center for Oak Ridge Oral History",
+    "source": "https://commons.wikimedia.org/wiki/File:Karl_Z_Morgan.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Karl_Z_Morgan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Karl_Z_Morgan.jpg/960px-Karl_Z_Morgan.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/karl-z-morgan-640.webp",
+        "width": 640,
+        "height": 800,
+        "bytes": 39496,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "mcclung-museum-ut": {
+    "path": "/assets/photos/mcclung-museum-ut.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 181554,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Walker Kinsler",
+    "source": "https://commons.wikimedia.org/wiki/File:McClung_Museum_of_Natural_History_%26_Culture.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/10/McClung_Museum_of_Natural_History_%26_Culture.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/McClung_Museum_of_Natural_History_%26_Culture.jpg/960px-McClung_Museum_of_Natural_History_%26_Culture.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/mcclung-museum-ut-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 70978,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lady-in-white": {
+    "path": "/assets/photos/lady-in-white.webp",
+    "width": 960,
+    "height": 758,
+    "bytes": 287850,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Old-gray-autumn-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Old-gray-autumn-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Old-gray-autumn-tn1.jpg/960px-Old-gray-autumn-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lady-in-white-640.webp",
+        "width": 640,
+        "height": 505,
+        "bytes": 119164,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "old-north": {
+    "path": "/assets/photos/old-north.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 172370,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Dunn-mansion-onk-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/01/Dunn-mansion-onk-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Dunn-mansion-onk-tn1.jpg/960px-Dunn-mansion-onk-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/old-north-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 70210,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "pride-of-the-southland-band": {
+    "path": "/assets/photos/pride-of-the-southland-band.webp",
+    "width": 960,
+    "height": 400,
+    "bytes": 166668,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "The Pride of the Southland Band",
+    "source": "https://commons.wikimedia.org/wiki/File:PrideAndAlumni2022.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9b/PrideAndAlumni2022.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/PrideAndAlumni2022.jpg/960px-PrideAndAlumni2022.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/pride-of-the-southland-band-640.webp",
+        "width": 640,
+        "height": 267,
+        "bytes": 74598,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "riot": {
+    "path": "/assets/photos/riot.webp",
+    "width": 960,
+    "height": 888,
+    "bytes": 339214,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Newspapers.com",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Journal_and_Tribune_1919_08_31_page_1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/00/The_Journal_and_Tribune_1919_08_31_page_1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/The_Journal_and_Tribune_1919_08_31_page_1.jpg/960px-The_Journal_and_Tribune_1919_08_31_page_1.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/riot-640.webp",
+        "width": 640,
+        "height": 592,
+        "bytes": 151386,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "west-town-mall": {
+    "path": "/assets/photos/west-town-mall.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 86960,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Asdaiang14453",
+    "source": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_West_Town_Mall_(Knoxville,_TN).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/87/Main_entrance_of_West_Town_Mall_%28Knoxville%2C_TN%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Main_entrance_of_West_Town_Mall_%28Knoxville%2C_TN%29.jpg/960px-Main_entrance_of_West_Town_Mall_%28Knoxville%2C_TN%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/west-town-mall-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 37486,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "kid-curry": {
+    "path": "/assets/photos/kid-curry.webp",
+    "width": 960,
+    "height": 635,
+    "bytes": 136416,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Annie_Rogers_and_Harvey_Logan.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Annie_Rogers_and_Harvey_Logan.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Annie_Rogers_and_Harvey_Logan.jpg/960px-Annie_Rogers_and_Harvey_Logan.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/kid-curry-640.webp",
+        "width": 640,
+        "height": 423,
+        "bytes": 44278,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bush-brothers-beans": {
+    "path": "/assets/photos/bush-brothers-beans.webp",
+    "width": 960,
+    "height": 277,
+    "bytes": 45468,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Dwight Burdette",
+    "source": "https://commons.wikimedia.org/wiki/File:Bush_Brothers_Visitor_Center_Chestnut_Hill_Tennessee_1.JPG",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Bush_Brothers_Visitor_Center_Chestnut_Hill_Tennessee_1.JPG",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Bush_Brothers_Visitor_Center_Chestnut_Hill_Tennessee_1.JPG/960px-Bush_Brothers_Visitor_Center_Chestnut_Hill_Tennessee_1.JPG",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bush-brothers-beans-640.webp",
+        "width": 640,
+        "height": 185,
+        "bytes": 20038,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "jackson-sevier-feud": {
+    "path": "/assets/photos/jackson-sevier-feud.webp",
+    "width": 825,
+    "height": 1261,
+    "bytes": 40620,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Charles Willson Peale",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Governor_John_Sevier.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Governor_John_Sevier.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Governor_John_Sevier.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/jackson-sevier-feud-640.webp",
+        "width": 640,
+        "height": 978,
+        "bytes": 23500,
+        "modifications": "Downscaled from the 825px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "weigels": {
+    "path": "/assets/photos/weigels.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 190132,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AppalachianCentrist",
+    "source": "https://commons.wikimedia.org/wiki/File:Weigel%E2%80%99s_Location_68_Morristown,_TN.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Weigel%E2%80%99s_Location_68_Morristown%2C_TN.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Weigel%E2%80%99s_Location_68_Morristown%2C_TN.jpg/960px-Weigel%E2%80%99s_Location_68_Morristown%2C_TN.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/weigels-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 76488,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "goodys-family-clothing": {
+    "path": "/assets/photos/goodys-family-clothing.webp",
+    "width": 960,
+    "height": 638,
+    "bytes": 83974,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Cculber007 at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Goodysstore.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Goodysstore.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Goodysstore.jpg/960px-Goodysstore.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/goodys-family-clothing-640.webp",
+        "width": 640,
+        "height": 425,
+        "bytes": 34748,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "regal-cinemas": {
+    "path": "/assets/photos/regal-cinemas.webp",
+    "width": 960,
+    "height": 1282,
+    "bytes": 137934,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Philroc",
+    "source": "https://commons.wikimedia.org/wiki/File:Regal_Cinemas_No._14.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Regal_Cinemas_No._14.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Regal_Cinemas_No._14.jpg/960px-Regal_Cinemas_No._14.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/regal-cinemas-640.webp",
+        "width": 640,
+        "height": 855,
+        "bytes": 55506,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "malfunction-junction": {
+    "path": "/assets/photos/malfunction-junction.webp",
+    "width": 960,
+    "height": 586,
+    "bytes": 106548,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville-hall-of-fame-drive-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/72/Knoxville-hall-of-fame-drive-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Knoxville-hall-of-fame-drive-tn1.jpg/960px-Knoxville-hall-of-fame-drive-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/malfunction-junction-640.webp",
+        "width": 640,
+        "height": 391,
+        "bytes": 44312,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "cormac": {
+    "path": "/assets/photos/cormac.webp",
+    "width": 960,
+    "height": 1339,
+    "bytes": 321668,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "David Styles",
+    "source": "https://commons.wikimedia.org/wiki/File:Cormac_McCarthy_(Child_of_God_author_portrait_-_high-res).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Cormac_McCarthy_%28Child_of_God_author_portrait_-_high-res%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Cormac_McCarthy_%28Child_of_God_author_portrait_-_high-res%29.jpg/960px-Cormac_McCarthy_%28Child_of_God_author_portrait_-_high-res%29.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/cormac-640.webp",
+        "width": 640,
+        "height": 893,
+        "bytes": 157348,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "george-masa": {
+    "path": "/assets/photos/george-masa.webp",
+    "width": 960,
+    "height": 960,
+    "bytes": 275692,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "JJonahJackalope",
+    "source": "https://commons.wikimedia.org/wiki/File:George_Masa_historic_marker,_Asheville,_North_Carolina.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a6/George_Masa_historic_marker%2C_Asheville%2C_North_Carolina.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/George_Masa_historic_marker%2C_Asheville%2C_North_Carolina.jpg/960px-George_Masa_historic_marker%2C_Asheville%2C_North_Carolina.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/george-masa-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 130858,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "james-tanner-ivory-bill": {
+    "path": "/assets/photos/james-tanner-ivory-bill.webp",
+    "width": 600,
+    "height": 453,
+    "bytes": 42306,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Arthur A. Allen",
+    "source": "https://commons.wikimedia.org/wiki/File:Ivory-bill_pair.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ivory-bill_pair.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Ivory-bill_pair.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "clifftop-park": {
+    "path": "/assets/photos/clifftop-park.webp",
+    "width": 960,
+    "height": 1238,
+    "bytes": 93980,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "James Notman, Boston; engraving of image later published in Century Magazine ( source )",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Frederick_Law_Olmsted.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/23/Portrait_of_Frederick_Law_Olmsted.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Portrait_of_Frederick_Law_Olmsted.jpg/960px-Portrait_of_Frederick_Law_Olmsted.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/clifftop-park-640.webp",
+        "width": 640,
+        "height": 825,
+        "bytes": 42886,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "legal-moonshine-east-tennessee": {
+    "path": "/assets/photos/legal-moonshine-east-tennessee.webp",
+    "width": 960,
+    "height": 719,
+    "bytes": 194838,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Whiskey-still-moa-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Whiskey-still-moa-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Whiskey-still-moa-tn1.jpg/960px-Whiskey-still-moa-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/legal-moonshine-east-tennessee-640.webp",
+        "width": 640,
+        "height": 479,
+        "bytes": 78852,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lenoir-car-works": {
+    "path": "/assets/photos/lenoir-car-works.webp",
+    "width": 936,
+    "height": 548,
+    "bytes": 68620,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:Business_section_-_NARA_-_281362.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Business_section_-_NARA_-_281362.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Business_section_-_NARA_-_281362.jpg/960px-Business_section_-_NARA_-_281362.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lenoir-car-works-640.webp",
+        "width": 640,
+        "height": 375,
+        "bytes": 30222,
+        "modifications": "Downscaled from the 936px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "nixon-at-neyland-1970": {
+    "path": "/assets/photos/nixon-at-neyland-1970.webp",
+    "width": 960,
+    "height": 1322,
+    "bytes": 79446,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Warren K. Leffler",
+    "source": "https://commons.wikimedia.org/wiki/File:Billy_Graham_bw_photo,_April_11,_1966.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Billy_Graham_bw_photo%2C_April_11%2C_1966.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Billy_Graham_bw_photo%2C_April_11%2C_1966.jpg/960px-Billy_Graham_bw_photo%2C_April_11%2C_1966.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/nixon-at-neyland-1970-640.webp",
+        "width": 640,
+        "height": 881,
+        "bytes": 32724,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "unionist-women-couriers-and-home-guard": {
+    "path": "/assets/photos/unionist-women-couriers-and-home-guard.webp",
+    "width": 960,
+    "height": 1335,
+    "bytes": 483156,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Harper's Weekly",
+    "source": "https://commons.wikimedia.org/wiki/File:Reception-of-burnside-knoxville-1863-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/31/Reception-of-burnside-knoxville-1863-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Reception-of-burnside-knoxville-1863-tn1.jpg/960px-Reception-of-burnside-knoxville-1863-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/unionist-women-couriers-and-home-guard-640.webp",
+        "width": 640,
+        "height": 890,
+        "bytes": 233924,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "murderous-mary-erwin": {
+    "path": "/assets/photos/murderous-mary-erwin.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 134570,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Erwin-Main-Street-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Erwin-Main-Street-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Erwin-Main-Street-tn1.jpg/960px-Erwin-Main-Street-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/murderous-mary-erwin-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 58426,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tate-spring-hotel-1940": {
+    "path": "/assets/photos/tate-spring-hotel-1940.webp",
+    "width": 936,
+    "height": 549,
+    "bytes": 139244,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:Tate_Spring_Hotel_-_NARA_-_281360.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tate_Spring_Hotel_-_NARA_-_281360.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Tate_Spring_Hotel_-_NARA_-_281360.jpg/960px-Tate_Spring_Hotel_-_NARA_-_281360.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tate-spring-hotel-1940-640.webp",
+        "width": 640,
+        "height": 375,
+        "bytes": 62554,
+        "modifications": "Downscaled from the 936px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "huntsville-old-jail": {
+    "path": "/assets/photos/huntsville-old-jail.webp",
+    "width": 960,
+    "height": 664,
+    "bytes": 124020,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Old-scott-county-jail-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Old-scott-county-jail-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Old-scott-county-jail-tn1.jpg/960px-Old-scott-county-jail-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/huntsville-old-jail-640.webp",
+        "width": 640,
+        "height": 443,
+        "bytes": 52402,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tellico-dam-construction": {
+    "path": "/assets/photos/tellico-dam-construction.webp",
+    "width": 960,
+    "height": 746,
+    "bytes": 182078,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:Early_Tellico_Dam_Construction.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Early_Tellico_Dam_Construction.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Early_Tellico_Dam_Construction.jpg/960px-Early_Tellico_Dam_Construction.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tellico-dam-construction-640.webp",
+        "width": 640,
+        "height": 497,
+        "bytes": 83718,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "morristown-main-1905": {
+    "path": "/assets/photos/morristown-main-1905.webp",
+    "width": 960,
+    "height": 684,
+    "bytes": 128372,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Morristown,_Tennessee_(circa_1904-1906).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Morristown%2C_Tennessee_%28circa_1904-1906%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Morristown%2C_Tennessee_%28circa_1904-1906%29.jpg/960px-Morristown%2C_Tennessee_%28circa_1904-1906%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/morristown-main-1905-640.webp",
+        "width": 640,
+        "height": 456,
+        "bytes": 58634,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "coal-creek-fort-attack": {
+    "path": "/assets/photos/coal-creek-fort-attack.webp",
+    "width": 949,
+    "height": 756,
+    "bytes": 151370,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Harper's Weekly",
+    "source": "https://commons.wikimedia.org/wiki/File:Coal-creek-war-miners-shooting-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Coal-creek-war-miners-shooting-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Coal-creek-war-miners-shooting-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/coal-creek-fort-attack-640.webp",
+        "width": 640,
+        "height": 510,
+        "bytes": 55642,
+        "modifications": "Downscaled from the 949px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "kingston-ash-aerial": {
+    "path": "/assets/photos/kingston-ash-aerial.webp",
+    "width": 761,
+    "height": 912,
+    "bytes": 159844,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "TVA",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_ash_slide_site_Dec_23_2008_TVA.gov_123002.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/45/Aerial_view_of_ash_slide_site_Dec_23_2008_TVA.gov_123002.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/45/Aerial_view_of_ash_slide_site_Dec_23_2008_TVA.gov_123002.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/kingston-ash-aerial-640.webp",
+        "width": 640,
+        "height": 767,
+        "bytes": 109954,
+        "modifications": "Downscaled from the 761px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "timberlake-draught": {
+    "path": "/assets/photos/timberlake-draught.webp",
+    "width": 960,
+    "height": 1562,
+    "bytes": 198278,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Henry Timberlake",
+    "source": "https://commons.wikimedia.org/wiki/File:Draught_of_the_Cherokee_Country.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Draught_of_the_Cherokee_Country.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Draught_of_the_Cherokee_Country.jpg/960px-Draught_of_the_Cherokee_Country.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/timberlake-draught-640.webp",
+        "width": 640,
+        "height": 1041,
+        "bytes": 93782,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "prisoners-to-tuscaloosa": {
+    "path": "/assets/photos/prisoners-to-tuscaloosa.webp",
+    "width": 960,
+    "height": 670,
+    "bytes": 198630,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Richardson and Cox, engravers",
+    "source": "https://commons.wikimedia.org/wiki/File:March-knoxville-tuscaloosa-1861.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/90/March-knoxville-tuscaloosa-1861.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/March-knoxville-tuscaloosa-1861.jpg/960px-March-knoxville-tuscaloosa-1861.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/prisoners-to-tuscaloosa-640.webp",
+        "width": 640,
+        "height": 447,
+        "bytes": 86870,
         "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
       }
     ]
