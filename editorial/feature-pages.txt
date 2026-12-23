@@ -9,7 +9,7 @@ quarry-case brown-case fox-case sanderson-case missing
 = after-dark | Knoxville after dark | folklore
 > The ghost stories people tell about real Knoxville buildings, with what the records do and don’t say about each one. A story marked as legend is exactly that.
 + Said to be haunted
-courthouse-spirit bijou mabry-apparition presbyterian-ghost baker-peters strong-hall-ghost lady-in-white gallows-reanimation holbrook-college-ghost-1902
+courthouse-spirit bijou mabry-apparition presbyterian-ghost baker-peters strong-hall-ghost lady-in-white gallows-reanimation holbrook-college-ghost-1902 corner-ghost-old-city
 + Strange but documented
 hank-williams-last-night carnicus knoxville-halloween-history baroness-zollner-christmas-1917 george-went-hensley middlebrook-ghost-1894 gay-street-meteor-1860 voice-from-the-grave-1856 night-prowler-fountain-city-1918 dante-saucer-1957 airship-over-knoxville-1910
 = beneath | Beneath Knoxville | hidden-city
@@ -24,7 +24,7 @@ great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg
 + Work and its dangers
 fraterville-mine-disaster coal-creek-war wilder-davidson-mine-strike harriman-hosiery-strike brushy-mountain-penitentiary cross-mountain-mine-disaster eastman-aniline-explosion
 + Feuds and crimes
-mabry-feud kid-curry oakwood-store-shootout-1908 butcher-bank-collapse xyz-column-church-shooting-1888 sam-luttrell-rush-strong-1916 professor-kane-trial-1931 potters-field-coffins-1903 tom-howard-shooting-gallery-1902 francis-baker-market-square-1892 lee-sellers-gay-street-bridge-1885 john-mcpherson-hanging-1908
+mabry-feud kid-curry oakwood-store-shootout-1908 butcher-bank-collapse xyz-column-church-shooting-1888 sam-luttrell-rush-strong-1916 professor-kane-trial-1931 potters-field-coffins-1903 tom-howard-shooting-gallery-1902 francis-baker-market-square-1892 lee-sellers-gay-street-bridge-1885 john-mcpherson-hanging-1908 murderers-hollow-kingston-road
 = forgotten-towns | Forgotten towns | secret-city
 > Communities that were flooded by dams, fenced off for the atomic bomb, bought out for a national park or left behind when the mill closed.
 + Taken for Oak Ridge
@@ -116,7 +116,7 @@ powell-station halls-crossroads karns corryton-house-mountain harbisons-crossroa
 + How it started
 dickens-knoxville-christmas christmas-stump christmas-1914
 + One December at a time
-corbin-rowe-christmas-1903 christmas-1915 christmas-1916 baroness-zollner-christmas-1917 christmas-1918 christmas-1919 christmas-1920 christmas-1921 christmas-1924 christmas-1925 christmas-1926
+corbin-rowe-christmas-1903 christmas-1915 christmas-1916 baroness-zollner-christmas-1917 christmas-1918 christmas-1919 christmas-1920 christmas-1921 christmas-1924 christmas-1925 christmas-1926 usual-horrors-christmas-1899
 + Santa Claus
 chug-rigsby knoxville-christmas-parades miller-department-store
 = sports-history | Knoxville sports history | sports
@@ -128,12 +128,22 @@ lee-bum-mcclung-and-early-ut-football bennett-jared-1915 ut-volunteers-nickname 
 + Basketball
 pat-summitt womens-basketball-hof ernie-and-bernie-show ray-mears ut-armory-field-house thompson-boling-arena
 + The ring, the track and the road
-big-john-tate chilhowee-park-wrestling knoxville-footraces johnsons-south-side-racetrack polo-field bristol-speedway-1961
+big-john-tate chilhowee-park-wrestling knoxville-footraces johnsons-south-side-racetrack polo-field bristol-speedway-1961 broadway-speedway
 = movies | Knoxville at the movies | creative-knoxville
 > A lost picture from 1915, a love story that an innkeeper would not have in the building, and a West Virginia coal company with its name on a store in Oliver Springs. Also the theaters, and the people who left here and got into pictures.
 + Shot around here
-silent-film-knoxville thunder-road-kingston-pike walk-in-the-spring-rain all-the-way-home october-sky woman-in-hiding-knoxville-film
+silent-film-knoxville thunder-road-kingston-pike walk-in-the-spring-rain all-the-way-home october-sky woman-in-hiding-knoxville-film jane-parker-scream-fool-killer
 + People who went to Hollywood
 clarence-brown patricia-neal grace-moore mary-costa john-cullum james-agee
 + Where you went to see them
 queen-theatre gem-theatre-vine riviera tennessee-theatre bijou sunday-movies-knoxville happy-holler ritz-theatre-clinton regal-cinemas bearden knoxville-drive-ins
+= visitors | Famous visitors to Knoxville | city-events
+> An English geologist had an hour here, in 1834, and he did not waste it. President Taft had waffles. Somebody threw dynamite at Louis Armstrong’s concert, and he told the crowd that it sounded like a drunk falling out of the balcony.
++ Politicians, preachers and a general
+lorenzo-dow-jerks-1804 santa-anna-knoxville-1876 carry-nation-depot-street-1902 taft-knoxville-1911 mlk-knoxville-college-1960 nixon-at-neyland-1970 gerald-ford-knoxville-1975 reagan-gay-street-1980
++ Musicians
+rachmaninoff-last-recital louis-armstrong-1957-bombing nina-simone-ut-1964 duke-ellington-senators-club-1969 james-brown-arrest-knoxville-1972 hank-williams-last-night gordons-town-house
++ Writers
+featherstonhaugh-knoxville-1834 thomas-hughes-knoxville-1880 dickens-knoxville-christmas dashiell-hammett-finsterwald hemingway-telegram-1933 odette-keun-knoxville-1937
++ People on the run, or just passing through
+madison-drake-knoxville-1864 signor-grimaldi clifftop-park kid-curry ut-university-center-visitors

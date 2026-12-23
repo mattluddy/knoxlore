@@ -32,6 +32,8 @@ Work in progress on `claude/exciting-johnson-u78m8b`, pushed at least hourly. No
 - New stories, eleventh batch, same method: John Nevin of Ballymoney, Gay Street at three in the morning, Francis Baker, President Taft in 1911, Odette Keun, Tom Howard, the Fourth of July in 1902, Potter's Field, Lee Sellers, Admiral Kimmel, the box in the river, United Flight 823 (checked against the Civil Aeronautics Board report), the red dots on Gay Street, laughing gas in 1823, the Night Prowler, Corbin Rowe.
 - New stories, twelfth batch, same method: the thing in the Dante pasture, James Brown's arrest, Hemingway's telegram, digging up John Sevier, the Flat Creek wreck, John McPherson, Holbrook College, Bennett Jared, Woman in Hiding, Shacktown and Vanntown, the Hodgson brothers, John Mitchel, Carl Sandburg, the blacksmith's house on Clinton Pike.
 - New stories, thirteenth batch, same method: the 1867 flood, Brownlow's last day (his death date is now April 29 across the site), Martin Condon, Madison Drake (checked against his 1880 memoir), the 1910 airship, the Sphinx of Jackson Avenue, the Roxy, where Cedar Bluff is, Reagan on Gay Street, the Market Square bell, Dashiell Hammett.
+- New stories, fourteenth batch, same method: the Lynnhurst gate, Murderer's Hollow, William Walker's monument, Martin Parmelee, Jane Parker's scream, Christmas 1899, Sanford's arboretum, the Cherokee Boulevard mound, the Broadway Speedway, the Dodson house in Paris, the Worker's Club, the Old City ghost.
+- New collection page, /visitors/, for the famous people who came through.
 
 **Verified (actually run)**
 - build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.
