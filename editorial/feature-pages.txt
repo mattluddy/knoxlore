@@ -3,54 +3,56 @@
 = unsolved | Unsolved Knoxville | case-records
 > Some of these questions belong to historians, such as what became of the people in Leola Manning’s songs. Others are open police cases about people whose families are still waiting. Those pages carry only what officials have published. If you know something, call the investigating agency, not us.
 + Questions for historians
-manning cavetts lost-in-the-smokies signor-grimaldi gallows
+manning cavetts lost-in-the-smokies signor-grimaldi gallows skeleton-swindoll-wall-avenue-1904 xyz-column-church-shooting-1888 body-in-the-box-1904 corbin-rowe-christmas-1903
 + Open cases and public appeals
 quarry-case brown-case fox-case sanderson-case missing
 = after-dark | Knoxville after dark | folklore
 > The ghost stories people tell about real Knoxville buildings, with what the records do and don’t say about each one. A story marked as legend is exactly that.
 + Said to be haunted
-courthouse-spirit bijou mabry-apparition presbyterian-ghost baker-peters strong-hall-ghost lady-in-white gallows-reanimation
+courthouse-spirit bijou mabry-apparition presbyterian-ghost baker-peters strong-hall-ghost lady-in-white gallows-reanimation holbrook-college-ghost-1902 corner-ghost-old-city
 + Strange but documented
-hank-williams-last-night carnicus knoxville-halloween-history baroness-zollner-christmas-1917
+hank-williams-last-night carnicus knoxville-halloween-history baroness-zollner-christmas-1917 george-went-hensley middlebrook-ghost-1894 gay-street-meteor-1860 voice-from-the-grave-1856 night-prowler-fountain-city-1918 dante-saucer-1957 airship-over-knoxville-1910
 = beneath | Beneath Knoxville | hidden-city
 > Knoxville has real rooms under its sidewalks, a creek under its streets and caves under its hills. It does not have a proven network of secret tunnels. Caves and old basements here are private or protected, so read about them rather than looking for a way in.
 gay-street tunnels sullivan-street-old-city first-creek caves andy-holt-tower ella-gurus gibbs-house-bones ut-indian-mound sanborn
 = dark-history | Knoxville’s difficult history | difficult-history
 > Violence, disaster and injustice, told from the record and without spectacle. Many of the people in these stories have descendants living here.
 + Racial violence and displacement
-riot jail-riot-1921 mountain-view-school-fight urb-renewal mountain-view-morningside-renewal scarboro clinton-twelve red-clay-cherokee-removal
+riot jail-riot-1921 mountain-view-school-fight urb-renewal mountain-view-morningside-renewal scarboro clinton-twelve red-clay-cherokee-removal oak-ridge-85 ebb-cade louis-armstrong-1957-bombing inner-city-church-fire goss-v-board-of-education
 + Fires, floods and epidemics
-great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill
+great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill april-1974-tornadoes i-75-fog-disaster new-market-train-wreck spring-city-bus-train-collision tightrope-cholera-1873 smallpox-camp-east-knoxville united-flight-823-1964 flat-creek-wreck-1889 great-flood-1867 earthquake-1913
 + Work and its dangers
-fraterville-mine-disaster coal-creek-war wilder-davidson-mine-strike harriman-hosiery-strike brushy-mountain-penitentiary
+fraterville-mine-disaster coal-creek-war wilder-davidson-mine-strike harriman-hosiery-strike brushy-mountain-penitentiary cross-mountain-mine-disaster eastman-aniline-explosion
 + Feuds and crimes
-mabry-feud kid-curry oakwood-store-shootout-1908 butcher-bank-collapse
+mabry-feud kid-curry oakwood-store-shootout-1908 butcher-bank-collapse xyz-column-church-shooting-1888 sam-luttrell-rush-strong-1916 professor-kane-trial-1931 potters-field-coffins-1903 tom-howard-shooting-gallery-1902 francis-baker-market-square-1892 lee-sellers-gay-street-bridge-1885 john-mcpherson-hanging-1908 murderers-hollow-kingston-road
 = forgotten-towns | Forgotten towns | secret-city
 > Communities that were flooded by dams, fenced off for the atomic bomb, bought out for a national park or left behind when the mill closed.
 + Taken for Oak Ridge
 wheat robertsville elza new-bethel new-hope happy-valley
 + Under the lakes
-morganton sequoyah-birthplace dandridge nances-ferry
+morganton sequoyah-birthplace dandridge nances-ferry loyston old-butler old-bean-station rhea-springs old-harrison
 + Inside the parks
-elkmont cades-cove cataloochee last-buildings-sugarlands-greenbrier no-business-creek hensley-settlement john-litton-farmsteads
+elkmont cades-cove cataloochee last-buildings-sugarlands-greenbrier no-business-creek hensley-settlement john-litton-farmsteads hazel-creek-proctor tremont north-shore-road
 + Company towns and colonies
 calderwood-alcoa-village lenoir-car-works tellico-iron-works brynyffynon wartburg-german-colony rugby
 + Swallowed by Knoxville
 town-of-west-knoxville ben-hur-avenue mountain-view-morningside-renewal bearden
 = never-was | Knoxville that never was | downtown-buildings
 > Plans that were drawn, announced and sometimes paid for, but that never turned out the way anyone intended.
-fouche-block wnox-auditorium clifftop-park sharps-ridge palmyra-plan knoxville-1927-major-street-plan l-and-n-depot-1970-reuse-study richs-store-of-tomorrow state-of-franklin
+fouche-block wnox-auditorium clifftop-park sharps-ridge palmyra-plan knoxville-1927-major-street-plan l-and-n-depot-1970-reuse-study richs-store-of-tomorrow state-of-franklin clinch-river-breeder-reactor phipps-bend-nuclear-plant
 = appalachian-lore | Appalachian lore | folklore
 > Creatures, cures and tall tales from the mountains. Some began as Cherokee stories and changed when other people retold them; we say so where the sources do.
-spearfinger wampus apple-devil wildman white-mule cumberland-creature conjure knoxville-girl marshal-carlos murderous-mary-erwin bat-creek-stone upper-cumberland-burial-traditions christmas-stump
+spearfinger wampus apple-devil wildman white-mule cumberland-creature conjure knoxville-girl marshal-carlos murderous-mary-erwin bat-creek-stone upper-cumberland-burial-traditions christmas-stump uktena-ulunsuti cherokee-little-people tsali mahala-mullins george-went-hensley thunder-road-kingston-pike wiley-oakley planting-by-the-signs apple-stack-cake ginseng-digging-smokies buncombe-volcano-hoax lorenzo-dow-jerks-1804 middlebrook-ghost-1894 night-prowler-fountain-city-1918
 = vintage | Vintage Knoxville | nostalgia
 > Lunch counters, picture palaces, drive-ins and department stores. Most are gone, and a few you can still walk into.
 + Eating out
 sw-cafeteria regas-restaurant louis-drive-in pizza-palace rankin-restaurant charlies-pie-shop chandlers-deli longs-drugstore kay-ice-cream
 + Going to the show
-tennessee-theatre riviera queen-theatre gem-theatre-vine staubs silent-film-knoxville downtown-bowling-alleys chilhowee
+tennessee-theatre riviera queen-theatre gem-theatre-vine staubs silent-film-knoxville downtown-bowling-alleys chilhowee knoxville-drive-ins
 + Shopping
 market miller-department-store knoxville-department-stores richs-store-of-tomorrow kress-building sterchi-furniture east-towne-mall
++ Roadside
+see-rock-city-barns christus-gardens magic-world-pigeon-forge gatlinburg-sky-lift
 + Checking in
 andrew-johnson farragut-hotel imperial-hotel colonial-hotel vendome chapman-highway-holiday-inn
 + Made in Knoxville
@@ -109,3 +111,39 @@ sequoyah-hills polo-field scenic-drive-blows-ferry bearden bearden-airfield knol
 town-of-farragut village-of-concord campbells-station-battle ebenezer-mill boyd-harvey-house david-farragut-stoney-point
 + North and west Knox County
 powell-station halls-crossroads karns corryton-house-mountain harbisons-crossroads-gibbs strawberry-plains
+= christmas | Christmas in Knoxville | city-events
+> A frozen river full of oranges, camels on the stage, a duck that read minds and a fire captain in a red suit. Most of these come out of the newspapers of the 1910s and 1920s, one December at a time.
++ How it started
+dickens-knoxville-christmas christmas-stump christmas-1914
++ One December at a time
+corbin-rowe-christmas-1903 christmas-1915 christmas-1916 baroness-zollner-christmas-1917 christmas-1918 christmas-1919 christmas-1920 christmas-1921 christmas-1924 christmas-1925 christmas-1926 usual-horrors-christmas-1899 knoxville-christmas-1898
++ Santa Claus
+chug-rigsby knoxville-christmas-parades miller-department-store
+= sports-history | Knoxville sports history | sports
+> Baseball came first, in 1867. After that there were foot races, a football team that lost, a General, a boxer who was champion of the world for five months, and a coach who won 1,098 games.
++ Baseball | Company teams, the Negro leagues and pasture diamonds.
+early-knoxville-baseball knoxville-reds-1879 caswell-baseball knoxville-giants negro-leagues-caswell-park fork-community-baseball rugby-baseball-1882
++ Football | The Vols, from the first losses to 1998.
+lee-bum-mcclung-and-early-ut-football bennett-jared-1915 ut-volunteers-nickname smokey-mascot shields-watkins-field neyland-stadium robert-neyland lester-mcclain condredge-holloway johnny-majors peyton-manning vols-1998-championship chattanooga-football-riot-1958
++ Basketball
+pat-summitt womens-basketball-hof ernie-and-bernie-show ray-mears ut-armory-field-house thompson-boling-arena
++ The ring, the track and the road
+big-john-tate chilhowee-park-wrestling knoxville-footraces johnsons-south-side-racetrack polo-field bristol-speedway-1961 broadway-speedway
+= movies | Knoxville at the movies | creative-knoxville
+> A lost picture from 1915, a love story that an innkeeper would not have in the building, and a West Virginia coal company with its name on a store in Oliver Springs. Also the theaters, and the people who left here and got into pictures.
++ Shot around here
+silent-film-knoxville thunder-road-kingston-pike walk-in-the-spring-rain all-the-way-home october-sky woman-in-hiding-knoxville-film jane-parker-scream-fool-killer box-of-moonlight-knoxville
++ People who went to Hollywood
+clarence-brown patricia-neal grace-moore mary-costa john-cullum james-agee
++ Where you went to see them
+queen-theatre gem-theatre-vine riviera tennessee-theatre bijou sunday-movies-knoxville happy-holler ritz-theatre-clinton regal-cinemas bearden knoxville-drive-ins
+= visitors | Famous visitors to Knoxville | city-events
+> An English geologist had an hour here, in 1834, and he did not waste it. President Taft had waffles. Somebody threw dynamite at Louis Armstrong’s concert, and he told the crowd that it sounded like a drunk falling out of the balcony.
++ Politicians, preachers and a general
+lorenzo-dow-jerks-1804 santa-anna-knoxville-1876 carry-nation-depot-street-1902 taft-knoxville-1911 mlk-knoxville-college-1960 nixon-at-neyland-1970 gerald-ford-knoxville-1975 reagan-gay-street-1980
++ Musicians
+rachmaninoff-last-recital louis-armstrong-1957-bombing nina-simone-ut-1964 duke-ellington-senators-club-1969 james-brown-arrest-knoxville-1972 hank-williams-last-night gordons-town-house
++ Writers
+featherstonhaugh-knoxville-1834 thomas-hughes-knoxville-1880 dickens-knoxville-christmas dashiell-hammett-finsterwald hemingway-telegram-1933 odette-keun-knoxville-1937 james-weir-devil-in-knoxville
++ People on the run, or just passing through
+madison-drake-knoxville-1864 signor-grimaldi clifftop-park kid-curry ut-university-center-visitors
