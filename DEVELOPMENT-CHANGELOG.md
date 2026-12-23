@@ -2,6 +2,21 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-23 — Lead photos for 135 stories (Claude, cloud session, branch `claude/modest-allen-nph9f3`)
+
+**Done**
+- Lead photos for 135 stories that had none, and 8 extra photos, mostly from Wikimedia Commons (Brian Stansberry's East Tennessee series, TVA photographs, Harper's Weekly). 341 stories still have no photo.
+- Two Then & Now pairs in `explore.py`: Morristown Main Street and Tellico Dam.
+- `docs/photo-sourcing-handoff.md` lists the pictures found but not imported, and the ones rejected on rights.
+
+**Verified (actually run)**
+- build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors. Eight story pages and the two new sliders looked at in Chromium on a desktop-width screen.
+- Not tested: phone widths, Safari, Firefox, a screen reader. Not every new photo page was opened.
+
+**Open**
+- The session was cut off about 1:12 AM Eastern and did not resume until 6:31 AM, so the later part of the planned night's work was not done.
+- `champ-ferguson-tinker-dave-beatty` uses a 381px source and looks small.
+
 ## 2026-12-22 (part 20) — Picture albums, more businesses and pictures (Claude, cloud session)
 
 **Done**
