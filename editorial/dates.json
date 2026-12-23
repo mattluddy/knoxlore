@@ -124,6 +124,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "apple-stack-cake": {
+  "hash": "5cdb102a12d4",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "april-1974-tornadoes": {
   "hash": "f8638d82c7d8",
   "published": "2026-12-23",
@@ -153,6 +158,11 @@
   "hash": "1e6e8d9979ee",
   "published": "2026-12-22",
   "updated": "2026-12-22"
+ },
+ "attakullakulla-london-1730": {
+  "hash": "a48d01399af2",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
  },
  "austin-peay-building": {
   "hash": "c22a529fdca2",
@@ -265,9 +275,9 @@
   "updated": "2026-12-21"
  },
  "ben-hur-avenue": {
-  "hash": "2cbebab63acc",
+  "hash": "ac5a62bb52e1",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-23"
  },
  "benjamin-morton-house": {
   "hash": "48927405ae54",
@@ -468,6 +478,11 @@
   "hash": "da1b7fa31873",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "buncombe-volcano-hoax": {
+  "hash": "7077dcf45f55",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
  },
  "burlington": {
   "hash": "2bd718f1ab2d",
@@ -924,6 +939,11 @@
   "published": "2026-12-22",
   "updated": "2026-12-22"
  },
+ "cosby-ramp-festival": {
+  "hash": "9b5b8f4f505d",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "courthouse-spirit": {
   "hash": "ed6d97585b12",
   "published": "2026-12-21",
@@ -950,9 +970,9 @@
   "updated": "2026-12-22"
  },
  "crooked-street": {
-  "hash": "dfd790633c16",
+  "hash": "a393376fcf13",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-23"
  },
  "cross-mountain-mine-disaster": {
   "hash": "49927aeb9b19",
@@ -965,9 +985,9 @@
   "updated": "2026-12-22"
  },
  "cumberland-creature": {
-  "hash": "8ee4979bc44d",
+  "hash": "6db9adb098b3",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-23"
  },
  "cumberland-gap": {
   "hash": "c28b36249f12",
@@ -1085,9 +1105,9 @@
   "updated": "2026-12-23"
  },
  "dugout-doug": {
-  "hash": "efe3f2cf41af",
+  "hash": "f703ad7d12c7",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-23"
  },
  "dunbar-public-school-loudon": {
   "hash": "3ba35dff9ea2",
@@ -1574,6 +1594,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-23"
  },
+ "ginseng-digging-smokies": {
+  "hash": "edfd3c9c30fe",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "girl-scouts-wwii-knoxville": {
   "hash": "cc58116bb372",
   "published": "2026-12-21",
@@ -1590,9 +1615,9 @@
   "updated": "2026-12-23"
  },
  "gordons-town-house": {
-  "hash": "5a1d15100c84",
+  "hash": "1adc72385a97",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-23"
  },
  "goss-v-board-of-education": {
   "hash": "c3128e998dd6",
@@ -2879,6 +2904,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "new-madrid-earthquakes-knoxville": {
+  "hash": "0ffcdc54cec3",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "new-market-train-wreck": {
   "hash": "fc72ef79d78a",
   "published": "2026-12-23",
@@ -2920,9 +2950,9 @@
   "updated": "2026-12-21"
  },
  "norman-thomas-1934": {
-  "hash": "97e6d0cf02d5",
+  "hash": "72133accfa06",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-23"
  },
  "norris": {
   "hash": "5db51743069f",
@@ -3010,9 +3040,9 @@
   "updated": "2026-12-21"
  },
  "oakwood-store-shootout-1908": {
-  "hash": "22eb8affd670",
+  "hash": "0e20b4483eda",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-23"
  },
  "obed-river-and-nemo-bridge": {
   "hash": "207d73be4666",
@@ -3254,6 +3284,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "planting-by-the-signs": {
+  "hash": "eaa4589feb11",
+  "published": "2026-12-23",
+  "updated": "2026-12-23"
+ },
  "polo-field": {
   "hash": "df61e6b663f3",
   "published": "2026-12-21",
@@ -3380,9 +3415,9 @@
   "updated": "2026-12-22"
  },
  "richs-store-of-tomorrow": {
-  "hash": "b5332209e385",
+  "hash": "94f364e510b3",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-23"
  },
  "riot": {
   "hash": "c041a81bb59e",
@@ -3925,9 +3960,9 @@
   "updated": "2026-12-22"
  },
  "toreador-ely-bull-ride": {
-  "hash": "204f3dec721f",
+  "hash": "c5e1787ae12f",
   "published": "2026-12-21",
-  "updated": "2026-12-21"
+  "updated": "2026-12-23"
  },
  "town-of-farragut": {
   "hash": "067e76e7c49f",

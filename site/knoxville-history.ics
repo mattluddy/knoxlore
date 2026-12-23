@@ -344,6 +344,18 @@ URL:https://knoxlore.com/stories/ut-black-cultural-center/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:01-23-1812-new-madrid-earthquakes-knoxville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240123
+RRULE:FREQ=YEARLY
+SUMMARY:1812: A second great New Madrid earthquake sent Knoxville people 
+ out of their houses in the middle of breakfast.
+DESCRIPTION:https://knoxlore.com/stories/new-madrid-earthquakes-knoxville
+ /
+URL:https://knoxlore.com/stories/new-madrid-earthquakes-knoxville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:01-24-1898-town-of-west-knoxville@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240124
@@ -539,6 +551,18 @@ SUMMARY:2010: Swain County signs a $52 million settlement in place of the
   unbuilt North Shore Road.
 DESCRIPTION:https://knoxlore.com/stories/north-shore-road/
 URL:https://knoxlore.com/stories/north-shore-road/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-07-1812-new-madrid-earthquakes-knoxville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240207
+RRULE:FREQ=YEARLY
+SUMMARY:1812: The third great New Madrid earthquake shook Knoxville befor
+ e dawn\, with tremors through the day.
+DESCRIPTION:https://knoxlore.com/stories/new-madrid-earthquakes-knoxville
+ /
+URL:https://knoxlore.com/stories/new-madrid-earthquakes-knoxville/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -880,6 +904,17 @@ RRULE:FREQ=YEARLY
 SUMMARY:1998: Shooting began in East Tennessee on the film October Sky.
 DESCRIPTION:https://knoxlore.com/stories/october-sky/
 URL:https://knoxlore.com/stories/october-sky/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-24-1812-buncombe-volcano-hoax@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240224
+RRULE:FREQ=YEARLY
+SUMMARY:1812: The Knoxville Gazette printed a hoax letter about a volcano
+  on the French Broad River.
+DESCRIPTION:https://knoxlore.com/stories/buncombe-volcano-hoax/
+URL:https://knoxlore.com/stories/buncombe-volcano-hoax/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1390,6 +1425,17 @@ URL:https://knoxlore.com/stories/george-masa/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-03-1730-attakullakulla-london-1730@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240403
+RRULE:FREQ=YEARLY
+SUMMARY:1730: Moytoy of Tellico was named emperor of the Cherokees at a g
+ athering in Nikwasi attended by Sir Alexander Cuming.
+DESCRIPTION:https://knoxlore.com/stories/attakullakulla-london-1730/
+URL:https://knoxlore.com/stories/attakullakulla-london-1730/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-03-1899-science-hall-ut@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240403
@@ -1741,6 +1787,17 @@ URL:https://knoxlore.com/stories/estabrook-hall/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-24-1955-cosby-ramp-festival@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240424
+RRULE:FREQ=YEARLY
+SUMMARY:1955: Former president Harry S. Truman spoke at the Cosby Ramp Fe
+ stival.
+DESCRIPTION:https://knoxlore.com/stories/cosby-ramp-festival/
+URL:https://knoxlore.com/stories/cosby-ramp-festival/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-25-1926-holy-ghost-church@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240425
@@ -1749,6 +1806,17 @@ SUMMARY:1926: Holy Ghost Catholic Church dedicated its second and larger
  building in North Knoxville.
 DESCRIPTION:https://knoxlore.com/stories/holy-ghost-church/
 URL:https://knoxlore.com/stories/holy-ghost-church/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-25-1954-cosby-ramp-festival@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240425
+RRULE:FREQ=YEARLY
+SUMMARY:1954: Governor Frank Clement proclaimed Ramp-Eating Day in Tennes
+ see for the first Cosby Ramp Festival.
+DESCRIPTION:https://knoxlore.com/stories/cosby-ramp-festival/
+URL:https://knoxlore.com/stories/cosby-ramp-festival/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2294,6 +2362,17 @@ RRULE:FREQ=YEARLY
 SUMMARY:2023: The Copper Cellar on Cumberland Avenue closed after brunch.
 DESCRIPTION:https://knoxlore.com/stories/cumberland-strip-bars/
 URL:https://knoxlore.com/stories/cumberland-strip-bars/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-05-1730-attakullakulla-london-1730@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240605
+RRULE:FREQ=YEARLY
+SUMMARY:1730: Seven Cherokees\, among them the man later known as Attakul
+ lakulla\, landed at Dover\, England.
+DESCRIPTION:https://knoxlore.com/stories/attakullakulla-london-1730/
+URL:https://knoxlore.com/stories/attakullakulla-london-1730/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4954,6 +5033,17 @@ URL:https://knoxlore.com/stories/x-10-graphite-reactor/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:11-04-1961-planting-by-the-signs@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241104
+RRULE:FREQ=YEARLY
+SUMMARY:1961: Grady M. Long read a paper on planting customs to the Tenne
+ ssee Folklore Society at Johnson City.
+DESCRIPTION:https://knoxlore.com/stories/planting-by-the-signs/
+URL:https://knoxlore.com/stories/planting-by-the-signs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:11-04-1985-leconte-lodge@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241104
@@ -5706,6 +5796,18 @@ SUMMARY:1896: Elnathan Hall at Knoxville College burned and was rebuilt w
  ithin two years.
 DESCRIPTION:https://knoxlore.com/stories/knox-college/
 URL:https://knoxlore.com/stories/knox-college/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-16-1811-new-madrid-earthquakes-knoxville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241216
+RRULE:FREQ=YEARLY
+SUMMARY:1811: The first of the New Madrid earthquakes was felt at Knoxvil
+ le.
+DESCRIPTION:https://knoxlore.com/stories/new-madrid-earthquakes-knoxville
+ /
+URL:https://knoxlore.com/stories/new-madrid-earthquakes-knoxville/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
