@@ -7,6 +7,8 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 - Compared the numbers and names in all 994 summaries with their articles, and checked the doubtful ones against the article or its source. No summary was wrong. circle-park and pride-of-the-southland-band were missing a date that their summary gives, and now have it (Volopedia).
 - 5 awkward sentences fixed (bulls-gap, south-college, alvin-nielsen, ritz-theatre-clinton, ut-land-grant-knoxville-college).
 - 5 more Lewis Hine photos: norris-dam (2), norris, norris-dam-park, gatlinburg-white-oak-flats.
+- 5 National Park Service pictures: hazel-creek-proctor, harvey-broome and planting-by-the-signs (first pictures for each), cades-cove and elkmont (extras).
+- The Knoxville postcard on gsmnp-dedication now has a caption that says why it is there. v10-photo-067 moved from gsmnp-dedication to tyson-mccarter-place.
 - One dead source link replaced (colored-high-school).
 
 ## 2026-12-23 (part 5) — 20 Lewis Hine photos from 1933, 12 more stories retold (Claude, cloud session)

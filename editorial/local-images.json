@@ -14630,5 +14630,127 @@
         "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "hazel-creek-proctor": {
+    "path": "/assets/photos/hazel-creek-proctor.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 321606,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/35618355-c7eb-4dbf-2025-009170300001",
+    "remote": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-009170300001",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-009170300001",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/hazel-creek-proctor-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 111694,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/hazel-creek-proctor.webp",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 664546,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "harvey-broome": {
+    "path": "/assets/photos/harvey-broome.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 325978,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/35618355-c7eb-4dbf-2025-009181000001",
+    "remote": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-009181000001",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-009181000001",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/harvey-broome-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 105102,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/harvey-broome.webp",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 747702,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "planting-by-the-signs": {
+    "path": "/assets/photos/planting-by-the-signs.webp",
+    "width": 670,
+    "height": 461,
+    "bytes": 25102,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/625dff3a-5065-41c0-8cda-34cfdbe49550",
+    "remote": "https://npgallery.nps.gov/GetAsset/625dff3a-5065-41c0-8cda-34cfdbe49550",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/625dff3a-5065-41c0-8cda-34cfdbe49550",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "powell-music-chestnut-flats": {
+    "path": "/assets/photos/powell-music-chestnut-flats.webp",
+    "width": 1000,
+    "height": 624,
+    "bytes": 98458,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Robert L. Mason",
+    "source": "https://npgallery.nps.gov/AssetDetail/c4896ebd-1dd8-b71c-0771-01fcd7d5ff2d",
+    "remote": "https://npgallery.nps.gov/GetAsset/c4896ebd-1dd8-b71c-0771-01fcd7d5ff2d",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/c4896ebd-1dd8-b71c-0771-01fcd7d5ff2d",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/powell-music-chestnut-flats-640.webp",
+        "width": 640,
+        "height": 399,
+        "bytes": 44216,
+        "modifications": "Downscaled from the 1000px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "adamless-eden-elkmont": {
+    "path": "/assets/photos/adamless-eden-elkmont.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 287394,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/35618355-c7eb-4dbf-2025-050145500001",
+    "remote": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-050145500001",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/35618355-c7eb-4dbf-2025-050145500001",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/adamless-eden-elkmont-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 88188,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/adamless-eden-elkmont.webp",
+      "width": 1600,
+      "height": 1200,
+      "bytes": 550094,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   }
 }

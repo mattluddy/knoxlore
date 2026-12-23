@@ -413,6 +413,11 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | New Deal recreation at Norris Dam State Park | Lewis Hine | Public domain | https://commons.wikimedia.org/wiki/File:%22Newly-arrived_replacements_at_CCC_Camp,_TVA_%5E22,_near_Esco,_Tennessee,_lined_up_before_their_first_meal_in_camp._The..._-_NARA_-_532780.jpg |
 | Norris Dam: the TVA's first hydroelectric project | Lewis Hine | Public domain | https://commons.wikimedia.org/wiki/File:%22Shaftmen_at_mouth_of_the_test_shaft_at_Norris_Dam_site.%22_-_NARA_-_532671.jpg |
 | Gatlinburg: from White Oak Flats to resort town | Lewis Hine | Public domain | https://commons.wikimedia.org/wiki/File:%22Shop_of_the_Woodcrafters_and_Carvers,_Gatlinburg,_Tennessee._Dick_Whaley,_Manager,_and_Charley_Huskey_carry_on_this..._-_NARA_-_532770.jpg |
+| Proctor, the lumber town on Hazel Creek | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/35618355-c7eb-4dbf-2025-009170300001 |
+| Harvey Broome, Knoxville's wilderness advocate | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/35618355-c7eb-4dbf-2025-009181000001 |
+| Watermelons in a Shirttail: Planting by the Signs | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/625dff3a-5065-41c0-8cda-34cfdbe49550 |
+| Cades Cove before it became a national park | Robert L. Mason | Public domain | https://npgallery.nps.gov/AssetDetail/c4896ebd-1dd8-b71c-0771-01fcd7d5ff2d |
+| Elkmont: the logging town that became a mountain retreat | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/35618355-c7eb-4dbf-2025-050145500001 |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".
