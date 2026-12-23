@@ -168,6 +168,17 @@ URL:https://knoxlore.com/stories/smoky-mountain-railroad/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:01-10-1868-edward-maynard-grand-turk@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240110
+RRULE:FREQ=YEARLY
+SUMMARY:1868: Edward Maynard of Knoxville\, the American consul at Grand 
+ Turk\, died there of yellow fever.
+DESCRIPTION:https://knoxlore.com/stories/edward-maynard-grand-turk/
+URL:https://knoxlore.com/stories/edward-maynard-grand-turk/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:01-10-2008-regas-restaurant@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240110
@@ -959,6 +970,17 @@ SUMMARY:1887: Tennessee architects organized\, with J. F. Baumann of Knox
  ville as a vice-president.
 DESCRIPTION:https://knoxlore.com/stories/baumann-brothers-architects/
 URL:https://knoxlore.com/stories/baumann-brothers-architects/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-24-1898-idonia-nelson-diary-1898@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240224
+RRULE:FREQ=YEARLY
+SUMMARY:1898: Idonia Nelson went uptown in the wind and bought a diary fo
+ r 40 cents.
+DESCRIPTION:https://knoxlore.com/stories/idonia-nelson-diary-1898/
+URL:https://knoxlore.com/stories/idonia-nelson-diary-1898/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1972,6 +1994,17 @@ URL:https://knoxlore.com/stories/dollywood-origins/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:05-03-1987-dolly-parton-statue-sevierville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240503
+RRULE:FREQ=YEARLY
+SUMMARY:1987: Dolly Parton pulled the cover off a statue of herself on th
+ e courthouse lawn in Sevierville.
+DESCRIPTION:https://knoxlore.com/stories/dolly-parton-statue-sevierville/
+URL:https://knoxlore.com/stories/dolly-parton-statue-sevierville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:05-04-1897-colored-high-school@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240504
@@ -2922,6 +2955,17 @@ SUMMARY:1855: Knoxville's first train arrived over track laid largely by
  Irish immigrants.
 DESCRIPTION:https://knoxlore.com/stories/immmaculate/
 URL:https://knoxlore.com/stories/immmaculate/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07-04-1876-santa-anna-knoxville-1876@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240704
+RRULE:FREQ=YEARLY
+SUMMARY:1876: Thousands of people in Knoxville saw a man in a cab who was
+  supposed to be General Santa Anna.
+DESCRIPTION:https://knoxlore.com/stories/santa-anna-knoxville-1876/
+URL:https://knoxlore.com/stories/santa-anna-knoxville-1876/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5390,6 +5434,18 @@ SUMMARY:1918: Thousands gathered under the Hope Clock on Gay Street to ch
  eer the end of World War I.
 DESCRIPTION:https://knoxlore.com/stories/armistice-day-knoxville/
 URL:https://knoxlore.com/stories/armistice-day-knoxville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11-11-1972-southern-airways-49-oak-ridge-1972@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241111
+RRULE:FREQ=YEARLY
+SUMMARY:1972: A hijacked airplane went around and around over Oak Ridge w
+ hile the airline looked for money.
+DESCRIPTION:https://knoxlore.com/stories/southern-airways-49-oak-ridge-19
+ 72/
+URL:https://knoxlore.com/stories/southern-airways-49-oak-ridge-1972/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
