@@ -418,6 +418,24 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | Watermelons in a Shirttail: Planting by the Signs | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/625dff3a-5065-41c0-8cda-34cfdbe49550 |
 | Cades Cove before it became a national park | Robert L. Mason | Public domain | https://npgallery.nps.gov/AssetDetail/c4896ebd-1dd8-b71c-0771-01fcd7d5ff2d |
 | Elkmont: the logging town that became a mountain retreat | National Park Service | Public domain | https://npgallery.nps.gov/AssetDetail/35618355-c7eb-4dbf-2025-050145500001 |
+| Tuckaleechee Caverns, carried in on two men's backs | Bigmacthealmanac | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Tuckaleechee_Caverns_2.jpg |
+| Tuckaleechee Caverns, carried in on two men's backs | Dallas Epperson | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Subsurface_Waterfall_-_panoramio.jpg |
+| Tuckaleechee Caverns, carried in on two men's backs | Todd Fowler | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Tuckaleechee_Caverns_Entrance_-_July_2015.jpg |
+| James Mason and the other Tennessee School for the Deaf | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:TSD-gymnasium-knoxville-tn1.jpg |
+| WDVX: community radio from humble beginnings | Sean Russell | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Chance_McCoy_with_Allison_Williams_WDVX_2010-FEB-05.jpg |
+| WDVX: community radio from humble beginnings | Sean Russell | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Ferd_Moyse_of_The_Hackensaw_Boys_on_fiddle_WDVX_Knoxville_TN_February_2010.jpg |
+| Old Butler, the first incorporated town TVA bought whole | Tennessee Valley Authority | Public domain | https://commons.wikimedia.org/wiki/File:South_side_of_Main_Street_-_NARA_-_281352.jpg |
+| Old Butler, the first incorporated town TVA bought whole | Tennessee Valley Authority | Public domain | https://commons.wikimedia.org/wiki/File:North_side_of_Main_Street_-_NARA_-_281353.jpg |
+| Old Butler, the first incorporated town TVA bought whole | Tennessee Valley Authority | Public domain | https://commons.wikimedia.org/wiki/File:Main_Street_-_NARA_-_281340.jpg |
+| The nun, the veterans and the fence at Y-12 | Laughing Jim | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Megan_Rice.jpg |
+| The Spring City School Bus Collision of 1955 | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Spring-City-RR-tracks-tn1.jpg |
+| The Spring City School Bus Collision of 1955 | Brian Stansberry | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:Spring-City-Depot-tn1.jpg |
+| Building 207: The 1960 Eastman Explosion in Kingsport | Tennessee Valley Authority | Public domain | https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Eastman_Chemical_plant_in_Kingsport,_TN.jpg |
+| The first race at Bristol, July 30, 1961 | Raniel Diaz from Corona del Mar, United States | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Bristol_Motor_Speedway_(9608386615).jpg |
+| Clark Byers, the man who painted See Rock City | "Tichnor Quality Views," Reg. U. S. Pat. Off. Made Only by Tichnor Bros., Inc., Boston, Mass. | Public domain | https://commons.wikimedia.org/wiki/File:Follow_yellow_line_up_Lookout_Mt._to_Rock_City_(65134).jpg |
+| The Ernie and Bernie Show | truthaboutit | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ernie_Grunfeld.jpg |
+| Ruby Tuesday began in an old house by the UT campus | Mike Mozart from Funny YouTube, USA | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Ruby_Tuesday_(13653597023).jpg |
+| Pilot: from a four-pump station to a truck-stop empire | Harrison Keely | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Fuel_pumps_at_a_Pilot_Flying_J_gas_station_in_Cleveland,_Tennessee.jpg |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".

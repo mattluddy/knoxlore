@@ -14752,5 +14752,401 @@
       "bytes": 550094,
       "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
     }
+  },
+  "tuckaleechee-caverns": {
+    "path": "/assets/photos/tuckaleechee-caverns.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 97304,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Bigmacthealmanac",
+    "source": "https://commons.wikimedia.org/wiki/File:Tuckaleechee_Caverns_2.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tuckaleechee_Caverns_2.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tuckaleechee_Caverns_2.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tuckaleechee-caverns-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 43036,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tuckaleechee-waterfall": {
+    "path": "/assets/photos/tuckaleechee-waterfall.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 104648,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Dallas Epperson",
+    "source": "https://commons.wikimedia.org/wiki/File:Subsurface_Waterfall_-_panoramio.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Subsurface_Waterfall_-_panoramio.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Subsurface_Waterfall_-_panoramio.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tuckaleechee-waterfall-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 45560,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tuckaleechee-entrance": {
+    "path": "/assets/photos/tuckaleechee-entrance.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 215620,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Todd Fowler",
+    "source": "https://commons.wikimedia.org/wiki/File:Tuckaleechee_Caverns_Entrance_-_July_2015.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/66/Tuckaleechee_Caverns_Entrance_-_July_2015.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/66/Tuckaleechee_Caverns_Entrance_-_July_2015.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tuckaleechee-entrance-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 89736,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tennessee-school-for-the-deaf": {
+    "path": "/assets/photos/tennessee-school-for-the-deaf.webp",
+    "width": 960,
+    "height": 776,
+    "bytes": 174408,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:TSD-gymnasium-knoxville-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f1/TSD-gymnasium-knoxville-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f1/TSD-gymnasium-knoxville-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tennessee-school-for-the-deaf-640.webp",
+        "width": 640,
+        "height": 517,
+        "bytes": 69322,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "wdvx": {
+    "path": "/assets/photos/wdvx.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 86520,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Sean Russell",
+    "source": "https://commons.wikimedia.org/wiki/File:Chance_McCoy_with_Allison_Williams_WDVX_2010-FEB-05.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Chance_McCoy_with_Allison_Williams_WDVX_2010-FEB-05.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Chance_McCoy_with_Allison_Williams_WDVX_2010-FEB-05.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/wdvx-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 39786,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "wdvx-ferd-moyse": {
+    "path": "/assets/photos/wdvx-ferd-moyse.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 80062,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Sean Russell",
+    "source": "https://commons.wikimedia.org/wiki/File:Ferd_Moyse_of_The_Hackensaw_Boys_on_fiddle_WDVX_Knoxville_TN_February_2010.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ferd_Moyse_of_The_Hackensaw_Boys_on_fiddle_WDVX_Knoxville_TN_February_2010.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ferd_Moyse_of_The_Hackensaw_Boys_on_fiddle_WDVX_Knoxville_TN_February_2010.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/wdvx-ferd-moyse-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 39652,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "old-butler": {
+    "path": "/assets/photos/old-butler.webp",
+    "width": 921,
+    "height": 532,
+    "bytes": 44108,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:South_side_of_Main_Street_-_NARA_-_281352.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/ad/South_side_of_Main_Street_-_NARA_-_281352.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/ad/South_side_of_Main_Street_-_NARA_-_281352.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/old-butler-640.webp",
+        "width": 640,
+        "height": 370,
+        "bytes": 24236,
+        "modifications": "Downscaled from the 921px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "old-butler-north-side": {
+    "path": "/assets/photos/old-butler-north-side.webp",
+    "width": 921,
+    "height": 530,
+    "bytes": 51356,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:North_side_of_Main_Street_-_NARA_-_281353.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/6e/North_side_of_Main_Street_-_NARA_-_281353.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/6e/North_side_of_Main_Street_-_NARA_-_281353.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/old-butler-north-side-640.webp",
+        "width": 640,
+        "height": 368,
+        "bytes": 26374,
+        "modifications": "Downscaled from the 921px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "old-butler-main-street": {
+    "path": "/assets/photos/old-butler-main-street.webp",
+    "width": 921,
+    "height": 535,
+    "bytes": 61588,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:Main_Street_-_NARA_-_281340.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/77/Main_Street_-_NARA_-_281340.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/77/Main_Street_-_NARA_-_281340.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/old-butler-main-street-640.webp",
+        "width": 640,
+        "height": 372,
+        "bytes": 30504,
+        "modifications": "Downscaled from the 921px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "y-12-break-in": {
+    "path": "/assets/photos/y-12-break-in.webp",
+    "width": 960,
+    "height": 643,
+    "bytes": 148234,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Laughing Jim",
+    "source": "https://commons.wikimedia.org/wiki/File:Megan_Rice.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/56/Megan_Rice.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/56/Megan_Rice.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/y-12-break-in-640.webp",
+        "width": 640,
+        "height": 429,
+        "bytes": 62652,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "spring-city-bus-train-collision": {
+    "path": "/assets/photos/spring-city-bus-train-collision.webp",
+    "width": 960,
+    "height": 732,
+    "bytes": 171062,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Spring-City-RR-tracks-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Spring-City-RR-tracks-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Spring-City-RR-tracks-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/spring-city-bus-train-collision-640.webp",
+        "width": 640,
+        "height": 488,
+        "bytes": 71510,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "spring-city-depot": {
+    "path": "/assets/photos/spring-city-depot.webp",
+    "width": 960,
+    "height": 671,
+    "bytes": 75012,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Spring-City-Depot-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Spring-City-Depot-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Spring-City-Depot-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/spring-city-depot-640.webp",
+        "width": 640,
+        "height": 447,
+        "bytes": 30168,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "eastman-aniline-explosion": {
+    "path": "/assets/photos/eastman-aniline-explosion.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 167884,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Eastman_Chemical_plant_in_Kingsport,_TN.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Aerial_view_of_the_Eastman_Chemical_plant_in_Kingsport%2C_TN.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Aerial_view_of_the_Eastman_Chemical_plant_in_Kingsport%2C_TN.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/eastman-aniline-explosion-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 70398,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bristol-speedway-1961": {
+    "path": "/assets/photos/bristol-speedway-1961.webp",
+    "width": 960,
+    "height": 574,
+    "bytes": 219480,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Raniel Diaz from Corona del Mar, United States",
+    "source": "https://commons.wikimedia.org/wiki/File:Bristol_Motor_Speedway_(9608386615).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/79/Bristol_Motor_Speedway_%289608386615%29.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/79/Bristol_Motor_Speedway_%289608386615%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bristol-speedway-1961-640.webp",
+        "width": 640,
+        "height": 383,
+        "bytes": 88636,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "see-rock-city-barns": {
+    "path": "/assets/photos/see-rock-city-barns.webp",
+    "width": 960,
+    "height": 609,
+    "bytes": 243182,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "\"Tichnor Quality Views,\" Reg. U. S. Pat. Off. Made Only by Tichnor Bros., Inc., Boston, Mass.",
+    "source": "https://commons.wikimedia.org/wiki/File:Follow_yellow_line_up_Lookout_Mt._to_Rock_City_(65134).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/57/Follow_yellow_line_up_Lookout_Mt._to_Rock_City_%2865134%29.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/57/Follow_yellow_line_up_Lookout_Mt._to_Rock_City_%2865134%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/see-rock-city-barns-640.webp",
+        "width": 640,
+        "height": 406,
+        "bytes": 90290,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ernie-and-bernie-show": {
+    "path": "/assets/photos/ernie-and-bernie-show.webp",
+    "width": 768,
+    "height": 727,
+    "bytes": 63296,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "truthaboutit",
+    "source": "https://commons.wikimedia.org/wiki/File:Ernie_Grunfeld.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Ernie_Grunfeld.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Ernie_Grunfeld.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ernie-and-bernie-show-640.webp",
+        "width": 640,
+        "height": 606,
+        "bytes": 37992,
+        "modifications": "Downscaled from the 768px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ruby-tuesday": {
+    "path": "/assets/photos/ruby-tuesday.webp",
+    "width": 960,
+    "height": 533,
+    "bytes": 121862,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Mike Mozart from Funny YouTube, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Ruby_Tuesday_(13653597023).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ruby_Tuesday_%2813653597023%29.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ruby_Tuesday_%2813653597023%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ruby-tuesday-640.webp",
+        "width": 640,
+        "height": 355,
+        "bytes": 51444,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "pilot-company": {
+    "path": "/assets/photos/pilot-company.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 159516,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Harrison Keely",
+    "source": "https://commons.wikimedia.org/wiki/File:Fuel_pumps_at_a_Pilot_Flying_J_gas_station_in_Cleveland,_Tennessee.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fuel_pumps_at_a_Pilot_Flying_J_gas_station_in_Cleveland%2C_Tennessee.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fuel_pumps_at_a_Pilot_Flying_J_gas_station_in_Cleveland%2C_Tennessee.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/pilot-company-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 62922,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }

@@ -2,6 +2,10 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-23 (part 7) — 18 photos from Commons categories (Claude, cloud session)
+
+- First pictures for tuckaleechee-caverns, tennessee-school-for-the-deaf, wdvx, old-butler, y-12-break-in, spring-city-bus-train-collision, eastman-aniline-explosion, bristol-speedway-1961, see-rock-city-barns, ernie-and-bernie-show, ruby-tuesday and pilot-company, plus 6 extras. Three are TVA photographs of Main Street in Butler in 1940 (National Archives).
+
 ## 2026-12-23 (part 6) — Summary check, 5 more Hine photos (Claude, cloud session)
 
 - Compared the numbers and names in all 994 summaries with their articles, and checked the doubtful ones against the article or its source. No summary was wrong. circle-park and pride-of-the-southland-band were missing a date that their summary gives, and now have it (Volopedia).
