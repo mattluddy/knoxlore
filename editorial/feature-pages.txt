@@ -7,143 +7,143 @@ manning cavetts lost-in-the-smokies signor-grimaldi gallows skeleton-swindoll-wa
 + Open cases and public appeals
 quarry-case brown-case fox-case sanderson-case missing
 = after-dark | Knoxville after dark | folklore
-> The ghost stories people tell about real Knoxville buildings, with what the records do and don’t say about each one. A story marked as legend is exactly that.
-+ Said to be haunted
+> A courthouse bell that rang with nobody on the rope, a woman in white at Old Gray Cemetery, a face in the mirrors of a UT dormitory. These are the ghost stories told about real Knoxville places, each set beside what the records show. A story marked as legend is told as legend.
++ Said to be haunted | Theaters, houses, a dormitory and a graveyard, with the people and deaths behind the stories.
 courthouse-spirit bijou mabry-apparition presbyterian-ghost baker-peters strong-hall-ghost lady-in-white gallows-reanimation holbrook-college-ghost-1902 corner-ghost-old-city
-+ Strange but documented
++ Strange but documented | These were reported at the time, in newspapers and court records. What they meant is another question.
 hank-williams-last-night carnicus knoxville-halloween-history baroness-zollner-christmas-1917 george-went-hensley middlebrook-ghost-1894 gay-street-meteor-1860 voice-from-the-grave-1856 night-prowler-fountain-city-1918 dante-saucer-1957 airship-over-knoxville-1910
 = beneath | Beneath Knoxville | hidden-city
 > Knoxville has real rooms under its sidewalks, a creek under its streets and caves under its hills. It does not have a proven network of secret tunnels. Caves and old basements here are private or protected, so read about them rather than looking for a way in.
 gay-street tunnels sullivan-street-old-city first-creek caves andy-holt-tower ella-gurus gibbs-house-bones ut-indian-mound sanborn
 = dark-history | Knoxville’s difficult history | difficult-history
-> Violence, disaster and injustice, told from the record and without spectacle. Many of the people in these stories have descendants living here.
-+ Racial violence and displacement
+> A white mob broke into the county jail in August 1919. Influenza sickened more than 10,000 people in the city in the fall of 1918. Urban renewal moved thousands of people out of their homes. These stories keep to what is documented, and many of the people in them have descendants living here.
++ Racial violence and displacement | From the removal of the Cherokee to the school cases of the 1960s.
 riot jail-riot-1921 mountain-view-school-fight urb-renewal mountain-view-morningside-renewal scarboro clinton-twelve red-clay-cherokee-removal oak-ridge-85 ebb-cade louis-armstrong-1957-bombing inner-city-church-fire goss-v-board-of-education
-+ Fires, floods and epidemics
++ Fires, floods and epidemics | The river crested 33 feet above normal in 1867, and the Million Dollar Fire burned most of a block of Gay Street in 1897.
 great-fire spanish-flu-1918 death-in-knoxville-1900 knoxville-freshet gatlinburg-wildfires-2016 kingston-coal-ash-spill april-1974-tornadoes i-75-fog-disaster new-market-train-wreck spring-city-bus-train-collision tightrope-cholera-1873 smallpox-camp-east-knoxville united-flight-823-1964 flat-creek-wreck-1889 great-flood-1867 earthquake-1913
-+ Work and its dangers
++ Work and its dangers | Coal mines, a stocking mill, a chemical plant and a prison.
 fraterville-mine-disaster coal-creek-war wilder-davidson-mine-strike harriman-hosiery-strike brushy-mountain-penitentiary cross-mountain-mine-disaster eastman-aniline-explosion
-+ Feuds and crimes
++ Feuds and crimes | Shootings, trials and one bank collapse.
 mabry-feud kid-curry oakwood-store-shootout-1908 butcher-bank-collapse xyz-column-church-shooting-1888 sam-luttrell-rush-strong-1916 professor-kane-trial-1931 potters-field-coffins-1903 tom-howard-shooting-gallery-1902 francis-baker-market-square-1892 lee-sellers-gay-street-bridge-1885 john-mcpherson-hanging-1908 murderers-hollow-kingston-road
 = forgotten-towns | Forgotten towns | secret-city
-> Communities that were flooded by dams, fenced off for the atomic bomb, bought out for a national park or left behind when the mill closed.
-+ Taken for Oak Ridge
+> In 1983 the Tennessee Valley Authority lowered Watauga Lake, and the streets of old Butler came back into view for a few weeks. These stories follow places that were flooded by dams, fenced off for the atomic bomb, bought out for a park, annexed by the city or left behind when the work ran out, and a few that survived.
++ Taken for Oak Ridge | About 3,000 people were ordered off their land in 1942, many with two weeks to go.
 wheat robertsville elza new-bethel new-hope happy-valley
-+ Under the lakes
++ Under the lakes | Loyston went under Norris Lake and Morganton under Tellico. Dandridge got a dike instead.
 morganton sequoyah-birthplace dandridge nances-ferry loyston old-butler old-bean-station rhea-springs old-harrison
-+ Inside the parks
++ Inside the parks | Farms and sawmill towns in the Smokies, the Big South Fork and Cumberland Gap.
 elkmont cades-cove cataloochee last-buildings-sugarlands-greenbrier no-business-creek hensley-settlement john-litton-farmsteads hazel-creek-proctor tremont north-shore-road
-+ Company towns and colonies
++ Company towns and colonies | Aluminum, railroad cars and iron, and settlements founded by Germans, Welsh and English.
 calderwood-alcoa-village lenoir-car-works tellico-iron-works brynyffynon wartburg-german-colony rugby
-+ Swallowed by Knoxville
++ Swallowed by Knoxville | West Knoxville had its own mayor and city hall until it was annexed in 1897.
 town-of-west-knoxville ben-hur-avenue mountain-view-morningside-renewal bearden
 = never-was | Knoxville that never was | downtown-buildings
-> Plans that were drawn, announced and sometimes paid for, but that never turned out the way anyone intended.
+> In 1795 the territorial governor, William Blount, had a plan for a city of 6,000 lots somewhere near Knoxville, to be called Palmyra. In 1955 the radio station WNOX opened a hall designed for television and never got a television station. TVA gave up on a nuclear plant at Phipps Bend in 1982 with the first reactor building a third finished. These are the plans that got as far as a map, a hole in the ground or worse.
 fouche-block wnox-auditorium clifftop-park sharps-ridge palmyra-plan knoxville-1927-major-street-plan l-and-n-depot-1970-reuse-study richs-store-of-tomorrow state-of-franklin clinch-river-breeder-reactor phipps-bend-nuclear-plant
 = appalachian-lore | Appalachian lore | folklore
-> Creatures, cures and tall tales from the mountains. Some began as Cherokee stories and changed when other people retold them; we say so where the sources do.
+> Spearfinger and the Uktena are Cherokee stories, and they belong to a living people. Something really was killing dogs around Fountain City in the fall of 1918. The volcano in Buncombe County was made up. Creatures, cures, customs and tall tales from the mountains, with a note on who told each one first where that is known.
 spearfinger wampus apple-devil wildman white-mule cumberland-creature conjure knoxville-girl marshal-carlos murderous-mary-erwin bat-creek-stone upper-cumberland-burial-traditions christmas-stump uktena-ulunsuti cherokee-little-people tsali mahala-mullins george-went-hensley thunder-road-kingston-pike wiley-oakley planting-by-the-signs apple-stack-cake ginseng-digging-smokies buncombe-volcano-hoax lorenzo-dow-jerks-1804 middlebrook-ghost-1894 night-prowler-fountain-city-1918
 = vintage | Vintage Knoxville | nostalgia
-> Lunch counters, picture palaces, drive-ins and department stores. Most are gone, and a few you can still walk into.
+> The S&W Cafeteria had brass rails, Kay’s put big ice cream cones outside its shops, and Miller’s filled three buildings side by side on Gay Street. Most of these places have closed. The Tennessee Theatre is one you can still walk into.
 + Eating out
 sw-cafeteria regas-restaurant louis-drive-in pizza-palace rankin-restaurant charlies-pie-shop chandlers-deli longs-drugstore kay-ice-cream
-+ Going to the show
++ Going to the show | Picture palaces, a theater on Vine Avenue, bowling alleys and drive-ins.
 tennessee-theatre riviera queen-theatre gem-theatre-vine staubs silent-film-knoxville downtown-bowling-alleys chilhowee knoxville-drive-ins
-+ Shopping
++ Shopping | From the Market House to the mall.
 market miller-department-store knoxville-department-stores richs-store-of-tomorrow kress-building sterchi-furniture east-towne-mall
-+ Roadside
++ Roadside | Painted barns, a chairlift and a wax life of Jesus.
 see-rock-city-barns christus-gardens magic-world-pigeon-forge gatlinburg-sky-lift
-+ Checking in
++ Checking in | Downtown hotels, and a Holiday Inn built with bricks from the Market House.
 andrew-johnson farragut-hotel imperial-hotel colonial-hotel vendome chapman-highway-holiday-inn
-+ Made in Knoxville
++ Made in Knoxville | Bread, coffee, flour, milk and a whiskey mixer called Mountain Dew, with beans from Jefferson County.
 kerns jfg-coffee white-lily-factory weigels mountain-dew bush-brothers-beans
 = historic-homes | Historic homes | historic-architecture
-> From log houses to a Quonset-ribbed “tree house.” Some are museums; most of the others are private, so please look from the street.
-+ Early Knoxville
+> One of the oldest here is James White’s log house, which has been taken apart and moved at least twice. One of the newest was finished in 1949, with a frame of war-surplus steel and a hole in the carport roof for a pine tree. A few are museums. Most of the others are private, so please look from the street.
++ Early Knoxville | The founder’s log house, the homes of two governors, a stone house of 1797 and the farmhouses that followed.
 james-white blount ramsey marble-springs samuel-mccammon-house buffat-homestead alexander-bishop-house
-+ Along Kingston Pike and the river
++ Along Kingston Pike and the river | Plantation houses, siege scars and the mansions that came after.
 crescent-bend bleak-house westwood baker-peters knollwood benjamin-morton-house eugenia-williams-house christenberry-house scenic-drive-blows-ferry
 + Across the city
 mabry-house knauffl belcaro hopecote daniel-house knoxville-shotgun-houses george-barber
 + Around East Tennessee
 carter-mansion twin-creeks-voorheis-estate freels-cabin jb-jones-house chesterfield-mascot boyd-harvey-house leroy-keener-house
 = streets | Historical street explorer | neighborhood-design
-> Pick a street and follow it through the archive.
+> Gay Street has been the main street since the 1790s. Kingston Pike was the road west, and Magnolia Avenue followed the streetcars out to Chilhowee Park. Pick a street to see the buildings and stories found along it. Not every address survives, and urban renewal erased much of Vine Avenue.
 + Gay Street | The main street since the 1790s, from the railroad to the river.
 gay-street southern-station lone-tree-saloon regas-restaurant miller-department-store gay-and-union queen-theatre riviera kress-building great-fire tennessee-theatre custom-house mcghee-house-masonic-temple colonial-hotel bijou lamar-house staubs andrew-johnson courthouse-spirit gay-bridge armistice-day-knoxville
 + Market Square and Market Street | The farmers’ market, City Hall and the streets around them.
 market market-square-mall sit-ins fouche-block weather-kiosk lawson-mcghee-library
-+ Central Street and Jackson Avenue | Saloons, warehouses and, later, nightclubs.
++ Central Street and Jackson Avenue | Saloons and wholesale warehouses, and from the 1980s the clubs of the Old City.
 old-city old-city-saloon-era kid-curry jfg-coffee sullivan-street-old-city annies-lucilles ella-gurus barleys pilot-light blue-cat happy-holler charlies-pie-shop
 + Vine Avenue | The heart of Black business and entertainment until urban renewal.
 gem-theatre-vine urb-renewal lone-tree-saloon friendly-town riot
-+ Walnut, Clinch, Wall and Main | The quieter blocks west of Gay.
++ Walnut, Clinch, Wall and Main | Churches, a laundry, a spy at the YMCA and the bend that gave Crooked Street its name.
 crooked-street lyceum-building walnut-loo-laundry-greenlees wall-avenue immmaculate st-johns-cathedral church-street-methodist ymca-spy sprankle
-+ Magnolia Avenue | The streetcar road east.
++ Magnolia Avenue | The boulevard east to Chilhowee Park, with the region’s first electric streetcar line in 1890.
 magnolia-avenue chandlers-deli pizza-palace caswell-baseball park-city chilhowee
-+ Broadway and Emory Place | North toward Fountain City.
++ Broadway and Emory Place | North past two old cemeteries and a rival to Market Square, toward Fountain City.
 emory-place first-christian-church st-johns-lutheran knoxville-high-school old-gray national-cemetery louis-drive-in fountain-city
-+ Kingston Pike | The old road west, lined with estates.
++ Kingston Pike | Estates and Civil War ground on the old road west.
 bearden first-concrete-highway road-of-remembrance crescent-bend bleak-house westwood benjamin-morton-house christenberry-house baker-peters knollwood
-+ Cumberland Avenue | The Strip.
++ Cumberland Avenue | The Strip, beside the university: record shops, a drugstore lunch counter and a snowball fight that turned deadly.
 snowball-riot dugout-doug hobos-on-the-strip tyson-junior-high longs-drugstore
-+ Chapman Highway and the south side | Over the bridge.
++ Chapman Highway and the south side | Across the Henley Bridge: a bakery, an ice cream cone, a Holiday Inn and a Union fort.
 henley-bridge kerns kay-ice-cream chapman-highway-holiday-inn lindbergh-forest fort-dickerson
 = neighborhoods | Knoxville neighborhood histories | neighborhood-design
-> How the parts of the city came to be, grouped loosely by direction rather than by official boundaries.
+> The edges of Knoxville used to be separate places. West Knoxville, North Knoxville, Lonsdale and Park City each governed itself for eight to ten years before the city annexed it, and Fountain City stayed outside until 1962. The stories are grouped loosely by direction, not by official boundaries.
 + Downtown and the Old City
 gay-street market old-city sullivan-street-old-city first-creek urb-renewal
-+ North Knoxville
++ North Knoxville | Its own city from 1889 to 1897, built up along the streetcar lines.
 old-north fourth-gill emory-place happy-holler oakwood-magic-suburb north-hills fairmont-emoriland sharps-ridge brookside-mills knoxville-general-hospital rankin-restaurant holy-ghost-church north-central-show-grounds
-+ Fountain City and beyond
++ Fountain City and beyond | A resort with a heart-shaped lake, annexed over its residents’ protests.
 fountain-city belcaro roy-acuff
-+ Mechanicsville, Beaumont and Lonsdale
++ Mechanicsville, Beaumont and Lonsdale | Neighborhoods that grew around iron, textiles and Knoxville College.
 mechanicsville fire-station-no-5 knoxville-shotgun-houses beaumont lonsdale forest-avenue-lonsdale-christian-churches knox-college victor-ashe-park
-+ East Knoxville
++ East Knoxville | Park City’s mail-order houses, a racetrack turned street, and the blocks urban renewal cleared.
 park-city george-barber magnolia-avenue burlington speedway ben-hur-avenue mabry-house beck chilhowee caswell-baseball mountain-view-morningside-renewal colored-high-school howell-nurseries knoxville-zoo-origins buffat-homestead
-+ South Knoxville
++ South Knoxville | Marble country across the river.
 island-home vestal candoro-marble-building lindbergh-forest marble suttree-landing giffin-pool south-haven fort-dickerson johnsons-south-side-racetrack ijams kerns neubert-springs marble-springs
 + Fort Sanders and the university
 fort-sanders fort-sanders-monuments town-of-west-knoxville laurel-theatre james-agee circle-park melrose-mansion-hess-hall tyson-park
 + West Knoxville
 sequoyah-hills polo-field scenic-drive-blows-ferry bearden bearden-airfield knollwood lakeshore-hospital-history lakeshore-park westwood crescent-bend bleak-house western-plaza-lore
-+ Farragut and Concord
++ Farragut and Concord | A railroad and river village, a battlefield and a town incorporated in 1980.
 town-of-farragut village-of-concord campbells-station-battle ebenezer-mill boyd-harvey-house david-farragut-stoney-point
 + North and west Knox County
 powell-station halls-crossroads karns corryton-house-mountain harbisons-crossroads-gibbs strawberry-plains
 = christmas | Christmas in Knoxville | city-events
-> A frozen river full of oranges, camels on the stage, a duck that read minds and a fire captain in a red suit. Most of these come out of the newspapers of the 1910s and 1920s, one December at a time.
-+ How it started
+> In 1916 a steamboat full of Christmas oranges was stuck near Knoxville while the river froze. The year before, there were camels on the stage at Staub’s Theatre, and the year after, a mind-reading duck at the Bijou. Most of these stories come out of the newspapers of the 1910s and 1920s, one December at a time.
++ How it started | The city’s first public tree went up in 1914.
 dickens-knoxville-christmas christmas-stump christmas-1914
 + One December at a time
 market-square-december-1900 corbin-rowe-christmas-1903 knoxville-christmas-1904 christmas-1915 christmas-1916 baroness-zollner-christmas-1917 christmas-1918 christmas-1919 christmas-1920 christmas-1921 christmas-1924 christmas-1925 christmas-1926 usual-horrors-christmas-1899 knoxville-christmas-1898
-+ Santa Claus
++ Santa Claus | A fire captain, the downtown parades and the department store.
 chug-rigsby knoxville-christmas-parades miller-department-store
 = sports-history | Knoxville sports history | sports
-> Baseball came first, in 1867. After that there were foot races, a football team that lost, a General, a boxer who was champion of the world for five months, and a coach who won 1,098 games.
+> Baseball came first, in 1867, on a weedy lot east of Gay Street. The university played its first football game in 1891 and lost to Sewanee, 24-0. Robert Neyland’s teams later went 71 straight quarters without giving up a point, Pat Summitt won 1,098 basketball games, and John Tate, who trained in an East Knoxville pool hall turned gym, held a world heavyweight title for five months.
 + Baseball | Company teams, the Negro leagues and pasture diamonds.
 early-knoxville-baseball knoxville-reds-1879 caswell-baseball knoxville-giants negro-leagues-caswell-park fork-community-baseball rugby-baseball-1882
 + Football | The Vols, from the first losses to 1998.
 lee-bum-mcclung-and-early-ut-football bennett-jared-1915 ut-volunteers-nickname smokey-mascot shields-watkins-field neyland-stadium robert-neyland lester-mcclain condredge-holloway johnny-majors peyton-manning vols-1998-championship chattanooga-football-riot-1958
-+ Basketball
++ Basketball | Eight women’s championships, Ernie and Bernie, and the coach who dressed the town in orange.
 pat-summitt womens-basketball-hof ernie-and-bernie-show ray-mears ut-armory-field-house thompson-boling-arena
-+ The ring, the track and the road
++ The ring, the track and the road | Boxing, wrestling, running, polo and stock cars.
 big-john-tate chilhowee-park-wrestling knoxville-footraces johnsons-south-side-racetrack polo-field bristol-speedway-1961 broadway-speedway
 = movies | Knoxville at the movies | creative-knoxville
-> A lost picture from 1915, a love story that an innkeeper would not have in the building, and a West Virginia coal company with its name on a store in Oliver Springs. Also the theaters, and the people who left here and got into pictures.
-+ Shot around here
+> The first is thought to have been Aunt Sally Visits Knoxville, a silent of 1915 that is now lost. Ingrid Bergman came to the Smokies in 1969 for a love story, and in 1998 Oliver Springs was dressed as a West Virginia coal town for October Sky. Here are the pictures made in the area, the local people who went to Hollywood, and the theaters where Knoxville watched them.
++ Shot around here | Including the 1962 film of James Agee’s Knoxville novel, made in Fort Sanders.
 silent-film-knoxville thunder-road-kingston-pike walk-in-the-spring-rain all-the-way-home october-sky woman-in-hiding-knoxville-film jane-parker-scream-fool-killer box-of-moonlight-knoxville
-+ People who went to Hollywood
++ People who went to Hollywood | A director for Greta Garbo, an Academy Award winner and the voice of Sleeping Beauty.
 clarence-brown patricia-neal grace-moore mary-costa john-cullum james-agee
-+ Where you went to see them
++ Where you went to see them | Segregated houses, movie palaces, drive-ins, and the fight over Sunday shows.
 queen-theatre gem-theatre-vine riviera tennessee-theatre bijou sunday-movies-knoxville happy-holler ritz-theatre-clinton regal-cinemas bearden knoxville-drive-ins
 = visitors | Famous visitors to Knoxville | city-events
-> An English geologist had an hour here, in 1834, and he did not waste it. President Taft had waffles. Somebody threw dynamite at Louis Armstrong’s concert, and he told the crowd that it sounded like a drunk falling out of the balcony.
-+ Politicians, preachers and a general
+> The geologist George Featherstonhaugh gave Knoxville an hour in 1834 and called it “a poor neglected-looking place.” President Taft had waffles for breakfast at the Hotel Atkin in 1911 and gave a speech about peace. In 1957 dynamite went off outside a Louis Armstrong concert where the seating was segregated, and Armstrong told the crowd it sounded like a drunk falling out of the balcony. Here is what brought them, what happened and what they said about it.
++ Politicians, preachers and a general | The general, Santa Anna, was expected for the Fourth of July in 1876. He had died two weeks earlier.
 lorenzo-dow-jerks-1804 santa-anna-knoxville-1876 carry-nation-depot-street-1902 taft-knoxville-1911 mlk-knoxville-college-1960 nixon-at-neyland-1970 gerald-ford-knoxville-1975 reagan-gay-street-1980
-+ Musicians
++ Musicians | Rachmaninoff gave his last recital here, and Hank Williams spent his last evening.
 rachmaninoff-last-recital louis-armstrong-1957-bombing nina-simone-ut-1964 duke-ellington-senators-club-1969 james-brown-arrest-knoxville-1972 hank-williams-last-night gordons-town-house
-+ Writers
++ Writers | Novelists, travelers and a telegram, and what they had to say about the place.
 featherstonhaugh-knoxville-1834 thomas-hughes-knoxville-1880 dickens-knoxville-christmas dashiell-hammett-finsterwald hemingway-telegram-1933 odette-keun-knoxville-1937 james-weir-devil-in-knoxville
 + People on the run, or just passing through
 madison-drake-knoxville-1864 signor-grimaldi clifftop-park kid-curry ut-university-center-visitors
