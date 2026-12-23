@@ -2,6 +2,14 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-23 (part 8) — 121 short stories restored, 11 held drafts published (Claude, cloud session)
+
+- 121 stories that fell under 500 words in retelling got their dropped names, dates, figures, quotations and source disagreements back. The plain voice is kept. Checked against the two earlier versions; sources not reopened.
+- 26 public summaries were corrected where they went further than their stories.
+- The 11 drafts in held/unfinished-batch-8 were checked against their sources and published. 1,005 stories now; 24 under 500 words.
+- share_cards.py removed 145 cards no page uses.
+- Verified: build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check.
+
 ## 2026-12-23 (part 7) — 18 photos from Commons categories (Claude, cloud session)
 
 - First pictures for tuckaleechee-caverns, tennessee-school-for-the-deaf, wdvx, old-butler, y-12-break-in, spring-city-bus-train-collision, eastman-aniline-explosion, bristol-speedway-1961, see-rock-city-barns, ernie-and-bernie-show, ruby-tuesday and pilot-company, plus 6 extras. Three are TVA photographs of Main Street in Butler in 1940 (National Archives).

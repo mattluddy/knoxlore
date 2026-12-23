@@ -943,3 +943,22 @@ Still open:
 - `riverdale-school`, `giffin-grammar-school`: whether the planned apartments and assisted living were built.
 - `archie-campbell`: whether the Bulls Gap museum is open.
 - `big-ridge-state-park`: whether the Norris reunions continue; "around 2000" is inferred from an undated article.
+
+## Unfinished batch 8 published, December 23, 2026
+All 11 held drafts were read line by line against their Metro Pulse columns (all by Jack Neely). Unless noted, each rests on that one column.
+- `ring-tournament-1891`: "three brass rings" cut; the column only says one finalist "scored all three rings".
+- `dobro-comes-to-knoxville`: the history is Neely's account of Tom Gray's Bluegrass Unlimited article, which was not opened. The 1931 National's story is Jerry Winther's own.
+- `george-reneau-blind-street-musician`: conflict told in the text. Neely: pneumonia, age 32, December 1933. Knoxville History Project (music figures K-W): tuberculosis, age 36. `sterchi-furniture` gives only the History Project version and was not changed. Neely's "They say he took his guitar to the streets" is worded as a story.
+- `knoxville-quilt-lillie-harvey`: that the Lillie Harvey Waldvogel found is the maker is an identification, not proof. Whether the quilt went on display was not checked.
+- `metal-front-410-gay-street`: as of 2000. Whether the front still stands was not checked.
+- `main-street-post-office` (held as `main-street-post-office-1934`): the column says built in 1932, about a year ahead of Nashville's. The National Register nomination has construction starting July 1932, cornerstone December 27, 1932 and formal opening February 15, 1934; the History Project also says 1934. So 1934 was not wrong, and the site's other stories that use it stand. The slug carries no year. The catalog year is 1934.
+- `market-square-lights-1911`: the column calls the Arnstein Building five years old and Knoxville's first steel-framed building. `jewish-knoxville` dates it 1905 and `knoxville-downtown-goes-vertical` 1907, so the age was cut; "first" is given as Neely's.
+- `sartre-knoxville-1945`: the draft said Neely wrote to the National Archives about something else. He was looking for Sartre's recording.
+- `john-eck-letters-fort-summit-1864`: quotations are as Neely printed them, with spelling and punctuation he said he corrected. The graveyard figures are Eck's and are doubted in the column.
+
+## Restored detail to 121 retold stories, December 23, 2026
+Facts dropped by the earlier retellings were put back from the versions at commit 26e0ebec, in the plain voice. A second pass checked every one against both earlier versions and made small fixes. No sources were reopened.
+Still open:
+- wall-avenue says the old Market Hall came down in 1960; board-of-aldermen-1816 says 1961. Not checked.
+- sterchi-furniture gives only tuberculosis at 36 for George Reneau; the new Reneau story gives that and Neely's pneumonia at 32.
+- jackson-sevier-feud has a heading, "The road to Kingston", naming a place the 26e0ebec text did not.
