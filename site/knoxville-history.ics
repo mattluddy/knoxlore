@@ -389,6 +389,16 @@ URL:https://knoxlore.com/stories/grace-moore/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:01-26-2011-louvin-brothers@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240126
+RRULE:FREQ=YEARLY
+SUMMARY:2011: Charlie Louvin of the Louvin Brothers died.
+DESCRIPTION:https://knoxlore.com/stories/louvin-brothers/
+URL:https://knoxlore.com/stories/louvin-brothers/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:01-27-1820-oliver-perry-temple@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240127
@@ -742,6 +752,17 @@ URL:https://knoxlore.com/stories/brownie-mcghee/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-16-1999-october-sky@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240216
+RRULE:FREQ=YEARLY
+SUMMARY:1999: The Southern premiere of October Sky was held at the Regal 
+ Cinemas at West Town Mall.
+DESCRIPTION:https://knoxlore.com/stories/october-sky/
+URL:https://knoxlore.com/stories/october-sky/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-17-1943-alumni-memorial-building@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240217
@@ -849,6 +870,16 @@ SUMMARY:2024: Robert J. Booker\, civil rights leader\, legislator and his
  torian of Black Knoxville\, died at 88.
 DESCRIPTION:https://knoxlore.com/stories/bob-booker/
 URL:https://knoxlore.com/stories/bob-booker/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-23-1998-october-sky@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240223
+RRULE:FREQ=YEARLY
+SUMMARY:1998: Shooting began in East Tennessee on the film October Sky.
+DESCRIPTION:https://knoxlore.com/stories/october-sky/
+URL:https://knoxlore.com/stories/october-sky/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1224,6 +1255,16 @@ SUMMARY:1990: The Knoxville Museum of Art opened its building on the form
  er World's Fair site.
 DESCRIPTION:https://knoxlore.com/stories/knoxville-museum-of-art/
 URL:https://knoxlore.com/stories/knoxville-museum-of-art/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03-26-1968-kenny-chesney@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240326
+RRULE:FREQ=YEARLY
+SUMMARY:1968: Kenny Chesney was born in Knoxville.
+DESCRIPTION:https://knoxlore.com/stories/kenny-chesney/
+URL:https://knoxlore.com/stories/kenny-chesney/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2246,6 +2287,16 @@ URL:https://knoxlore.com/stories/hoskins-library/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:06-04-2023-cumberland-strip-bars@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240604
+RRULE:FREQ=YEARLY
+SUMMARY:2023: The Copper Cellar on Cumberland Avenue closed after brunch.
+DESCRIPTION:https://knoxlore.com/stories/cumberland-strip-bars/
+URL:https://knoxlore.com/stories/cumberland-strip-bars/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:06-05-1917-alvin-york-pall-mall@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240605
@@ -2276,6 +2327,17 @@ SUMMARY:1921: The University of Tennessee dedicated the agriculture build
  ing now called Morgan Hall.
 DESCRIPTION:https://knoxlore.com/stories/barnwarmin-dance/
 URL:https://knoxlore.com/stories/barnwarmin-dance/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-07-2003-kenny-chesney@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240607
+RRULE:FREQ=YEARLY
+SUMMARY:2003: Kenny Chesney headlined his first stadium concert\, at Neyl
+ and Stadium.
+DESCRIPTION:https://knoxlore.com/stories/kenny-chesney/
+URL:https://knoxlore.com/stories/kenny-chesney/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2463,6 +2525,17 @@ SUMMARY:1863: Union raiders reached Lenoir's Station and burned the depot
   and the general store.
 DESCRIPTION:https://knoxlore.com/stories/lenoir-cotton-mill/
 URL:https://knoxlore.com/stories/lenoir-cotton-mill/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-20-1965-louvin-brothers@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240620
+RRULE:FREQ=YEARLY
+SUMMARY:1965: Ira Louvin of the Louvin Brothers was killed in a car wreck
+  in Missouri.
+DESCRIPTION:https://knoxlore.com/stories/louvin-brothers/
+URL:https://knoxlore.com/stories/louvin-brothers/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4495,6 +4568,17 @@ URL:https://knoxlore.com/stories/jackson-sevier-feud/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-17-1963-all-the-way-home@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241017
+RRULE:FREQ=YEARLY
+SUMMARY:1963: The film All the Way Home had its announced world premiere 
+ at the Tennessee Theatre.
+DESCRIPTION:https://knoxlore.com/stories/all-the-way-home/
+URL:https://knoxlore.com/stories/all-the-way-home/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-18-1996-cumberland-gap@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241018
@@ -4834,6 +4918,17 @@ SUMMARY:2007: Russia posthumously honored George Koval\, who had spied on
   Oak Ridge while serving in the U.S. Army.
 DESCRIPTION:https://knoxlore.com/stories/george-koval/
 URL:https://knoxlore.com/stories/george-koval/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11-03-1978-knoxville-opera@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241103
+RRULE:FREQ=YEARLY
+SUMMARY:1978: The company now called Knoxville Opera gave its first perfo
+ rmance\, La Traviata\, at the Bijou Theatre.
+DESCRIPTION:https://knoxlore.com/stories/knoxville-opera/
+URL:https://knoxlore.com/stories/knoxville-opera/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5811,6 +5906,16 @@ SUMMARY:1938: The date by which Rhea Springs landowners had surrendered t
  heir property to TVA.
 DESCRIPTION:https://knoxlore.com/stories/rhea-springs/
 URL:https://knoxlore.com/stories/rhea-springs/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-31-1999-v-roys-superdrag@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241231
+RRULE:FREQ=YEARLY
+SUMMARY:1999: The V-Roys played their last show at the Tennessee Theatre.
+DESCRIPTION:https://knoxlore.com/stories/v-roys-superdrag/
+URL:https://knoxlore.com/stories/v-roys-superdrag/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

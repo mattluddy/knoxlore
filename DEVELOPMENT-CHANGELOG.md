@@ -17,6 +17,7 @@ Work in progress on `claude/exciting-johnson-u78m8b`, pushed at least hourly. No
 - Twenty-two more expanded: Knoxville General Hospital, Barber and McMurry, Tellico Blockhouse, Hawkins County marble, Giffin's pool, Freels Cabin, Johnson Bible College, Gallows Hill, Brynyffynon, East Towne Mall, Haywire Mac, UT's alma mater, baseball in the Fork, Mardi Gras, the weather kiosk, the 1891 convention, Nance's Ferry, Carnicus, Oldtown, baseball at Rugby, the 1871 view, the Polo Field.
 - Also retold: Louis' Drive-In, Knoxville's suffrage delegation, Death in 1900, Calderwood, the Christmas Stump, King's Alley, Townsend, legal moonshine.
 - New collection pages: Christmas in Knoxville (/christmas/) and Knoxville sports history (/sports-history/). The Christmases of 1915, 1918, 1921 and 1926 were retold from the reopened sources.
+- New stories, sixth batch, film and music: All the Way Home, October Sky, A Walk in the Spring Rain, the lost bars of the Strip, the Louvin Brothers, Superdrag and the V-Roys, Knoxville Opera, Kenny Chesney. New collection page: Knoxville at the movies (/movies/). The Bearden story no longer says Ingrid Bergman's cement slab is still there.
 
 **Verified (actually run)**
 - build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.
