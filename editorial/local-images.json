@@ -7542,5 +7542,31 @@
     "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68500/68507v.jpg",
     "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68500/68507v.jpg",
     "modifications": "Cropped to match the paired view, resized and encoded as WebP; no historical content added."
+  },
+  "welcome-home-parades-1919": {
+    "path": "/assets/photos/welcome-home-parades-1919.webp",
+    "width": 960,
+    "height": 695,
+    "bytes": 67882,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "American National Red Cross photograph collection",
+    "source": "https://www.loc.gov/item/2017675102/",
+    "remote": "https://tile.loc.gov/storage-services/master/pnp/anrc/09300/09325u.tif",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/anrc/09300/09325v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "maggie-lattimore": {
+    "path": "/assets/photos/maggie-lattimore.webp",
+    "width": 960,
+    "height": 752,
+    "bytes": 71250,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016803202/",
+    "remote": "https://tile.loc.gov/storage-services/master/pnp/det/4a10000/4a10000/4a10800/4a10878a.tif",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a10000/4a10800/4a10878v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   }
 }
