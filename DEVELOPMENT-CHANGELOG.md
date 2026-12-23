@@ -2,6 +2,13 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-23 (part 6) — Summary check, 5 more Hine photos (Claude, cloud session)
+
+- Compared the numbers and names in all 994 summaries with their articles, and checked the doubtful ones against the article or its source. No summary was wrong. circle-park and pride-of-the-southland-band were missing a date that their summary gives, and now have it (Volopedia).
+- 5 awkward sentences fixed (bulls-gap, south-college, alvin-nielsen, ritz-theatre-clinton, ut-land-grant-knoxville-college).
+- 5 more Lewis Hine photos: norris-dam (2), norris, norris-dam-park, gatlinburg-white-oak-flats.
+- One dead source link replaced (colored-high-school).
+
 ## 2026-12-23 (part 5) — 20 Lewis Hine photos from 1933, 12 more stories retold (Claude, cloud session)
 
 - 20 photographs that Lewis Hine made for TVA in October and November 1933 (National Archives, public domain): 7 for loyston, which had none, and 13 for norris, norris-dam, tva, kingsport-model-city, clinchfield-railroad-erwin, pi-beta-phi-settlement-school, gatlinburg-white-oak-flats, bulls-gap, powell-station and sevierville.

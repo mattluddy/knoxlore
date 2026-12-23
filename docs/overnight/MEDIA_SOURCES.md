@@ -408,6 +408,11 @@ Fonts: Libre Caslon Display and Libre Caslon Text, SIL Open Font License 1.1 (`s
 | Bulls Gap, a stage stop turned railroad town | Lewis Hine | Public domain | https://commons.wikimedia.org/wiki/File:%22Mrs._Sarah_J._Wilson_has_lived_ninety-one_years_on_a_farm_near_Bulls_Gap,_Tennessee._She_is_still_very_active_and..._-_NARA_-_532633.jpg |
 | Sevierville’s courthouse and the historic downtown | Lewis Hine | Public domain | https://commons.wikimedia.org/wiki/File:%22Home_of_a_renter_on_a_small_farm_in_Sevier_County,_Tennessee._Note_the_attempt_to_beautify_the_place_with_potted..._-_NARA_-_532631.jpg |
 | Powell Station, from Menifee's fort to the railroad | Lewis Hine | Public domain | https://commons.wikimedia.org/wiki/File:%22Rear_view_of_the_McHaffie_homestead_at_Powell_Station,_Route_%5E1,_Knox_County,_Tennessee.%22_-_NARA_-_532627.jpg |
+| Norris Dam: the TVA's first hydroelectric project | Lewis Hine | Public domain | https://commons.wikimedia.org/wiki/File:%22Blacksmith_and_helper_at_Norris_Dam_site._The_Clinch_River_is_in_the_background.%22_-_NARA_-_532675.jpg |
+| Norris: a planned town near Knoxville | Lewis Hine | Public domain | https://commons.wikimedia.org/wiki/File:%22Interior_of_the_home_of_Harriet_Hankins_at_the_site_of_the_planned_community_near_Norris_Dam._Harriet_Hankins_is_73..._-_NARA_-_532659.jpg |
+| New Deal recreation at Norris Dam State Park | Lewis Hine | Public domain | https://commons.wikimedia.org/wiki/File:%22Newly-arrived_replacements_at_CCC_Camp,_TVA_%5E22,_near_Esco,_Tennessee,_lined_up_before_their_first_meal_in_camp._The..._-_NARA_-_532780.jpg |
+| Norris Dam: the TVA's first hydroelectric project | Lewis Hine | Public domain | https://commons.wikimedia.org/wiki/File:%22Shaftmen_at_mouth_of_the_test_shaft_at_Norris_Dam_site.%22_-_NARA_-_532671.jpg |
+| Gatlinburg: from White Oak Flats to resort town | Lewis Hine | Public domain | https://commons.wikimedia.org/wiki/File:%22Shop_of_the_Woodcrafters_and_Carvers,_Gatlinburg,_Tennessee._Dick_Whaley,_Manager,_and_Charley_Huskey_carry_on_this..._-_NARA_-_532770.jpg |
 
 ## Notes
 - `knoxville-rosies`: the Library of Congress links this photograph to Knoxville only as "possibly related". The caption says "probably".

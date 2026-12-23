@@ -14520,5 +14520,115 @@
         "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "norris-dam-blacksmith": {
+    "path": "/assets/photos/norris-dam-blacksmith.webp",
+    "width": 893,
+    "height": 637,
+    "bytes": 37492,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Blacksmith_and_helper_at_Norris_Dam_site._The_Clinch_River_is_in_the_background.%22_-_NARA_-_532675.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%22Blacksmith_and_helper_at_Norris_Dam_site._The_Clinch_River_is_in_the_background.%22_-_NARA_-_532675.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%22Blacksmith_and_helper_at_Norris_Dam_site._The_Clinch_River_is_in_the_background.%22_-_NARA_-_532675.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/norris-dam-blacksmith-640.webp",
+        "width": 640,
+        "height": 457,
+        "bytes": 21176,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "harriet-hankins-home": {
+    "path": "/assets/photos/harriet-hankins-home.webp",
+    "width": 893,
+    "height": 618,
+    "bytes": 108160,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Interior_of_the_home_of_Harriet_Hankins_at_the_site_of_the_planned_community_near_Norris_Dam._Harriet_Hankins_is_73..._-_NARA_-_532659.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%22Interior_of_the_home_of_Harriet_Hankins_at_the_site_of_the_planned_community_near_Norris_Dam._Harriet_Hankins_is_73..._-_NARA_-_532659.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d9/%22Interior_of_the_home_of_Harriet_Hankins_at_the_site_of_the_planned_community_near_Norris_Dam._Harriet_Hankins_is_73..._-_NARA_-_532659.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/harriet-hankins-home-640.webp",
+        "width": 640,
+        "height": 443,
+        "bytes": 50864,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ccc-camp-tva-22": {
+    "path": "/assets/photos/ccc-camp-tva-22.webp",
+    "width": 893,
+    "height": 619,
+    "bytes": 126244,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Newly-arrived_replacements_at_CCC_Camp,_TVA_%5E22,_near_Esco,_Tennessee,_lined_up_before_their_first_meal_in_camp._The..._-_NARA_-_532780.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a3/%22Newly-arrived_replacements_at_CCC_Camp%2C_TVA_%5E22%2C_near_Esco%2C_Tennessee%2C_lined_up_before_their_first_meal_in_camp._The..._-_NARA_-_532780.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/a3/%22Newly-arrived_replacements_at_CCC_Camp%2C_TVA_%5E22%2C_near_Esco%2C_Tennessee%2C_lined_up_before_their_first_meal_in_camp._The..._-_NARA_-_532780.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ccc-camp-tva-22-640.webp",
+        "width": 640,
+        "height": 444,
+        "bytes": 64554,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "norris-shaftman": {
+    "path": "/assets/photos/norris-shaftman.webp",
+    "width": 893,
+    "height": 692,
+    "bytes": 59218,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Shaftmen_at_mouth_of_the_test_shaft_at_Norris_Dam_site.%22_-_NARA_-_532671.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%22Shaftmen_at_mouth_of_the_test_shaft_at_Norris_Dam_site.%22_-_NARA_-_532671.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f1/%22Shaftmen_at_mouth_of_the_test_shaft_at_Norris_Dam_site.%22_-_NARA_-_532671.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/norris-shaftman-640.webp",
+        "width": 640,
+        "height": 496,
+        "bytes": 29344,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "gatlinburg-woodcrafters": {
+    "path": "/assets/photos/gatlinburg-woodcrafters.webp",
+    "width": 893,
+    "height": 622,
+    "bytes": 71848,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Lewis Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:%22Shop_of_the_Woodcrafters_and_Carvers,_Gatlinburg,_Tennessee._Dick_Whaley,_Manager,_and_Charley_Huskey_carry_on_this..._-_NARA_-_532770.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/4f/%22Shop_of_the_Woodcrafters_and_Carvers%2C_Gatlinburg%2C_Tennessee._Dick_Whaley%2C_Manager%2C_and_Charley_Huskey_carry_on_this..._-_NARA_-_532770.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/4f/%22Shop_of_the_Woodcrafters_and_Carvers%2C_Gatlinburg%2C_Tennessee._Dick_Whaley%2C_Manager%2C_and_Charley_Huskey_carry_on_this..._-_NARA_-_532770.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/gatlinburg-woodcrafters-640.webp",
+        "width": 640,
+        "height": 446,
+        "bytes": 37938,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }

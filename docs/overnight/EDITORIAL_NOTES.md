@@ -28,7 +28,7 @@ alfred-anderson, alfred-mullett, aloha-oe-ceremony, armistice-day-knoxville, bat
 
 These answer 404. The stories still rest on their other sources, but each needs a live copy of the same article.
 
-- colored-high-school: aol.com "legacy-austin-east-magnet-high"
+- colored-high-school: fixed. The aol.com page is gone; the same article at yahoo.com works and is linked now.
 - womens-basketball-hof: aol.com "no-place-more-fitting-knoxville"
 - knoxville-girl: aol.com "knoxville-girl-murder-ballad-resonated"
 - strong-hall-ghost: news.utk.edu/2016/10/31/haunted-spots-ut/
