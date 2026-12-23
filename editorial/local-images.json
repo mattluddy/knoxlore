@@ -7516,5 +7516,31 @@
     "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68317v.jpg",
     "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68300/68317v.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "roane-courthouse-habs": {
+    "path": "/assets/photos/roane-courthouse-habs.webp",
+    "width": 720,
+    "height": 540,
+    "bytes": 60666,
+    "license": "Public domain",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Historic American Buildings Survey (Library of Congress)",
+    "source": "https://www.loc.gov/item/tn0112/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0100/tn0112/photos/153954pv.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0100/tn0112/photos/153954pv.jpg",
+    "modifications": "Cropped to match the paired view, resized and encoded as WebP; no historical content added."
+  },
+  "roane-courthouse-2021": {
+    "path": "/assets/photos/roane-courthouse-2021.webp",
+    "width": 720,
+    "height": 540,
+    "bytes": 82146,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Carol M. Highsmith",
+    "source": "https://www.loc.gov/item/2021756728/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68500/68507v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68500/68507v.jpg",
+    "modifications": "Cropped to match the paired view, resized and encoded as WebP; no historical content added."
   }
 }
