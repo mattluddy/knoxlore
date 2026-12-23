@@ -1172,6 +1172,17 @@ URL:https://knoxlore.com/stories/great-fire/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-08-1972-elvis-market-square@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240408
+RRULE:FREQ=YEARLY
+SUMMARY:1972: Elvis Presley played Knoxville for the first time\, at Stok
+ ely Athletics Center.
+DESCRIPTION:https://knoxlore.com/stories/elvis-market-square/
+URL:https://knoxlore.com/stories/elvis-market-square/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-09-1970-ut-open-speaker-case@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240409
@@ -1367,6 +1378,17 @@ SUMMARY:1877: William G. Brownlow\, the Knoxville editor who became gover
  nor and a U.S. senator\, died.
 DESCRIPTION:https://knoxlore.com/stories/parson-brownlow/
 URL:https://knoxlore.com/stories/parson-brownlow/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-28-1958-evelyn-bryan-johnson@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240428
+RRULE:FREQ=YEARLY
+SUMMARY:1958: Flight instructor Evelyn Bryan crawled under a turning roto
+ r at the Morristown airport to shut off a crashed helicopter.
+DESCRIPTION:https://knoxlore.com/stories/evelyn-bryan-johnson/
+URL:https://knoxlore.com/stories/evelyn-bryan-johnson/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3367,6 +3389,17 @@ URL:https://knoxlore.com/stories/marble/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-01-1944-evelyn-bryan-johnson@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241001
+RRULE:FREQ=YEARLY
+SUMMARY:1944: Evelyn Bryan of Jefferson City took her first flying lesson
+ .
+DESCRIPTION:https://knoxlore.com/stories/evelyn-bryan-johnson/
+URL:https://knoxlore.com/stories/evelyn-bryan-johnson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-03-1791-knoxville-city-flag@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241003
@@ -3451,6 +3484,17 @@ SUMMARY:1918: Alvin York of Fentress County led the squad action that lat
  er won him the Medal of Honor.
 DESCRIPTION:https://knoxlore.com/stories/armistice-day-knoxville/
 URL:https://knoxlore.com/stories/armistice-day-knoxville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-08-1998-red-wolves-smokies@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241008
+RRULE:FREQ=YEARLY
+SUMMARY:1998: The government ended the effort to restore red wolves in th
+ e Great Smoky Mountains.
+DESCRIPTION:https://knoxlore.com/stories/red-wolves-smokies/
+URL:https://knoxlore.com/stories/red-wolves-smokies/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

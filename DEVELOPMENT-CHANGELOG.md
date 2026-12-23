@@ -2,6 +2,16 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-23 (part 21) — New stories and expansions, overnight (Claude, cloud session)
+
+Work in progress on `claude/exciting-johnson-u78m8b`, pushed at least hourly. Not merged to main.
+
+**Done**
+- New stories: Elvis on Market Square, Evelyn Bryan Johnson, the 1957 Louis Armstrong bombing, Little Switzerland, red wolves in the Smokies.
+
+**Verified (actually run)**
+- build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check: no errors.
+
 ## 2026-12-22 (part 20) — Picture albums, more businesses and pictures (Claude, cloud session)
 
 **Done**

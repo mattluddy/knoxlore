@@ -610,3 +610,8 @@ Sources ran out or could not be opened from this environment.
 - **bat-creek-stone**: 1894 Thomas report now read directly (pp. 391-394, 714) and quoted; earlier removed claim reinstated only as far as those pages support. Mainfort/Kwas papers themselves would not load, so their arguments are not described.
 - **elizabethton-rayon-strikes-1929**: summary rewritten by editor
 - **karns**: summary rewritten by editor
+
+## Added December 23, 2026
+- **elvis-market-square**: Records sold: hundreds (city plaque) vs thousands (KHP). RCA signing "several months later" vs the next year. Bandleader's name spelled McCuen and McKuen.
+- **evelyn-bryan-johnson**: Students 3,000 vs 5,000. Airport manager from 1953 vs 1962. Howard Baker's checkride plane: a Debonair (her account) vs a Bonanza.
+- **red-wolves-smokies**: About 30 pups (Federal Register) vs about 40 (WBIR). End of the project 1998 vs 1999.
