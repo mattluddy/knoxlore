@@ -2,6 +2,14 @@ For about two weeks around the start of June, the woods at Elkmont go dark toget
 
 The insect is Photinus carolinus, one of 19 kinds of firefly in Great Smoky Mountains National Park. So many people want to see it that the National Park Service closes Elkmont at night during the best eight days of the season and chooses the audience by lottery. In 2024, a park spokesperson told WVLT, about 46,000 applications came in for 1,120 places.
 
+## The Elkmont Light Show
+
+One family had been watching for decades before scientists took notice. Lynn Faust's in-laws had a cabin at Elkmont, and every summer the family gathered for what Faust's late mother-in-law, Emily Faust, had named the "Elkmont Light Show" back in the 1960s. In 1991 Lynn Faust read an article in Science News reporting that the Western Hemisphere had no synchronous fireflies. Sure that the family had been watching them for years, Faust contacted the scientists named in it.
+
+Among those Faust reached was Jonathan Copeland of Georgia Southern University, who had studied the synchronous fireflies of Malaysia and Indonesia and was skeptical. Some people who had called with such reports, he said, had also claimed the insects were space aliens. He asked Faust to set the flashes down as musical notes on sheet music, and the sketch seemed to line up correctly. The accounts differ on the year things moved: Faust has said the scientists visited the summer after the 1991 article, while a 2010 report from the news service Inside Science puts Faust's call to Copeland in 1993.
+
+Over a few summers Copeland and Andrew Moiseff, a biologist at the University of Connecticut, brought cameras and light detectors to Elkmont and confirmed what the family had seen. Faust went on to work with the scientists for 18 years, became a self-taught authority on fireflies and wrote a book about them.
+
 ## Learning the pattern
 
 Early in the evening the flashing can look random. As more males join, their rhythms draw together until the light moves through the trees in pulses. "They're not necessarily synchronizing the periods that they're flashing," the park's Emily Davis said on the second night of the 2024 viewing. "What they're doing is synchronizing the periods where they go dark."
@@ -12,7 +20,9 @@ The oldest accounts of that behavior, according to the Park Service, date from t
 
 ## Why do it together?
 
-Scientists do not fully understand it. One study found that a female of the Elkmont species answers only when she has seen enough flashing. Her own light is much dimmer. If the males all stop at once, there is a dark interval in which her reply can be seen.
+Scientists do not fully understand it. In experiments published in the journal Science in 2010, Moiseff programmed eight small light-emitting diodes to pose as eight males. When the lights flashed together, females answered more than 80 percent of the time. When they were out of step, the females answered only 3 to 10 percent of the time. One explanation is that flashing in unison cuts the visual clutter in a crowded sky, so that a female can make out her own species' pattern.
+
+One study found that a female of the Elkmont species answers only when she has seen enough flashing. Her own light, which comes from down on the ground, is much dimmer. If the males all stop at once, there is a dark interval in which her reply can be seen.
 
 So the pause may matter as much as the display. It is also why the park is strict about flashlights, which can break up the signals between the insects. Visitors are asked to cover a flashlight with red cellophane, aim it at the ground and turn it off once they have found a place to stand. Phone and camera screens have to be covered too. Leaving the trail is forbidden for another reason. The females are down on the forest floor, where they can be stepped on.
 
