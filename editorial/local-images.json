@@ -19631,14 +19631,15 @@
   "spanish-flu-1918": {
     "path": "/assets/photos/spanish-flu-1918.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 75534,
-    "license": "Illustration",
+    "height": 508,
+    "bytes": 171298,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-spanish-flu-1918",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Knox County in the World War, 1917-1918-1919 (Knoxville, 1919)",
+    "source": "https://archive.org/details/knoxcountyinworl00knox",
+    "remote": "https://archive.org/download/knoxcountyinworl00knox/page/n450_w1600.jpg",
+    "thumbnail": "https://archive.org/download/knoxcountyinworl00knox/page/n450_w1600.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "anne-davis-smokies": {
     "path": "/assets/photos/anne-davis-smokies.webp",
@@ -20389,14 +20390,15 @@
   "christmas-1920": {
     "path": "/assets/photos/christmas-1920.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 55958,
-    "license": "Illustration",
+    "height": 825,
+    "bytes": 208304,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-christmas-1920",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Thompson Bros., in Knox County in the World War, 1917-1918-1919 (Knoxville, 1919)",
+    "source": "https://archive.org/details/knoxcountyinworl00knox",
+    "remote": "https://archive.org/download/knoxcountyinworl00knox/page/n452_w1600.jpg",
+    "thumbnail": "https://archive.org/download/knoxcountyinworl00knox/page/n452_w1600.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "david-chapman": {
     "path": "/assets/photos/david-chapman.webp",
