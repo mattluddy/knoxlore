@@ -3,6 +3,16 @@
 Stopped early at Matt's request. This lists what was added, where we searched, and what is left.
 
 
+## Update, December 24, 2026 (branch claude/knoxlore-new-archive-photos, not merged)
+- Every story now has a picture. Of the last 22 blank stories, 14 got a photo and 8 a labeled drawing. Another 29 drawings were replaced by photos. 9 of those 43 photos were already in the archive.
+- New sources that worked:
+  - UT "Volunteer" yearbooks (digital.lib.utk.edu). Rights are set per volume; 1955, 1957 and 1969 to 1974 read "No Copyright - United States". Use the viewer on the item page: Download, then Whole image. The paged file list and the catalog search show a human check, so leave them alone. Not opened yet: 1916, 1940, 1962, 1965, 1966 (Catherine Wiley, Berry Hall, Theotis Robinson, the 1965 snow, the Music Building).
+  - "Progressive Knoxville" (1903) and "Knox County in the World War" (1919) on the Internet Archive. Page images open at archive.org/download/<id>/page/n<leaf>_w1600.jpg.
+  - National Archives catalog (Nixon White House contact sheets), National Park Service pages, NASA, the Met, and Flickr with an open-license filter.
+- Good plates from "Progressive Knoxville" not used yet: leaf 81 the city from the south bluff, 18 the Summer School of the South, 28 the courthouse, 22 the asylum, 16 the Lawson McGhee Library, 20 the deaf school, 7 Depot Avenue, 80 Mechanicsville.
+- Would need permission: Great Smoky Mountains National Park for David Chapman (1935) and Webb Mountain; City of Knoxville Mayor's Office for the Martin Condon portrait; UT Special Collections for the 400 block of Gay Street in 1897; Detroit Public Library for Ida Cox.
+- Left out on purpose: a 2009 photo of the Tennessee Valley Unitarian congregation marching (private people, wrong tone for that story), a 1970 antiwar crowd for Richard Marius (he is not identified in it), a 1974 Ohio tornado photo.
+
 ## Update, December 23, 2026 (live)
 - 135 stories gained a lead photo, plus 8 extra photos (rows in `editorial/new-photos-v10.tsv`). 341 of 808 stories still have none.
 - 2 new Then & Now pairs: Morristown Main Street (1904-06 vs 2020) and Tellico Dam (construction vs finished).

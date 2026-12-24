@@ -2,6 +2,12 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-24 (part 16): every story has a picture (branch claude/knoxlore-new-archive-photos, not merged)
+
+Compared with `main`: 248 stories gain a first picture, 126 of them photos, maps or printed pages and 122 of them drawings marked "Illustration". No story is left without one. The last round added 43 photos and 8 drawings; 29 of the photos replaced drawings from the round before. Sources, unused leads and permission requests: `docs/photo-sourcing-handoff.md`.
+
+Checked: validate_phase1, validate_v11, seo_audit and test_submit run clean. Not checked: how the pages look in a browser.
+
 ## 2026-12-24 (part 15)
 
 The seven never-checked stories were checked. bud-ogle-place is fully checked. vestal, magnolia-avenue, speedway, wrol-tv-1953, sharps-ridge and womens-basketball-hof are partly checked. Two wording fixes (bud-ogle-place, womens-basketball-hof) and one added open source each. Merged to `main` and live.
