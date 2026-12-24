@@ -1084,8 +1084,8 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 694 | /lists/knoxville-creatives/ |
 | 700 | /lists/knoxville-nostalgia/ |
 | 715 | /lists/historic-neighborhoods/ |
-| 719 | /lists/knoxville-food-memories/ |
 | 719 | /lists/lost-communities/ |
+| 726 | /lists/knoxville-food-memories/ |
 | 751 | /lists/black-education-and-memory/ |
 | 764 | /lists/stranger-than-fiction/ |
 | 784 | /decades/ |
@@ -1145,11 +1145,11 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 2621 | /decades/1930s/ |
 | 2684 | /guides/neighborhood-design/ |
 | 2703 | /guides/founding-statehood/ |
-| 2742 | /guides/civic-institutions/ |
+| 2751 | /guides/civic-institutions/ |
 | 2803 | /guides/secret-city/ |
 | 2836 | /guides/creative-knoxville/ |
 | 3053 | /guides/transportation/ |
-| 3070 | /guides/nostalgia/ |
+| 3094 | /guides/nostalgia/ |
 | 3215 | /decades/1910s/ |
 | 3270 | /guides/civil-war-memory/ |
 | 3317 | /businesses/ |
@@ -1165,7 +1165,7 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 3919 | /lost-knoxville/ |
 | 3956 | /map/ |
 | 4148 | /quiz/ |
-| 4224 | /guides/difficult-history/ |
+| 4237 | /guides/difficult-history/ |
 | 4526 | /guides/university/ |
 | 7375 | /people/ |
 | 8099 | /facts/a-z/ |
@@ -1175,8 +1175,8 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 13700 | /today/ |
 | 14869 | /history/ |
 | 32174 | /timeline/ |
-| 38498 | /gallery/ |
-| 38855 | /museum/ |
+| 38705 | /gallery/ |
+| 39059 | /museum/ |
 | 39451 | /archive/ |
 | 39461 | /discovery/ |
-| 50713 | /sources/ |
+| 50784 | /sources/ |

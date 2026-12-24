@@ -17627,14 +17627,15 @@
   "pizza-palace": {
     "path": "/assets/photos/pizza-palace.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 38656,
-    "license": "Illustration",
+    "height": 800,
+    "bytes": 88270,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-pizza-palace",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.88805,35.99388,-83.88505,35.99540&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.88805,35.99388,-83.88505,35.99540&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.88805,35.99388,-83.88505,35.99540&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
   },
   "laura-cansler": {
     "path": "/assets/photos/laura-cansler.webp",
@@ -17679,14 +17680,15 @@
   "louis-drive-in": {
     "path": "/assets/photos/louis-drive-in.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 47224,
-    "license": "Illustration",
+    "height": 800,
+    "bytes": 89424,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-louis-drive-in",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.92547,36.01587,-83.92247,36.01739&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.92547,36.01587,-83.92247,36.01739&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.92547,36.01587,-83.92247,36.01739&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
   },
   "chandlers-deli": {
     "path": "/assets/photos/chandlers-deli.webp",
@@ -18433,14 +18435,15 @@
   "buddys-barbq": {
     "path": "/assets/photos/buddys-barbq.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 33116,
-    "license": "Illustration",
+    "height": 800,
+    "bytes": 69390,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-buddys-barbq",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-84.00008,35.93296,-83.99708,35.93448&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-84.00008,35.93296,-83.99708,35.93448&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-84.00008,35.93296,-83.99708,35.93448&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
   },
   "mayfield-dairy": {
     "path": "/assets/photos/mayfield-dairy.webp",
@@ -20188,14 +20191,15 @@
   "sarah-moore-greene": {
     "path": "/assets/photos/sarah-moore-greene.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 25446,
-    "license": "Illustration",
+    "height": 800,
+    "bytes": 104668,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-sarah-moore-greene",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.87524,35.98065,-83.87124,35.98265&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.87524,35.98065,-83.87124,35.98265&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.87524,35.98065,-83.87124,35.98265&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
   },
   "wildman": {
     "path": "/assets/photos/wildman.webp",
@@ -20642,14 +20646,15 @@
   "love-kitchen": {
     "path": "/assets/photos/love-kitchen.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 28890,
-    "license": "Illustration",
+    "height": 800,
+    "bytes": 101476,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-love-kitchen",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.89622,35.98126,-83.89322,35.98278&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.89622,35.98126,-83.89322,35.98278&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.89622,35.98126,-83.89322,35.98278&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
   },
   "united-flight-823-1964": {
     "path": "/assets/photos/united-flight-823-1964.webp",
