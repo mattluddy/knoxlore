@@ -19635,15 +19635,16 @@
   },
   "anne-davis-smokies": {
     "path": "/assets/photos/anne-davis-smokies.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 44214,
-    "license": "Illustration",
+    "width": 239,
+    "height": 344,
+    "bytes": 8828,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-anne-davis-smokies",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "National Park Service",
+    "source": "https://www.nps.gov/grsm/learn/historyculture/women-history.htm",
+    "remote": "https://www.nps.gov/grsm/learn/historyculture/images/Anne-Davis-web.jpg",
+    "thumbnail": "https://www.nps.gov/grsm/learn/historyculture/images/Anne-Davis-web.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "downtown-dead-1978": {
     "path": "/assets/photos/downtown-dead-1978.webp",
@@ -20176,5 +20177,154 @@
     "source": "/sources/#photo-webb-mountain-cloudburst-1938",
     "modifications": "New drawing made for KnoxLore; not a historical image.",
     "illustration": true
+  },
+  "october-sky": {
+    "path": "/assets/photos/october-sky.webp",
+    "width": 813,
+    "height": 578,
+    "bytes": 91420,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NASA/Marshall Space Flight Center",
+    "source": "https://images.nasa.gov/details/9904859",
+    "remote": "https://images-assets.nasa.gov/image/9904859/9904859~orig.jpg",
+    "thumbnail": "https://images-assets.nasa.gov/image/9904859/9904859~orig.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "john-cullum": {
+    "path": "/assets/photos/john-cullum.webp",
+    "width": 676,
+    "height": 319,
+    "bytes": 21370,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Robert L. Knudsen, White House Photo Office",
+    "source": "https://catalog.archives.gov/id/716200090",
+    "remote": "https://catalog.archives.gov/medialz/presidential-libraries/nixon/rn-whpo/194277/cs/37-whpo-3006-cs.jpg",
+    "thumbnail": "https://catalog.archives.gov/medialz/presidential-libraries/nixon/rn-whpo/194277/cs/37-whpo-3006-cs.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "fulton-sylphon": {
+    "path": "/assets/photos/weston-fulton-infirmary.webp",
+    "width": 895,
+    "height": 1280,
+    "bytes": 192692,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee, the Volunteer State, 1923",
+    "source": "https://archive.org/details/tennesseevolunte03moor",
+    "remote": "https://archive.org/download/tennesseevolunte03moor/page/n800.jpg",
+    "thumbnail": "https://archive.org/download/tennesseevolunte03moor/page/n800.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "weston-fulton-infirmary"
+  },
+  "queen-theatre": {
+    "path": "/assets/photos/gay-union.webp",
+    "width": 955,
+    "height": 754,
+    "bytes": 121866,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville-gay-street-1900s.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Knoxville-gay-street-1900s.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Knoxville-gay-street-1900s.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "gay-union"
+  },
+  "corner-ghost-old-city": {
+    "path": "/assets/photos/lone-tree-saloon.webp",
+    "width": 1280,
+    "height": 997,
+    "bytes": 130080,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2011632237/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:14000:14043/full/pct:25/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:14000:14043/full/pct:25/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lone-tree-saloon-640.webp",
+        "width": 640,
+        "height": 498,
+        "bytes": 41006,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/lone-tree-saloon.webp",
+      "width": 1600,
+      "height": 1247,
+      "bytes": 207886,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    },
+    "reuse_of": "lone-tree-saloon"
+  },
+  "scruffy-little-city": {
+    "path": "/assets/photos/v10-photo-109.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 84212,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Gary Todd",
+    "source": "https://commons.wikimedia.org/wiki/File:China_Pavilion_01.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/59/China_Pavilion_01.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/China_Pavilion_01.jpg/960px-China_Pavilion_01.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "v10-photo-109"
+  },
+  "james-booker-knoxville-recording": {
+    "path": "/assets/photos/v10-photo-110.webp",
+    "width": 960,
+    "height": 685,
+    "bytes": 98430,
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Gary Todd",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunsphere_View_of_Tennessee_River_%26_Amusement_Area.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Sunsphere_View_of_Tennessee_River_%26_Amusement_Area.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sunsphere_View_of_Tennessee_River_%26_Amusement_Area.jpg/960px-Sunsphere_View_of_Tennessee_River_%26_Amusement_Area.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "v10-photo-110"
+  },
+  "road-of-remembrance": {
+    "path": "/assets/photos/alvin-york-pall-mall.webp",
+    "width": 687,
+    "height": 891,
+    "bytes": 84944,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Bain News Service, publisher",
+    "source": "https://www.loc.gov/item/2014709286/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/ggbain/29100/29128v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/ggbain/29100/29128v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/alvin-york-pall-mall-640.webp",
+        "width": 640,
+        "height": 830,
+        "bytes": 68830,
+        "modifications": "Downscaled from the 687px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "alvin-york-pall-mall"
+  },
+  "dave-thomas-knoxville": {
+    "path": "/assets/photos/watauga-hotel.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 186862,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "artist": "Warren LeMay, 2022",
+    "source": "https://www.flickr.com/photos/59081381@N03/52490125056/",
+    "remote": "https://live.staticflickr.com/65535/52490125056_a7f2470d73_b.jpg",
+    "thumbnail": "https://live.staticflickr.com/65535/52490125056_a7f2470d73_b.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "watauga-hotel"
   }
 }
