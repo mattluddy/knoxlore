@@ -2,6 +2,14 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-24 (part 15)
+
+The seven never-checked stories were checked. bud-ogle-place is fully checked. vestal, magnolia-avenue, speedway, wrol-tv-1953, sharps-ridge and womens-basketball-hof are partly checked. Two wording fixes (bud-ogle-place, womens-basketball-hof) and one added open source each. Merged to `main` and live.
+
+Not verified: claims resting on Knoxville History Project pages (that site was not requested), magnolia-avenue's "first electric line in East Tennessee", and sharps-ridge's statement that Julius Ochs built a house there (Compass says only that he dreamed of building a mansion).
+
+For Matt: womens-basketball-hof has a dead News Sentinel link, still listed. The new WVLT source supports only the 1999 opening, the Summitt and Cronan push and local government support. Keep the old link, or cut the claims that rest on it (Jackson plan, 1996, Ashe, DeBusk land, opening weekend, first class).
+
 ## 2026-12-24 (part 14)
 
 71 more stories lengthened and checked, 19 with fact or wording fixes only. `/saved/` left out of the sitemap and marked noindex. Merged to `main` and live.
