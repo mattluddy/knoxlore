@@ -8,7 +8,7 @@ The seven never-checked stories were checked. bud-ogle-place is fully checked. v
 
 Not verified: claims resting on Knoxville History Project pages (that site was not requested), magnolia-avenue's "first electric line in East Tennessee", and sharps-ridge's statement that Julius Ochs built a house there (Compass says only that he dreamed of building a mansion).
 
-For Matt: womens-basketball-hof has a dead News Sentinel link, still listed. The new WVLT source supports only the 1999 opening, the Summitt and Cronan push and local government support. Keep the old link, or cut the claims that rest on it (Jackson plan, 1996, Ashe, DeBusk land, opening weekend, first class).
+Decided by Matt: keep the dead News Sentinel link on womens-basketball-hof, and the claims that rest on it. The WVLT source supports only the 1999 opening, the Summitt and Cronan push and local government support.
 
 ## 2026-12-24 (part 14)
 
