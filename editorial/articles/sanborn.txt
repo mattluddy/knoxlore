@@ -8,6 +8,16 @@ The company's own history gives Tennessee a place in its founding. In 1866, acco
 
 He was not the first in the field. William Perris had published insurance maps of New York City in 1852. But Sanborn's firm eventually absorbed the competition, and by the time of the booklet it claimed maps of every town in the country with 2,000 people or more.
 
+Maps of this kind had started in New York. The booklet says that George T. Hope, secretary of the Jefferson Insurance Company, thought of mapping the city's crowded districts before 1850 and had several sheets drawn, and that Perris began surveying the city in 1850 at Hope's urging. Bennett had an earlier connection with the work as well. In June 1856 an insurance map was copyrighted and issued to the Aetna Insurance Company through its Cincinnati office, which Bennett then managed.
+
+Ten years after Sanborn opened his bureau, the Sanborn Map and Publishing Company was organized at the New York office of the Continental Insurance Company. It took the name Sanborn Perris Map Company in 1899, when it absorbed Perris and Brown, and became the Sanborn Map Company in 1902. By 1953 its publications numbered more than 11,000.
+
+## Who used them
+
+Fire insurance underwriters were the chief users. Insurance companies kept nationwide sets in their main offices, and they wrote on the maps themselves, noting policy numbers, expiration dates and the amounts they stood to lose on each building. The picture showed them at a glance how much of their money was riding on a single block, which mattered because one fire could take several neighbors at once. Local agents used the volume, page, block and house number to identify a property in their daily reports.
+
+Others found uses too. By 1953 the company listed city and county departments that relied on the maps, among them building, health, highway, planning, water and tax offices, as well as public libraries. Utility companies used them to record their equipment, and banks and mortgage lenders used them in judging loans. Government agencies found that a map could save them the cost of sending someone out to look.
+
 ## What the sheets show
 
 Each building is drawn to scale. Color gives the basic material, and notes and symbols add the number of stories, the thickness of walls, the roof covering, elevators, chimneys, hydrants, water pipes and sprinklers.
