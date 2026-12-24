@@ -18081,16 +18081,27 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "oakwood-store-shootout-1908": {
-    "path": "/assets/photos/oakwood-store-shootout-1908.webp",
+    "path": "/assets/photos/oakwood-magic-suburb.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 26456,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-oakwood-store-shootout-1908",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "height": 480,
+    "bytes": 117366,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n65",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n65_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n65_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/oakwood-magic-suburb-640.webp",
+        "width": 640,
+        "height": 240,
+        "bytes": 29940,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "oakwood-magic-suburb"
   },
   "ut-university-center-visitors": {
     "path": "/assets/photos/ut-university-center-visitors.webp",
@@ -18408,15 +18419,16 @@
   },
   "littons-fountain-city": {
     "path": "/assets/photos/littons-fountain-city.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 33938,
-    "license": "Illustration",
+    "width": 800,
+    "height": 600,
+    "bytes": 127758,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-littons-fountain-city",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9400,36.0310,-83.9220,36.0420&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9400,36.0310,-83.9220,36.0420&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9400,36.0310,-83.9220,36.0420&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "buddys-barbq": {
     "path": "/assets/photos/buddys-barbq.webp",
@@ -19106,16 +19118,18 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "night-prowler-fountain-city-1918": {
-    "path": "/assets/photos/night-prowler-fountain-city-1918.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 54548,
-    "license": "Illustration",
+    "path": "/assets/photos/fountain-city.webp",
+    "width": 915,
+    "height": 695,
+    "bytes": 233832,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-night-prowler-fountain-city-1918",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Detroit Publishing Company",
+    "source": "https://commons.wikimedia.org/wiki/File:Fountain-city-spring-and-hotel-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/97/Fountain-city-spring-and-hotel-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/97/Fountain-city-spring-and-hotel-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "holbrook-college-ghost-1902"
   },
   "corbin-rowe-christmas-1903": {
     "path": "/assets/photos/corbin-rowe-christmas-1903.webp",
@@ -20297,16 +20311,18 @@
     "illustration": true
   },
   "lays-packing": {
-    "path": "/assets/photos/lays-packing.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 51536,
-    "license": "Illustration",
+    "path": "/assets/photos/bob-booker.webp",
+    "width": 950,
+    "height": 1280,
+    "bytes": 146168,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-lays-packing",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Sanborn Map Company, 1917",
+    "source": "https://www.loc.gov/item/sanborn08331_004/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0037/full/pct:50/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0037/full/pct:50/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "bob-booker"
   },
   "oliver-king-cockfight-1899": {
     "path": "/assets/photos/oliver-king-cockfight-1899.webp",

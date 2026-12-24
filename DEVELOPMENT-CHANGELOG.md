@@ -2,6 +2,16 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-24 (part 18): checking and clean-up
+
+- 50 overnight quotations compared with their sources: 47 match, 3 turned into plain statements because the page would not open.
+- Facts checked in 61 stories, 29 corrected. 8 sources added.
+- 23 drawings replaced, 13 with new image files and 10 with pictures already in the archive. 62 stories still use a drawing.
+- Text scan of every story for typos: 2 fixes. Link scan of the built site: about 179,000 internal links and images, none broken.
+- Open facts: `docs/overnight/DEFERRED_TASKS.md`, "Morning check". Photo leads: `docs/photo-sourcing-handoff.md`.
+
+Checked: validate_phase1, validate_v11, seo_audit, test_submit and the inventory. Not checked: whether outside links still open.
+
 ## 2026-12-24 (part 17): short stories, real pictures, missing facts
 
 - 50 short stories expanded from opened sources, 9,304 words added in all (sizes 474 to 1,051 words afterward). fox-case and brown-case were left as they are.

@@ -3,6 +3,27 @@
 Stopped early at Matt's request. This lists what was added, where we searched, and what is left.
 
 
+## Update, December 24, 2026, morning hour
+
+23 more drawings replaced with real pictures. 62 stories still use a drawing.
+
+**What worked**
+- **Federal aerial photographs** (USDA NAIP, public domain) for stories about a place that still exists or a site that can be pointed to: giffin-grammar-school, haslam-music-center, lynnhurst-cemetery-latin, hgtv-knoxville, western-plaza-lore, bell-cabin-kingston-pike-dig, south-haven, littons-fountain-city. Open `https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=W,S,E,N&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image` in a browser; the shell cannot reach it.
+- **Pictures already in the archive**, with a caption that says how they relate: john-mcpherson-hanging-1908, sam-luttrell-rush-strong-1916, george-reneau-blind-street-musician, martin-condon-mayor-1888, street-photographers, berry-hall, shacktown-vanntown-riverfront-1941, night-prowler-fountain-city-1918, oakwood-store-shootout-1908, lays-packing.
+- **Others:** uktena-ulunsuti (Swimmer, from Mooney), catherine-wiley (a drawing signed by the artist), ut-international-house (1974 yearbook), jens-jensen-van-deventer-garden (his stonework at Fair Lane, labeled as not Knoxville), north-central-show-grounds (the old Sears building).
+
+**Next aerials to try:** pizza-palace, little-switzerland-modern-houses, sanford-arboretum (Boxwood Square), love-kitchen, longs-drugstore, christenberry-house. The coordinate lookup (nominatim.openstreetmap.org) stopped answering partway through.
+
+**Looked at and not used**
+- Albert Miller Lea: the Commons portrait is 138 pixels wide, undated and looks too young to be sure of. Volume 1, page 162 of Gue's *History of Iowa* has no portrait. Volume 4 not opened.
+- William Rule: the scanned *Standard History of Knoxville* has no portrait of him at the front.
+- Wampus cat drawing on Commons: from a 1939 book; the free license is only the uploader's claim.
+- Citizens Cemetery from the air: only treetops, and the exact spot is not confirmed.
+- Tennessee Valley Unitarian church (2008): the drawing was kept on purpose.
+- Library of Congress and UT library search pages show a human check. Left alone.
+
+**Stories still using a drawing:** albert-miller-lea, ali-akbar-artist, apple-devil, bearden-christian-church, bessie-harvey, big-john-tate, birthplace-of-tennessee-plaque, blue-circle-hamburgers, box-of-moonlight-knoxville, brown-case, bruce-wheeler, buddys-barbq, captain-rule-vacation-1928, carson-brewer, cavetts, chandlers-deli, christenberry-house, christmas-stump, christus-gardens, citizens-cemetery, corbin-rowe-christmas-1903, dante-saucer-1957, earl-terrell, flat-creek-wreck-1889, fox-case, giffin-pool, haywire-mac, hicks-family-ballad-singers, hobos-on-the-strip, house-hasson-hardware, ida-cox, john-nevin-irish-rebel-1806, johnsons-south-side-racetrack, kenneth-hertel, knoxville-quilt-lillie-harvey, knoxville-singing-conventions, little-switzerland-modern-houses, longs-drugstore, louis-drive-in, love-kitchen, marshal-andy, marshal-carlos, missing, murderers-hollow-kingston-road, parton-brothers-civil-war, pizza-palace, potters-field-coffins-1903, proffitts, richard-marius, sanderson-case, sanford-arboretum, sarah-moore-greene, smallpox-camp-east-knoxville, snowball-riot, tennessee-valley-church-2008, thomas-blanchard-traveling-carpenter, wampus, wayland-stereographs, webb-mountain-cloudburst-1938, wildman, william-taylor-walker-monument, wivk-radio.
+
 ## Update, December 24, 2026, second overnight hour
 
 40 more drawings replaced with real pictures. 85 stories still use a drawing.
@@ -23,7 +44,7 @@ Stopped early at Matt's request. This lists what was added, where we searched, a
 
 **License recheck:** the Tichnor stadium postcard was confirmed at Digital Commonwealth (no known copyright restrictions). The remaining unchecked ones are on loc.gov, which showed a human check. Nearly all are public domain by age or are US government work; the one to look at first is the Gottlieb portrait of Frank Sinatra (item 2023868248).
 
-**Stories still using a drawing:** albert-miller-lea, ali-akbar-artist, apple-devil, bearden-christian-church, bell-cabin-kingston-pike-dig, berry-hall, bessie-harvey, big-john-tate, birthplace-of-tennessee-plaque, blue-circle-hamburgers, box-of-moonlight-knoxville, brown-case, bruce-wheeler, buddys-barbq, captain-rule-vacation-1928, carson-brewer, catherine-wiley, cavetts, chandlers-deli, christenberry-house, christmas-stump, christus-gardens, citizens-cemetery, corbin-rowe-christmas-1903, dante-saucer-1957, earl-terrell, flat-creek-wreck-1889, fox-case, george-reneau-blind-street-musician, giffin-grammar-school, giffin-pool, haslam-music-center, haywire-mac, hgtv-knoxville, hicks-family-ballad-singers, hobos-on-the-strip, house-hasson-hardware, ida-cox, jens-jensen-van-deventer-garden, john-mcpherson-hanging-1908, john-nevin-irish-rebel-1806, johnsons-south-side-racetrack, kenneth-hertel, knoxville-quilt-lillie-harvey, knoxville-singing-conventions, lays-packing, little-switzerland-modern-houses, littons-fountain-city, longs-drugstore, louis-drive-in, love-kitchen, lynnhurst-cemetery-latin, marshal-andy, marshal-carlos, martin-condon-mayor-1888, missing, murderers-hollow-kingston-road, night-prowler-fountain-city-1918, north-central-show-grounds, oakwood-store-shootout-1908, parton-brothers-civil-war, pizza-palace, potters-field-coffins-1903, proffitts, richard-marius, sam-luttrell-rush-strong-1916, sanderson-case, sanford-arboretum, sarah-moore-greene, shacktown-vanntown-riverfront-1941, smallpox-camp-east-knoxville, snowball-riot, south-haven, street-photographers, tennessee-valley-church-2008, thomas-blanchard-traveling-carpenter, uktena-ulunsuti, ut-international-house, wampus, wayland-stereographs, webb-mountain-cloudburst-1938, western-plaza-lore, wildman, william-taylor-walker-monument, wivk-radio.
+(The list of stories still using a drawing is in the newer section above.)
 
 ## Update, December 24, 2026 (branch claude/knoxlore-new-archive-photos)
 - Every story now has a picture. Of the last 22 blank stories, 14 got a photo and 8 a labeled drawing. Another 29 drawings were replaced by photos. 9 of those 43 photos were already in the archive.

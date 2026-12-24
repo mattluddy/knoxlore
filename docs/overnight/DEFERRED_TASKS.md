@@ -49,6 +49,27 @@ A script looked for about 1,500 quotations from the changed stories in their sou
 - Facts to confirm are in `REPORT-2026-12-23.md`.
 - Still report-like: Lincoln Park Methodist, Starr family, UT land grant and Knoxville College, Morristown College, Burrville/Clinton, Robertsville, Norris Dam park, Mountain View and Morningside, Ewing Gallery.
 
+## Morning check, December 24, 2026
+
+50 quotations added overnight were compared with their source pages: 47 match word for word. Three sat on pages that would not open (cal-johnson racetrack at WBIR, a Carson Brewer folder in the UT catalog, the Library of Congress title in dodson-house-paris-1900) and were turned into plain statements.
+
+**Settled, ignore the older lines below:** snowball-riot (a later first-person account says a grand jury declined to send the driver to trial), south-haven airport date (city took the field over in November 1929, named it in 1930), dodson-house-paris-1900 commission (November 15, 1899), pattie-boyd attribution, quotations in general.
+
+**Still open**
+- snowball-riot: the driver's name (William Douglas Willett, or Walter D. Willett Jr. in Volopedia) needs a 1965 newspaper. The grand jury line rests on one account.
+- knoxville-giants: 1921 and 1922 finishes. double-v-knoxville-homefront: claims from the thesis. sultana-monument: Hodges, Hill and Varnell.
+- william-b-scott: earlier papers; a second source for the January 11, 1905 expulsion.
+- sw-cafeteria: year of the Goss protest (1997 or 1998) and the architects. fouche-block: wing in 2003 or 2004.
+- vendome: the 1940 columnist's sentence, the 1942 demolition, where the accident was. Coburn's visit is 1902 in knoxville-shakespeare and 1904 in vendome.
+- battle-of-beans-station: Union losses by kind. julia-marcum: place of death. colonial-hotel and womans-building: details that rest only on the History Project.
+- riviera-opening-1920: "Marley and Young" is probably Manley. carousel-theatre: the 2026 opening. trolley-416: the replica truck rests on one blog.
+- downtown-dead-1978: UT's $6 million in 1992 and the fast-food line. rankin-restaurant: Long's since 1956. blue-circle-hamburgers: 2019 to 2025 dates.
+- wnox and wnox-auditorium: the change to Top 40 is given as 1963; wivk-radio implies WNOX already played it by 1961. Wikipedia says only "the 1960s".
+- fire-station-no-5: opening given as 1907, 1909 or 1912. knoxville-footraces: track in 1966 or 1967. christmas-1924: the Smokies record.
+- john-hendrix: the AOL article listed as a source now opens on an error page. womens-basketball-hof: the News Sentinel link may be dead.
+- murderers-hollow-kingston-road: the quoted passage is on knoxvillehistoryproject.org/bearden-history-community-discussion/, not yet listed as a source.
+- Not compared with any source this time: downtown-bowling-alleys, carson-brewer. Only partly: vestal, speedway, wrol-tv-1953, sharps-ridge, magnolia-avenue, suttree-landing, clover-hill-mill, riviera-opening-1920, neubert-springs, street-photographers.
+
 ## Added December 24, 2026 (overnight): facts still open, by story
 
 Each line says what is missing, where it was looked for and what to try next. `fox-case` (319 words) and `brown-case` (381) are the shortest stories on the site and were left alone: nothing more has been published. New facts tonight were read through a page-reading tool that returns summaries and short quotes, so spot-check quotations against the pages.
