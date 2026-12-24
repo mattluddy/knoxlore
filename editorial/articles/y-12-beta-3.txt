@@ -1,37 +1,33 @@
-They had a contest at Oak Ridge to see who could run the machines better, the physicists or the girls just out of high school. It lasted a week, and the girls won.
+At Oak Ridge during the Second World War, young women, many of them recent high school graduates and farm girls, turned out to be better at running a complicated new machine than the physicists were. In a week-long test, the Atomic Heritage Foundation reports, the women showed a better feel for adjusting the knobs, while the Ph.D.s kept fiddling with the controls.
 
-The machines were at the Y-12 plant in Oak Ridge. There were 1,152 of them. They were called calutrons, and their job was to pull apart two kinds of uranium. The girls were told that they were making some kind of catalyst, and that it was important to the war. They sat in front of a panel of dials and turned the knobs.
+The machines were called calutrons, and there were 1,152 of them at the Y-12 plant. Their job was to separate the lighter kind of uranium, U-235, which could fuel an atomic bomb, from the much more common U-238. The operators were not told that. According to the engineer Theodore Rockwell, they were told only that they were making some sort of catalyst that would be very important to the war.
 
-## Why Lawrence's way
+## Lawrence's gamble
 
-Nobody knew, in 1942, which way of separating the uranium would work best, so they tried several at once. That is in the Tennessee Encyclopedia's entry on Oak Ridge. General Leslie Groves came to East Tennessee that September to run the whole thing, and the place was given a name that did not tell anybody anything, the Clinton Engineering Works. Stone and Webster did most of the building.
+In 1942 nobody could say which way of separating U-235 would pay off fastest and best, so the plan was to try as many as seemed workable. General Leslie Groves, newly put in charge of the Manhattan Project, came to East Tennessee that September. For secrecy, the site was given a vague name, the Clinton Engineer Works. Ernest O. Lawrence of the University of California had a method that used electromagnets. He had not yet separated even micrograms of U-235, but he was enthusiastic, and at the end of December Groves decided to go with him. That decision became Y-12. The name calutron came from "California University cyclotrons."
 
-Lawrence had not yet separated even a few micrograms of the light uranium, according to the Atomic Heritage Foundation. But he was enthusiastic. At the end of December Groves decided to go with him, and that turned into Y-12. Over at K-25 they used a gas instead, which was another way.
-
-Bill Wilcox said that 864 of the calutrons were the big ones, about eight feet tall. The uranium went in as uranium tetrachloride, and was turned into vapor inside a tank with the air pumped out of it.
+Ground was broken on February 1, 1943. Stone and Webster was the primary contractor at Oak Ridge, and Tennessee Eastman was hired to run Y-12. The K-25 plant, across the reservation, used an entirely different method, pushing uranium gas through membranes.
 
 ## A quarter of an inch
 
-Ernest Lawrence had thought of it, at the University of California, and that is where the "cal" comes from. You heated the uranium and gave it an electric charge, and sent it through a magnet. It went around in a half circle. The kind they wanted was a little lighter and made a slightly tighter turn. At the end there was about a quarter of an inch between the two, Bill Wilcox said, who worked there. You put a pocket in the right place and caught it.
+Uranium tetrachloride was vaporized in a tank with the air pumped out, and the charged uranium traveled through the field of a huge magnet. The lighter atoms curved a little more tightly than the heavier ones. Bill Wilcox, who worked at Oak Ridge, recalled that the two streams ended up perhaps a quarter of an inch apart, where a slotted pocket caught them. A batch ran for three or four days. Then the machine was taken apart, cleaned and started again.
 
-You ran it for three or four days. Then you took the thing to pieces and cleaned it, and put it together and ran it again.
+Wilcox said 864 of the calutrons were big ones, about eight feet tall. These larger machines were called Alpha and the smaller ones Beta, and uranium passed through the first stage and then the second. The first Alphas were arranged in great ovals known as racetracks.
 
-The magnets were enormous. There was not enough copper to make them, because of the war, so the Treasury lent them silver. It was 14,700 tons. Theodore Rockwell, who was an engineer, said that when you walked across the catwalk you could feel the magnet pulling at the nails in your shoes. People took their watches to be fixed, and found that the insides had been smashed.
-
-The larger machines were called Alpha and the smaller ones Beta. The uranium went through one and then the other. The first Alphas stood in big ovals, and people called them racetracks.
+Copper was scarce in wartime, so the magnet coils were wound with silver borrowed from the U.S. Treasury. The Atomic Heritage Foundation puts the amount at 14,700 tons, while the National Park Service gives about 13,540 short tons and says it cost more than $300 million "in contemporary dollars." Rockwell remembered that a person walking the wooden catwalk over a magnet could feel it tug at the nails in their shoes, and that workers took their watches to be repaired and learned that the insides had been wrecked.
 
 ## The cubicle girls
 
-Tennessee Eastman ran the plant. There were not enough men to go around, so it hired young women, many of them off the farms. They were called cubicle girls. "Calutron girls" came later.
+The women worked in cubicles and were called cubicle girls, because the word calutron was secret. "Calutron girls" came later. Gladys Evans, one of them, remembered a board about ten feet tall covered in gauges, four or six of which she watched at once. The aim was to push production as high as possible without letting the machine "pop off," which set off a blue high-voltage light and brought the foreman and the shift supervisor over.
 
-Gladys Evans was one. She had four or five or six gauges to watch at a time. She was supposed to get as much out of the machine as she could, without letting it "pop off."
+Y-12 needed more than 22,000 workers and enormous amounts of electricity. It produced the enriched uranium for Little Boy, the first atomic bomb used in war. By the end of 1946, gaseous diffusion at K-25 had become the preferred method, and all of the alpha racetracks and six beta racetracks had stopped.
 
-It took more than 22,000 people to run Y-12. It used a fantastic amount of electricity. But the uranium that was in the first atomic bomb used in war came from there.
+## The building that kept running
 
-## Beta 3
+One production building stayed in use: 9204-3, known as Beta 3, with 36 calutrons. Its machines turned out to be useful for sorting the isotopes of many other elements. Dates for the changeover differ. A Department of Energy history column says the building passed to Oak Ridge National Laboratory for stable isotope work in March 1950. A later column in the same series adds that this had skipped about ten years of experiments carried out in Beta 3 before it was given over entirely to stable isotopes. The Atomic Heritage Foundation says Beta 3 began producing them in 1959. The foundation counts more than 200 kinds, used for cancer treatment, medical diagnosis and other purposes. Production ended in 1998.
 
-At the end of 1946 they turned them off, except for one building and a few in another. Beta 3 had 36 of the calutrons, and it turned out that they could separate other things besides uranium. From 1959 they made more than 200 kinds of stable isotopes, which were used to treat cancer, among other things, and to find out what was wrong with people. It ran until 1998.
+As for Y-12 as a whole, Union Carbide ran it after the war, and its main job became shaping parts for nuclear weapons.
 
-After the war, the encyclopedia says, Union Carbide ran Y-12, and its main work became shaping parts for nuclear weapons.
+Isotopes were not the only work done there. A DOE history column describes a 22-inch cyclotron set up in one of the magnetic gaps of the beta calutrons, a quick way to build an experimental machine with the big magnets already in place.
 
-Beta 3 is still there, and the control room is the way it was in 1945. When the Manhattan Project National Historical Park was being planned it was one of the places that the people from Washington came to see.
+The public was let into Beta 3 for the first time during tours in 2005. Gladys Owens, a former calutron girl, and Connie Bolling, who had supervised calutron operators, served as hosts. A calutron simulator, which a man named Joe Tracy had saved from salvage and hidden for years, was refurbished that year and used by Congressman Wamp to demonstrate how the machines worked. The building is now part of the Manhattan Project National Historical Park, but it sits inside the Y-12 National Security Complex and is not open to visitors. The Park Service says the original calutron arrays and control rooms are still there. The DOE column also described a wooden chart of the elements on the wall of the high bay, marking the isotopes separated there, and near it the peg board that showed which calutrons were running.

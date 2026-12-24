@@ -1,4 +1,4 @@
-"There is no waiting period to report a person missing," the Tennessee Bureau of Investigation says on its public page for missing-person cases. A family in Knox County that cannot find someone does not have to let a day pass before calling police or the sheriff.
+"There is no waiting period to report a person missing," the Tennessee Bureau of Investigation says on its public page for missing-person cases. A family in Knox County that cannot find someone does not have to let a day pass before calling police or the sheriff. The bureau defines a missing person as someone whose whereabouts are unknown to a parent, caretaker or others who normally have contact with them. That includes a child who has left home on their own, anyone who has been abducted, and anyone who cannot get back to safety without help.
 
 ## Who investigates in Knox County
 
@@ -8,23 +8,33 @@ The office posts notices through its online news room and offers email alerts. B
 
 ## The state clearinghouse
 
-Tennessee has kept a Missing Persons Clearinghouse since 1993. It is overseen by the TBI's Criminal Intelligence Unit within the Tennessee Fusion Center. The bureau publishes separate pages for active child alerts, other missing children, and adults covered by state alerts.
+Tennessee has kept a Missing Persons Clearinghouse since 1993. It is overseen by the TBI's Criminal Intelligence Unit within the Tennessee Fusion Center and serves as a central point for local, state and national efforts to find missing Tennesseans. The bureau publishes separate pages for active child alerts, other missing children, and adults covered by state alerts.
 
 The bureau warns that the people listed "do not represent all missing persons in the state." Its list of missing children reaches back years. When it was reviewed in December 2026, the oldest entries dated from 2008 and included cases from Knoxville.
 
+## Alerts for children
+
+A Nashville Tennessean account of the criteria says the TBI is the only agency in Tennessee that can issue an AMBER Alert. The child must be 17 or younger and in imminent danger of injury or death, and there must be a description of the child, the abductor or a vehicle. An out-of-state request also needs a direct connection to Tennessee. An Endangered Child Alert covers cases that fall short of that bar but still raise concern, such as a child without needed medication or interference by a parent who does not have custody. It is aimed at news media in the region where the child went missing.
+
+In 2025 the TBI issued three AMBER Alerts and 27 Endangered Child Alerts. The second figure includes Endangered Young Adult Alerts issued under what is called the Holly Bobo Act.
+
 ## The Silver Alert law
 
-A state law, Public Chapter 350, governs alerts for older and vulnerable adults. It covers people 60 and over who are believed to be in danger, people of any age with documented dementia, and adults with certain intellectual, developmental or physical disabilities. The legislature wrote that the "first few hours are critical" in finding them.
+A state law passed in 2021, Public Chapter 350, governs alerts for older and vulnerable adults. It covers people 60 and over who are believed to be in danger, people of any age with documented dementia, and adults with certain intellectual, developmental or physical disabilities. The legislature wrote that the "first few hours are critical" in finding them.
 
-The law sets deadlines. The local agency must begin investigating immediately and notify the TBI within four hours. Once the report is verified, the agency has four hours to enter it in the national crime database. The TBI then has 12 hours to send an alert to the news media.
+The law sets deadlines. After receiving the required caregiver statement or medical documentation, the local agency must begin investigating immediately and notify the TBI within four hours. Once the report is verified, the agency has four hours to enter it in the national crime database. The TBI must send an alert to the news media within 12 hours of the notification, and the agency that asked for the alert cancels it when the person is found.
 
-A TBI phone app called TBI Find, introduced to the public in April 2025, sends out Silver Alerts as they are issued. It also has a "care kit" in which families can store photographs and details of a relative with cognitive problems, to be shared with law enforcement in an emergency.
+In January 2025 the TBI introduced a phone app called TBI Find, which sends out Silver Alerts as they are issued. It also has a "CareKit" feature in which families can collect photographs and details about a relative and email them to law enforcement in an emergency. The bureau suggests that parents use it for children too, since alerts often go out with old pictures or incomplete descriptions.
 
 ## Reading an old notice
 
 A missing-person notice is accurate on the day it is issued and may be out of date by the next morning. An undated or old appeal is not evidence that someone remains missing. The date, the agency that issued it and any later update all matter, and the agency can confirm where a case stands.
 
 The people named in these notices, and their relatives, are private individuals. Families should not be contacted, and addresses should not be shared, on the strength of an old post.
+
+## A national database
+
+The National Institute of Justice runs NamUs, the National Missing and Unidentified Persons System, a central database for missing, unidentified and unclaimed persons cases. It is built for families as well as police and medical examiners. The institute cautions that NamUs does not hold every case, either nationally or in any one state.
 
 ## Where to send information
 

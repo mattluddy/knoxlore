@@ -1,27 +1,29 @@
-It was called Clinton Laboratories, after the nearest town. Hardly anybody in Clinton could have told you what went on there. In the fall of 1943 some 1,500 people at a closed site near Oak Ridge were getting ready to make an element that hardly existed on earth.
+The pile went critical in the early morning of November 4, 1943. It was a nuclear reactor, built of graphite blocks and loaded with thousands of slugs of uranium, and only half of its channels had to be filled to get the chain reaction going. By the end of the month it had produced its first plutonium.
 
-Today it is the Oak Ridge National Laboratory, and it is known all over the world.
+The place was called Clinton Laboratories, after the nearest town. It was a top-secret installation on the 56,000 acres the Army Corps of Engineers had bought between the Clinch River and Black Oak Ridge in 1942. Today it is Oak Ridge National Laboratory.
 
 ## The plutonium place
 
-There were two ways to make an atomic bomb. You could take ordinary uranium and sort out the rare kind that would explode, and that was the job of the two giant plants at Oak Ridge, K-25 and Y-12. Or you could put uranium in a nuclear reactor and turn some of it into plutonium. No one had ever built a reactor that could do it on any scale. The third site at Oak Ridge, called X-10, was where they would try.
+The Manhattan Project pursued two materials for an atomic bomb. One was the rare form of uranium, which had to be separated from the common kind, and that was the work of the giant plants at Oak Ridge such as K-25 and Y-12. The other was plutonium, which could be made from ordinary uranium in a reactor. The third kind of site, called X-10, was where Oak Ridge tried it.
 
-The Graphite Reactor started up in November 1943. By 1944 it was sending small amounts of plutonium to Los Alamos, where the scientists had to learn how it behaved before they could design a weapon. What was learned at X-10 went into the much bigger reactors at Hanford, Washington. The plutonium in the bomb that destroyed Nagasaki came from there. The uranium in the Hiroshima bomb came from the plants over the ridge.
+Enrico Fermi had shown at the University of Chicago on December 2, 1942, that a chain reaction could be controlled. X-10 was the next step, a pilot plant based on that first pile and on designs from Chicago. DuPont broke ground in February 1943 and finished the reactor in late October. Next to it stood a plant for getting the plutonium out. It ran through a series of huge concrete cells, the first of them under the reactor itself: aluminum cans of irradiated uranium dropped into it, were dissolved, and began the extraction.
+
+In 1944 plutonium from X-10 went to laboratories at Chicago, the University of California and Los Alamos for experiments. The reactor was also the model for the much bigger ones built that year at Hanford, Washington. The plutonium in the bomb that destroyed Nagasaki came from that process, and the enriched uranium in the Hiroshima bomb came from other plants at Oak Ridge.
 
 ## Chicago people
 
-A good many of the staff had come down from the University of Chicago, where the first chain reaction had been set off under a football stand. Richard Doan, who ran the research at Clinton Laboratories, was one. Arthur Snell, a Canadian-trained physicist, arrived in 1944. He made some of the first studies of how the neutron falls apart. He was supposed to be there for the war. He ran the physics division, and then the one that was trying to get power out of fusion. He retired in 1973, and went on advising the laboratory until he died in 1989.
+Many of the senior staff came down from Chicago. Richard Doan had directed the Metallurgical Laboratory there, the center of the plutonium work. He came in 1943 as associate research director at Clinton and became research director a year later. Arthur Snell, a physicist with a doctorate from McGill University in Montreal, arrived in 1944. He made some of the first studies of how the neutron decays. He stayed long after the war, running the physics division and then the division working on fusion, retired in 1973, and went on consulting for the laboratory until he died in 1989.
 
 ## What to do with a laboratory
 
-When the war ended there was no obvious reason to keep it. What it had was a reactor, and people who knew how to run one, and it found a use for both. A reactor can make radioactive forms of ordinary elements. They were wanted by doctors to treat cancer, and by biologists to follow what happens inside a living thing. In 1946 X-10 began to ship them.
+A wartime pilot plant had a less obvious job once the war was over. What it had was a reactor and people who knew how to run one. A reactor can make radioactive forms of ordinary elements, and in 1946 X-10 began producing these radioisotopes for medicine, agriculture, industry and research. Waldo Cohn, a biochemist who had arrived in 1943, did his most important work on making and distributing them. He also founded the Oak Ridge Symphony Orchestra and conducted it for its first eleven years.
 
-The University of Chicago ran the place at first, and then Monsanto, the chemical company, and later Union Carbide and Lockheed Martin. The government owned it, and hired them to look after it.
+Biology grew into a field of its own at the laboratory. Alexander Hollaender, born in Germany, directed the Biology Division from 1946 to 1966 and recruited a team of radiation biologists to study what radiation does to living things.
 
-In 1948 it got its present name. For the next couple of decades it mostly designed reactors, 14 of them, and trained the people who would run others. Its director, Alvin Weinberg, and those who came after him took it into whatever seemed to be needed next: fusion, coal, solar power, ecology, biology, robots, new kinds of metal.
+The University of Chicago ran the laboratory at first, and later Monsanto, Union Carbide and Lockheed Martin did, on behalf of the government that owned it. In 1948 it got its present name. In its early decades it concentrated on new kinds of reactors, designing 14 of them, and on training nuclear scientists and engineers. As the national enthusiasm for atomic energy faded, its director Alvin Weinberg and those who followed him widened the work to fusion, coal, renewable energy, ecology, biology, robotics and new materials.
 
-It also had to clean up after itself. The early years left behind a good deal of radioactive and poisonous waste, and since the 1990s dealing with that has been a large part of the work there and at the plants nearby.
+It also had to clean up after itself. The early years left radioactive and toxic wastes, and in the 1990s the laboratory became deeply involved in the Energy Department's effort to deal with them. The job is not finished. The department has been working to take down contaminated reactor and isotope buildings, many of them from the 1950s and 1960s.
 
 ## The old reactor
 
-The Graphite Reactor was shut down in 1963, twenty years to the day after it started. The building was kept, and it is a National Historic Landmark. The Tennessee Encyclopedia calls it the oldest nuclear reactor in the world that survives. It was opened to visitors in the 1980s. It is often a stop on the tours that the laboratory gives. The rest is a working government site, and you cannot just drop in.
+The Graphite Reactor was shut down for good in 1963, after twenty years. It was made a National Historic Landmark in 1966 and opened to the public as an exhibit in the 1980s. The Tennessee Encyclopedia calls it the oldest surviving nuclear reactor in the world. It has often been included in the tours the laboratory gives.
