@@ -15295,15 +15295,16 @@
   },
   "uktena-ulunsuti": {
     "path": "/assets/photos/uktena-ulunsuti.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 106108,
-    "license": "Illustration",
+    "width": 866,
+    "height": 1366,
+    "bytes": 144210,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-uktena-ulunsuti",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "James Mooney, Bureau of American Ethnology",
+    "source": "https://archive.org/details/mythsofcherokee00moon",
+    "remote": "https://archive.org/download/mythsofcherokee00moon/page/n256_w1600.jpg",
+    "thumbnail": "https://archive.org/download/mythsofcherokee00moon/page/n256_w1600.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "murderers-hollow-kingston-road": {
     "path": "/assets/photos/murderers-hollow-kingston-road.webp",
@@ -17536,15 +17537,16 @@
   },
   "catherine-wiley": {
     "path": "/assets/photos/catherine-wiley.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 67050,
-    "license": "Illustration",
+    "width": 505,
+    "height": 683,
+    "bytes": 81398,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-catherine-wiley",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Anna Catherine Wiley",
+    "source": "https://commons.wikimedia.org/wiki/File:Tennessee-volunteers-player-by-wiley.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Tennessee-volunteers-player-by-wiley.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Tennessee-volunteers-player-by-wiley.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "sw-cafeteria": {
     "path": "/assets/photos/sw-cafeteria.webp",
@@ -17611,15 +17613,16 @@
   },
   "western-plaza-lore": {
     "path": "/assets/photos/western-plaza-lore.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 53052,
-    "license": "Illustration",
+    "width": 833,
+    "height": 728,
+    "bytes": 75244,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-western-plaza-lore",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "pizza-palace": {
     "path": "/assets/photos/pizza-palace.webp",
@@ -17649,14 +17652,15 @@
   "hgtv-knoxville": {
     "path": "/assets/photos/hgtv-knoxville.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 34030,
-    "license": "Illustration",
+    "height": 799,
+    "bytes": 95414,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-hgtv-knoxville",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-84.1107,35.9137,-84.1053,35.9165&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-84.1107,35.9137,-84.1053,35.9165&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-84.1107,35.9137,-84.1053,35.9165&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "dugout-doug": {
     "path": "/assets/photos/cumberland-strip-bars.webp",
@@ -17797,15 +17801,16 @@
   },
   "north-central-show-grounds": {
     "path": "/assets/photos/north-central-show-grounds.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 65472,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-north-central-show-grounds",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "width": 893,
+    "height": 501,
+    "bytes": 73016,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "TomasVial",
+    "source": "https://commons.wikimedia.org/wiki/File:Sears_Roebuck_Building_in_Knoxville.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Sears_Roebuck_Building_in_Knoxville.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Sears_Roebuck_Building_in_Knoxville.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "christmas-1925": {
     "path": "/assets/photos/clarence-eagle.webp",
@@ -17873,28 +17878,41 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "street-photographers": {
-    "path": "/assets/photos/street-photographers.webp",
+    "path": "/assets/photos/toreador-ely-bull-ride.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 46208,
-    "license": "Illustration",
+    "height": 828,
+    "bytes": 318566,
+    "license": "No known restrictions",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-street-photographers",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Standard Souvenirs & Novelties postcard, Boston Public Library",
+    "source": "https://ark.digitalcommonwealth.org/ark:/50959/bz60d029x",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d030p/full/full/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d030p/full/full/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "toreador-ely-bull-ride"
   },
   "berry-hall": {
-    "path": "/assets/photos/berry-hall.webp",
+    "path": "/assets/photos/neyland-stadium.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 55964,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-berry-hall",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "height": 820,
+    "bytes": 306086,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d086j/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d086j/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/neyland-stadium-640.webp",
+        "width": 640,
+        "height": 410,
+        "bytes": 67962,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "neyland-stadium"
   },
   "william-b-scott": {
     "path": "/assets/photos/william-b-scott.webp",
@@ -17975,14 +17993,15 @@
   "ut-international-house": {
     "path": "/assets/photos/ut-international-house.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 48258,
-    "license": "Illustration",
+    "height": 522,
+    "bytes": 113988,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-ut-international-house",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "The Volunteer, University of Tennessee yearbook, 1974",
+    "source": "https://digital.lib.utk.edu/concern/books/de70e8e2-60c8-4510-a858-7f8af8c61005",
+    "remote": "https://digital.lib.utk.edu/concern/books/de70e8e2-60c8-4510-a858-7f8af8c61005",
+    "thumbnail": "https://digital.lib.utk.edu/concern/books/de70e8e2-60c8-4510-a858-7f8af8c61005",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "crockett-birthplace-helene": {
     "path": "/assets/photos/crockett-birthplace-helene.webp",
@@ -18161,15 +18180,16 @@
   },
   "south-haven": {
     "path": "/assets/photos/south-haven.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 56606,
-    "license": "Illustration",
+    "width": 1133,
+    "height": 812,
+    "bytes": 204846,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-south-haven",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.8960,35.9490,-83.8815,35.9565&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.8960,35.9490,-83.8815,35.9565&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.8960,35.9490,-83.8815,35.9565&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "knoxville-1790s-diversity": {
     "path": "/assets/photos/knoxville-1790s-diversity.webp",
@@ -19148,16 +19168,27 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "shacktown-vanntown-riverfront-1941": {
-    "path": "/assets/photos/shacktown-vanntown-riverfront-1941.webp",
+    "path": "/assets/photos/neyland-stadium.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 53710,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-shacktown-vanntown-riverfront-1941",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "height": 820,
+    "bytes": 306086,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d086j/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d086j/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/neyland-stadium-640.webp",
+        "width": 640,
+        "height": 410,
+        "bytes": 67962,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "neyland-stadium"
   },
   "hodgson-brothers-old-gray": {
     "path": "/assets/photos/hodgson-brothers-old-gray.webp",
@@ -19340,15 +19371,16 @@
   },
   "bell-cabin-kingston-pike-dig": {
     "path": "/assets/photos/bell-cabin-kingston-pike-dig.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 45938,
-    "license": "Illustration",
+    "width": 800,
+    "height": 668,
+    "bytes": 59544,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-bell-cabin-kingston-pike-dig",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9550,35.9506,-83.9496,35.9534&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9550,35.9506,-83.9496,35.9534&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9550,35.9506,-83.9496,35.9534&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "henry-gibson-lucky-man-1904": {
     "path": "/assets/photos/henry-gibson-lucky-man-1904.webp",
@@ -19440,16 +19472,27 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "george-reneau-blind-street-musician": {
-    "path": "/assets/photos/george-reneau-blind-street-musician.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 34626,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-george-reneau-blind-street-musician",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "path": "/assets/photos/wall-avenue.webp",
+    "width": 766,
+    "height": 891,
+    "bytes": 104702,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Detroit Publishing Co., publisher",
+    "source": "https://www.loc.gov/item/2016815236/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23500/4a23529v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23500/4a23529v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/wall-avenue-640.webp",
+        "width": 640,
+        "height": 744,
+        "bytes": 69860,
+        "modifications": "Downscaled from the 766px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "wall-avenue"
   },
   "knoxville-quilt-lillie-harvey": {
     "path": "/assets/photos/knoxville-quilt-lillie-harvey.webp",
@@ -19861,15 +19904,16 @@
   },
   "jens-jensen-van-deventer-garden": {
     "path": "/assets/photos/jens-jensen-van-deventer-garden.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 62450,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-jens-jensen-van-deventer-garden",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "width": 1191,
+    "height": 797,
+    "bytes": 481568,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Dave Parker",
+    "source": "https://commons.wikimedia.org/wiki/File:HenryFordEstateBurroughsGrotto.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/HenryFordEstateBurroughsGrotto.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/HenryFordEstateBurroughsGrotto.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "double-v-knoxville-homefront": {
     "path": "/assets/photos/double-v-knoxville-homefront.webp",
@@ -19899,15 +19943,16 @@
   },
   "giffin-grammar-school": {
     "path": "/assets/photos/giffin-grammar-school.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 58524,
-    "license": "Illustration",
+    "width": 580,
+    "height": 520,
+    "bytes": 30250,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-giffin-grammar-school",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.8925,35.95270,-83.8885,35.95473&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.8925,35.95270,-83.8885,35.95473&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.8925,35.95270,-83.8885,35.95473&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "proffitts": {
     "path": "/assets/photos/proffitts.webp",
@@ -20023,28 +20068,31 @@
     "illustration": true
   },
   "martin-condon-mayor-1888": {
-    "path": "/assets/photos/martin-condon-mayor-1888.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 20678,
-    "license": "Illustration",
+    "path": "/assets/photos/market-square-lights-1911.webp",
+    "width": 1250,
+    "height": 961,
+    "bytes": 162644,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-martin-condon-mayor-1888",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Progressive Knoxville (Russell Harrison, 1903)",
+    "source": "https://archive.org/details/progressiveknoxv00knox",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n43_w1600.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n43_w1600.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "market-square-lights-1911"
   },
   "lynnhurst-cemetery-latin": {
     "path": "/assets/photos/lynnhurst-cemetery-latin.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 52046,
-    "license": "Illustration",
+    "height": 799,
+    "bytes": 199902,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-lynnhurst-cemetery-latin",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9388,36.0193,-83.9250,36.0264&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9388,36.0193,-83.9250,36.0264&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9388,36.0193,-83.9250,36.0264&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "martin-parmelee-drummer-boy": {
     "path": "/assets/photos/martin-parmelee-drummer-boy.webp",
@@ -20287,28 +20335,41 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "sam-luttrell-rush-strong-1916": {
-    "path": "/assets/photos/sam-luttrell-rush-strong-1916.webp",
+    "path": "/assets/photos/gay-and-union.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 46376,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-sam-luttrell-rush-strong-1916",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "height": 1037,
+    "bytes": 255640,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n8",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n8_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n8_w1700.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/gay-and-union-640.webp",
+        "width": 640,
+        "height": 518,
+        "bytes": 73010,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "gay-and-union"
   },
   "john-mcpherson-hanging-1908": {
-    "path": "/assets/photos/john-mcpherson-hanging-1908.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 85254,
-    "license": "Illustration",
+    "path": "/assets/photos/jail-riot-1921.webp",
+    "width": 1023,
+    "height": 1280,
+    "bytes": 99580,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-john-mcpherson-hanging-1908",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Sanborn Map Co., 1917",
+    "source": "https://www.loc.gov/item/sanborn08331_004/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0003/full/pct:100/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0003/full/pct:100/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "jail-riot-1921"
   },
   "webb-mountain-cloudburst-1938": {
     "path": "/assets/photos/webb-mountain-cloudburst-1938.webp",
@@ -20512,15 +20573,16 @@
   },
   "haslam-music-center": {
     "path": "/assets/photos/haslam-music-center.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 52730,
-    "license": "Illustration",
+    "width": 1173,
+    "height": 812,
+    "bytes": 78488,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-haslam-music-center",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.93205,35.95130,-83.92937,35.95266&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.93205,35.95130,-83.92937,35.95266&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.93205,35.95130,-83.92937,35.95266&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "christmas-1920": {
     "path": "/assets/photos/christmas-1920.webp",
