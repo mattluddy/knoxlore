@@ -4,7 +4,7 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 
 ## 2026-12-24 (part 15)
 
-The seven never-checked stories were checked. bud-ogle-place is fully checked. vestal, magnolia-avenue, speedway, wrol-tv-1953, sharps-ridge and womens-basketball-hof are partly checked. Two wording fixes (bud-ogle-place, womens-basketball-hof) and one added open source each. On the branch, not yet merged.
+The seven never-checked stories were checked. bud-ogle-place is fully checked. vestal, magnolia-avenue, speedway, wrol-tv-1953, sharps-ridge and womens-basketball-hof are partly checked. Two wording fixes (bud-ogle-place, womens-basketball-hof) and one added open source each. Merged to `main` and live.
 
 Not verified: claims resting on Knoxville History Project pages (that site was not requested), magnolia-avenue's "first electric line in East Tennessee", and sharps-ridge's statement that Julius Ochs built a house there (Compass says only that he dreamed of building a mansion).
 
