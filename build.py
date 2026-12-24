@@ -122,7 +122,10 @@ def page_schema(path,title,desc,canon,body):
  return {'@context':'https://schema.org','@graph':graph}
 def page(path,title,desc,body,extra='',schema=None,meta_title=None):
  if path in PAGE_META: title,desc=PAGE_META[path][0] or title,PAGE_META[path][1] or desc
- canon=D+path; urls.append(canon)
+ canon=D+path
+ # The saved list lives in the reader's browser, so search engines have nothing to index there.
+ if path=='/saved/': extra+='<meta name="robots" content="noindex">'
+ else: urls.append(canon)
  body=fill_heading_gap(body)
  story_key=path.split('/')[2] if path.startswith('/stories/') else None
  font_text='<link rel="preload" href="/assets/fonts/caslon-text.woff2" as="font" type="font/woff2" crossorigin>' if story_key else ''
