@@ -17410,15 +17410,16 @@
   },
   "baker-peters": {
     "path": "/assets/photos/baker-peters.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 53914,
-    "license": "Illustration",
+    "width": 594,
+    "height": 710,
+    "bytes": 78622,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-baker-peters",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "The Century Company, Battles and Leaders of the Civil War",
+    "source": "https://commons.wikimedia.org/wiki/File:Brig._Gen._William_P._Sanders.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Brig._Gen._William_P._Sanders.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Brig._Gen._William_P._Sanders.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "gallows-reanimation": {
     "path": "/assets/photos/gallows-reanimation.webp",
@@ -17658,16 +17659,18 @@
     "illustration": true
   },
   "dugout-doug": {
-    "path": "/assets/photos/dugout-doug.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 59034,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-dugout-doug",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "path": "/assets/photos/cumberland-strip-bars.webp",
+    "width": 1227,
+    "height": 919,
+    "bytes": 170206,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Fredlyfish4",
+    "source": "https://commons.wikimedia.org/wiki/File:Cumberland_Ave_Knoxville.JPG",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Cumberland_Ave_Knoxville.JPG",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Cumberland_Ave_Knoxville.JPG",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "cumberland-strip-bars"
   },
   "louis-drive-in": {
     "path": "/assets/photos/louis-drive-in.webp",
@@ -17994,15 +17997,16 @@
   },
   "cleveland-city-beautiful-club": {
     "path": "/assets/photos/cleveland-city-beautiful-club.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 54784,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-cleveland-city-beautiful-club",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "width": 779,
+    "height": 919,
+    "bytes": 133074,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Andrew Jameson",
+    "source": "https://commons.wikimedia.org/wiki/File:Craigmiles_Hall_Cleveland_TN.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Craigmiles_Hall_Cleveland_TN.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Craigmiles_Hall_Cleveland_TN.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "starr-family-cherokee": {
     "path": "/assets/photos/starr-family-cherokee.webp",
@@ -18045,14 +18049,15 @@
   "earl-henry-bird-artist": {
     "path": "/assets/photos/earl-henry-bird-artist.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 30016,
-    "license": "Illustration",
+    "height": 870,
+    "bytes": 64954,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-earl-henry-bird-artist",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "U.S. Navy, Naval History and Heritage Command",
+    "source": "https://commons.wikimedia.org/wiki/File:USS_Indianapolis_(CA-35)_off_the_Mare_Island_Naval_Shipyard_on_10_July_1945_(19-N-86911).jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/USS_Indianapolis_(CA-35)_off_the_Mare_Island_Naval_Shipyard_on_10_July_1945_(19-N-86911).jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/USS_Indianapolis_(CA-35)_off_the_Mare_Island_Naval_Shipyard_on_10_July_1945_(19-N-86911).jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "oakwood-store-shootout-1908": {
     "path": "/assets/photos/oakwood-store-shootout-1908.webp",
@@ -18117,16 +18122,27 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "knoxville-refugees-1850s": {
-    "path": "/assets/photos/knoxville-refugees-1850s.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 104552,
-    "license": "Illustration",
+    "path": "/assets/photos/adolph-ochs-printers-devil.webp",
+    "width": 960,
+    "height": 1207,
+    "bytes": 240302,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-knoxville-refugees-1850s",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Aimé Dupont",
+    "source": "https://commons.wikimedia.org/wiki/File:Adolph-and-iphigene-ochs-1902.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/70/Adolph-and-iphigene-ochs-1902.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Adolph-and-iphigene-ochs-1902.jpg/960px-Adolph-and-iphigene-ochs-1902.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/adolph-ochs-printers-devil-640.webp",
+        "width": 640,
+        "height": 805,
+        "bytes": 54604,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "adolph-ochs-printers-devil"
   },
   "birthplace-of-tennessee-plaque": {
     "path": "/assets/photos/birthplace-of-tennessee-plaque.webp",
@@ -18280,16 +18296,27 @@
     "illustration": true
   },
   "sandy-mcnabb": {
-    "path": "/assets/photos/sandy-mcnabb.webp",
+    "path": "/assets/photos/bijou-second-balcony.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 42768,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-sandy-mcnabb",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "height": 752,
+    "bytes": 140160,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Bijou-theatre-knoxville-balcony-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bijou-theatre-knoxville-balcony-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Bijou-theatre-knoxville-balcony-tn1.jpg/1280px-Bijou-theatre-knoxville-balcony-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bijou-second-balcony-640.webp",
+        "width": 640,
+        "height": 376,
+        "bytes": 40372,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "bijou-second-balcony"
   },
   "john-noble-wilford": {
     "path": "/assets/photos/john-noble-wilford.webp",
@@ -18305,28 +18332,31 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "john-hendrix": {
-    "path": "/assets/photos/john-hendrix.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 71968,
-    "license": "Illustration",
+    "path": "/assets/photos/oak-aerial.webp",
+    "width": 960,
+    "height": 725,
+    "bytes": 154760,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-john-hendrix",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "doe-oakridge",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerial_of_City_of_Oak_Ridge_1947_(29286425936).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/57/Aerial_of_City_of_Oak_Ridge_1947_%2829286425936%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Aerial_of_City_of_Oak_Ridge_1947_%2829286425936%29.jpg/960px-Aerial_of_City_of_Oak_Ridge_1947_%2829286425936%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "oak-aerial"
   },
   "clayton-homes": {
     "path": "/assets/photos/clayton-homes.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 57392,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-clayton-homes",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "width": 753,
+    "height": 919,
+    "bytes": 32432,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "artist": "Mark Hirschey",
+    "source": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_KU_Visit.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Buffett_KU_Visit.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Buffett_KU_Visit.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "steamed-hoagies": {
     "path": "/assets/photos/steamed-hoagies.webp",
@@ -18429,15 +18459,16 @@
   },
   "camp-crossville": {
     "path": "/assets/photos/camp-crossville.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 69842,
-    "license": "Illustration",
+    "width": 996,
+    "height": 698,
+    "bytes": 43450,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-camp-crossville",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "U.S. Army, 1944",
+    "source": "https://commons.wikimedia.org/wiki/File:Major_POW_camps_across_the_United_States_as_of_June,_1944.png",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Major_POW_camps_across_the_United_States_as_of_June,_1944.png",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Major_POW_camps_across_the_United_States_as_of_June,_1944.png",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "dragging-canoe": {
     "path": "/assets/photos/dragging-canoe.webp",
@@ -18582,16 +18613,27 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "lester-mcclain": {
-    "path": "/assets/photos/lester-mcclain.webp",
+    "path": "/assets/photos/neyland-stadium.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 31364,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-lester-mcclain",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "height": 820,
+    "bytes": 306086,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d086j/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d086j/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/neyland-stadium-640.webp",
+        "width": 640,
+        "height": 410,
+        "bytes": 67962,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "neyland-stadium"
   },
   "ray-mears": {
     "path": "/assets/photos/ray-mears.webp",
@@ -18659,15 +18701,16 @@
   },
   "goss-v-board-of-education": {
     "path": "/assets/photos/goss-v-board-of-education.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 44688,
-    "license": "Illustration",
+    "width": 1183,
+    "height": 919,
+    "bytes": 97070,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-goss-v-board-of-education",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Supreme Court of the United States",
+    "source": "https://commons.wikimedia.org/wiki/File:Warren_Court_(1965_-_1967).jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Court_(1965_-_1967).jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Court_(1965_-_1967).jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "jewish-knoxville": {
     "path": "/assets/photos/jewish-knoxville.webp",
@@ -18840,14 +18883,15 @@
   "middlebrook-ghost-1894": {
     "path": "/assets/photos/middlebrook-ghost-1894.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 61180,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-middlebrook-ghost-1894",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "height": 715,
+    "bytes": 194938,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Middlebrook-knoxville-tn1.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Middlebrook-knoxville-tn1.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Middlebrook-knoxville-tn1.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "tennessee-college-lottery-1810": {
     "path": "/assets/photos/tennessee-college-lottery-1810.webp",
@@ -18915,15 +18959,16 @@
   },
   "southern-airways-49-oak-ridge-1972": {
     "path": "/assets/photos/southern-airways-49-oak-ridge-1972.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 57430,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-southern-airways-49-oak-ridge-1972",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "width": 951,
+    "height": 615,
+    "bytes": 43984,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "RuthAS",
+    "source": "https://commons.wikimedia.org/wiki/File:Douglas_DC-9-10_N92S_Southern_ATL_06.10.73.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Douglas_DC-9-10_N92S_Southern_ATL_06.10.73.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Douglas_DC-9-10_N92S_Southern_ATL_06.10.73.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "smallpox-camp-east-knoxville": {
     "path": "/assets/photos/smallpox-camp-east-knoxville.webp",
@@ -18975,15 +19020,16 @@
   },
   "professor-kane-trial-1931": {
     "path": "/assets/photos/professor-kane-trial-1931.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 50564,
-    "license": "Illustration",
+    "width": 659,
+    "height": 919,
+    "bytes": 34704,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-professor-kane-trial-1931",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Carl Van Vechten, Library of Congress",
+    "source": "https://commons.wikimedia.org/wiki/File:Theodore_Dreiser.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Theodore_Dreiser.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Theodore_Dreiser.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "john-nevin-irish-rebel-1806": {
     "path": "/assets/photos/john-nevin-irish-rebel-1806.webp",
@@ -19086,15 +19132,16 @@
   },
   "woman-in-hiding-knoxville-film": {
     "path": "/assets/photos/woman-in-hiding-knoxville-film.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 44632,
-    "license": "Illustration",
+    "width": 719,
+    "height": 919,
+    "bytes": 65196,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-woman-in-hiding-knoxville-film",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Scotty Welbourne",
+    "source": "https://commons.wikimedia.org/wiki/File:Ida_Lupino_publicity.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Ida_Lupino_publicity.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Ida_Lupino_publicity.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "shacktown-vanntown-riverfront-1941": {
     "path": "/assets/photos/shacktown-vanntown-riverfront-1941.webp",
@@ -19175,15 +19222,16 @@
   },
   "dashiell-hammett-finsterwald": {
     "path": "/assets/photos/dashiell-hammett-finsterwald.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 46374,
-    "license": "Illustration",
+    "width": 449,
+    "height": 915,
+    "bytes": 29116,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-dashiell-hammett-finsterwald",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Unattributed photographer, published by Alfred A. Knopf",
+    "source": "https://commons.wikimedia.org/wiki/File:Dashiell_Hammett_%22Thin_Man%22_portrait.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Dashiell_Hammett_%22Thin_Man%22_portrait.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Dashiell_Hammett_%22Thin_Man%22_portrait.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "jane-parker-scream-fool-killer": {
     "path": "/assets/photos/jane-parker-scream-fool-killer.webp",
@@ -19272,16 +19320,18 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "lucille-thornburgh": {
-    "path": "/assets/photos/lucille-thornburgh.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 31322,
-    "license": "Illustration",
+    "path": "/assets/photos/textiles.webp",
+    "width": 960,
+    "height": 662,
+    "bytes": 113230,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-lucille-thornburgh",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Lewis Wickes Hine",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville-knitting-works-1910.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/43/Knoxville-knitting-works-1910.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Knoxville-knitting-works-1910.jpg/960px-Knoxville-knitting-works-1910.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "textiles"
   },
   "bell-cabin-kingston-pike-dig": {
     "path": "/assets/photos/bell-cabin-kingston-pike-dig.webp",
@@ -19310,15 +19360,16 @@
   },
   "labor-day-1889": {
     "path": "/assets/photos/labor-day-1889.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 55498,
-    "license": "Illustration",
+    "width": 1218,
+    "height": 798,
+    "bytes": 317108,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-labor-day-1889",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Staff artist, Frank Leslie’s Illustrated Newspaper, 1882",
+    "source": "https://commons.wikimedia.org/wiki/File:First_United_States_Labor_Day_Parade,_September_5,_1882_in_New_York_City.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/First_United_States_Labor_Day_Parade,_September_5,_1882_in_New_York_City.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/First_United_States_Labor_Day_Parade,_September_5,_1882_in_New_York_City.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "box-of-moonlight-knoxville": {
     "path": "/assets/photos/box-of-moonlight-knoxville.webp",
@@ -19473,16 +19524,18 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "j-allen-smith-house": {
-    "path": "/assets/photos/j-allen-smith-house.webp",
+    "path": "/assets/photos/white-lily-factory.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 46418,
-    "license": "Illustration",
+    "height": 551,
+    "bytes": 93476,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-j-allen-smith-house",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Sanborn Map Company, 1917",
+    "source": "https://www.loc.gov/item/sanborn08331_004/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0035/full/pct:100/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0035/full/pct:100/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "white-lily-factory"
   },
   "todd-helton": {
     "path": "/assets/photos/todd-helton.webp",
@@ -19601,16 +19654,18 @@
     "illustration": true
   },
   "theotis": {
-    "path": "/assets/photos/theotis.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 30812,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-theotis",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "path": "/assets/photos/ayres-hall.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 230290,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "w_lemay",
+    "source": "https://commons.wikimedia.org/wiki/File:Ayres_Hall,_University_of_Tennessee_at_Knoxville,_Fort_Sanders,_Knoxville,_TN.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ayres_Hall%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ayres_Hall%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg/960px-Ayres_Hall%2C_University_of_Tennessee_at_Knoxville%2C_Fort_Sanders%2C_Knoxville%2C_TN.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "ayres-hall"
   },
   "signor-grimaldi": {
     "path": "/assets/photos/signor-grimaldi.webp",
@@ -19650,16 +19705,18 @@
     "illustration": true
   },
   "kate-bradford-stockton": {
-    "path": "/assets/photos/kate-bradford-stockton.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 61934,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-kate-bradford-stockton",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "path": "/assets/photos/norman-thomas-1934.webp",
+    "width": 446,
+    "height": 640,
+    "bytes": 14744,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Hakkerup Studio",
+    "source": "https://www.loc.gov/item/2005685657/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a38000/3a38600/3a38685r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cph/3a30000/3a38000/3a38600/3a38685r.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "norman-thomas-1934"
   },
   "spanish-flu-1918": {
     "path": "/assets/photos/spanish-flu-1918.webp",
@@ -19813,15 +19870,16 @@
   },
   "east-tennessee-confederate-officers-1861": {
     "path": "/assets/photos/east-tennessee-confederate-officers-1861.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 54296,
-    "license": "Illustration",
+    "width": 649,
+    "height": 919,
+    "bytes": 84920,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-east-tennessee-confederate-officers-1861",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Unknown photographer, Digital Library of Georgia",
+    "source": "https://commons.wikimedia.org/wiki/File:General_John_C._Vaughn.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/General_John_C._Vaughn.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/General_John_C._Vaughn.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "giffin-grammar-school": {
     "path": "/assets/photos/giffin-grammar-school.webp",
@@ -19848,16 +19906,18 @@
     "illustration": true
   },
   "george-koval": {
-    "path": "/assets/photos/george-koval.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 57768,
-    "license": "Illustration",
+    "path": "/assets/photos/elza.webp",
+    "width": 960,
+    "height": 777,
+    "bytes": 77812,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-george-koval",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Ed Westcott / Department of Energy Oak Ridge",
+    "source": "https://commons.wikimedia.org/wiki/File:Elza-Gate-MP-1945-Oak-Ridge-Tennessee.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Elza-Gate-MP-1945-Oak-Ridge-Tennessee.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Elza-Gate-MP-1945-Oak-Ridge-Tennessee.jpg/960px-Elza-Gate-MP-1945-Oak-Ridge-Tennessee.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "elza"
   },
   "johnny-majors": {
     "path": "/assets/photos/johnny-majors.webp",
@@ -19874,39 +19934,52 @@
   },
   "vols-1998-championship": {
     "path": "/assets/photos/vols-1998-championship.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 69944,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-vols-1998-championship",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "width": 780,
+    "height": 562,
+    "bytes": 69406,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "KamrynsMom",
+    "source": "https://commons.wikimedia.org/wiki/File:CoachFulmer.JPG",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/CoachFulmer.JPG",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/CoachFulmer.JPG",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "all-the-way-home": {
-    "path": "/assets/photos/all-the-way-home.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 49024,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-all-the-way-home",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "path": "/assets/photos/james-agee.webp",
+    "width": 960,
+    "height": 550,
+    "bytes": 202826,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:James-agee-park-knoxville-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/ef/James-agee-park-knoxville-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/James-agee-park-knoxville-tn1.jpg/960px-James-agee-park-knoxville-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/james-agee-640.webp",
+        "width": 640,
+        "height": 367,
+        "bytes": 85244,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "james-agee"
   },
   "cumberland-strip-bars": {
     "path": "/assets/photos/cumberland-strip-bars.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 45670,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-cumberland-strip-bars",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "width": 1227,
+    "height": 919,
+    "bytes": 170206,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Fredlyfish4",
+    "source": "https://commons.wikimedia.org/wiki/File:Cumberland_Ave_Knoxville.JPG",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Cumberland_Ave_Knoxville.JPG",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Cumberland_Ave_Knoxville.JPG",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "body-in-the-box-1904": {
     "path": "/assets/photos/body-in-the-box-1904.webp",
@@ -19959,15 +20032,16 @@
   },
   "martin-parmelee-drummer-boy": {
     "path": "/assets/photos/martin-parmelee-drummer-boy.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 45168,
-    "license": "Illustration",
+    "width": 684,
+    "height": 800,
+    "bytes": 105838,
+    "license": "No known restrictions",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-martin-parmelee-drummer-boy",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Unknown photographer, Liljenquist Family Collection, Library of Congress",
+    "source": "https://commons.wikimedia.org/wiki/File:Unidentified_young_drummer_boy_in_Union_uniform_LOC_9158142401.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Unidentified_young_drummer_boy_in_Union_uniform_LOC_9158142401.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Unidentified_young_drummer_boy_in_Union_uniform_LOC_9158142401.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "james-weir-devil-in-knoxville": {
     "path": "/assets/photos/james-weir-devil-in-knoxville.webp",
@@ -20083,15 +20157,16 @@
   },
   "ben-hur-avenue": {
     "path": "/assets/photos/ben-hur-avenue.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 53154,
-    "license": "Illustration",
+    "width": 918,
+    "height": 628,
+    "bytes": 127358,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-ben-hur-avenue",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Strobridge Lithographing Co., Library of Congress",
+    "source": "https://commons.wikimedia.org/wiki/File:Ben-Hur_Klaw_%26_Erlanger%27s_stupendous_production._LCCN2014635366.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben-Hur_Klaw_%26_Erlanger%27s_stupendous_production._LCCN2014635366.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Ben-Hur_Klaw_%26_Erlanger%27s_stupendous_production._LCCN2014635366.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "walnut-loo-laundry-greenlees": {
     "path": "/assets/photos/walnut-loo-laundry-greenlees.webp",
@@ -20118,16 +20193,18 @@
     "illustration": true
   },
   "stars-before-they-were-stars": {
-    "path": "/assets/photos/stars-before-they-were-stars.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 38428,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-stars-before-they-were-stars",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "path": "/assets/photos/sinatra-softball-ut-1940.webp",
+    "width": 1008,
+    "height": 1248,
+    "bytes": 87004,
+    "license": "Public domain",
+    "license_url": "https://www.loc.gov/collections/jazz-photography-of-william-p-gottlieb/about-this-collection/rights-and-access/",
+    "artist": "William P. Gottlieb",
+    "source": "https://www.loc.gov/item/2023868248/",
+    "remote": "https://tile.loc.gov/image-services/iiif/public:music:musgottlieb-07791-001:0001/full/pct:100.0/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/public:music:musgottlieb-07791-001:0001/full/pct:100.0/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "sinatra-softball-ut-1940"
   },
   "thomas-blanchard-traveling-carpenter": {
     "path": "/assets/photos/thomas-blanchard-traveling-carpenter.webp",
@@ -20180,15 +20257,16 @@
   },
   "hugh-heiskell-forty-niner-1849": {
     "path": "/assets/photos/hugh-heiskell-forty-niner-1849.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 57488,
-    "license": "Illustration",
+    "width": 951,
+    "height": 571,
+    "bytes": 247344,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-hugh-heiskell-forty-niner-1849",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Unknown engraver, 1850, Library of Congress",
+    "source": "https://commons.wikimedia.org/wiki/File:Emigrant_party_on_the_road_to_California_LCCN2002716775.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Emigrant_party_on_the_road_to_California_LCCN2002716775.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Emigrant_party_on_the_road_to_California_LCCN2002716775.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "sam-luttrell-rush-strong-1916": {
     "path": "/assets/photos/sam-luttrell-rush-strong-1916.webp",
@@ -20390,27 +20468,29 @@
   },
   "archie-campbell": {
     "path": "/assets/photos/archie-campbell.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 37254,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-archie-campbell",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "width": 275,
+    "height": 537,
+    "bytes": 18746,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "David Smith",
+    "source": "https://commons.wikimedia.org/wiki/File:Archie_Campbell_in_1977.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Archie_Campbell_in_1977.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Archie_Campbell_in_1977.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "william-yardley": {
     "path": "/assets/photos/william-yardley.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 70094,
-    "license": "Illustration",
+    "width": 636,
+    "height": 861,
+    "bytes": 55420,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-william-yardley",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "George Kendall Warren, National Archives",
+    "source": "https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879).jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_Douglass_(circa_1879).jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick_Douglass_(circa_1879).jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "haslam-music-center": {
     "path": "/assets/photos/haslam-music-center.webp",
@@ -20453,14 +20533,15 @@
   "april-1974-tornadoes": {
     "path": "/assets/photos/april-1974-tornadoes.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 54994,
-    "license": "Illustration",
+    "height": 840,
+    "bytes": 263308,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-april-1974-tornadoes",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Tetsuya Theodore Fujita, 1975",
+    "source": "https://commons.wikimedia.org/wiki/File:1974_Super_Outbreak_Fujita_color_map.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/1974_Super_Outbreak_Fujita_color_map.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/1974_Super_Outbreak_Fujita_color_map.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "love-kitchen": {
     "path": "/assets/photos/love-kitchen.webp",
@@ -20526,14 +20607,15 @@
   },
   "burning-of-maryville-1864": {
     "path": "/assets/photos/burning-of-maryville-1864.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 39196,
-    "license": "Illustration",
+    "width": 510,
+    "height": 810,
+    "bytes": 47654,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-burning-of-maryville-1864",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Civil War glass negatives, Library of Congress",
+    "source": "https://commons.wikimedia.org/wiki/File:Joe_Wheeler_C.S.A._LOC_cwpb.05988.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe_Wheeler_C.S.A._LOC_cwpb.05988.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Joe_Wheeler_C.S.A._LOC_cwpb.05988.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   }
 }
