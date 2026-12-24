@@ -29,7 +29,8 @@ for f in SITE.rglob('*.html'):
  if len(d.canon)!=1:errors.append(f'{f}: invalid canonical')
 def canonical_path(f):
  return '/'+str(f.relative_to(SITE)).removesuffix('index.html')
-expected={canonical_path(f) for f in docs if f.name!='404.html'}
+# /saved/ is noindex and deliberately left out of the sitemap.
+expected={canonical_path(f) for f in docs if f.name!='404.html'}-{'/saved/'}
 if not (SITE/'404.html').exists():errors.append('missing 404.html')
 sitemap=ET.parse(SITE/'sitemap.xml')
 urls=[urlparse(x.text).path for x in sitemap.iter() if x.tag.endswith('loc')]
