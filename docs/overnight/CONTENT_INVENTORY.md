@@ -1143,7 +1143,7 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 2557 | /short-history/ |
 | 2579 | /decades/1960s/ |
 | 2621 | /decades/1930s/ |
-| 2678 | /guides/neighborhood-design/ |
+| 2684 | /guides/neighborhood-design/ |
 | 2703 | /guides/founding-statehood/ |
 | 2742 | /guides/civic-institutions/ |
 | 2803 | /guides/secret-city/ |
@@ -1175,8 +1175,8 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 13700 | /today/ |
 | 14869 | /history/ |
 | 32174 | /timeline/ |
-| 38492 | /gallery/ |
-| 38849 | /museum/ |
+| 38498 | /gallery/ |
+| 38855 | /museum/ |
 | 39451 | /archive/ |
 | 39461 | /discovery/ |
-| 50707 | /sources/ |
+| 50713 | /sources/ |
