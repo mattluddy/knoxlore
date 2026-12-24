@@ -17633,15 +17633,16 @@
   },
   "laura-cansler": {
     "path": "/assets/photos/laura-cansler.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 29818,
-    "license": "Illustration",
+    "width": 999,
+    "height": 799,
+    "bytes": 126366,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-laura-cansler",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Beck Cultural Exchange Center / University of Tennessee Libraries",
+    "source": "https://digital.lib.utk.edu/concern/still_images/7f956b1b-d490-4f71-9158-7fd55346536b",
+    "remote": "https://digital.lib.utk.edu/iiif/2/8185dfa2-d467-4d95-a911-9458e0d9e584/2bf88f57-9d46-5af5-9e6b-d212b4cade07/full/4043,/0/default.jpg",
+    "thumbnail": "https://digital.lib.utk.edu/iiif/2/8185dfa2-d467-4d95-a911-9458e0d9e584/2bf88f57-9d46-5af5-9e6b-d212b4cade07/full/4043,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "hgtv-knoxville": {
     "path": "/assets/photos/hgtv-knoxville.webp",
@@ -17841,15 +17842,16 @@
   },
   "ut-streaking-1974": {
     "path": "/assets/photos/ut-streaking-1974.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 80804,
-    "license": "Illustration",
+    "width": 1168,
+    "height": 1028,
+    "bytes": 285142,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-ut-streaking-1974",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "The Volunteer, 1974, University of Tennessee Libraries",
+    "source": "https://digital.lib.utk.edu/concern/books/de70e8e2-60c8-4510-a858-7f8af8c61005",
+    "remote": "https://digital.lib.utk.edu/concern/books/de70e8e2-60c8-4510-a858-7f8af8c61005",
+    "thumbnail": "https://digital.lib.utk.edu/concern/books/de70e8e2-60c8-4510-a858-7f8af8c61005",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "sut-lovingood-harris": {
     "path": "/assets/photos/sut-lovingood-harris.webp",
@@ -18324,15 +18326,16 @@
   },
   "steamed-hoagies": {
     "path": "/assets/photos/steamed-hoagies.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 30788,
-    "license": "Illustration",
+    "width": 1169,
+    "height": 1027,
+    "bytes": 151426,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-steamed-hoagies",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "The Volunteer, 1974, University of Tennessee Libraries",
+    "source": "https://digital.lib.utk.edu/concern/books/de70e8e2-60c8-4510-a858-7f8af8c61005",
+    "remote": "https://digital.lib.utk.edu/iiif/2/6e188757-0396-4735-bad9-93574011d69e/3d99a963-cbf2-5466-bd51-90ebfc3efd90/full/2621,/0/default.jpg",
+    "thumbnail": "https://digital.lib.utk.edu/iiif/2/6e188757-0396-4735-bad9-93574011d69e/3d99a963-cbf2-5466-bd51-90ebfc3efd90/full/2621,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "blue-circle-hamburgers": {
     "path": "/assets/photos/blue-circle-hamburgers.webp",
@@ -18563,14 +18566,15 @@
   "ebb-cade": {
     "path": "/assets/photos/ebb-cade.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 27906,
-    "license": "Illustration",
+    "height": 509,
+    "bytes": 43336,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-ebb-cade",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Ed Westcott, U.S. Department of Energy",
+    "source": "https://www.nps.gov/mapr/learn/historyculture/oakridge-untold.htm",
+    "remote": "https://www.nps.gov/mapr/planyourvisit/images/Oak-Ridge-segregated-cafeteria-1945-Westcott.jpg",
+    "thumbnail": "https://www.nps.gov/mapr/planyourvisit/images/Oak-Ridge-segregated-cafeteria-1945-Westcott.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "lester-mcclain": {
     "path": "/assets/photos/lester-mcclain.webp",
@@ -18586,15 +18590,16 @@
   },
   "ray-mears": {
     "path": "/assets/photos/ray-mears.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 50872,
-    "license": "Illustration",
+    "width": 1102,
+    "height": 1090,
+    "bytes": 246536,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-ray-mears",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "The Volunteer, 1974, University of Tennessee Libraries",
+    "source": "https://digital.lib.utk.edu/concern/books/de70e8e2-60c8-4510-a858-7f8af8c61005",
+    "remote": "https://digital.lib.utk.edu/iiif/2/51160034-e777-4b4e-acfe-524d7cce59e5/1ee44b5c-2165-5ea1-b5fa-eae2c51c150f/full/2629,/0/default.jpg",
+    "thumbnail": "https://digital.lib.utk.edu/iiif/2/51160034-e777-4b4e-acfe-524d7cce59e5/1ee44b5c-2165-5ea1-b5fa-eae2c51c150f/full/2629,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "big-john-tate": {
     "path": "/assets/photos/big-john-tate.webp",
@@ -19136,15 +19141,16 @@
   },
   "reagan-gay-street-1980": {
     "path": "/assets/photos/reagan-gay-street-1980.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 50892,
-    "license": "Illustration",
+    "width": 491,
+    "height": 748,
+    "bytes": 36104,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-reagan-gay-street-1980",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "White House Photographic Collection, Ronald Reagan Library",
+    "source": "https://www.reaganlibrary.gov/archives/audiovisual/white-house-photo-collection-galleries/president-work",
+    "remote": "https://www.reaganlibrary.gov/public/archives/photographs/large/c31062-32.jpg",
+    "thumbnail": "https://www.reaganlibrary.gov/public/archives/photographs/large/c31062-32.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "dashiell-hammett-finsterwald": {
     "path": "/assets/photos/dashiell-hammett-finsterwald.webp",
@@ -19575,15 +19581,16 @@
   },
   "signor-grimaldi": {
     "path": "/assets/photos/signor-grimaldi.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 26196,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-signor-grimaldi",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "width": 623,
+    "height": 788,
+    "bytes": 49024,
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "artist": "Possibly Piercy Roberts, The Metropolitan Museum of Art",
+    "source": "https://www.metmuseum.org/art/collection/search/823865",
+    "remote": "https://images.metmuseum.org/CRDImages/dp/original/DP885291.jpg",
+    "thumbnail": "https://images.metmuseum.org/CRDImages/dp/original/DP885291.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "christenberry-house": {
     "path": "/assets/photos/christenberry-house.webp",
@@ -19759,14 +19766,15 @@
   "double-v-knoxville-homefront": {
     "path": "/assets/photos/double-v-knoxville-homefront.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 29016,
-    "license": "Illustration",
+    "height": 716,
+    "bytes": 89568,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-double-v-knoxville-homefront",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Ed Westcott, U.S. Department of Energy",
+    "source": "https://www.nps.gov/places/african-american-hutments.htm",
+    "remote": "https://www.nps.gov/common/uploads/cropped_image/primary/A764DA6B-97D2-1817-543E7300C6143E79.jpg",
+    "thumbnail": "https://www.nps.gov/common/uploads/cropped_image/primary/A764DA6B-97D2-1817-543E7300C6143E79.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "east-tennessee-confederate-officers-1861": {
     "path": "/assets/photos/east-tennessee-confederate-officers-1861.webp",
@@ -19818,15 +19826,16 @@
   },
   "johnny-majors": {
     "path": "/assets/photos/johnny-majors.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 72816,
-    "license": "Illustration",
+    "width": 554,
+    "height": 820,
+    "bytes": 140298,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-johnny-majors",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "The Volunteer, 1957, University of Tennessee Libraries",
+    "source": "https://digital.lib.utk.edu/concern/books/853a4bdc-686d-4e6b-8100-f7d864c85240",
+    "remote": "https://digital.lib.utk.edu/iiif/2/49d886a2-14a0-4a48-b25a-5357cf75aaea/293474b6-b196-4fc0-9e00-d97531e3c734/full/2604,/0/default.jpg",
+    "thumbnail": "https://digital.lib.utk.edu/iiif/2/49d886a2-14a0-4a48-b25a-5357cf75aaea/293474b6-b196-4fc0-9e00-d97531e3c734/full/2604,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "vols-1998-championship": {
     "path": "/assets/photos/vols-1998-championship.webp",
@@ -19866,15 +19875,16 @@
   },
   "body-in-the-box-1904": {
     "path": "/assets/photos/body-in-the-box-1904.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 47926,
-    "license": "Illustration",
+    "width": 856,
+    "height": 486,
+    "bytes": 81930,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-body-in-the-box-1904",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Progressive Knoxville (Russell Harrison, 1903)",
+    "source": "https://archive.org/details/progressiveknoxv00knox",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n79_w1600.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n79_w1600.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "flat-creek-wreck-1889": {
     "path": "/assets/photos/flat-creek-wreck-1889.webp",
