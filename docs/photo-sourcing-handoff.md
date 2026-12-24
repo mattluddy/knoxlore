@@ -3,7 +3,7 @@
 Stopped early at Matt's request. This lists what was added, where we searched, and what is left.
 
 
-## Update, December 24, 2026 (branch claude/knoxlore-new-archive-photos, not merged)
+## Update, December 24, 2026 (branch claude/knoxlore-new-archive-photos)
 - Every story now has a picture. Of the last 22 blank stories, 14 got a photo and 8 a labeled drawing. Another 29 drawings were replaced by photos. 9 of those 43 photos were already in the archive.
 - New sources that worked:
   - UT "Volunteer" yearbooks (digital.lib.utk.edu). Rights are set per volume; 1955, 1957 and 1969 to 1974 read "No Copyright - United States". Use the viewer on the item page: Download, then Whole image. The paged file list and the catalog search show a human check, so leave them alone. Not opened yet: 1916, 1940, 1962, 1965, 1966 (Catherine Wiley, Berry Hall, Theotis Robinson, the 1965 snow, the Music Building).

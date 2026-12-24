@@ -2,11 +2,11 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-24 (part 16): every story has a picture (branch claude/knoxlore-new-archive-photos, not merged)
+## 2026-12-24 (part 16): every story has a picture
 
 Compared with `main`: 248 stories gain a first picture, 126 of them photos, maps or printed pages and 122 of them drawings marked "Illustration". No story is left without one. The last round added 43 photos and 8 drawings; 29 of the photos replaced drawings from the round before. Sources, unused leads and permission requests: `docs/photo-sourcing-handoff.md`.
 
-Checked: validate_phase1, validate_v11, seo_audit and test_submit run clean. Not checked: how the pages look in a browser.
+Checked: validate_phase1, validate_v11, seo_audit and test_submit run clean. Every Wikimedia Commons photo from the earlier round was compared with its Commons record: licenses match, and one credit (attakullakulla-london-1730) now names the engraver, Isaac Basire. Three story pages were looked at in a browser on the preview build.
 
 ## 2026-12-24 (part 15)
 
