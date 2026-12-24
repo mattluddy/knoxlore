@@ -17808,16 +17808,18 @@
     "illustration": true
   },
   "christmas-1925": {
-    "path": "/assets/photos/christmas-1925.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 59178,
-    "license": "Illustration",
+    "path": "/assets/photos/clarence-eagle.webp",
+    "width": 845,
+    "height": 579,
+    "bytes": 70604,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-christmas-1925",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Art Finance Corporation / United Artists",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Eagle_(1925)_-_8.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/92/The_Eagle_%281925%29_-_8.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/92/The_Eagle_%281925%29_-_8.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "clarence-eagle"
   },
   "chug-rigsby": {
     "path": "/assets/photos/chug-rigsby.webp",
@@ -18073,15 +18075,16 @@
   },
   "ut-university-center-visitors": {
     "path": "/assets/photos/ut-university-center-visitors.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 38716,
-    "license": "Illustration",
+    "width": 745,
+    "height": 919,
+    "bytes": 71012,
+    "license": "Public domain (published without a copyright notice)",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-ut-university-center-visitors",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "DiscReet Records",
+    "source": "https://commons.wikimedia.org/wiki/File:Frank_Zappa_1973_2.JPG",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Frank_Zappa_1973_2.JPG",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Frank_Zappa_1973_2.JPG",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "ali-akbar-artist": {
     "path": "/assets/photos/ali-akbar-artist.webp",
@@ -18921,15 +18924,16 @@
   },
   "tightrope-cholera-1873": {
     "path": "/assets/photos/tightrope-cholera-1873.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 49428,
-    "license": "Illustration",
+    "width": 505,
+    "height": 542,
+    "bytes": 18094,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-tightrope-cholera-1873",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Unknown photographer / New York Public Library, Robert N. Dennis Collection",
+    "source": "https://commons.wikimedia.org/wiki/File:Blondin._(Tightrope_walker_dangling_from_a_wire_over_the_Niagara.),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Blondin._(Tightrope_walker_dangling_from_a_wire_over_the_Niagara.),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Blondin._(Tightrope_walker_dangling_from_a_wire_over_the_Niagara.),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "june-music-festival-1889": {
     "path": "/assets/photos/june-music-festival-1889.webp",
@@ -19235,15 +19239,16 @@
   },
   "jane-parker-scream-fool-killer": {
     "path": "/assets/photos/jane-parker-scream-fool-killer.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 61366,
-    "license": "Illustration",
+    "width": 629,
+    "height": 789,
+    "bytes": 28528,
+    "license": "Public domain (published without a copyright notice)",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-jane-parker-scream-fool-killer",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Paramount Pictures",
+    "source": "https://commons.wikimedia.org/wiki/File:APerkinsPublicityStill.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/APerkinsPublicityStill.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/APerkinsPublicityStill.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "usual-horrors-christmas-1899": {
     "path": "/assets/photos/fouche-block.webp",
@@ -19784,16 +19789,27 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "headless-sevier-statue": {
-    "path": "/assets/photos/headless-sevier-statue.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 44532,
-    "license": "Illustration",
+    "path": "/assets/photos/jackson-sevier-feud.webp",
+    "width": 825,
+    "height": 1261,
+    "bytes": 40620,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-headless-sevier-statue",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Charles Willson Peale",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Governor_John_Sevier.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Governor_John_Sevier.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Governor_John_Sevier.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/jackson-sevier-feud-640.webp",
+        "width": 640,
+        "height": 978,
+        "bytes": 23500,
+        "modifications": "Downscaled from the 825px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "jackson-sevier-feud"
   },
   "parton-brothers-civil-war": {
     "path": "/assets/photos/parton-brothers-civil-war.webp",
@@ -20169,16 +20185,18 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "walnut-loo-laundry-greenlees": {
-    "path": "/assets/photos/walnut-loo-laundry-greenlees.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 50100,
-    "license": "Illustration",
+    "path": "/assets/photos/knoxville-asian-history.webp",
+    "width": 950,
+    "height": 575,
+    "bytes": 75576,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-walnut-loo-laundry-greenlees",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Sanborn-Perris Map Co., 1890",
+    "source": "https://www.loc.gov/item/sanborn08331_002/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311890:08331_1890-0005/2500,2500,1900,1150/pct:50/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311890:08331_1890-0005/2500,2500,1900,1150/pct:50/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "knoxville-asian-history"
   },
   "earl-terrell": {
     "path": "/assets/photos/earl-terrell.webp",

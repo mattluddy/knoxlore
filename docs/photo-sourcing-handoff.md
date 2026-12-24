@@ -3,6 +3,28 @@
 Stopped early at Matt's request. This lists what was added, where we searched, and what is left.
 
 
+## Update, December 24, 2026, second overnight hour
+
+40 more drawings replaced with real pictures. 85 stories still use a drawing.
+
+**Leads not used yet**
+- Catherine Wiley: the Met marks its 1914 Wiley as not public domain; find when each painting was first published.
+- Captain Rule: the only portrait found is 233 pixels wide. Try *Standard History of Knoxville* (1900) or *Men of Affairs in Knoxville* (1917).
+- Albert Miller Lea: portrait in *History of Iowa*, volumes 1 and 4 (Gue, 1903).
+- Blue Circle: the McClung Collection has a "Blue Circle Collection" (cmdc.knoxlib.org, p16311coll16). Needs permission.
+- Dodson the jeweller: Library of Congress item 2001705863. The site showed a human check, so it was not opened.
+- UT yearbooks for 1916, 1940, 1962, 1965 and 1966 were not opened (Berry Hall, International House, the 1965 snowball fight, the University Center). The 1974 yearbook, page 109, has International House.
+- Big John Tate and early R.E.M. pictures on Commons: ownership claims look doubtful. Do not use without better proof.
+
+**Would need permission**
+- Webb Mountain flood (Great Smoky Mountains National Park), Martin Condon (City of Knoxville), Ida Cox (Detroit Public Library), the Christmas Stump (East Tennessee Historical Society), Jensen garden plans (Bentley Historical Library).
+
+**Searched on Commons with nothing usable:** Haywire Mac, Ida Cox, a Jensen council ring, Christus Gardens, Proffitt's, Pizza Palace. "Jens Jensen.jpg" there is an Australian politician, not the landscape architect.
+
+**License recheck:** the Tichnor stadium postcard was confirmed at Digital Commonwealth (no known copyright restrictions). The remaining unchecked ones are on loc.gov, which showed a human check. Nearly all are public domain by age or are US government work; the one to look at first is the Gottlieb portrait of Frank Sinatra (item 2023868248).
+
+**Stories still using a drawing:** albert-miller-lea, ali-akbar-artist, apple-devil, bearden-christian-church, bell-cabin-kingston-pike-dig, berry-hall, bessie-harvey, big-john-tate, birthplace-of-tennessee-plaque, blue-circle-hamburgers, box-of-moonlight-knoxville, brown-case, bruce-wheeler, buddys-barbq, captain-rule-vacation-1928, carson-brewer, catherine-wiley, cavetts, chandlers-deli, christenberry-house, christmas-stump, christus-gardens, citizens-cemetery, corbin-rowe-christmas-1903, dante-saucer-1957, earl-terrell, flat-creek-wreck-1889, fox-case, george-reneau-blind-street-musician, giffin-grammar-school, giffin-pool, haslam-music-center, haywire-mac, hgtv-knoxville, hicks-family-ballad-singers, hobos-on-the-strip, house-hasson-hardware, ida-cox, jens-jensen-van-deventer-garden, john-mcpherson-hanging-1908, john-nevin-irish-rebel-1806, johnsons-south-side-racetrack, kenneth-hertel, knoxville-quilt-lillie-harvey, knoxville-singing-conventions, lays-packing, little-switzerland-modern-houses, littons-fountain-city, longs-drugstore, louis-drive-in, love-kitchen, lynnhurst-cemetery-latin, marshal-andy, marshal-carlos, martin-condon-mayor-1888, missing, murderers-hollow-kingston-road, night-prowler-fountain-city-1918, north-central-show-grounds, oakwood-store-shootout-1908, parton-brothers-civil-war, pizza-palace, potters-field-coffins-1903, proffitts, richard-marius, sam-luttrell-rush-strong-1916, sanderson-case, sanford-arboretum, sarah-moore-greene, shacktown-vanntown-riverfront-1941, smallpox-camp-east-knoxville, snowball-riot, south-haven, street-photographers, tennessee-valley-church-2008, thomas-blanchard-traveling-carpenter, uktena-ulunsuti, ut-international-house, wampus, wayland-stereographs, webb-mountain-cloudburst-1938, western-plaza-lore, wildman, william-taylor-walker-monument, wivk-radio.
+
 ## Update, December 24, 2026 (branch claude/knoxlore-new-archive-photos)
 - Every story now has a picture. Of the last 22 blank stories, 14 got a photo and 8 a labeled drawing. Another 29 drawings were replaced by photos. 9 of those 43 photos were already in the archive.
 - New sources that worked:

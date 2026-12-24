@@ -2,6 +2,15 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-24 (part 17): short stories, real pictures, missing facts
+
+- 50 short stories expanded from opened sources, 9,304 words added in all (sizes 474 to 1,051 words afterward). fox-case and brown-case were left as they are.
+- 40 drawings replaced: 25 new image files and 15 reused from the archive with new captions. 85 stories still use a drawing.
+- 56 map locations added (262 to 318). Second sources added for 10 one-source stories. Factual corrections in about 17 stories, among them blue-circle-hamburgers, john-hendrix, knoxville-greenways, christmas-1916, christmas-1924 and upper-cumberland-burial-traditions.
+- Open facts by story: `docs/overnight/DEFERRED_TASKS.md`. Photo leads: `docs/photo-sourcing-handoff.md`.
+
+Checked: validate_phase1, validate_v11, seo_audit, test_submit and the inventory run clean. The license of every new image file was read on its Commons page. Not checked: new quotations against full page text (sources were read through a summarizing tool), and leftover loc.gov license pages.
+
 ## 2026-12-24 (part 16): every story has a picture
 
 Compared with `main`: 248 stories gain a first picture, 126 of them photos, maps or printed pages and 122 of them drawings marked "Illustration". No story is left without one. The last round added 43 photos and 8 drawings; 29 of the photos replaced drawings from the round before. Sources, unused leads and permission requests: `docs/photo-sourcing-handoff.md`.
