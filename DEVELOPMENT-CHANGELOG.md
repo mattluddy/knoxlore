@@ -2,6 +2,30 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-24 (part 14)
+
+71 more stories lengthened and checked, 19 with fact or wording fixes only. `/saved/` left out of the sitemap and marked noindex. Merged to `main` and live.
+
+### Left to do
+| Item | Count |
+| --- | --- |
+| Stories under 600 words | 12 |
+| Stories at 600-749 words | 117 |
+| Stories at 750-849 words | 260 |
+| Stories with no picture | 248 |
+| Never fact-checked: vestal, magnolia-avenue, speedway, wrol-tv-1953, sharps-ridge, womens-basketball-hof, bud-ogle-place | 7 |
+| Partly checked, some details unverified (notes of this round) | about 19 |
+
+### For Matt
+- sinatra-softball: the May 1941 date came from a page fetched after a bot check.
+- suttree-landing: an earlier round cites a city report from a mirror host while knoxvilletn.gov was refusing. Keep or remove.
+- knoxville-christmas-parades: the 1928-1982 history can no longer be checked (the source now shows a bot check).
+- knoxville-girl: the replacement link does not cover the WNOX, marker or John Mague statements. womens-basketball-hof still has a dead link.
+- Market House demolition: stories say 1960, board-of-aldermen-1816 gives 1961 and says others give 1960.
+- Cades Cove 1850 population (685 or 671) is still open.
+- www.knoxlore.com still serves its own copy. Redirecting it needs a Cloudflare rule.
+- Source rules: some agents batched or looped requests to one site, and one asked for a second address of the same History Project article.
+
 ## 2026-12-24 (part 13) — stories of 600 to 749 words, shortest first (Claude, cloud session)
 
 - 225 stories expanded or rewritten by one agent, then checked against sources by a second before commit (plus small fixes to irish-town-st-patricks-day and national-cemetery). Checks covered added and changed text; older text in the same stories was mostly not re-verified. Source files were saved for the check, but live links were mostly not reopened.
