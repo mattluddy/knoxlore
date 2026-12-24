@@ -4,8 +4,8 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 
 ## 2026-12-24 (part 13) — stories of 600 to 749 words, shortest first (Claude, cloud session)
 
-- 216 stories expanded or rewritten by one agent, then checked against sources by a second before commit (plus small fixes to irish-town-st-patricks-day and national-cemetery). Checks covered added and changed text; older text in the same stories was mostly not re-verified. Source files were saved for the check, but live links were mostly not reopened.
-- Word counts now: 132 at 850 to 1,100, 15 over, 56 at 750 to 849, 12 at 600 to 749, and one shorter than before (dodson-house-paris-1900, 610 to 543). Where short, sources ran out. Still to do: 197 stories at 600 to 749 and 12 under 600, sitewide.
+- 225 stories expanded or rewritten by one agent, then checked against sources by a second before commit (plus small fixes to irish-town-st-patricks-day and national-cemetery). Checks covered added and changed text; older text in the same stories was mostly not re-verified. Source files were saved for the check, but live links were mostly not reopened.
+- Word counts now: 140 at 850 to 1,100, 16 over, 56 at 750 to 849, 12 at 600 to 749, and 1 shorter than before (dodson-house-paris-1900, 610 to 543). Where short, sources ran out. Still to do: 188 stories at 600 to 749 and 12 under 600, sitewide.
 - Facts corrected include: Earl Henry (316 Indianapolis survivors, not 216); John Sevier's appointment (Madison, not Monroe); mabry-apparition (Mabry and O'Conner did not shoot each other: O'Conner shot the elder Mabry, whose son and O'Conner then killed each other); Lewis Buckner's Sevier County percentage, an Oak Ridge "1,500 people" figure and a West Knoxville assessed value removed as unsupported.
 - The 1776 Henry Stuart letter may be a Watauga forgery; henry-stuart-letter-1776 and battle-of-island-flats-1776 now say so.
 
