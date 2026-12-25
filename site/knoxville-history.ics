@@ -4527,6 +4527,17 @@ URL:https://knoxlore.com/stories/luther-brannon-house/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:09-18-1903-mountain-home-soldiers-home@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240918
+RRULE:FREQ=YEARLY
+SUMMARY:1903: Francis Conaty\, once a private in the 18th New York Infant
+ ry\, became the first man buried at Mountain Home in Johnson City.
+DESCRIPTION:https://knoxlore.com/stories/mountain-home-soldiers-home/
+URL:https://knoxlore.com/stories/mountain-home-soldiers-home/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:09-18-2004-shields-watkins-field@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240918
@@ -5312,6 +5323,17 @@ SUMMARY:1886: The Lawson McGhee Library opened in Knoxville as a father's
   memorial to his daughter.
 DESCRIPTION:https://knoxlore.com/stories/lawson-mcghee-library/
 URL:https://knoxlore.com/stories/lawson-mcghee-library/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-28-1928-little-chicago-johnson-city@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241028
+RRULE:FREQ=YEARLY
+SUMMARY:1928: A Johnson City newspaper complained that the town was being
+  called the Little Chicago of the South.
+DESCRIPTION:https://knoxlore.com/stories/little-chicago-johnson-city/
+URL:https://knoxlore.com/stories/little-chicago-johnson-city/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
