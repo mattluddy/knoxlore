@@ -1346,6 +1346,17 @@ URL:https://knoxlore.com/stories/douglas-dam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:03-22-1850-swaggerty-blockhouse@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240322
+RRULE:FREQ=YEARLY
+SUMMARY:1850: James Swaggerty sold his Clear Creek farm in Cocke County t
+ o Jacob Stephens\, who built the barn later mistaken for a fort.
+DESCRIPTION:https://knoxlore.com/stories/swaggerty-blockhouse/
+URL:https://knoxlore.com/stories/swaggerty-blockhouse/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:03-22-1875-knoxville-national-banks-1864-1913@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240322

@@ -2,6 +2,17 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-25 (part 19): 14 new stories, more real pictures
+
+Published straight to `main` in this session because Matt asked for it to go live.
+
+- 14 new stories: white-caps-sevier-county, john-muir-cumberland-walk-1867, cloudland-hotel-roan-mountain, tweetsie-railroad-doe-river-gorge, hooper-bald-wild-boars, b-29-crash-clingmans-dome-1946, john-hunt-morgan-greeneville-1864, daniel-boone-bar-tree, vardy-community-school, elizabethton-covered-bridge, greasy-cove-horse-race, mountain-home-soldiers-home, little-chicago-johnson-city, swaggerty-blockhouse. Each has a picture, a map location, a reading guide, search aliases and links from other stories. Total is now 1,035.
+- 12 drawings replaced: 5 with new federal aerial photographs (sanford-arboretum, citizens-cemetery, chandlers-deli, little-switzerland-modern-houses, webb-mountain-cloudburst-1938) and 7 with pictures already in the archive. 45 stories still use a drawing.
+- 8 This Day entries added.
+- Open facts: `docs/overnight/DEFERRED_TASKS.md`, "December 25". Photo leads: `docs/photo-sourcing-handoff.md`, "December 25".
+
+Checked: validate_phase1, validate_v11, seo_audit, inventory, test_submit (15 passed) and node --check. Six of the new pages were looked at in Chromium at desktop and phone width. Not checked: Safari, Firefox, real phones, screen readers, and whether older outside links still open.
+
 ## 2026-12-24 (part 18): checking and clean-up
 
 - 50 overnight quotations compared with their sources: 47 match, 3 turned into plain statements because the page would not open.

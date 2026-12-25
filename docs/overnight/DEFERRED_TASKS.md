@@ -142,3 +142,21 @@ Each line says what is missing, where it was looked for and what to try next. `f
 - **lone-tree-saloon:** Part II of the History Project article (the block's 1970s decline) was not on page 1 of its ghost-walking category; check page 2 or later posts. No source opened gives Lone Tree Pass's actual opening date, final cost or current tenants, so its figures are worded as plans. The article does not settle which side of the street Chapman Drug was on.
 - **june-music-festival-1889:** The Asheville page was read as OCR text, so its quotations were cleaned of scanning errors; compare with the page image (PDF at the same address with seq-1.pdf). The papers conflict on the Faust crowd: Metro Pulse has a big park crowd, the Citizen has 700; both are in the story. The Citizen says Boston Symphony Club, Neely says 40 members of the Boston Symphony. The Citizen says a bass, Fischer, was announced and did not appear (first name garbled in OCR, left out). Next: Knoxville Journal, Tribune and Sentinel for June 10 to 15, 1889, and who Chamberlain and Marshall were.
 - **first-concrete-highway:** All additions come from the National Register nomination already listed. Opened with nothing on this road: CTAS list of McMinn County private acts, TDOT historic bridges chapter 2 (first 100,000 characters), TDOT anecdotes page. The 1923-24 highway department biennial report would not load; it should give McMinn mileage and cost. Next: Athens newspapers for 1920 to 1922 for the builder, the opening and the 14 versus 26 mile question. Recheck in the nomination that the Cook and Feigel contract sentences refer to the Cleveland to Charleston link, since Feigel also paved a second Bradley section in 1928-29.
+
+## December 25
+
+Open facts in the new stories:
+- **hooper-bald-wild-boars:** Sources give 13 or 14 boars. The boar photo is labeled August 10, 1959 in one place and September 10 in another, so the caption says summer.
+- **tweetsie-railroad-doe-river-gorge:** Sources differ on the opening (1881 or 1882) and the last run (July or October 1950).
+- **white-caps-sevier-county:** Who wrote the 1899 book is not fully settled.
+- **cloudland-hotel-roan-mountain:** An East Tennessee State thesis on the hotel would not open. Worth reading.
+- **b-29-crash-clingmans-dome-1946:** No official cause found. The Army accident report would settle it.
+- **daniel-boone-bar-tree:** The tree is said to have fallen in 1907, 1916 or 1920. A search result says a piece of it is in a Boones Creek museum; that page was not opened.
+- **vardy-community-school:** Dates for the school and the church run from 1892 to 1899.
+- **elizabethton-covered-bridge:** Death counts for the 1901 flood differ.
+- **greasy-cove-horse-race:** Everything goes back to old men's memories printed in 1897. No record from 1788 was found. The accounts differ on when the jockey took sick and who offered to ride.
+- **mountain-home-soldiers-home:** The VA page says the first resident came in October 1903; other sources give 1904 as the official opening. The bear and the elk are only in the VA's own page, which has mistakes in it (it puts the chapel in Maryland).
+- **little-chicago-johnson-city:** One source only. johnsonsdepot.com, which most writers rely on, did not answer, and the Chronicle editorial of October 28, 1928 was not seen directly.
+- **swaggerty-blockhouse:** Rests on the 2002 thesis. The 2009 article in Tree-Ring Research was blocked. Its map pin is Parrottsville, not the building.
+
+Story ideas not written: Battle of Blue Springs (1863; the state tourism pages opened, the better sources did not), Bumpass Cove landfill (needs the 2002 ETSU thesis, etd/691), Rocky Mount and its building date (the museum says 1770-72, tree-ring work may say later), Alum Cave, the John Oliver cabin, the 1943 bus station, Buffalo Bill in Knoxville, the Harrisburg covered bridge.

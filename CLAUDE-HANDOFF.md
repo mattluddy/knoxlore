@@ -1,5 +1,5 @@
 # KnoxLore handoff (current status)
-Updated December 23, 2026. Read this first, then `docs/overnight/PICKUP-2026-12-23.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
+Updated December 25, 2026. Read this first, then `docs/overnight/PICKUP-2026-12-23.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
 
 ## Rules
 - Edit `editorial/` and the generator scripts, never the HTML in `site/`. Hand-maintained assets: `site/assets/style-v11.css`, `app-v11.js`, `explore-v10.js`, `story-map.js`, `almanac.js`.
@@ -27,12 +27,18 @@ Updated December 23, 2026. Read this first, then `docs/overnight/PICKUP-2026-12-
 
 ## After any change
 ```
-python3 tools/share_cards.py   # only when titles change
+# Do not run tools/share_cards.py casually: every story now has a picture, so it deletes all 409 old cards and empties share-cards.json.
 python3 update_dates.py && python3 build.py && python3 export_v11.py
 python3 validate_phase1.py; python3 validate_v11.py; python3 qa/seo_audit.py; python3 qa/inventory.py
 node qa/test_submit.mjs; node --check site/assets/app-v11.js
 ```
 `node qa/dev_server.mjs` serves the site with the real security headers and a fake mail and database service, so forms can be tested safely. `FAIL=1 node qa/dev_server.mjs 8789` shows the error state.
+
+## Status, December 25, 2026
+- 1,035 stories, all with a picture; 45 of the pictures are drawings marked "Illustration".
+- The December 25 work was pushed straight to `main` because Matt asked for it to go live. That was for this batch only. Ask again before the next one.
+- Good next steps: replace more of the 45 drawings (list them by searching `Illustration · KnoxLore` in `editorial/images.json`), then the story ideas and open facts under "December 25" in `docs/overnight/DEFERRED_TASKS.md`.
+- Seven old drawing files in `site/assets/photos/` are no longer used by their stories. They were left in place.
 
 ## Open work
 - Source conflicts and thin stories: `docs/overnight/EDITORIAL_NOTES.md`.

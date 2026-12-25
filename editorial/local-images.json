@@ -20933,5 +20933,19 @@
     "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-82.35750,36.31447,-82.34950,36.31853&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
     "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-82.35750,36.31447,-82.34950,36.31853&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
     "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
+  },
+  "swaggerty-blockhouse": {
+    "path": "/assets/photos/v10-photo-062.webp",
+    "width": 960,
+    "height": 628,
+    "bytes": 152420,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Isaac-long-cantilever-barn-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/72/Isaac-long-cantilever-barn-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Isaac-long-cantilever-barn-tn1.jpg/960px-Isaac-long-cantilever-barn-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "v10-photo-062"
   }
 }

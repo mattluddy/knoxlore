@@ -112,3 +112,20 @@ Tennessee Virtual Archive / TSLA, UT Libraries Digital Collections, McClung Hist
 - About 50 usable rows in the CSV still need fetching (list: rows with usable=yes whose story still has no photo). Some are weak stand-ins; skip those.
 - Then/Now ideas: Gay Street 1900s views vs 2025 Commons photos (Gay_Street_Knoxville_2025a-h, CC BY-SA 4.0, angles not checked); Gay Street Bridge 1919 (only 511px) vs 2010.
 - Left out on purpose: christmas-1920/1924/1925/1926, marshal-carlos (stand-ins too loose), Briceville 1891 (too small).
+
+## December 25, 2026
+Added: see part 19 of DEVELOPMENT-CHANGELOG.md. Sources and licenses are in `editorial/local-images.json`.
+
+How to fetch:
+- Wikimedia limited requests all evening and in the end answered that scripted requests did not meet its robot policy (https://w.wiki/4wJS). Read that policy, or save files by hand in a browser, before fetching more.
+- Federal aerials come from the USGS National Map image service (NAIP, public domain). It sometimes answers 504; a later try works.
+- Project Gutenberg book illustrations are full size and easy to get.
+
+Leads not used:
+- Johnson City Trading Company (1938) and Arcade Building, TVA photos, National Archives 280168 and 280172, both on Commons. The first is marked public domain; the second was not opened. Better for little-chicago-johnson-city than the present aerial.
+- Mountain Home: the HAER set TENN,90-JONCI.V,4 has more views. The Commons page "Walter-preston-brownlow-1897.jpg" gives no author or source, so check it first.
+- Dickson-Williams Mansion, Greeneville: HABS TENN,30-GRENV,5-1 to 5-4. Elizabethton bridge: HABS TENN,10-ELIZ,2-1 to 2-5 and HAER TN-41.
+- The White Caps book (archive.org, whitecapshistory00croziala) has more engravings.
+- Cloudland Hotel: an 1884 "summer resorts" picture is around but its source was not confirmed.
+- Swaggerty Blockhouse has no picture of its own; the page shows another cantilever barn. The photos in Mann's 2002 thesis are not free to use.
+- The hooper-bald boar photo is in the National Archives (NAID 26420989). The catalog page needs JavaScript, so its rights line was not read there.
