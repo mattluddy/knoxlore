@@ -2335,6 +2335,17 @@ URL:https://knoxlore.com/stories/ut-college-of-law/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:05-21-1901-elizabethton-covered-bridge@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240521
+RRULE:FREQ=YEARLY
+SUMMARY:1901: The Doe River flooded Elizabethton\, and rivers all over up
+ per East Tennessee took out bridges and houses.
+DESCRIPTION:https://knoxlore.com/stories/elizabethton-covered-bridge/
+URL:https://knoxlore.com/stories/elizabethton-covered-bridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:05-21-1935-charles-dabney@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240521
@@ -2692,6 +2703,17 @@ SUMMARY:2007: Ray Mears\, who made Tennessee basketball wear orange\, die
  s in Knoxville at 80.
 DESCRIPTION:https://knoxlore.com/stories/ray-mears/
 URL:https://knoxlore.com/stories/ray-mears/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-12-1946-b-29-crash-clingmans-dome-1946@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240612
+RRULE:FREQ=YEARLY
+SUMMARY:1946: A B-29 on a training flight hit the ridge near Clingmans Do
+ me\, killing all 12 men aboard.
+DESCRIPTION:https://knoxlore.com/stories/b-29-crash-clingmans-dome-1946/
+URL:https://knoxlore.com/stories/b-29-crash-clingmans-dome-1946/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3087,6 +3109,17 @@ SUMMARY:1953: Sharp's Ridge in North Knoxville was dedicated as a memoria
  l park to soldiers of all wars.
 DESCRIPTION:https://knoxlore.com/stories/sharps-ridge/
 URL:https://knoxlore.com/stories/sharps-ridge/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07-05-1899-white-caps-sevier-county@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240705
+RRULE:FREQ=YEARLY
+SUMMARY:1899: Pleas Wynn and Catlett Tipton were hanged at Sevierville fo
+ r the Whaley murders.
+DESCRIPTION:https://knoxlore.com/stories/white-caps-sevier-county/
+URL:https://knoxlore.com/stories/white-caps-sevier-county/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4349,6 +4382,17 @@ SUMMARY:1794: The territorial assembly chartered Blount College\, forerun
  ner of the University of Tennessee.
 DESCRIPTION:https://knoxlore.com/stories/blount-college/
 URL:https://knoxlore.com/stories/blount-college/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-10-1867-john-muir-cumberland-walk-1867@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240910
+RRULE:FREQ=YEARLY
+SUMMARY:1867: John Muir\, walking to the Gulf of Mexico\, reached the Cum
+ berland Mountains near Jamestown.
+DESCRIPTION:https://knoxlore.com/stories/john-muir-cumberland-walk-1867/
+URL:https://knoxlore.com/stories/john-muir-cumberland-walk-1867/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6491,6 +6535,17 @@ SUMMARY:1862: The Union army disbanded William Clift's Seventh East Tenne
 DESCRIPTION:https://knoxlore.com/stories/william-clift-seventh-east-tenne
  ssee/
 URL:https://knoxlore.com/stories/william-clift-seventh-east-tennessee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-28-1896-white-caps-sevier-county@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241228
+RRULE:FREQ=YEARLY
+SUMMARY:1896: Masked men killed William and Laura Whaley outside Seviervi
+ lle\, the murders that broke the White Caps.
+DESCRIPTION:https://knoxlore.com/stories/white-caps-sevier-county/
+URL:https://knoxlore.com/stories/white-caps-sevier-county/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
