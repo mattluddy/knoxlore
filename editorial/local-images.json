@@ -17758,16 +17758,18 @@
     "illustration": true
   },
   "hobos-on-the-strip": {
-    "path": "/assets/photos/hobos-on-the-strip.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 30982,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-hobos-on-the-strip",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "path": "/assets/photos/cumberland-strip-bars.webp",
+    "width": 1227,
+    "height": 919,
+    "bytes": 170206,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Fredlyfish4",
+    "source": "https://commons.wikimedia.org/wiki/File:Cumberland_Ave_Knoxville.JPG",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Cumberland_Ave_Knoxville.JPG",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Cumberland_Ave_Knoxville.JPG",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "cumberland-strip-bars"
   },
   "hicks-family-ballad-singers": {
     "path": "/assets/photos/hicks-family-ballad-singers.webp",
@@ -18065,16 +18067,18 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "carson-brewer": {
-    "path": "/assets/photos/carson-brewer.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 25824,
-    "license": "Illustration",
+    "path": "/assets/photos/leconte-lodge.webp",
+    "width": 512,
+    "height": 752,
+    "bytes": 79632,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-carson-brewer",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/13404914-a6b2-41cb-acaa-8ee37e03a11a",
+    "remote": "https://npgallery.nps.gov/GetAsset/13404914-a6b2-41cb-acaa-8ee37e03a11a",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/13404914-a6b2-41cb-acaa-8ee37e03a11a",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "leconte-lodge"
   },
   "earl-henry-bird-artist": {
     "path": "/assets/photos/earl-henry-bird-artist.webp",
@@ -18697,16 +18701,18 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "big-john-tate": {
-    "path": "/assets/photos/big-john-tate.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 36000,
-    "license": "Illustration",
+    "path": "/assets/photos/ut-armory-field-house.webp",
+    "width": 1120,
+    "height": 848,
+    "bytes": 191616,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-big-john-tate",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program, 2012",
+    "source": "https://planetarycomputer.microsoft.com/dataset/naip",
+    "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
+    "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "ut-armory-field-house"
   },
   "mahala-mullins": {
     "path": "/assets/photos/mahala-mullins.webp",

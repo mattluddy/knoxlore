@@ -1142,7 +1142,7 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 1959 | /guides/indigenous-homelands/ |
 | 1959 | /lore-map/ |
 | 1964 | /guides/case-records/ |
-| 2038 | /guides/media/ |
+| 2035 | /guides/media/ |
 | 2044 | /guides/hidden-city/ |
 | 2124 | /guides/recorded-music/ |
 | 2158 | /questions/ |
@@ -1150,9 +1150,9 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 2201 | /guides/smokies-communities/ |
 | 2269 | /dark-history/ |
 | 2369 | /decades/1950s/ |
-| 2449 | /guides/live-music/ |
+| 2445 | /guides/live-music/ |
 | 2490 | /guides/downtown-buildings/ |
-| 2527 | /guides/sports/ |
+| 2526 | /guides/sports/ |
 | 2557 | /short-history/ |
 | 2578 | /guides/folklore/ |
 | 2579 | /decades/1960s/ |
@@ -1193,4 +1193,4 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 39874 | /museum/ |
 | 40022 | /archive/ |
 | 40032 | /discovery/ |
-| 51697 | /sources/ |
+| 51704 | /sources/ |
