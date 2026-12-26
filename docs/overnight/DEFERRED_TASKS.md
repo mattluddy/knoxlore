@@ -13,6 +13,8 @@ Settled, ignore the older lines below: walland-bridge closing date (county repla
 - Calendar days with no source opened: swiss-knoxville (02-22), love-kitchen (02-14), ijams (06-12), hiram-chamberlain (08-06), tellico-dam-snail-darter (08-12), pittman-center (08-15; the year, 1921, is settled by the National Register nomination), henry-timberlake (09-30), jackson-sevier-feud (10-17).
 - knoxville-freshet (10-13): a History Project column supports the day; a later column that says an 1873 paper announced October 7 was not located.
 - oliver-springs (11-02) rests on one labor historian's blog.
+- first-methodist: Ford's organization is dated July 8, 1866 (Knoxville Focus) and June 1866 (Rule, 1900); the story gives both.
+- mcclung-company: McClung, Powell & Co. is dated 1882 in the story and 1880 by Rule; the story gives both. The tngenweb biography could not be reopened (error 406).
 - From the older lists below, settled: the Knoxville Journal's last daily issue (December 31, 1991) and the date the Norman Thomas talk was given (February 15, 1934). Already fixed in the stories: the Carousel/Jenny Boyd Theatre, Fort Southwest Point, Tanner 1937/38, Fraterville 87/89 and convict leasing 1895/96.
 
 ## Needs you

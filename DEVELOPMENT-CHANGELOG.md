@@ -19,6 +19,8 @@ A second round followed:
 
 A last pass re-read the second round (two wording fixes and a dated caption for the Long's aerial), settled the Knoxville Journal's last daily issue in sentinel-newsboys and downtown-dead-1978, and supported five more calendar days.
 
+Three thin stories were then lengthened from two older books: siege-supply-boats-french-broad (Orlando Poe's account of the booms), first-methodist and mcclung-company (William Rule's 1900 history). The First Methodist calendar line (07-08) was reworded, since Rule describes services before that date.
+
 Checked: build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit (15 passed), node --check, and the changed story pages opened in Chromium at 390px and 1200px (no load or script errors, broken local images or sideways scrolling). The changes were checked by the agent that made them and spot-checked, not by a second full read. Not checked: tennesseeencyclopedia.net links (the site rate-limited the checker), Safari, Firefox, real phones, screen readers.
 
 ## 2026-12-25 (part 19): 14 new stories, more real pictures
