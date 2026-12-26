@@ -2,6 +2,15 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-26 (part 27): 28 new stories and two phone layout fixes (merged to main with parts 25 and 26)
+
+- 28 new stories (1058 to 1086), each written from opened sources and checked by a second agent. 28 of them have no picture yet; 2 have a map pin.
+- This Day: February 4, February 29, August 16 and October 22 now have an entry. The February 29 and August 16 lines are worded to match what their sources support.
+- Phones: long story lists show as compact rows. The map page lists 30 places until you search, filter or press "Show all".
+- Matt asked on December 26 for all of this to go live. Ask again before the next merge.
+- Weaker points to revisit: some new stories rest mainly on one source (the 1826 Gay Street fire, the paid fire department, Tlanuwa, Rose Glen).
+- A writing agent reached PubMed material through Europe PMC after PubMed showed a bot check. The second check removed those sources and the claims that rested on them.
+
 ## 2026-12-26 (part 26): pins and story length (on `claude/blissful-archimedes-5mttcw`, not on main)
 
 - Map: 17 more story pins (328 to 345 of 417 place stories). 72 stay off: 28 with no single spot, 21 private homes, 16 with no sound source, 5 graves, 2 caves.
