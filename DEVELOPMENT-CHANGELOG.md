@@ -2,6 +2,17 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-26 (part 20): accuracy pass on existing stories
+
+On branch `claude/magical-hawking-v543l3`, not merged. No new stories.
+
+- Stories that disagreed with each other: Market House demolition and fire, the Arnstein Building date, Theodore Camp's trial and the Bleak House date now agree or give both accounts (10 stories). The other disagreements on the December 23 list already gave both sides.
+- Open facts: errors or unsupported statements fixed in berry-hall, walland-bridge, ali-akbar-artist, christmas-1916, quarry-case, mountain-home-soldiers-home, elizabethton-covered-bridge, hooper-bald-wild-boars, swaggerty-blockhouse, b-29-crash-clingmans-dome-1946, daniel-boone-bar-tree, john-mcpherson-hanging-1908, arbeely-family, knoxville-giants, snowball-riot, wnox, wnox-auditorium and others.
+- This Day: 82 entries whose day was not in the story were checked. 67 confirmed, Karl Z. Morgan moved to September 27, a duplicate school dedication and an entry its story never mentions removed, 13 still unchecked. Confirmed days were written into many of those stories.
+- All source links were requested once. 15 are gone (404 or 410); they are listed in `docs/overnight/DEFERRED_TASKS.md`. No live replacement was verified.
+
+Checked: build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit (15 passed), node --check, and 109 changed story pages opened in Chromium at 390px and 1200px (no load or script errors, broken local images or sideways scrolling). The changes were checked by the agent that made them and spot-checked, not by a second full read. Not checked: tennesseeencyclopedia.net links (the site rate-limited the checker), Safari, Firefox, real phones, screen readers.
+
 ## 2026-12-25 (part 19): 14 new stories, more real pictures
 
 Published straight to `main` in this session because Matt asked for it to go live.

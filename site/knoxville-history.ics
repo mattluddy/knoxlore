@@ -4155,17 +4155,6 @@ URL:https://knoxlore.com/stories/riviera-opening-1920/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:09-01-1861-free-state-of-scott@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20240901
-RRULE:FREQ=YEARLY
-SUMMARY:1861: A Union infantry company made up entirely of Morgan County 
- men was organized.
-DESCRIPTION:https://knoxlore.com/stories/free-state-of-scott/
-URL:https://knoxlore.com/stories/free-state-of-scott/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:09-01-1950-knoxville-drive-ins@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240901
@@ -4317,17 +4306,6 @@ SUMMARY:2015: Knoxville held its last Boomsday fireworks show on the Tenn
  essee River.
 DESCRIPTION:https://knoxlore.com/stories/boomsday/
 URL:https://knoxlore.com/stories/boomsday/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:09-07-1907-karl-z-morgan@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20240907
-RRULE:FREQ=YEARLY
-SUMMARY:1907: Karl Z. Morgan\, a pioneer of radiation safety at Oak Ridge
- \, was born in North Carolina.
-DESCRIPTION:https://knoxlore.com/stories/karl-z-morgan/
-URL:https://knoxlore.com/stories/karl-z-morgan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4711,6 +4689,17 @@ SUMMARY:1813: The minutes of the Stony Creek Baptist Church in Scott Coun
  eon.
 DESCRIPTION:https://knoxlore.com/stories/mahala-mullins/
 URL:https://knoxlore.com/stories/mahala-mullins/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-27-1907-karl-z-morgan@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240927
+RRULE:FREQ=YEARLY
+SUMMARY:1907: Karl Z. Morgan\, a pioneer of radiation safety at Oak Ridge
+ \, was born in North Carolina.
+DESCRIPTION:https://knoxlore.com/stories/karl-z-morgan/
+URL:https://knoxlore.com/stories/karl-z-morgan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5960,17 +5949,6 @@ SUMMARY:1992: Roy Acuff\, the country singer raised in Union and Knox cou
  nties\, died in Nashville.
 DESCRIPTION:https://knoxlore.com/stories/roy-acuff/
 URL:https://knoxlore.com/stories/roy-acuff/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:11-24-1924-old-city-hall@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20241124
-RRULE:FREQ=YEARLY
-SUMMARY:1924: Governor Austin Peay dedicated the new home of Tennessee's 
- school for the deaf in South Knoxville.
-DESCRIPTION:https://knoxlore.com/stories/old-city-hall/
-URL:https://knoxlore.com/stories/old-city-hall/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

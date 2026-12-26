@@ -1,5 +1,19 @@
 # Deferred, and what needs Matt
 
+## December 26
+
+Settled, ignore the older lines below: walland-bridge closing date (county replaced it in 1963; whether it still stands is open), road-of-remembrance byline, sanderson-case stabbing sentence (not in the story).
+
+**For Matt**
+- **15 dead source links** (404 or 410), left in place: suttree-landing and johnsons-south-side-racetrack (tn.gov PDF), vendome (AOL), womens-basketball-hof (AOL), john-hendrix (AOL), blue-circle-hamburgers (tnvacation), clover-hill-mill (two real estate listings), gallows-reanimation (Substack), blue-cat (teknovation), carousel-theatre (UT tech rider), butcher-bank-collapse (federal court PDF), black-history-upper-cumberland-plateau (Independent Herald), carson-brewer (Fontana library), knoxville-footraces (Sports Illustrated and stlshof). Several claims now rest on a dead page alone; the list by claim is in `docs/overnight/session-notes/2026-12-26.md`. The Internet Archive has snapshots of some, but web.archive.org is blocked by the cloud environment's network policy.
+- **Removed calendar entries:** 11-24 old-city-hall (same dedication as the 11-12 entry; the school says November 12, the National Register form says November 24) and 09-01 free-state-of-scott (the story never mentions that company).
+- **Earlier sessions and bot checks:** some earlier agents read Knoxville History Project pages through a second fetch tool after the site showed a bot check. Decide whether that is acceptable.
+
+**Still open**
+- Calendar days with no source opened: swiss-knoxville (02-22), love-kitchen (02-14), decoration-day-1874-flags (05-30), ijams (06-12; 11-08, where the History Project says incorporated 1976, not 1975), holy-ghost-church (08-02), hiram-chamberlain (08-06), tellico-dam-snail-darter (08-12), pittman-center (08-15; the town site says the school opened in 1920, not 1921), henry-timberlake (09-30), knoxville-freshet (10-13; a later column says an 1873 paper announced October 7), jackson-sevier-feud (10-17), knoxville-journal-rivalry (11-21).
+- oliver-springs (11-02) rests on one labor historian's blog.
+- norman-thomas-1934: the courthouse opened February 15, 1934. Add the date if a source puts the talk on that day.
+
 ## Needs you
 1. **Publish.** Everything is on the branch `claude/bold-cori-cis7wt`. Merging it into `main` publishes it in about two minutes.
 2. **Then test the forms once for real.** Steps are in `docs/SUBMISSION-WORKFLOW.md`. The code passes mocked tests and the email route is set up, but no message has been sent to a real inbox.

@@ -1,5 +1,5 @@
 # KnoxLore handoff (current status)
-Updated December 25, 2026. Read this first, then `docs/overnight/PICKUP-2026-12-23.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
+Updated December 26, 2026. Read this first, then `docs/overnight/PICKUP-2026-12-23.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
 
 ## Rules
 - Edit `editorial/` and the generator scripts, never the HTML in `site/`. Hand-maintained assets: `site/assets/style-v11.css`, `app-v11.js`, `explore-v10.js`, `story-map.js`, `almanac.js`.
@@ -39,6 +39,9 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 - The December 25 work was pushed straight to `main` because Matt asked for it to go live. That was for this batch only. Ask again before the next one.
 - Good next steps: replace more of the 42 drawings (list them by searching `Illustration · KnoxLore` in `editorial/images.json`), then the story ideas and open facts under "December 25" in `docs/overnight/DEFERRED_TASKS.md`.
 - Ten or so old drawing files in `site/assets/photos/` are no longer used by their stories. They were left in place.
+
+## Status, December 26, 2026
+- An accuracy pass on existing stories is on branch `claude/magical-hawking-v543l3`, not yet merged. See DEVELOPMENT-CHANGELOG.md part 20 and "December 26" in `docs/overnight/DEFERRED_TASKS.md`.
 
 ## Open work
 - Source conflicts and thin stories: `docs/overnight/EDITORIAL_NOTES.md`.
