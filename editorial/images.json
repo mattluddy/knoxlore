@@ -2718,9 +2718,9 @@
     0
   ],
   "armistice-day-knoxville": [
-    "Gay-street-knoxville-1900s-tn4.jpg",
-    "Gay Street looking north from Wall Avenue in the early 1900s",
-    "Public domain · Detroit Publishing Co. / Library of Congress",
+    "armistice-day-knoxville-photo.webp",
+    "Gay Street crowds on November 11, 1918, with the Hope Brothers sidewalk clock in view, from Knox County in the World War (1919).",
+    "Public domain · Photographer not credited; from Knox County in the World War (Knoxville Lithographing Co., 1919)",
     0
   ],
   "christmas-1914": [
@@ -2784,9 +2784,9 @@
     0
   ],
   "market-square-mall": [
-    "Old-market-house-knoxville-1919.jpg",
-    "Knoxville Market House, 1919",
-    "Public domain · anonymous historic photograph",
+    "market-square-mall-photo.webp",
+    "A planning commission sketch of the proposed Market Street Mall, from its report Plans and Projects, 1959-1960 (published July 1961). It is a design drawing, not a picture of the mall as built.",
+    "Public domain · Metropolitan Planning Commission, Knoxville-Knox County",
     0
   ],
   "ut-all-sing": [
@@ -3705,12 +3705,6 @@
     "Old-scott-county-jail-tn1.jpg",
     "The Old Scott County Jail in Huntsville, the county seat, in February 2010",
     "CC BY 3.0 · Brian Stansberry",
-    0
-  ],
-  "tellico-dam-construction": [
-    "Early Tellico Dam Construction.jpg",
-    "Tellico Dam under construction, seen from the air, in an undated Tennessee Valley Authority photograph",
-    "Public domain · Tennessee Valley Authority",
     0
   ],
   "morristown-main-1905": [
@@ -6876,9 +6870,9 @@
     0
   ],
   "george-reneau-blind-street-musician": [
-    "LoC 2016815236",
-    "Wall Avenue, near Market Square, about 1900. George Reneau came to play on the downtown streets some 20 years later.",
-    "No known restrictions · Detroit Publishing Co., publisher",
+    "george-reneau-blind-street-musician-photo.webp",
+    "The label of Blue Ridge Blues (Vocalion A 14815, 1924), issued under George Reneau's name as 'The Blind Musician of the Smoky Mountains'. It is a record label, not a picture of Reneau.",
+    "Public domain · Vocalion label, 1924; scan from the Internet Archive Great 78 Project",
     0
   ],
   "knoxville-quilt-lillie-harvey": [
@@ -7476,9 +7470,9 @@
     0
   ],
   "daniel-boone-bar-tree": [
-    "099beartree.jpg",
-    "“Boone’s Bear Tree,” as an artist imagined it for an 1890s school history of the United States",
-    "Public domain · The Beginner’s American History, by D. H. Montgomery, 1893",
+    "daniel-boone-bar-tree-photo.webp",
+    "The leaning beech near Jonesborough that was said to carry Daniel Boone's inscription, as printed in American Forestry in 1915. The carving cannot be read in this view.",
+    "Public domain · Photographer not credited; American Forestry, vol. 21 (1915), with Wilbur R. Mattoon's article",
     0
   ],
   "vardy-community-school": [
@@ -7563,6 +7557,36 @@
     "lea-springs-grainger-photo.webp",
     "Lea Springs, spelled “Leas Springs,” on a 1935 federal map of Grainger County",
     "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    0
+  ],
+  "dunlap-coke-ovens": [
+    "dunlap-coke-ovens-photo.webp",
+    "Dunlap and the foot of the mountain on the USGS Savage Point quadrangle of 1946 (crop). The ovens are not labeled.",
+    "Public domain · U.S. Geological Survey",
+    0
+  ],
+  "ocoee-no-2-flume": [
+    "ocoee-no-2-flume-photo.webp",
+    "The dam and the first stretch of the flume, from the USGS Ducktown quadrangle of 1943 (crop). Look for DAM at the river bend; the flume's label, which reads like PLUME on this map, runs beside the river just downstream.",
+    "Public domain · U.S. Geological Survey",
+    0
+  ],
+  "hales-bar-dam": [
+    "hales-bar-dam-photo.webp",
+    "Hales Bar Dam and the village of Guild on the USGS Sequatchie quadrangle of 1936 (crop).",
+    "Public domain · U.S. Geological Survey",
+    0
+  ],
+  "blythe-ferry": [
+    "blythe-ferry-photo.webp",
+    "Blythe Ferry, where the Hiwassee meets the Tennessee, on the USGS Graysville quadrangle of 1942, printed 1968 (crop). The dashed line across the water is the ferry's route.",
+    "Public domain · U.S. Geological Survey",
+    0
+  ],
+  "meigs-county-courthouse": [
+    "meigs-county-courthouse-photo.webp",
+    "Decatur on the USGS Decatur quadrangle of 1942 (crop), where the two highways cross.",
+    "Public domain · U.S. Geological Survey",
     0
   ]
 }

@@ -7426,18 +7426,17 @@
     ]
   },
   "armistice-day-knoxville": {
-    "path": "/assets/photos/gay-street.webp",
-    "width": 952,
-    "height": 734,
-    "bytes": 177636,
+    "path": "/assets/photos/armistice-day-knoxville-photo.webp",
+    "width": 1280,
+    "height": 850,
+    "bytes": 155940,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Detroit Publishing Co.",
-    "source": "https://commons.wikimedia.org/wiki/File:Gay-street-knoxville-1900s-tn4.jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gay-street-knoxville-1900s-tn4.jpg",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gay-street-knoxville-1900s-tn4.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added.",
-    "reuse_of": "gay-street"
+    "artist": "Photographer not credited; from Knox County in the World War (Knoxville Lithographing Co., 1919)",
+    "source": "https://archive.org/details/knoxcountyinworl02knox",
+    "remote": "https://archive.org/download/knoxcountyinworl02knox/knoxcountyinworl02knox.pdf",
+    "thumbnail": "https://archive.org/download/knoxcountyinworl02knox/knoxcountyinworl02knox.pdf",
+    "modifications": "Cropped from the source scan, resized and encoded as WebP; no historical content added."
   },
   "christmas-1914": {
     "path": "/assets/photos/market.webp",
@@ -7598,18 +7597,17 @@
     "reuse_of": "l-and-n-station"
   },
   "market-square-mall": {
-    "path": "/assets/photos/market.webp",
-    "width": 831,
-    "height": 569,
-    "bytes": 60672,
+    "path": "/assets/photos/market-square-mall-photo.webp",
+    "width": 1280,
+    "height": 789,
+    "bytes": 51386,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Unsigned photograph",
-    "source": "https://commons.wikimedia.org/wiki/File:Old-market-house-knoxville-1919.jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/03/Old-market-house-knoxville-1919.jpg",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/03/Old-market-house-knoxville-1919.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added.",
-    "reuse_of": "market"
+    "artist": "Metropolitan Planning Commission, Knoxville-Knox County",
+    "source": "https://archive.knoxplanning.org/about/annual/FY%201959-1960.pdf#page=22",
+    "remote": "https://archive.knoxplanning.org/about/annual/FY%201959-1960.pdf",
+    "thumbnail": "https://archive.knoxplanning.org/about/annual/FY%201959-1960.pdf",
+    "modifications": "Cropped from the source scan, resized and encoded as WebP; no historical content added."
   },
   "ut-all-sing": {
     "path": "/assets/photos/alumni-memorial-building.webp",
@@ -10864,28 +10862,6 @@
         "width": 640,
         "height": 443,
         "bytes": 52402,
-        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
-  },
-  "tellico-dam-construction": {
-    "path": "/assets/photos/tellico-dam-construction.webp",
-    "width": 960,
-    "height": 746,
-    "bytes": 182078,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Tennessee Valley Authority",
-    "source": "https://commons.wikimedia.org/wiki/File:Early_Tellico_Dam_Construction.jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Early_Tellico_Dam_Construction.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Early_Tellico_Dam_Construction.jpg/960px-Early_Tellico_Dam_Construction.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/tellico-dam-construction-640.webp",
-        "width": 640,
-        "height": 497,
-        "bytes": 83718,
         "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
       }
     ]
@@ -19511,27 +19487,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "george-reneau-blind-street-musician": {
-    "path": "/assets/photos/wall-avenue.webp",
-    "width": 766,
-    "height": 891,
-    "bytes": 104702,
-    "license": "No known restrictions",
-    "license_url": "https://www.loc.gov/legal/",
-    "artist": "Detroit Publishing Co., publisher",
-    "source": "https://www.loc.gov/item/2016815236/",
-    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23500/4a23529v.jpg",
-    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a20000/4a23000/4a23500/4a23529v.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/wall-avenue-640.webp",
-        "width": 640,
-        "height": 744,
-        "bytes": 69860,
-        "modifications": "Downscaled from the 766px local WebP for small screens (srcset); no historical content added."
-      }
-    ],
-    "reuse_of": "wall-avenue"
+    "path": "/assets/photos/george-reneau-blind-street-musician-photo.webp",
+    "width": 1280,
+    "height": 1280,
+    "bytes": 280172,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Vocalion label, 1924; scan from the Internet Archive Great 78 Project",
+    "source": "https://archive.org/details/78_blue-ridge-blues_george-reneau-the-blind-musician-of-the-smoky-mountains-carson_gbia0470080a",
+    "remote": "https://archive.org/download/78_blue-ridge-blues_george-reneau-the-blind-musician-of-the-smoky-mountains-carson_gbia0470080a/78_blue-ridge-blues_george-reneau-the-blind-musician-of-the-smoky-mountains-carson_gbia0470080a.jpg",
+    "thumbnail": "https://archive.org/download/78_blue-ridge-blues_george-reneau-the-blind-musician-of-the-smoky-mountains-carson_gbia0470080a/78_blue-ridge-blues_george-reneau-the-blind-musician-of-the-smoky-mountains-carson_gbia0470080a.jpg",
+    "modifications": "Cropped from the source scan, resized and encoded as WebP; no historical content added."
   },
   "knoxville-quilt-lillie-harvey": {
     "path": "/assets/photos/knoxville-quilt-lillie-harvey.webp",
@@ -20910,17 +20876,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "daniel-boone-bar-tree": {
-    "path": "/assets/photos/daniel-boone-bar-tree.webp",
-    "width": 205,
-    "height": 506,
-    "bytes": 36482,
+    "path": "/assets/photos/daniel-boone-bar-tree-photo.webp",
+    "width": 1059,
+    "height": 1600,
+    "bytes": 270226,
     "license": "Public domain",
     "license_url": "",
-    "artist": "The Beginner’s American History, by D. H. Montgomery, 1893",
-    "source": "https://www.gutenberg.org/ebooks/18127",
-    "remote": "https://www.gutenberg.org/cache/epub/18127/images/099beartree.jpg",
-    "thumbnail": "https://www.gutenberg.org/cache/epub/18127/images/099beartree.jpg",
-    "modifications": "Encoded as WebP; no historical content added."
+    "artist": "Photographer not credited; American Forestry, vol. 21 (1915), with Wilbur R. Mattoon's article",
+    "source": "https://archive.org/details/pt2americanfore21natiuoft/page/n288",
+    "remote": "https://archive.org/download/pt2americanfore21natiuoft/page/n288_w1400.jpg",
+    "thumbnail": "https://archive.org/download/pt2americanfore21natiuoft/page/n288_w1400.jpg",
+    "modifications": "Cropped from the source scan, resized and encoded as WebP; no historical content added."
   },
   "vardy-community-school": {
     "path": "/assets/photos/mahala-mullins.webp",
@@ -21105,5 +21071,70 @@
     "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Luttrell_149032_1935_24000_geo.pdf",
     "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Luttrell_149032_1935_24000_geo.pdf",
     "modifications": "Cropped from the map sheet and encoded as WebP; no historical content added."
+  },
+  "dunlap-coke-ovens": {
+    "path": "/assets/photos/dunlap-coke-ovens-photo.webp",
+    "width": 1280,
+    "height": 463,
+    "bytes": 147134,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a42cce4b00f54eb3f174b",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Savage%20Point_153078_1946_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Savage%20Point_153078_1946_24000_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "ocoee-no-2-flume": {
+    "path": "/assets/photos/ocoee-no-2-flume-photo.webp",
+    "width": 1280,
+    "height": 1163,
+    "bytes": 368366,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a2b3ce4b00f54eb3c9d6c",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/62500/TN_Ducktown_147973_1943_62500_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/62500/TN_Ducktown_147973_1943_62500_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "hales-bar-dam": {
+    "path": "/assets/photos/hales-bar-dam-photo.webp",
+    "width": 1280,
+    "height": 858,
+    "bytes": 131622,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a42d6e4b00f54eb3f1855",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Sequatchie_153095_1936_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Sequatchie_153095_1936_24000_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "blythe-ferry": {
+    "path": "/assets/photos/blythe-ferry-photo.webp",
+    "width": 1280,
+    "height": 1103,
+    "bytes": 161294,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a4106e4b00f54eb3ee618",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Graysville_149786_1942_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Graysville_149786_1942_24000_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "meigs-county-courthouse": {
+    "path": "/assets/photos/meigs-county-courthouse-photo.webp",
+    "width": 1280,
+    "height": 858,
+    "bytes": 220126,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a4075e4b00f54eb3ed426",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Decatur_149706_1942_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Decatur_149706_1942_24000_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
   }
 }
