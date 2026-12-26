@@ -7,7 +7,10 @@ if(!list)return;
 const rows=new Map([...list.children].map(li=>[li.dataset.place,li]));
 const COLORS={'History':'#315744','Places':'#5b6537','People':'#33607a','Lost Knoxville':'#965c2e','Mysteries':'#6b4a78','Haunted Knox':'#8a2f3c','Legends & Folklore':'#8a6a1f'};
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let map=null,group=null,places=[],here=null,tilesFailed=false;const marks=new Map();
+let map=null,group=null,places=[],here=null,tilesFailed=false,showAll=false;const marks=new Map();
+// The unfiltered list starts short; searching, choosing a subject or pressing the button shows everything that matches.
+const FIRST=30,more=document.createElement('button');more.type='button';more.className='btn alt place-more';more.hidden=true;list.after(more);
+more.addEventListener('click',()=>{showAll=true;update(false)});
 const fold=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'');
 const miles=(a,b,c,d)=>{const r=Math.PI/180,h=Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2;return 7917.6*Math.asin(Math.sqrt(h))};
 function popup(p){
@@ -21,6 +24,9 @@ function update(fit){
  const shown=places.filter(p=>(!cat.value||p[5]===cat.value)&&(!cond.value||p[6]===cond.value)&&words.every(w=>fold(p[1]+' '+p[2]+' '+p[7]).includes(w)));
  const keep=new Set(shown.map(p=>p[0]));
  for(const [k,li] of rows){li.hidden=!keep.has(k);n+=keep.has(k)}
+ const cap=!showAll&&!words.length&&!cat.value&&!cond.value&&n>FIRST;
+ if(cap){let i=0;for(const li of list.children)if(!li.hidden&&++i>FIRST)li.hidden=true}
+ more.hidden=!cap;more.textContent='Show all '+n+' places';
  if(map){group.clearLayers();shown.forEach(p=>marks.get(p[0]).addTo(group));if(fit&&shown.length)map.fitBounds(L.latLngBounds(shown.map(p=>[p[3],p[4]])).pad(.12),{maxZoom:15,animate:!still})}
  $('#mapempty').hidden=n>0;
  status.textContent=n+(n===1?' place':' places')+' shown.'+(tilesFailed?' Some of the background map could not load.':'');
@@ -51,7 +57,7 @@ if('geolocation' in navigator){near.hidden=false;near.addEventListener('click',(
   const {latitude:a,longitude:b}=pos.coords,d=places.map(p=>[miles(a,b,p[3],p[4]),p[0]]).sort((x,y)=>x[0]-y[0]);
   for(const [m,k] of d){const li=rows.get(k);li.querySelector('[data-distance]').textContent=m<10?m.toFixed(1)+' mi':Math.round(m)+' mi';list.append(li)}
   if(map){if(here)here.remove();here=L.circleMarker([a,b],{radius:7,color:'#fff',weight:3,fillColor:'#1f6fd1',fillOpacity:1}).bindTooltip('You are here').addTo(map);if(d[0]&&d[0][0]<40)map.setView([a,b],14,{animate:!still})}
-  status.textContent='Sorted by distance. Your location was not sent to KnoxLore.';
+  update(false);status.textContent='Sorted by distance. Your location was not sent to KnoxLore.';
  },()=>{status.textContent='Your location is not available, so the list stays in alphabetical order.'},{timeout:10000,maximumAge:60000});
 })}
 })();
