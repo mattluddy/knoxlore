@@ -4,7 +4,7 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 
 ## 2026-12-26 (part 21): second round on existing stories
 
-Same branch and pull request. No new stories. 58 story texts changed.
+Same branch and pull request. No new stories. 59 story texts changed.
 
 - Fact fixes include: the Remington perjury convictions in knoxville-fifteen-reeves-roost, Scott County census figures in black-history-upper-cumberland-plateau, who burned the southern bridges in 1861, ages in cumberland-gap and david-farragut-stoney-point, and several disagreements between stories.
 - Catalog summaries brought into line with their stories (capital, silent-film-knoxville, first-breweries, pressmens-home, knollwood, albert-miller-lea and others), and three quiz questions corrected.
