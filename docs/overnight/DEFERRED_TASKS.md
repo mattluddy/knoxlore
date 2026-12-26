@@ -193,3 +193,4 @@ Later the same day:
 - **ocoee-no-2-flume:** nothing opened shows it is running today, and the story does not say so.
 - **kingston-pike-road** and **six-girls-childrens-mission-1890** rest on William Rule's 1900 history alone. Rule contradicts himself on when Lauritzen left his church; the story says so.
 - **minvilla-fifth-avenue-motel:** the source is from 2010, when the rehabilitation was still under way.
+- **Short county stories** (Mountain City, Pikeville, Huntsville, Erwin, Allardt, Wartburg) each rest mainly on one National Register form and describe buildings as of its date. Their pictures are old maps that do not mark the building, except that the Wartburg caption points out a church symbol. Photos would improve all six.

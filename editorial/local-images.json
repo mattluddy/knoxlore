@@ -21201,5 +21201,57 @@
     "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Pikeville_155470_1935_24000_geo.pdf",
     "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Pikeville_155470_1935_24000_geo.pdf",
     "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "old-scott-county-jail": {
+    "path": "/assets/photos/old-scott-county-jail-photo.webp",
+    "width": 1100,
+    "height": 938,
+    "bytes": 261366,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a413ee4b00f54eb3eec96",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Huntsville_147767_1953_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Huntsville_147767_1953_24000_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "ar-brown-house-erwin": {
+    "path": "/assets/photos/ar-brown-house-erwin-photo.webp",
+    "width": 1280,
+    "height": 858,
+    "bytes": 196916,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a40b2e4b00f54eb3edbda",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Erwin_147577_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Erwin_147577_1935_24000_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "youngs-historic-district-allardt": {
+    "path": "/assets/photos/youngs-historic-district-allardt-photo.webp",
+    "width": 884,
+    "height": 700,
+    "bytes": 70588,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Jamestown_147828_1954_24000_geo.pdf",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Jamestown_147828_1954_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Jamestown_147828_1954_24000_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "wartburg-presbyterian-church": {
+    "path": "/assets/photos/wartburg-presbyterian-church-photo.webp",
+    "width": 1200,
+    "height": 804,
+    "bytes": 98814,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Camp%20Austin_149404_1935_24000_geo.pdf",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Camp%20Austin_149404_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Camp%20Austin_149404_1935_24000_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
   }
 }

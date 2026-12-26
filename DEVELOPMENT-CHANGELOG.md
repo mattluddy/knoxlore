@@ -2,11 +2,11 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-26 (part 21): 10 more stories, 4 pictures, one altered photo removed
+## 2026-12-26 (part 21): 14 more stories, 4 pictures, one altered photo removed
 
 On branch `claude/lucid-noether-11ihor` only. Not published.
 
-- 10 new stories: butler-house-mountain-city, pikeville-south-main-street, dunlap-coke-ovens, ocoee-no-2-flume, hales-bar-dam, blythe-ferry, meigs-county-courthouse, kingston-pike-road, minvilla-fifth-avenue-motel, six-girls-childrens-mission-1890. Each was checked against its sources by a second pass and has a picture (seven use old maps), a reading guide and search aliases. Total is now 1,054. Six This Day entries and links to Blythe Ferry were added.
+- 14 new stories: old-scott-county-jail, ar-brown-house-erwin, youngs-historic-district-allardt, wartburg-presbyterian-church, butler-house-mountain-city, pikeville-south-main-street, dunlap-coke-ovens, ocoee-no-2-flume, hales-bar-dam, blythe-ferry, meigs-county-courthouse, kingston-pike-road, minvilla-fifth-avenue-motel, six-girls-childrens-mission-1890. Each was checked against its sources by a second pass and has a picture (eleven use old maps), a reading guide and search aliases. Total is now 1,058. Six This Day entries and links to Blythe Ferry were added.
 - Better pictures for market-square-mall, armistice-day-knoxville, george-reneau-blind-street-musician and daniel-boone-bar-tree.
 - Removed the tellico-dam-construction photo, which looked colorized and machine-altered, and the Tellico Then & Now slider that used it. No clean construction photo was found.
 - A contact-sheet pass over the other pictures found no other one that looked altered. Subtle upscaling would not show at that size.
