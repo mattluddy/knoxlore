@@ -10,9 +10,10 @@ Settled, ignore the older lines below: walland-bridge closing date (county repla
 - **Earlier sessions and bot checks:** some earlier agents read Knoxville History Project pages through a second fetch tool after the site showed a bot check. Decide whether that is acceptable.
 
 **Still open**
-- Calendar days with no source opened: swiss-knoxville (02-22), love-kitchen (02-14), decoration-day-1874-flags (05-30), ijams (06-12; 11-08, where the History Project says incorporated 1976, not 1975), holy-ghost-church (08-02), hiram-chamberlain (08-06), tellico-dam-snail-darter (08-12), pittman-center (08-15; the town site says the school opened in 1920, not 1921), henry-timberlake (09-30), knoxville-freshet (10-13; a later column says an 1873 paper announced October 7), jackson-sevier-feud (10-17), knoxville-journal-rivalry (11-21).
+- Calendar days with no source opened: swiss-knoxville (02-22), love-kitchen (02-14), ijams (06-12), hiram-chamberlain (08-06), tellico-dam-snail-darter (08-12), pittman-center (08-15; the year, 1921, is settled by the National Register nomination), henry-timberlake (09-30), jackson-sevier-feud (10-17).
+- knoxville-freshet (10-13): a History Project column supports the day; a later column that says an 1873 paper announced October 7 was not located.
 - oliver-springs (11-02) rests on one labor historian's blog.
-- norman-thomas-1934: the courthouse opened February 15, 1934. Add the date if a source puts the talk on that day.
+- From the older lists below, settled: the Knoxville Journal's last daily issue (December 31, 1991) and the date the Norman Thomas talk was given (February 15, 1934). Already fixed in the stories: the Carousel/Jenny Boyd Theatre, Fort Southwest Point, Tanner 1937/38, Fraterville 87/89 and convict leasing 1895/96.
 
 ## Needs you
 1. **Publish.** Everything is on the branch `claude/bold-cori-cis7wt`. Merging it into `main` publishes it in about two minutes.

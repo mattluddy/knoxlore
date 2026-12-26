@@ -17,6 +17,8 @@ A second round followed:
 - The half-checked stories read line by line; small fixes in wrol-tv-1953, colonial-hotel, magnolia-avenue, neubert-springs and speedway.
 - Four drawings replaced with federal aerial photographs and USGS maps (christenberry-house, longs-drugstore, dante-saucer-1957, cavetts). 38 stories still use a drawing. **For Matt:** the public-domain wording on the two aerials and two maps follows the project's usual line; it was not read on the source pages, and the Planetary Computer NAIP record lists its license field as "proprietary" (USDA Farm Service Agency).
 
+A last pass re-read the second round (two wording fixes and a dated caption for the Long's aerial), settled the Knoxville Journal's last daily issue in sentinel-newsboys and downtown-dead-1978, and supported five more calendar days.
+
 Checked: build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit (15 passed), node --check, and the changed story pages opened in Chromium at 390px and 1200px (no load or script errors, broken local images or sideways scrolling). The changes were checked by the agent that made them and spot-checked, not by a second full read. Not checked: tennesseeencyclopedia.net links (the site rate-limited the checker), Safari, Firefox, real phones, screen readers.
 
 ## 2026-12-25 (part 19): 14 new stories, more real pictures
