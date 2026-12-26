@@ -240,3 +240,16 @@ Pins left off for lack of a sound point: christus-gardens, holbrook-college-ghos
 Smallpox camp picture: an aerial of Prosser Road was not used; the camp's parcel is not confirmed.
 
 Share cards for the four stories with new pictures have not been regenerated.
+
+## December 26, fourth round
+
+Stories still short, with reasons: `SHORT_STORIES.md`.
+
+Open facts:
+- mcclung-museum-ut: the Library of Congress lists John W. Green; "Webb" was seen only in search results. "They had given Fountain City its park" is doubtful: he apparently went to court to save it.
+- howell-nurseries: the Sanford arboretum dates appear to conflict with Neely's 2000 column.
+- Catherine Wiley: 1917 and 1895 are both given; the Tennessee Encyclopedia was seen only secondhand.
+- Gammon board size: Neely says 19; "ten" is unverified.
+- taft-knoxville-1911: the November 11 visit falls after the exposition dates the library gives (September 11 to October 1). The article says so; no primary account was reached.
+
+Sites that refused automated requests on December 26, not necessarily dead links: knoxvillehistoryproject.org, upi.com, wbir.com, kgis.org, justia.com, tennesseeencyclopedia.net, knoxvilletn.gov, tn.gov, loc.gov, hmdb.org.

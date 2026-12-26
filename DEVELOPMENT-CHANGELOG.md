@@ -2,6 +2,14 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-26 (part 26): pins and story length (on `claude/blissful-archimedes-5mttcw`, not on main)
+
+- Map: 17 more story pins (328 to 345 of 417 place stories). 72 stay off: 28 with no single spot, 21 private homes, 16 with no sound source, 5 graves, 2 caves.
+- Length: stories at 850 words or more went from 679 to 870 of 1,058. Each batch was checked by a second agent, which cut padding and unsupported lines.
+- 188 are still under 850, listed with reasons in `docs/overnight/SHORT_STORIES.md`.
+- Corrections found on the way include: the UT president's office has left Andy Holt Tower; Sanders, not Saunders (Lenoir Cotton Mill); Chapel on the Hill is three bays wide, not long; Bob Eberly was Jimmy Dorsey's singer; Greenlee's Bike Shop has closed; the Clifftop Park title no longer asserts a disputed year.
+- Open facts: `docs/overnight/DEFERRED_TASKS.md`, "December 26, fourth round".
+
 ## 2026-12-26 (part 25): filling the gaps (on `claude/blissful-archimedes-5mttcw`, not on main)
 
 - Map: 95 story pins added (233 to 328 of 417 place stories).
