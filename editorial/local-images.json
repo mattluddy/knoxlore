@@ -21175,5 +21175,31 @@
     "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0102/full/pct:25/0/default.jpg",
     "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0102/full/pct:25/0/default.jpg",
     "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "butler-house-mountain-city": {
+    "path": "/assets/photos/butler-house-mountain-city-photo.webp",
+    "width": 1100,
+    "height": 737,
+    "bytes": 109598,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a421be4b00f54eb3f052b",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Mountain%20City_150152_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Mountain%20City_150152_1935_24000_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "pikeville-south-main-street": {
+    "path": "/assets/photos/pikeville-south-main-street-photo.webp",
+    "width": 1200,
+    "height": 804,
+    "bytes": 97350,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a428ae4b00f54eb3f0f5f",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Pikeville_155470_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Pikeville_155470_1935_24000_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
   }
 }
