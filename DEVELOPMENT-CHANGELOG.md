@@ -2,6 +2,16 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-26 (part 21): second round on existing stories
+
+Same branch and pull request. No new stories. 47 story texts changed.
+
+- Fact fixes include: the Remington perjury convictions in knoxville-fifteen-reeves-roost, Scott County census figures in black-history-upper-cumberland-plateau, who burned the southern bridges in 1861, ages in cumberland-gap and david-farragut-stoney-point, and several disagreements between stories.
+- Catalog summaries brought into line with their stories (capital, silent-film-knoxville, first-breweries, pressmens-home, knollwood, albert-miller-lea and others), and three quiz questions corrected.
+- Nine thin stories lengthened from sources.
+- Some dead source links replaced or removed; more calendar days supported.
+- Picture rights for the two new aerials and two maps checked against official records: public domain.
+
 ## 2026-12-26 (part 20): accuracy pass on existing stories
 
 On branch `claude/magical-hawking-v543l3`, not merged. No new stories.

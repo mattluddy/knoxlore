@@ -1241,7 +1241,7 @@ DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240315
 RRULE:FREQ=YEARLY
 SUMMARY:1916: Hiram Chamberlain\, a founder of the Knoxville Iron Company
- \, died at the age of 81.
+ \, died at the age of 80.
 DESCRIPTION:https://knoxlore.com/stories/hiram-chamberlain/
 URL:https://knoxlore.com/stories/hiram-chamberlain/
 TRANSP:TRANSPARENT
@@ -3072,8 +3072,8 @@ UID:07-04-1855-immmaculate@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240704
 RRULE:FREQ=YEARLY
-SUMMARY:1855: Knoxville's first train arrived over track laid largely by 
- Irish immigrants.
+SUMMARY:1855: By one account Knoxville’s first train\, over track laid 
+ largely by Irish immigrants\, arrived today. Others say late June.
 DESCRIPTION:https://knoxlore.com/stories/immmaculate/
 URL:https://knoxlore.com/stories/immmaculate/
 TRANSP:TRANSPARENT
@@ -4753,7 +4753,8 @@ DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240930
 RRULE:FREQ=YEARLY
 SUMMARY:1765: Henry Timberlake\, who had escorted Cherokee leaders to Lon
- don\, died in England.
+ don\, died there\, going by the date written on a newspaper death notice
+ .
 DESCRIPTION:https://knoxlore.com/stories/henry-timberlake/
 URL:https://knoxlore.com/stories/henry-timberlake/
 TRANSP:TRANSPARENT
