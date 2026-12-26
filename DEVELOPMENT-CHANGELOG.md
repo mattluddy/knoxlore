@@ -2,6 +2,19 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-26 (part 25): filling the gaps (on `claude/blissful-archimedes-5mttcw`, not on main)
+
+- Map: 95 story pins added (233 to 328 of 417 place stories).
+- This Day: 40 empty dates filled from events the stories already state. Still empty: February 4, February 29, August 16, October 22.
+- Sources: 28 more stories have two or more (991 to 1,019). Four dead links replaced.
+- Length: 23 of the shortest stories lengthened.
+- Pictures: drawings replaced on wampus, murderers-hollow-kingston-road, proffitts and potters-field-coffins-1903. 17 drawings remain.
+- Corrections: Scott County jail held prisoners until 2008, not 1963; Lea Springs left the National Register in 2023; Duke Ellington very likely did not play Gordon's Town House; other smaller ones from the second-pass checks.
+- Updated: bearden-christian-church (the chapel stays) and st-marys-hospital (construction has begun).
+- Open facts and decisions: `docs/overnight/DEFERRED_TASKS.md`, "December 26, third round".
+
+Added text and pins were checked by a second pass, except the two "Updated" items and the pictures, which were checked once. Not checked: Safari, Firefox, real phones, screen readers. `tools/share_cards.py` was not run.
+
 ## 2026-12-26 (part 24): both December 26 lines of work brought together
 
 Parts 20-21 (fixes to existing stories, pull request 2) and parts 22-23 (23 new stories) were written side by side and were brought together on `claude/lucid-noether-11ihor`. Published to `main` on December 26 because Matt asked.

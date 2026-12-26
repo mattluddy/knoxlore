@@ -220,3 +220,23 @@ Later the same day:
 - **kingston-pike-road** and **six-girls-childrens-mission-1890** rest on William Rule's 1900 history alone. Rule contradicts himself on when Lauritzen left his church; the story says so.
 - **minvilla-fifth-avenue-motel:** the source is from 2010, when the rehabilitation was still under way.
 - **Short county stories** (Mountain City, Pikeville, Huntsville, Erwin, Allardt, Wartburg) each rest mainly on one National Register form and describe buildings as of its date. Their pictures are old maps that do not mark the building, except that the Wartburg caption points out a church symbol. Photos would improve all six.
+
+## December 26, third round
+
+Decisions for Matt:
+- Lost Sea pin: held back. The map page says caves are left out, but Tuckaleechee Caverns is already pinned. Either pin both commercial caves and say "wild caves", or remove Tuckaleechee.
+- Sanderson case picture: an aerial of where remains were found is public domain and available, but not used on a police appeal story.
+
+Claims with no live source left:
+- womens-basketball-hof: the Ashe argument, DeBusk giving the land, the June 3-5 opening with about 14,000 people.
+- john-hendrix: October 1887, Clinton, age 21, the "prominent family / local bully" wording.
+- clover-hill-mill: the renovated house, grain bins and architectural plans.
+- carson-brewer: that each column was printed with its first-run date.
+
+Not re-verified (site showed a bot check): the Jack Neely quote and Houston Lust paragraph in buffalo-bill-knoxville-shows; the 1960 register of deeds wording in gordons-town-house.
+
+Pins left off for lack of a sound point: christus-gardens, holbrook-college-ghost-1902, gobblers-knob (private homes), john-litton-farmsteads, twin-creeks-voorheis-estate, peabody, white-lily-factory, longs-drugstore, eugenia-williams-house, knoxville-metaphysical-library, chapman-highway-holiday-inn, j-allen-smith-house, youngs-historic-district-allardt, walnut-loo-laundry-greenlees, citizens-cemetery, fort-sanders-hall, caves.
+
+Smallpox camp picture: an aerial of Prosser Road was not used; the camp's parcel is not confirmed.
+
+Share cards for the four stories with new pictures have not been regenerated.
