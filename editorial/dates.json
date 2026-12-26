@@ -1404,6 +1404,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "elda-anderson": {
+  "hash": "2f9b5161d466",
+  "published": "2026-12-26",
+  "updated": "2026-12-26"
+ },
  "eldad-camp-greystone": {
   "hash": "cce8519a1820",
   "published": "2026-12-21",
@@ -2533,6 +2538,11 @@
   "hash": "e8d404356a85",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "kiffin-rockwell": {
+  "hash": "4a1449dfd7bb",
+  "published": "2026-12-26",
+  "updated": "2026-12-26"
  },
  "kings-alley": {
   "hash": "6679e3ff33ca",
@@ -3737,6 +3747,11 @@
  "old-scott-county-jail": {
   "hash": "c03767f7b7ae",
   "published": "2026-12-25",
+  "updated": "2026-12-26"
+ },
+ "old-tassel-1788": {
+  "hash": "7ada274b8bd1",
+  "published": "2026-12-26",
   "updated": "2026-12-26"
  },
  "oldtown-odell-house": {
