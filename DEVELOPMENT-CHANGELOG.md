@@ -2,9 +2,18 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-26 (part 21): 14 more stories, 4 pictures, one altered photo removed
+## 2026-12-26 (part 24): both December 26 lines of work brought together
 
-On branch `claude/lucid-noether-11ihor` only. Not published.
+Parts 20-21 (fixes to existing stories, pull request 2) and parts 22-23 (23 new stories) were written side by side and are now on one branch, `claude/lucid-noether-11ihor`. Not published.
+
+- 1,058 stories; 21 still use a drawing.
+- Both lines had replaced the same four drawings. Kept: the 1953 maps for dante-saucer-1957 and cavetts and the 2021 aerial for longs-drugstore (parts 20-21), and the sharper 2012 aerial for christenberry-house (part 23).
+
+Checked after combining: build, export, validate_phase1, validate_v11, seo_audit, inventory, test_submit and node --check.
+
+## 2026-12-26 (part 23): 14 more stories, 4 pictures, one altered photo removed
+
+Written on `claude/lucid-noether-11ihor`; combined with parts 20 and 21 in part 24.
 
 - 14 new stories: old-scott-county-jail, ar-brown-house-erwin, youngs-historic-district-allardt, wartburg-presbyterian-church, butler-house-mountain-city, pikeville-south-main-street, dunlap-coke-ovens, ocoee-no-2-flume, hales-bar-dam, blythe-ferry, meigs-county-courthouse, kingston-pike-road, minvilla-fifth-avenue-motel, six-girls-childrens-mission-1890. Each was checked against its sources by a second pass and has a picture (thirteen use old maps), a reading guide and search aliases. Total is now 1,058. Six This Day entries and links to Blythe Ferry were added.
 - Better pictures for market-square-mall, armistice-day-knoxville, george-reneau-blind-street-musician and daniel-boone-bar-tree.
@@ -14,9 +23,9 @@ On branch `claude/lucid-noether-11ihor` only. Not published.
 
 Checked: build, validate_phase1, validate_v11, seo_audit, inventory, test_submit and node --check. A few new and changed pages were looked at in Chromium. Not checked: Safari, Firefox, real phones, screen readers, and whether outside links open.
 
-## 2026-12-26 (part 20): 9 new stories, half the remaining drawings replaced
+## 2026-12-26 (part 22): 9 new stories, half the remaining drawings replaced
 
-On branch `claude/lucid-noether-11ihor` only. Not published.
+Written on `claude/lucid-noether-11ihor`; combined with parts 20 and 21 in part 24.
 
 - 9 new stories: alum-cave, battle-of-blue-springs-1863, buffalo-bill-knoxville-shows, harrisburg-covered-bridge, netherland-inn-boatyard, rocky-mount-tree-rings, speedwell-academy, niota-depot, lea-springs-grainger. Each has a picture, a reading guide and search aliases. Total is now 1,044. The last three each rest mainly on one National Register nomination.
 - 21 drawings replaced; 21 remain. 11 weaker pictures swapped for better ones.
@@ -24,6 +33,38 @@ On branch `claude/lucid-noether-11ihor` only. Not published.
 - Open facts and decisions: `docs/overnight/DEFERRED_TASKS.md`, "December 26". Photo leads: `docs/photo-sourcing-handoff.md`, "December 26".
 
 Checked: build, validate_phase1, validate_v11, seo_audit, inventory, test_submit (15 passed) and node --check. A selection of new and changed pages was looked at in Chromium at desktop or phone width. Not checked: Safari, Firefox, real phones, screen readers, and whether outside links open.
+
+## 2026-12-26 (part 21): second round on existing stories
+
+Same branch and pull request. No new stories. 59 story texts changed.
+
+- Fact fixes include: the Remington perjury convictions in knoxville-fifteen-reeves-roost, Scott County census figures in black-history-upper-cumberland-plateau, who burned the southern bridges in 1861, ages in cumberland-gap and david-farragut-stoney-point, and several disagreements between stories.
+- Catalog summaries brought into line with their stories (capital, silent-film-knoxville, first-breweries, pressmens-home, knollwood, albert-miller-lea and others), and three quiz questions corrected.
+- Nine thin stories lengthened from sources.
+- Some dead source links replaced or removed; more calendar days supported.
+- A last pass checked court outcomes and more Cherokee and Civil War stories, including an altered quotation in nancy-ward-nanyehi and the verdicts in white-caps-sevier-county and knoxville-22.
+- Picture rights for the two new aerials and two maps checked against official records: public domain.
+
+## 2026-12-26 (part 20): accuracy pass on existing stories
+
+On branch `claude/magical-hawking-v543l3`, not merged. No new stories.
+
+- Stories that disagreed with each other: Market House demolition and fire, the Arnstein Building date, Theodore Camp's trial and the Bleak House date now agree or give both accounts (10 stories). The other disagreements on the December 23 list already gave both sides.
+- Open facts: errors or unsupported statements fixed in berry-hall, walland-bridge, ali-akbar-artist, christmas-1916, quarry-case, mountain-home-soldiers-home, elizabethton-covered-bridge, hooper-bald-wild-boars, swaggerty-blockhouse, b-29-crash-clingmans-dome-1946, daniel-boone-bar-tree, john-mcpherson-hanging-1908, arbeely-family, knoxville-giants, snowball-riot, wnox, wnox-auditorium and others.
+- This Day: 82 entries whose day was not in the story were checked. 67 confirmed, Karl Z. Morgan moved to September 27, a duplicate school dedication and an entry its story never mentions removed, 13 still unchecked. Confirmed days were written into many of those stories.
+- All source links were requested once. 15 are gone (404 or 410); they are listed in `docs/overnight/DEFERRED_TASKS.md`. No live replacement was verified.
+
+A second round followed:
+- An independent re-read of the round's article edits (four fixes).
+- Most of the unworked December 24 open list: fort-anderson-militia-hill, trolley-416, robinson-mill-loudon (new title), norman-thomas-1934, chesterfield-mascot (summary) and first-concrete-highway (title no longer says "Tennessee's first").
+- The half-checked stories read line by line; small fixes in wrol-tv-1953, colonial-hotel, magnolia-avenue, neubert-springs and speedway.
+- Four drawings replaced with federal aerial photographs and USGS maps (christenberry-house, longs-drugstore, dante-saucer-1957, cavetts). 38 stories still use a drawing. **For Matt:** the public-domain wording on the two aerials and two maps follows the project's usual line; it was not read on the source pages, and the Planetary Computer NAIP record lists its license field as "proprietary" (USDA Farm Service Agency).
+
+A last pass re-read the second round (two wording fixes and a dated caption for the Long's aerial), settled the Knoxville Journal's last daily issue in sentinel-newsboys and downtown-dead-1978, and supported five more calendar days.
+
+Three thin stories were then lengthened from two older books: siege-supply-boats-french-broad (Orlando Poe's account of the booms), first-methodist and mcclung-company (William Rule's 1900 history). The First Methodist calendar line (07-08) was reworded, since Rule describes services before that date.
+
+Checked: build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit (15 passed), node --check, and the changed story pages opened in Chromium at 390px and 1200px (no load or script errors, broken local images or sideways scrolling). The changes were checked by the agent that made them and spot-checked, not by a second full read. Not checked: tennesseeencyclopedia.net links (the site rate-limited the checker), Safari, Firefox, real phones, screen readers.
 
 ## 2026-12-25 (part 19): 14 new stories, more real pictures
 

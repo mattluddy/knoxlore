@@ -1,5 +1,5 @@
 # KnoxLore handoff (current status)
-Updated December 25, 2026. Read this first, then `docs/overnight/PICKUP-2026-12-23.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
+Updated December 26, 2026. Read this first, then `docs/overnight/PICKUP-2026-12-23.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
 
 ## Rules
 - Edit `editorial/` and the generator scripts, never the HTML in `site/`. Hand-maintained assets: `site/assets/style-v11.css`, `app-v11.js`, `explore-v10.js`, `story-map.js`, `almanac.js`.
@@ -34,8 +34,8 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 ```
 `node qa/dev_server.mjs` serves the site with the real security headers and a fake mail and database service, so forms can be tested safely. `FAIL=1 node qa/dev_server.mjs 8789` shows the error state.
 
-## Status, December 25, 2026
-- On `claude/lucid-noether-11ihor`, not yet on `main`: 1,058 stories; 21 of the pictures are drawings marked "Illustration". See the changelog, "part 20" and "part 21".
+## Status, December 26, 2026
+- On `claude/lucid-noether-11ihor`, not yet on `main`: 1,058 stories; 21 of the pictures are drawings marked "Illustration". This holds all of December 26: the fixes to existing stories and the new stories. See the changelog, parts 20 to 24.
 - The December 25 work was pushed straight to `main` because Matt asked for it to go live. That was for this batch only. Ask again before the next one.
 - Good next steps: replace more of the 21 drawings (list them by searching `Illustration · KnoxLore` in `editorial/images.json`), then the story ideas and open facts under "December 25" and "December 26" in `docs/overnight/DEFERRED_TASKS.md`.
 - Ten or so old drawing files in `site/assets/photos/` are no longer used by their stories. They were left in place.

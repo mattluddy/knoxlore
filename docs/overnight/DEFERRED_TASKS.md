@@ -1,5 +1,31 @@
 # Deferred, and what needs Matt
 
+## December 26
+
+Settled, ignore the older lines below: walland-bridge closing date (county replaced it in 1963; whether it still stands is open), road-of-remembrance byline, sanderson-case stabbing sentence (not in the story).
+
+**For Matt**
+- **15 dead source links** (404 or 410), left in place: suttree-landing and johnsons-south-side-racetrack (tn.gov PDF), vendome (AOL), womens-basketball-hof (AOL), john-hendrix (AOL), blue-circle-hamburgers (tnvacation), clover-hill-mill (two real estate listings), gallows-reanimation (Substack), blue-cat (teknovation), carousel-theatre (UT tech rider), butcher-bank-collapse (federal court PDF), black-history-upper-cumberland-plateau (Independent Herald), carson-brewer (Fontana library), knoxville-footraces (Sports Illustrated and stlshof). Several claims now rest on a dead page alone; the list by claim is in `docs/overnight/session-notes/2026-12-26.md`. The Internet Archive has snapshots of some, but web.archive.org is blocked by the cloud environment's network policy.
+- **Picture rights (checked):** data.gov's USDA record marks NAIP imagery (2003–2023) public domain, and the two 1953 maps are government publications, so the "proprietary" note from the earlier round came from a third-party catalog only. USDA's metadata asks to be credited and names its FPAC Business Center; the site's aerials credit "USDA National Agriculture Imagery Program". Your call whether to lengthen that credit on all of them.
+- **Calendar, Peter Staub (02-22):** no source for the day was opened apart from Wikipedia and copies of it. Confirm it or remove the line.
+- **Removed calendar entries:** 11-24 old-city-hall (same dedication as the 11-12 entry; the school says November 12, the National Register form says November 24) and 09-01 free-state-of-scott (the story never mentions that company).
+- **Earlier sessions and bot checks:** some earlier agents read Knoxville History Project pages through a second fetch tool after the site showed a bot check. Decide whether that is acceptable.
+
+**Still open**
+- Calendar days with no source opened: swiss-knoxville (02-22), ijams (06-12), hiram-chamberlain (08-06), pittman-center (08-15; the town's page gives 1920 for the opening, the National Register nomination 1921), jackson-sevier-feud (10-17).
+- henry-timberlake (09-30) rests on a handwritten date beside a pasted death notice; the story and calendar say so.
+- knoxville-freshet (10-13): a History Project column supports the day; a later column that says an 1873 paper announced October 7 was not located.
+- oliver-springs (11-02): a 1936 study says "Sunday night, November 2", but that Sunday was November 1.
+- immmaculate (07-04): Knoxville's first train is July 4, 1855 in some stories and late June in others.
+- Court claims about people whose families may be living, unverified: butcher-bank-collapse (the 1985 guilty pleas, Jake Butcher's 20-year term and the paroles; its sources are blocked or gone).
+- Court claims with no checkable source: kid-curry, william-yardley, afro-american-league-1891, paul-y-anderson, mountain-dew.
+- Quotations: only part were checked against sources. Not found in what could be opened: sit-ins, peabody, valentines-day-knoxville, steamed-hoagies, manning and a few others (mostly blocked sources; not treated as errors). mayo-seed-company's "real standard of the Knoxville Market" needs a look at the catalog page image.
+- Dead links: womens-basketball-hof (1996 takeover, quote, land and opening details) and butcher-bank-collapse (the February 8, 1983 sealed order) still rest on a dead page alone.
+- Small disagreements not settled: state-of-franklin (Sevier out on bail, or rescued), jgm-ramsey (which papers were lost), mcclung-survey (eight lots held back, six accounted for), silent-film-knoxville (first movie against first known motion pictures), cal-johnson against old-city (first Black movie theater, 1907 or 1908), Maude or Maud Powell, Keelin or Keelan, the Fleet Prison sentence in attakullakulla-london-1730.
+- first-methodist: Ford's organization is dated July 8, 1866 (Knoxville Focus) and June 1866 (Rule, 1900); the story gives both.
+- mcclung-company: McClung, Powell & Co. is dated 1882 in the story and 1880 by Rule; the story gives both. The tngenweb biography could not be reopened (error 406).
+- From the older lists below, settled: the Knoxville Journal's last daily issue (December 31, 1991) and the date the Norman Thomas talk was given (February 15, 1934). Already fixed in the stories: the Carousel/Jenny Boyd Theatre, Fort Southwest Point, Tanner 1937/38, Fraterville 87/89 and convict leasing 1895/96.
+
 ## Needs you
 1. **Publish.** Everything is on the branch `claude/bold-cori-cis7wt`. Merging it into `main` publishes it in about two minutes.
 2. **Then test the forms once for real.** Steps are in `docs/SUBMISSION-WORKFLOW.md`. The code passes mocked tests and the email route is set up, but no message has been sent to a real inbox.

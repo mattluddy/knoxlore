@@ -1252,7 +1252,7 @@ DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240315
 RRULE:FREQ=YEARLY
 SUMMARY:1916: Hiram Chamberlain\, a founder of the Knoxville Iron Company
- \, died at the age of 81.
+ \, died at the age of 80.
 DESCRIPTION:https://knoxlore.com/stories/hiram-chamberlain/
 URL:https://knoxlore.com/stories/hiram-chamberlain/
 TRANSP:TRANSPARENT
@@ -3105,8 +3105,8 @@ UID:07-04-1855-immmaculate@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240704
 RRULE:FREQ=YEARLY
-SUMMARY:1855: Knoxville's first train arrived over track laid largely by 
- Irish immigrants.
+SUMMARY:1855: By one account Knoxville’s first train\, over track laid 
+ largely by Irish immigrants\, arrived today. Others say late June.
 DESCRIPTION:https://knoxlore.com/stories/immmaculate/
 URL:https://knoxlore.com/stories/immmaculate/
 TRANSP:TRANSPARENT
@@ -3182,8 +3182,8 @@ UID:07-08-1866-first-methodist@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240708
 RRULE:FREQ=YEARLY
-SUMMARY:1866: The first members of Knoxville's First Methodist Church hel
- d services in a courtroom.
+SUMMARY:1866: The Reverend J. B. Ford organized what is now First United 
+ Methodist Church with 30 people in a courtroom.
 DESCRIPTION:https://knoxlore.com/stories/first-methodist/
 URL:https://knoxlore.com/stories/first-methodist/
 TRANSP:TRANSPARENT
@@ -4200,17 +4200,6 @@ URL:https://knoxlore.com/stories/riviera-opening-1920/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:09-01-1861-free-state-of-scott@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20240901
-RRULE:FREQ=YEARLY
-SUMMARY:1861: A Union infantry company made up entirely of Morgan County 
- men was organized.
-DESCRIPTION:https://knoxlore.com/stories/free-state-of-scott/
-URL:https://knoxlore.com/stories/free-state-of-scott/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:09-01-1950-knoxville-drive-ins@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240901
@@ -4362,17 +4351,6 @@ SUMMARY:2015: Knoxville held its last Boomsday fireworks show on the Tenn
  essee River.
 DESCRIPTION:https://knoxlore.com/stories/boomsday/
 URL:https://knoxlore.com/stories/boomsday/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:09-07-1907-karl-z-morgan@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20240907
-RRULE:FREQ=YEARLY
-SUMMARY:1907: Karl Z. Morgan\, a pioneer of radiation safety at Oak Ridge
- \, was born in North Carolina.
-DESCRIPTION:https://knoxlore.com/stories/karl-z-morgan/
-URL:https://knoxlore.com/stories/karl-z-morgan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4759,6 +4737,17 @@ URL:https://knoxlore.com/stories/mahala-mullins/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:09-27-1907-karl-z-morgan@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240927
+RRULE:FREQ=YEARLY
+SUMMARY:1907: Karl Z. Morgan\, a pioneer of radiation safety at Oak Ridge
+ \, was born in North Carolina.
+DESCRIPTION:https://knoxlore.com/stories/karl-z-morgan/
+URL:https://knoxlore.com/stories/karl-z-morgan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:09-27-1927-knoxville-1927-major-street-plan@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240927
@@ -4809,7 +4798,8 @@ DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240930
 RRULE:FREQ=YEARLY
 SUMMARY:1765: Henry Timberlake\, who had escorted Cherokee leaders to Lon
- don\, died in England.
+ don\, died there\, going by the date written on a newspaper death notice
+ .
 DESCRIPTION:https://knoxlore.com/stories/henry-timberlake/
 URL:https://knoxlore.com/stories/henry-timberlake/
 TRANSP:TRANSPARENT
@@ -6027,17 +6017,6 @@ SUMMARY:1992: Roy Acuff\, the country singer raised in Union and Knox cou
  nties\, died in Nashville.
 DESCRIPTION:https://knoxlore.com/stories/roy-acuff/
 URL:https://knoxlore.com/stories/roy-acuff/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:11-24-1924-old-city-hall@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20241124
-RRULE:FREQ=YEARLY
-SUMMARY:1924: Governor Austin Peay dedicated the new home of Tennessee's 
- school for the deaf in South Knoxville.
-DESCRIPTION:https://knoxlore.com/stories/old-city-hall/
-URL:https://knoxlore.com/stories/old-city-hall/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
