@@ -4,7 +4,7 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 
 ## 2026-12-26 (part 24): both December 26 lines of work brought together
 
-Parts 20-21 (fixes to existing stories, pull request 2) and parts 22-23 (23 new stories) were written side by side and are now on one branch, `claude/lucid-noether-11ihor`. Not published.
+Parts 20-21 (fixes to existing stories, pull request 2) and parts 22-23 (23 new stories) were written side by side and were brought together on `claude/lucid-noether-11ihor`. Published to `main` on December 26 because Matt asked.
 
 - 1,058 stories; 21 still use a drawing.
 - Both lines had replaced the same four drawings. Kept: the 1953 maps for dante-saucer-1957 and cavetts and the 2021 aerial for longs-drugstore (parts 20-21), and the sharper 2012 aerial for christenberry-house (part 23).
