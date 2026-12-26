@@ -160,3 +160,21 @@ Open facts in the new stories:
 - **swaggerty-blockhouse:** Rests on the 2002 thesis. The 2009 article in Tree-Ring Research was blocked. Its map pin is Parrottsville, not the building.
 
 Story ideas not written: Battle of Blue Springs (1863; the state tourism pages opened, the better sources did not), Bumpass Cove landfill (needs the 2002 ETSU thesis, etd/691), Rocky Mount and its building date (the museum says 1770-72, tree-ring work may say later), Alum Cave, the John Oliver cabin, the 1943 bus station, Buffalo Bill in Knoxville, the Harrisburg covered bridge.
+
+## December 26
+
+Needs Matt:
+- **Publish.** This batch is on `claude/lucid-noether-11ihor`, not on `main`.
+- **`tellico-dam-construction` picture.** It looks colorized and machine-enhanced (smeared vehicles, warped details, a crescent mark in the sky), which would break the no-AI-images rule. It was left in place.
+- **Bumpass Cove draft, held** (`held/bumpass-cove-radioactive-inquiry.txt`). It names a real company in an allegation a federal inquiry did not substantiate, and its landfill closing month (July 1979) differs from `embreeville-mines` (December 1979).
+
+Facts to watch:
+- **rocky-mount-tree-rings** says tree-ring dating puts the Cobb House at 1827-1830. `blount.txt` was corrected to match. The Rocky Mount Museum's Cobb House page appears to carry a leftover editing note.
+- **battle-of-blue-springs-1863:** quotations come from a website's transcription, not the printed Official Records.
+- **netherland-inn-boatyard:** the newest source opened is from 1973, so the inn's present use is not stated.
+- **Older open facts** (Doe River Gorge, Hooper Bald, the 1946 B-29, Vardy, the Boone tree): what was found is in `held/open-facts-2026-12-26.md`. No story text was changed for these.
+
+Pictures:
+- **christenberry-house** and **longs-drugstore** aerials are USDA NAIP images fetched from Microsoft's Planetary Computer. USGS marks NAIP public domain; that catalog labels the collection "proprietary".
+- **haywire-mac:** the Internet Archive item states no license; public domain rests on the 1928 date.
+- A photo of the Belk store at Foothills Mall was found for **proffitts** and not used: only Wikipedia tied that store to Proffitt's.
