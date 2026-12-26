@@ -1,5 +1,11 @@
 In 1905 a private company set out to do something new on the Tennessee River: put a dam across it below Chattanooga to ease the river gorge's notorious hazards for boats and make electricity at the same time. The dam at Hales Bar, in Marion County, was finished in 1913. Then it spent half a century leaking.
 
+## Permission to build
+
+Boats on the river below Chattanooga had to get past places with names like the Skillet, the Suck and the Washboard. Congress passed an act in April 1904 allowing the Secretary of War to permit a lock and dam on the Tennessee near Chattanooga, and that December it was already amending the law to change the location. A Senator Berry, reporting the bill for the Commerce Committee, said it should be done "at once in order that they may go on with the work."
+
+On May 29, 1905, the Chattanooga News reported that Charles James had come back from New York with word that the plans were moving. The application for the company's charter would be filed that afternoon, the paper said, and James promised that work would begin "within thirty or sixty days at the outside."
+
 ## Built on limestone
 
 The published summary of a 2023 dam safety conference paper by Eric Peterson and Robert Hatton calls Hales Bar the first privately owned dam in the United States to span a major navigable river. The builder was the Chattanooga and Tennessee River Power Company.
@@ -8,22 +14,26 @@ The site was picked for its shape. According to the paper's summary, nobody thou
 
 ## A lock with a big lift
 
-The dam opened in 1913 with a navigation lock that raised and lowered boats 39 feet. A U.S. Army Corps of Engineers news story describes it as part of the first multipurpose dam in the world built on a navigable river to generate hydropower.
+The lock opened to boats on November 1, 1913, and raised and lowered them 39 feet. A U.S. Army Corps of Engineers news story describes it as part of the first multipurpose dam in the world built on a navigable river to generate hydropower.
 
 ## Water finds a way
 
-The riverbed was porous rock, and the technology of the day could not seal it. The paper's summary puts the leakage as high as 1,700 cubic feet of water every second, about a tenth of the river's average flow.
+The rock under the river was full of channels, and the technology of the day could not seal it. Water went around and under the dam, and for decades crews pumped grout into the leaks. The paper's summary puts the leakage as high as 1,700 cubic feet of water every second, about a tenth of the river's average flow.
 
-The Tennessee Valley Authority acquired the dam in 1939. Around 1950 it rebuilt Hales Bar, raising it and putting a concrete wall on its face. But the underground leaks did not go away. By 1963, the summary says, further fixes were judged impractical. The leakage was still nearly as bad as it had been in 1913, and the lock had become too small for the river traffic of the day.
+The Tennessee Valley Authority acquired the dam in 1939, when it bought the facilities of the Tennessee Electric Power Company. Around 1950 it rebuilt Hales Bar, raising it and putting a concrete wall on its face. But the underground leaks did not go away. By 1963, the summary says, further fixes were judged impractical. The leakage was still nearly as bad as it had been in 1913, and the lock had become too small for the river traffic of the day.
 
 ## Nickajack takes over
 
 The answer was to start over. Nickajack Dam, six river miles downstream, replaced Hales Bar in 1967. Two of the old generating units moved to the new dam. According to the summary, the Hales Bar lock and spillway were demolished to clear the channel for boats.
 
-Some of the lock works outlasted that. Earl Keeler, a Corps of Engineers lock operator, worked at Hales Bar from 1960 until Nickajack replaced it. In December 2013, a hundred years after the dam opened, he went back at age 91 with a retired Nickajack lockmaster he had helped teach. The Corps story about the visit says the old lock was crumbling, and the lock operator's building beside it stood in disrepair.
+Some of the lock works outlasted that. Earl Keeler, a Corps of Engineers lock operator, worked at Hales Bar from 1960 until Nickajack replaced it, on a team of four that ran and maintained the lock. In December 2013, a hundred years after the dam opened, he went back at age 91 with a retired Nickajack lockmaster he had helped teach. The Corps story about the visit says the old lock was crumbling, and the lock operator's building beside it stood in disrepair. Keeler remembered that building as cold and uninsulated, and recalled trying to drive the mountain road one winter with 18 inches of snow on it.
 
 ## What the old map shows
 
 A U.S. Geological Survey map from 1936 catches the dam in its working years. The dam runs straight across the river at the village of Guild, with the words "Hales Bar Power Plants" beside it, a federal lock reservation on the far bank and an electric railroad coming up from the south.
+
+## The powerhouse today
+
+The 1913 powerhouse still stands at Guild, on what is now Nickajack Lake. A Marion County tourism website lists a marina, cabins and a distillery on the site, along with tours of the powerhouse and its tunnels. Some of the tours are ghost hunts. Guides tell of a curse laid on the land by the Chickamauga war chief Dragging Canoe, which the website itself calls folklore and not documented history.
 
 The authors of the conference paper see something still to learn here: in their view the dam's legacy helped shape today's practices for dam safety and site exploration.
