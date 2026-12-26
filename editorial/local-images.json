@@ -16086,17 +16086,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "dempster": {
-    "path": "/assets/photos/dempster.webp",
-    "width": 871,
-    "height": 1280,
-    "bytes": 129800,
+    "path": "/assets/photos/dempster-dumpster-costa-rica-1939.webp",
+    "width": 923,
+    "height": 516,
+    "bytes": 97272,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Patent Office, US 2,069,697, 1937",
-    "source": "https://patents.google.com/patent/US2069697",
-    "remote": "https://patentimages.storage.googleapis.com/2b/d9/37/53ff18763c2bce/US2069697.pdf",
-    "thumbnail": "https://patentimages.storage.googleapis.com/2b/d9/37/53ff18763c2bce/US2069697.pdf",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "Bureau of Public Roads / National Archives",
+    "source": "https://commons.wikimedia.org/wiki/File:Dempster_Dumpster_Outfit_-_DPLA_-_568b865cea22f4d645421af95af4035f.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/97/Dempster_Dumpster_Outfit_-_DPLA_-_568b865cea22f4d645421af95af4035f.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/97/Dempster_Dumpster_Outfit_-_DPLA_-_568b865cea22f4d645421af95af4035f.jpg",
+    "modifications": "Cropped from the archive card, resized and encoded as WebP; no historical content added."
   },
   "julia-marcum": {
     "path": "/assets/photos/julia-marcum.webp",
@@ -16177,17 +16177,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "mabry-feud": {
-    "path": "/assets/photos/mabry-feud.webp",
-    "width": 700,
-    "height": 1100,
-    "bytes": 122940,
+    "path": "/assets/photos/mabry-feud-photo.webp",
+    "width": 500,
+    "height": 220,
+    "bytes": 13104,
     "license": "Public domain",
     "license_url": "",
-    "artist": "The Sun (New York), October 20, 1882",
-    "source": "https://www.loc.gov/resource/sn83030272/1882-10-20/ed-1/?sp=1",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:ndnp:nn:batch_nn_angelou_ver01:data:sn83030272:00175044796:1882102001:0250/2930,670,700,1100/full/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:ndnp:nn:batch_nn_angelou_ver01:data:sn83030272:00175044796:1882102001:0250/2930,670,700,1100/full/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "Mabry-Hazen House Museum",
+    "source": "https://commons.wikimedia.org/wiki/File:Mabry_family.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Mabry_family.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Mabry_family.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "hattie-love": {
     "path": "/assets/photos/hattie-love.webp",
@@ -16203,17 +16203,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "mary-rothrock": {
-    "path": "/assets/photos/mary-rothrock.webp",
-    "width": 1200,
-    "height": 1000,
-    "bytes": 104080,
+    "path": "/assets/photos/mary-rothrock-photo.webp",
+    "width": 330,
+    "height": 476,
+    "bytes": 78578,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Sanborn Map Company, 1917",
-    "source": "https://www.loc.gov/item/sanborn08331_004/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0018/full/pct:50/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0018/full/pct:50/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "Vanderbilt University yearbook, 1911",
+    "source": "https://commons.wikimedia.org/wiki/File:Mary_Utopia_Rothrock_Vanderbilt_University_1911_yeabook_page_(cropped).jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Utopia_Rothrock_Vanderbilt_University_1911_yeabook_page_(cropped).jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary_Utopia_Rothrock_Vanderbilt_University_1911_yeabook_page_(cropped).jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "russell-briscoe": {
     "path": "/assets/photos/russell-briscoe.webp",
@@ -17436,16 +17436,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "apple-devil": {
-    "path": "/assets/photos/apple-devil.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 59300,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-apple-devil",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "path": "/assets/photos/apple-devil-photo.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 222232,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "Adam Jones, Ph.D. - Global Photo Archive",
+    "source": "https://www.flickr.com/photos/41000732@N04/53840294744/",
+    "remote": "https://live.staticflickr.com/65535/53840294744_12d26d8b02_b.jpg",
+    "thumbnail": "https://live.staticflickr.com/65535/53840294744_12d26d8b02_b.jpg",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "manning": {
     "path": "/assets/photos/manning.webp",
@@ -17772,16 +17773,17 @@
     "reuse_of": "cumberland-strip-bars"
   },
   "hicks-family-ballad-singers": {
-    "path": "/assets/photos/hicks-family-ballad-singers.webp",
+    "path": "/assets/photos/hicks-family-ballad-singers-photo.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 46622,
-    "license": "Illustration",
+    "height": 960,
+    "bytes": 298196,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-hicks-family-ballad-singers",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a27ffe4b00f54eb3c4a83",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/125000/TN_Wartburg_153554_1895_125000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/125000/TN_Wartburg_153554_1895_125000_geo.pdf",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "baroness-zollner-christmas-1917": {
     "path": "/assets/photos/baroness-zollner-christmas-1917.webp",
@@ -17851,16 +17853,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "haywire-mac": {
-    "path": "/assets/photos/haywire-mac.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 68078,
-    "license": "Illustration",
+    "path": "/assets/photos/haywire-mac-photo.webp",
+    "width": 1200,
+    "height": 1216,
+    "bytes": 198504,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-haywire-mac",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Victor Talking Machine Company, 1928",
+    "source": "https://archive.org/details/Mac-The-Bum-Song-No-2-The-Big-Rock-Candy-Mountain",
+    "remote": "https://archive.org/download/Mac-The-Bum-Song-No-2-The-Big-Rock-Candy-Mountain/side%20b.jpg",
+    "thumbnail": "https://archive.org/download/Mac-The-Bum-Song-No-2-The-Big-Rock-Candy-Mountain/side%20b.jpg",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "ut-streaking-1974": {
     "path": "/assets/photos/ut-streaking-1974.webp",
@@ -17952,28 +17955,30 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "kenneth-hertel": {
-    "path": "/assets/photos/kenneth-hertel.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 34650,
-    "license": "Illustration",
+    "path": "/assets/photos/kenneth-hertel-photo.webp",
+    "width": 1129,
+    "height": 1600,
+    "bytes": 173224,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-kenneth-hertel",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Kenneth L. Hertel; U.S. Patent Office",
+    "source": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/2299983",
+    "remote": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/2299983",
+    "thumbnail": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/2299983",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "richard-marius": {
-    "path": "/assets/photos/richard-marius.webp",
+    "path": "/assets/photos/richard-marius-photo.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 35456,
-    "license": "Illustration",
+    "height": 918,
+    "bytes": 144722,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-richard-marius",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a4052e4b00f54eb3ecfed",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Concord_149594_1936_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Concord_149594_1936_24000_geo.pdf",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "sam-houston-schoolhouse": {
     "path": "/assets/photos/sam-houston-schoolhouse.webp",
@@ -18283,16 +18288,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "knoxville-singing-conventions": {
-    "path": "/assets/photos/knoxville-singing-conventions.webp",
+    "path": "/assets/photos/knoxville-singing-conventions-photo.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 33554,
-    "license": "Illustration",
+    "height": 862,
+    "bytes": 80230,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-knoxville-singing-conventions",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "M. L. Swan, 1921 printing",
+    "source": "https://archive.org/details/harpofcolumbia0000mlsw",
+    "remote": "https://archive.org/download/harpofcolumbia0000mlsw/page/n4_w1600.jpg",
+    "thumbnail": "https://archive.org/download/harpofcolumbia0000mlsw/page/n4_w1600.jpg",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "knoxville-advertising-1920": {
     "path": "/assets/photos/knoxville-advertising-1920.webp",
@@ -18472,16 +18478,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "house-hasson-hardware": {
-    "path": "/assets/photos/house-hasson-hardware.webp",
+    "path": "/assets/photos/house-hasson-hardware-photo.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 58854,
-    "license": "Illustration",
+    "height": 800,
+    "bytes": 153434,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-house-hasson-hardware",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image&bbox=-83.8305,35.9424,-83.8205,35.9486",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image&bbox=-83.8305,35.9424,-83.8205,35.9486",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "evelyn-bryan-johnson": {
     "path": "/assets/photos/evelyn-bryan-johnson.webp",
@@ -19089,16 +19096,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "john-nevin-irish-rebel-1806": {
-    "path": "/assets/photos/john-nevin-irish-rebel-1806.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 27958,
-    "license": "Illustration",
+    "path": "/assets/photos/john-nevin-irish-rebel-1806-photo.webp",
+    "width": 1024,
+    "height": 695,
+    "bytes": 115854,
+    "license": "No known restrictions",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-john-nevin-irish-rebel-1806",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "R. Welch / Public Record Office of Northern Ireland",
+    "source": "https://www.flickr.com/photos/54403180@N04/13733536963/",
+    "remote": "https://live.staticflickr.com/3775/13733536963_c445ae60be_b.jpg",
+    "thumbnail": "https://live.staticflickr.com/3775/13733536963_c445ae60be_b.jpg",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "tom-howard-shooting-gallery-1902": {
     "path": "/assets/photos/tom-howard-shooting-gallery-1902.webp",
@@ -19165,16 +19173,17 @@
     "illustration": true
   },
   "dante-saucer-1957": {
-    "path": "/assets/photos/dante-saucer-1957.webp",
+    "path": "/assets/photos/dante-saucer-1957-photo.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 64846,
-    "license": "Illustration",
+    "height": 939,
+    "bytes": 325034,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-dante-saucer-1957",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a40d6e4b00f54eb3ee01f",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Fountain%20City_149844_1953_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Fountain%20City_149844_1953_24000_geo.pdf",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "bennett-jared-1915": {
     "path": "/assets/photos/bennett-jared-1915.webp",
@@ -19457,16 +19466,17 @@
     "illustration": true
   },
   "captain-rule-vacation-1928": {
-    "path": "/assets/photos/captain-rule-vacation-1928.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 24964,
-    "license": "Illustration",
+    "path": "/assets/photos/captain-rule-vacation-1928-photo.webp",
+    "width": 1071,
+    "height": 1600,
+    "bytes": 185856,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-captain-rule-vacation-1928",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Progressive Knoxville, 1903",
+    "source": "https://archive.org/details/progressiveknoxv00knox",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n24_w1600.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n24_w1600.jpg",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "knoxville-christmas-1898": {
     "path": "/assets/photos/knoxville-christmas-1898.webp",
@@ -19726,16 +19736,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "cavetts": {
-    "path": "/assets/photos/cavetts.webp",
+    "path": "/assets/photos/cavetts-photo.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 61184,
-    "license": "Illustration",
+    "height": 800,
+    "bytes": 97564,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-cavetts",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image&bbox=-84.0595,35.9326,-84.0555,35.9350",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image&bbox=-84.0595,35.9326,-84.0555,35.9350",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "theotis": {
     "path": "/assets/photos/ayres-hall.webp",
@@ -19765,28 +19776,30 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "christenberry-house": {
-    "path": "/assets/photos/christenberry-house.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 45780,
-    "license": "Illustration",
+    "path": "/assets/photos/christenberry-house-photo.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 121622,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-christenberry-house",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program, 2012",
+    "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tn_m_3508301_nw_17_1_20120627_20120911",
+    "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.95918838515014,35.94806980632411,-83.95519361484985,35.95020419367589/1500x1000.jpg?collection=naip&item=tn_m_3508301_nw_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3",
+    "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.95918838515014,35.94806980632411,-83.95519361484985,35.95020419367589/1500x1000.jpg?collection=naip&item=tn_m_3508301_nw_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "bearden-christian-church": {
-    "path": "/assets/photos/bearden-christian-church.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 48928,
-    "license": "Illustration",
+    "path": "/assets/photos/bearden-christian-church-photo.webp",
+    "width": 1100,
+    "height": 800,
+    "bytes": 86002,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-bearden-christian-church",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a3f82e4b00f54eb3ebace",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Bearden_143698_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Bearden_143698_1935_24000_geo.pdf",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "kate-bradford-stockton": {
     "path": "/assets/photos/norman-thomas-1934.webp",
@@ -19891,16 +19904,17 @@
     "reuse_of": "jackson-sevier-feud"
   },
   "parton-brothers-civil-war": {
-    "path": "/assets/photos/parton-brothers-civil-war.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 26054,
-    "license": "Illustration",
+    "path": "/assets/photos/parton-brothers-civil-war-photo.webp",
+    "width": 648,
+    "height": 510,
+    "bytes": 36586,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-parton-brothers-civil-war",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "A. J. Riddle / Library of Congress",
+    "source": "https://www.loc.gov/item/2017650849/",
+    "remote": "https://archive.org/download/loc-liljenquist-civil--2017650849-andersonville-prison-georgia-south-end-v/53821v.jpg",
+    "thumbnail": "https://archive.org/download/loc-liljenquist-civil--2017650849-andersonville-prison-georgia-south-end-v/53821v.jpg",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "citizens-cemetery": {
     "path": "/assets/photos/citizens-cemetery.webp",
@@ -19916,16 +19930,17 @@
     "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
   },
   "albert-miller-lea": {
-    "path": "/assets/photos/albert-miller-lea.webp",
+    "path": "/assets/photos/albert-miller-lea-photo.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 61466,
-    "license": "Illustration",
+    "height": 853,
+    "bytes": 371758,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-albert-miller-lea",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a4ebde4b00f54eb406647",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/MN/62500/MN_Albert%20Lea_804393_1954_62500_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/MN/62500/MN_Albert%20Lea_804393_1954_62500_geo.pdf",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "wayland-stereographs": {
     "path": "/assets/photos/oliver-king-cockfight-1899.webp",
@@ -20201,16 +20216,27 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "wivk-radio": {
-    "path": "/assets/photos/wivk-radio.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 42732,
-    "license": "Illustration",
+    "path": "/assets/photos/everly-brothers.webp",
+    "width": 960,
+    "height": 1203,
+    "bytes": 132794,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-wivk-radio",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Cadence",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Everly_Brothers_-_Cash_Box_1957.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/94/The_Everly_Brothers_-_Cash_Box_1957.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/The_Everly_Brothers_-_Cash_Box_1957.jpg/960px-The_Everly_Brothers_-_Cash_Box_1957.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/everly-brothers-640.webp",
+        "width": 640,
+        "height": 802,
+        "bytes": 50668,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "everly-brothers"
   },
   "sarah-moore-greene": {
     "path": "/assets/photos/sarah-moore-greene.webp",
@@ -20226,16 +20252,17 @@
     "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
   },
   "wildman": {
-    "path": "/assets/photos/wildman.webp",
+    "path": "/assets/photos/wildman-photo.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 56830,
-    "license": "Illustration",
+    "height": 960,
+    "bytes": 304636,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-wildman",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a27ede4b00f54eb3c48ba",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/125000/TN_Murphy_153472_1893_125000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/125000/TN_Murphy_153472_1893_125000_geo.pdf",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "sanderson-case": {
     "path": "/assets/photos/sanderson-case.webp",
@@ -20250,16 +20277,17 @@
     "illustration": true
   },
   "longs-drugstore": {
-    "path": "/assets/photos/longs-drugstore.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 29934,
-    "license": "Illustration",
+    "path": "/assets/photos/longs-drugstore-photo.webp",
+    "width": 1050,
+    "height": 700,
+    "bytes": 53662,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-longs-drugstore",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program, 2021",
+    "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tn_m_3508301_nw_17_060_20210403",
+    "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.98228662816522,35.93974329642472,-83.97829937183477,35.94187670357529/1500x1000.jpg?collection=naip&item=tn_m_3508301_nw_17_060_20210403&assets=image&asset_bidx=image%7C1%2C2%2C3",
+    "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.98228662816522,35.93974329642472,-83.97829937183477,35.94187670357529/1500x1000.jpg?collection=naip&item=tn_m_3508301_nw_17_060_20210403&assets=image&asset_bidx=image%7C1%2C2%2C3",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "ben-hur-avenue": {
     "path": "/assets/photos/ben-hur-avenue.webp",
@@ -20289,16 +20317,18 @@
     "reuse_of": "knoxville-asian-history"
   },
   "earl-terrell": {
-    "path": "/assets/photos/earl-terrell.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 62698,
-    "license": "Illustration",
+    "path": "/assets/photos/airplane-filling-station.webp",
+    "width": 1024,
+    "height": 704,
+    "bytes": 135326,
+    "license": "No known restrictions",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-earl-terrell",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "John Margolies, 1984 (Library of Congress)",
+    "source": "https://www.loc.gov/item/2017707357/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/mrg/05200/05264v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/mrg/05200/05264v.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "airplane-filling-station"
   },
   "stars-before-they-were-stars": {
     "path": "/assets/photos/sinatra-softball-ut-1940.webp",
@@ -20315,28 +20345,40 @@
     "reuse_of": "sinatra-softball-ut-1940"
   },
   "thomas-blanchard-traveling-carpenter": {
-    "path": "/assets/photos/thomas-blanchard-traveling-carpenter.webp",
+    "path": "/assets/photos/thomas-blanchard-traveling-carpenter-photo.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 55676,
-    "license": "Illustration",
-    "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-thomas-blanchard-traveling-carpenter",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "height": 945,
+    "bytes": 291512,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Stickley-house-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/92/Stickley-house-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/92/Stickley-house-tn1.jpg",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "bruce-wheeler": {
-    "path": "/assets/photos/bruce-wheeler.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 21192,
-    "license": "Illustration",
+    "path": "/assets/photos/tellico-dam-snail-darter.webp",
+    "width": 960,
+    "height": 632,
+    "bytes": 198830,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-bruce-wheeler",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:Tellico_Dam.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Tellico_Dam.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Tellico_Dam.jpg/960px-Tellico_Dam.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tellico-dam-snail-darter-640.webp",
+        "width": 640,
+        "height": 421,
+        "bytes": 75864,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "tellico-dam-snail-darter"
   },
   "lays-packing": {
     "path": "/assets/photos/bob-booker.webp",
@@ -20953,5 +20995,83 @@
     "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Isaac-long-cantilever-barn-tn1.jpg/960px-Isaac-long-cantilever-barn-tn1.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added.",
     "reuse_of": "v10-photo-062"
+  },
+  "alum-cave": {
+    "path": "/assets/photos/alum-cave-photo.webp",
+    "width": 960,
+    "height": 696,
+    "bytes": 162158,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Alum-cave-bluffs-tn1.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Alum-cave-bluffs-tn1.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Alum-cave-bluffs-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "battle-of-blue-springs-1863": {
+    "path": "/assets/photos/battle-of-blue-springs-1863-photo.webp",
+    "width": 1280,
+    "height": 847,
+    "bytes": 153006,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a4202e4b00f54eb3f03d3",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Mosheim_150128_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Mosheim_150128_1935_24000_geo.pdf",
+    "modifications": "Cropped from the map sheet and encoded as WebP; no historical content added."
+  },
+  "buffalo-bill-knoxville-shows": {
+    "path": "/assets/photos/buffalo-bill-knoxville-shows-photo.webp",
+    "width": 1280,
+    "height": 850,
+    "bytes": 207984,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unidentified lithographer, about 1899",
+    "source": "https://commons.wikimedia.org/wiki/File:Buffalo_bill_wild_west_show_c1899.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo_bill_wild_west_show_c1899.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffalo_bill_wild_west_show_c1899.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "harrisburg-covered-bridge": {
+    "path": "/assets/photos/harrisburg-covered-bridge-photo.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 385382,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "Brent Moore",
+    "source": "https://commons.wikimedia.org/wiki/File:Harrisburg_Covered_Bridge.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Harrisburg_Covered_Bridge.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Harrisburg_Covered_Bridge.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "netherland-inn-boatyard": {
+    "path": "/assets/photos/netherland-inn-boatyard-photo.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 136750,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "artist": "Laura Blankenship",
+    "source": "https://www.flickr.com/photos/20763982@N00/3171259317/",
+    "remote": "https://live.staticflickr.com/3363/3171259317_4c43580119_b.jpg",
+    "thumbnail": "https://live.staticflickr.com/3363/3171259317_4c43580119_b.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "rocky-mount-tree-rings": {
+    "path": "/assets/photos/rocky-mount-tree-rings-photo.webp",
+    "width": 1280,
+    "height": 960,
+    "bytes": 302518,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Beverly Meckes",
+    "source": "https://commons.wikimedia.org/wiki/File:DSC_0944_(2)_The_Cobb_House_03.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/DSC_0944_(2)_The_Cobb_House_03.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/DSC_0944_(2)_The_Cobb_House_03.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   }
 }
