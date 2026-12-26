@@ -100,17 +100,27 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "bijou": {
-    "path": "/assets/photos/bijou.webp",
-    "width": 297,
-    "height": 197,
-    "bytes": 15344,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "H. Wellge (drawing), Beck & Pauli (lithograph)",
-    "source": "https://commons.wikimedia.org/wiki/File:Lamar-house-hotel-1886-tn1.jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Lamar-house-hotel-1886-tn1.jpg",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Lamar-house-hotel-1886-tn1.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "path": "/assets/photos/lamar-house.webp",
+    "width": 960,
+    "height": 897,
+    "bytes": 181296,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Bijou-theater-lamar-house-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/34/Bijou-theater-lamar-house-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bijou-theater-lamar-house-tn1.jpg/960px-Bijou-theater-lamar-house-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lamar-house-640.webp",
+        "width": 640,
+        "height": 598,
+        "bytes": 80308,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "lamar-house"
   },
   "courthouse-spirit": {
     "path": "/assets/photos/courthouse-spirit.webp",
@@ -2089,17 +2099,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "oak-ridge-ed-westcott": {
-    "path": "/assets/photos/oak-ridge-ed-westcott.webp",
-    "width": 960,
-    "height": 715,
-    "bytes": 170610,
+    "path": "/assets/photos/oak-ridge-ed-westcott-photo.webp",
+    "width": 840,
+    "height": 1024,
+    "bytes": 51114,
     "license": "Public domain",
     "license_url": "",
-    "artist": "doe-oakridge",
-    "source": "https://commons.wikimedia.org/wiki/File:Aerial_of_Highland_View_School_and_Homes_Oak_Ridge_1945_(9919829846).jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/da/Aerial_of_Highland_View_School_and_Homes_Oak_Ridge_1945_%289919829846%29.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Aerial_of_Highland_View_School_and_Homes_Oak_Ridge_1945_%289919829846%29.jpg/960px-Aerial_of_Highland_View_School_and_Homes_Oak_Ridge_1945_%289919829846%29.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "Lillian Stokes / U.S. Department of Energy",
+    "source": "https://www.flickr.com/photos/78004229@N05/6862131164/",
+    "remote": "https://www.flickr.com/photos/78004229@N05/6862131164/",
+    "thumbnail": "https://www.flickr.com/photos/78004229@N05/6862131164/",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "oak-ridge-housing": {
     "path": "/assets/photos/oak-ridge-housing.webp",
@@ -5000,26 +5010,17 @@
     ]
   },
   "harriman-temperance-town": {
-    "path": "/assets/photos/harriman-temperance-town.webp",
-    "width": 926,
-    "height": 756,
-    "bytes": 94020,
-    "license": "No known restrictions",
-    "license_url": "https://www.loc.gov/legal/",
-    "artist": "Historic American Engineering Record, creator; Luten Bridge Company; Reagan, J B; Daugherty, George; Tennessee Department of Transportation, sponsor; Calloway, Deborah, transmitter",
-    "source": "https://www.loc.gov/item/tn0271/",
-    "remote": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0200/tn0271/photos/203670pv.jpg",
-    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0200/tn0271/photos/203670pv.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/harriman-temperance-town-640.webp",
-        "width": 640,
-        "height": 523,
-        "bytes": 42286,
-        "modifications": "Downscaled from the 926px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/harriman-temperance-town-photo.webp",
+    "width": 1280,
+    "height": 1122,
+    "bytes": 270928,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Harriman-city-hall-tn1.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Harriman-city-hall-tn1.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Harriman-city-hall-tn1.jpg",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "l-and-n-station": {
     "path": "/assets/photos/l-and-n-station.webp",
@@ -5958,26 +5959,17 @@
     ]
   },
   "oak-ridge": {
-    "path": "/assets/photos/oak-ridge.webp",
-    "width": 1280,
-    "height": 822,
-    "bytes": 283046,
-    "license": "No known restrictions",
-    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d249t",
-    "artist": "Tichnor Brothers, publisher; Boston Public Library",
-    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d249t",
-    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d250k/full/1400,/0/default.jpg",
-    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d250k/full/1400,/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/oak-ridge-640.webp",
-        "width": 640,
-        "height": 411,
-        "bytes": 52366,
-        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/oak-ridge-photo.webp",
+    "width": 1023,
+    "height": 665,
+    "bytes": 130772,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ed Westcott / U.S. Department of Energy",
+    "source": "https://www.flickr.com/photos/78004229@N05/14960076288/",
+    "remote": "https://www.flickr.com/photos/78004229@N05/14960076288/",
+    "thumbnail": "https://www.flickr.com/photos/78004229@N05/14960076288/",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "townsend": {
     "path": "/assets/photos/townsend.webp",
@@ -15722,17 +15714,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "regas-restaurant": {
-    "path": "/assets/photos/regas-restaurant.webp",
-    "width": 1280,
-    "height": 1010,
-    "bytes": 187286,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Sanborn Map Company, 1917",
-    "source": "https://www.loc.gov/item/sanborn08331_004/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0040/full/pct:100/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0040/full/pct:100/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "path": "/assets/photos/regas-restaurant-photo.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 63946,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "Joel Kramer",
+    "source": "https://www.flickr.com/photos/75001512@N00/7133765985/",
+    "remote": "https://www.flickr.com/photos/75001512@N00/7133765985/",
+    "thumbnail": "https://www.flickr.com/photos/75001512@N00/7133765985/",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "wnox-auditorium": {
     "path": "/assets/photos/wnox-auditorium.webp",
@@ -16151,17 +16143,18 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "charles-cansler": {
-    "path": "/assets/photos/charles-cansler.webp",
-    "width": 1280,
-    "height": 979,
-    "bytes": 135656,
+    "path": "/assets/photos/laura-cansler.webp",
+    "width": 999,
+    "height": 799,
+    "bytes": 126366,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Sanborn Map Company, 1917",
-    "source": "https://www.loc.gov/item/sanborn08331_004/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0024/full/pct:50/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0024/full/pct:50/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "Beck Cultural Exchange Center / University of Tennessee Libraries",
+    "source": "https://digital.lib.utk.edu/concern/still_images/7f956b1b-d490-4f71-9158-7fd55346536b",
+    "remote": "https://digital.lib.utk.edu/iiif/2/8185dfa2-d467-4d95-a911-9458e0d9e584/2bf88f57-9d46-5af5-9e6b-d212b4cade07/full/4043,/0/default.jpg",
+    "thumbnail": "https://digital.lib.utk.edu/iiif/2/8185dfa2-d467-4d95-a911-9458e0d9e584/2bf88f57-9d46-5af5-9e6b-d212b4cade07/full/4043,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "laura-cansler"
   },
   "avon-rollins": {
     "path": "/assets/photos/avon-rollins.webp",
@@ -17840,17 +17833,17 @@
     "reuse_of": "clarence-eagle"
   },
   "chug-rigsby": {
-    "path": "/assets/photos/chug-rigsby.webp",
-    "width": 1600,
-    "height": 722,
-    "bytes": 104284,
+    "path": "/assets/photos/chug-rigsby-photo.webp",
+    "width": 260,
+    "height": 408,
+    "bytes": 18500,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Sanborn Map Company; Library of Congress Geography and Map Division",
-    "source": "https://www.loc.gov/item/sanborn08331_004/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0020/full/3200,/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0020/full/3200,/0/default.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "Knox County in the World War",
+    "source": "https://archive.org/details/knoxcountyinworl00knox/page/n270",
+    "remote": "https://archive.org/download/knoxcountyinworl00knox/page/n270_w1600.jpg",
+    "thumbnail": "https://archive.org/download/knoxcountyinworl00knox/page/n270_w1600.jpg",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "haywire-mac": {
     "path": "/assets/photos/haywire-mac-photo.webp",
@@ -20970,17 +20963,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "little-chicago-johnson-city": {
-    "path": "/assets/photos/little-chicago-johnson-city.webp",
-    "width": 1280,
+    "path": "/assets/photos/little-chicago-johnson-city-photo.webp",
+    "width": 1232,
     "height": 800,
-    "bytes": 133488,
-    "license": "Public domain",
+    "bytes": 217436,
+    "license": "No known restrictions",
     "license_url": "",
-    "artist": "USDA National Agriculture Imagery Program",
-    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-82.35750,36.31447,-82.34950,36.31853&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
-    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-82.35750,36.31447,-82.34950,36.31853&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
-    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-82.35750,36.31447,-82.34950,36.31853&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
-    "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
+    "artist": "Tichnor Brothers / Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz71j",
+    "remote": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz71j",
+    "thumbnail": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz71j",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "swaggerty-blockhouse": {
     "path": "/assets/photos/v10-photo-062.webp",
@@ -21073,5 +21066,44 @@
     "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/DSC_0944_(2)_The_Cobb_House_03.jpg",
     "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/DSC_0944_(2)_The_Cobb_House_03.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "speedwell-academy": {
+    "path": "/assets/photos/speedwell-academy-photo.webp",
+    "width": 1200,
+    "height": 804,
+    "bytes": 83174,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a4361e4b00f54eb3f2902",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Well%20Spring_153345_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Well%20Spring_153345_1935_24000_geo.pdf",
+    "modifications": "Cropped from the map sheet and encoded as WebP; no historical content added."
+  },
+  "niota-depot": {
+    "path": "/assets/photos/niota-depot-photo.webp",
+    "width": 1200,
+    "height": 804,
+    "bytes": 123040,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a423fe4b00f54eb3f07ee",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Niota_149257_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Niota_149257_1935_24000_geo.pdf",
+    "modifications": "Cropped from the map sheet and encoded as WebP; no historical content added."
+  },
+  "lea-springs-grainger": {
+    "path": "/assets/photos/lea-springs-grainger-photo.webp",
+    "width": 1200,
+    "height": 804,
+    "bytes": 76796,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a41bce4b00f54eb3efc05",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Luttrell_149032_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Luttrell_149032_1935_24000_geo.pdf",
+    "modifications": "Cropped from the map sheet and encoded as WebP; no historical content added."
   }
 }

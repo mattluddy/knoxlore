@@ -178,3 +178,8 @@ Pictures:
 - **christenberry-house** and **longs-drugstore** aerials are USDA NAIP images fetched from Microsoft's Planetary Computer. USGS marks NAIP public domain; that catalog labels the collection "proprietary".
 - **haywire-mac:** the Internet Archive item states no license; public domain rests on the 1928 date.
 - A photo of the Belk store at Foothills Mall was found for **proffitts** and not used: only Wikipedia tied that store to Proffitt's.
+
+Later the same day:
+- **chug-rigsby** picture: matched by name only. It is the entry "Rigsby, Austin E." in *Knox County in the World War*, which does not mention the fire department. Confirm it is the same man.
+- **speedwell-academy, niota-depot, lea-springs-grainger** each rest mainly on one National Register nomination (1994, 1974, 1974), and describe the buildings as of then. Their present condition is not stated. No map pins were added for them.
+- **niota-depot** would be better with a photo. Wikimedia Commons lists `Niota-depot-tn1.jpg` (not viewed; the site was refusing requests). A black-and-white Flickr copy (photo 399398798) was not used because its date and authorship looked doubtful.

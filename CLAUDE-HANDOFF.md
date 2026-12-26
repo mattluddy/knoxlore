@@ -35,9 +35,9 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 `node qa/dev_server.mjs` serves the site with the real security headers and a fake mail and database service, so forms can be tested safely. `FAIL=1 node qa/dev_server.mjs 8789` shows the error state.
 
 ## Status, December 25, 2026
-- 1,035 stories, all with a picture; 42 of the pictures are drawings marked "Illustration".
+- On `claude/lucid-noether-11ihor`, not yet on `main`: 1,044 stories; 21 of the pictures are drawings marked "Illustration". See the changelog, "part 20".
 - The December 25 work was pushed straight to `main` because Matt asked for it to go live. That was for this batch only. Ask again before the next one.
-- Good next steps: replace more of the 42 drawings (list them by searching `Illustration · KnoxLore` in `editorial/images.json`), then the story ideas and open facts under "December 25" in `docs/overnight/DEFERRED_TASKS.md`.
+- Good next steps: replace more of the 21 drawings (list them by searching `Illustration · KnoxLore` in `editorial/images.json`), then the story ideas and open facts under "December 25" and "December 26" in `docs/overnight/DEFERRED_TASKS.md`.
 - Ten or so old drawing files in `site/assets/photos/` are no longer used by their stories. They were left in place.
 
 ## Open work

@@ -129,3 +129,16 @@ Leads not used:
 - Cloudland Hotel: an 1884 "summer resorts" picture is around but its source was not confirmed.
 - Swaggerty Blockhouse has no picture of its own; the page shows another cantilever barn. The photos in Mann's 2002 thesis are not free to use.
 - The hooper-bald boar photo is in the National Archives (NAID 26420989). The catalog page needs JavaScript, so its rights line was not read there.
+
+## December 26, 2026
+
+What worked:
+- USGS historical topo maps: list them at `tnmaccess.nationalmap.gov/api/v1/products?datasets=Historical%20Topographic%20Maps&bbox=...`, then crop the PDF. The 1935 TVA/USGS sheets often label schools, springs and churches by name. The API times out now and then; retry.
+- USDA aerials from `imagery.nationalmap.gov`.
+- Flickr search filtered by license, including the DOE Oak Ridge account (78004229@N05) and Joel Kramer's photos.
+- Tichnor postcards on Digital Commonwealth; Library of Congress items mirrored on the Internet Archive (identifiers starting `loc-`).
+
+Leads and warnings:
+- `Niota-depot-tn1.jpg` on Commons, for niota-depot.
+- The Smithsonian postcard that turns up for Ida Cox is probably not the singer. Do not use it without better evidence.
+- Commons, Openverse and the Library of Congress all rate-limit; wait and come back.

@@ -2,6 +2,17 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-26 (part 20): 9 new stories, half the remaining drawings replaced
+
+On branch `claude/lucid-noether-11ihor` only. Not published.
+
+- 9 new stories: alum-cave, battle-of-blue-springs-1863, buffalo-bill-knoxville-shows, harrisburg-covered-bridge, netherland-inn-boatyard, rocky-mount-tree-rings, speedwell-academy, niota-depot, lea-springs-grainger. Each has a picture, a reading guide and search aliases. Total is now 1,044. The last three each rest mainly on one National Register nomination.
+- 21 drawings replaced; 21 remain. 11 weaker pictures swapped for better ones.
+- blount.txt corrected: the Cobb House now shown at Rocky Mount was built after Blount governed, according to tree-ring dating.
+- Open facts and decisions: `docs/overnight/DEFERRED_TASKS.md`, "December 26". Photo leads: `docs/photo-sourcing-handoff.md`, "December 26".
+
+Checked: build, validate_phase1, validate_v11, seo_audit, inventory, test_submit (15 passed) and node --check. A selection of new and changed pages was looked at in Chromium at desktop or phone width. Not checked: Safari, Firefox, real phones, screen readers, and whether outside links open.
+
 ## 2026-12-25 (part 19): 14 new stories, more real pictures
 
 Published straight to `main` in this session because Matt asked for it to go live.

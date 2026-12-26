@@ -42,9 +42,9 @@
     0
   ],
   "bijou": [
-    "Lamar-house-hotel-1886-tn1.jpg",
-    "Lamar House Hotel on an 1886 map, before the theatre addition",
-    "U.S. public domain · H. Wellge / Library of Congress",
+    "Bijou-theater-lamar-house-tn1.jpg",
+    "The Bijou Theatre in the old Lamar House on Gay Street, photographed in April 2010",
+    "CC BY 3.0 · Brian Stansberry",
     0
   ],
   "courthouse-spirit": [
@@ -978,10 +978,10 @@
     800
   ],
   "oak-ridge-ed-westcott": [
-    "Aerial of Highland View School and Homes Oak Ridge 1945 (9919829846).jpg",
-    "Highland View School and homes, aerial view, 1945",
-    "Public domain (U.S.) · Ed Westcott / U.S. Department of Energy",
-    800
+    "oak-ridge-ed-westcott-photo.webp",
+    "Ed Westcott, 25, with his camera and flash in Oak Ridge, December 9, 1947",
+    "Public domain · Lillian Stokes / U.S. Department of Energy",
+    0
   ],
   "oak-ridge-housing": [
     "Hutments Housing Oak Ridge 1947 (31578789404).jpg",
@@ -2052,9 +2052,9 @@
     0
   ],
   "harriman-temperance-town": [
-    "LoC tn0271",
-    "Aerial view of Harriman's wooded streets along the Emory River, with the old US 27 bridge crossing at center",
-    "No known restrictions · Historic American Engineering Record, creator; Luten Bridge Company; Reagan, J B; Daugherty, George; Tennessee Department of Transportation, sponsor; Calloway, Deborah, transmitter",
+    "harriman-temperance-town-photo.webp",
+    "The East Tennessee Land Company’s old headquarters in Harriman, later American Temperance University and then city hall, photographed in 2010",
+    "CC BY 3.0 · Brian Stansberry",
     0
   ],
   "l-and-n-station": [
@@ -2304,9 +2304,9 @@
     0
   ],
   "oak-ridge": [
-    "BPL bz60d249t",
-    "The Oak Ridge town site from the air, on a linen postcard from the 1940s or later",
-    "No known restrictions · Tichnor Brothers, publisher; Boston Public Library",
+    "oak-ridge-photo.webp",
+    "Jackson Square, the town center of Oak Ridge, on July 13, 1945",
+    "Public domain · Ed Westcott / U.S. Department of Energy",
     0
   ],
   "townsend": [
@@ -5166,9 +5166,9 @@
     0
   ],
   "regas-restaurant": [
-    "watauga-building-north-gay-regas-corner-sanborn-1917.jpg",
-    "The Harris and Watauga buildings on North Gay Street near the depot, where Regas later opened, on a 1917 fire-insurance map",
-    "Public domain · Sanborn Map Company, 1917",
+    "regas-restaurant-photo.webp",
+    "The Regas restaurant building on North Gay Street with its rooftop sign in 2012, after the restaurant closed",
+    "CC BY 2.0 · Joel Kramer",
     0
   ],
   "wnox-auditorium": [
@@ -5364,9 +5364,9 @@
     0
   ],
   "charles-cansler": [
-    "sanborn-map-knoxville-black-high-school-1917.jpg",
-    "A 1917 fire insurance map shows the city’s high school for Black students on Payne Avenue, labeled “Knoxville High School (Negro),” while Charles Cansler was principal",
-    "Public domain · Sanborn Map Company, 1917",
+    "cansler-family.jpg",
+    "The Cansler family at a 50th wedding anniversary in Knoxville, about 1910 to 1920. The record does not say who is who",
+    "Public domain · Beck Cultural Exchange Center / University of Tennessee Libraries",
     0
   ],
   "avon-rollins": [
@@ -6138,9 +6138,9 @@
     0
   ],
   "chug-rigsby": [
-    "chug-rigsby.jpg",
-    "1917 Sanborn insurance map showing Knoxville’s Fire Department Headquarters on Commerce Avenue at State Street",
-    "Public domain · Sanborn Map Company; Library of Congress Geography and Map Division",
+    "chug-rigsby-photo.webp",
+    "Austin E. Rigsby, pictured among local soldiers in the book Knox County in the World War",
+    "Public domain · Knox County in the World War",
     0
   ],
   "haywire-mac": [
@@ -7500,9 +7500,9 @@
     0
   ],
   "little-chicago-johnson-city": [
-    "little-chicago-johnson-city-aerial.jpg",
-    "Downtown Johnson City from the air in recent years, with the railroad running through the middle of it",
-    "Public domain · USDA National Agriculture Imagery Program",
+    "little-chicago-johnson-city-photo.webp",
+    "The John Sevier Hotel in Johnson City, where one story has Al Capone taking the third floor, on a postcard from about 1930 to 1945",
+    "No known restrictions · Tichnor Brothers / Boston Public Library",
     0
   ],
   "swaggerty-blockhouse": [
@@ -7545,6 +7545,24 @@
     "rocky-mount-tree-rings-photo.webp",
     "A state historical marker at Rocky Mount, photographed in 2020",
     "CC BY-SA 4.0 · Beverly Meckes",
+    0
+  ],
+  "speedwell-academy": [
+    "speedwell-academy-photo.webp",
+    "Speedwell Academy, labeled by name near Davis Creek on a 1935 federal map",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    0
+  ],
+  "niota-depot": [
+    "niota-depot-photo.webp",
+    "Niota, Mouse Creek and the railroad on a 1935 federal map. The depot itself is not labeled",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    0
+  ],
+  "lea-springs-grainger": [
+    "lea-springs-grainger-photo.webp",
+    "Lea Springs, spelled “Leas Springs,” on a 1935 federal map of Grainger County",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
     0
   ]
 }
