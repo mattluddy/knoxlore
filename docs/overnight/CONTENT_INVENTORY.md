@@ -1203,7 +1203,7 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 8661 | /east-tennessee/ |
 | 11115 | /listen/ |
 | 11969 | /places/ |
-| 13913 | /today/ |
+| 14040 | /today/ |
 | 15363 | /history/ |
 | 33258 | /timeline/ |
 | 40726 | /archive/ |

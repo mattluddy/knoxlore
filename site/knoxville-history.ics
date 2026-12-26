@@ -908,6 +908,17 @@ URL:https://knoxlore.com/stories/lorenzo-dow-jerks-1804/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-19-1836-niota-depot@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240219
+RRULE:FREQ=YEARLY
+SUMMARY:1836: The legislature incorporated the Hiwassee Railroad Company\
+ , meant to run from Knoxville to the state line.
+DESCRIPTION:https://knoxlore.com/stories/niota-depot/
+URL:https://knoxlore.com/stories/niota-depot/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-19-1923-edward-terry-sanford@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240219
@@ -1501,6 +1512,17 @@ URL:https://knoxlore.com/stories/ayres-hall-chimes/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-02-1902-meigs-county-courthouse@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240402
+RRULE:FREQ=YEARLY
+SUMMARY:1902: Fire gutted the Meigs County Courthouse in Decatur\, leavin
+ g three walls standing.
+DESCRIPTION:https://knoxlore.com/stories/meigs-county-courthouse/
+URL:https://knoxlore.com/stories/meigs-county-courthouse/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-02-1931-horace-kephart@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240402
@@ -2045,6 +2067,17 @@ SUMMARY:1817: Cherokee women petitioned their National Council not to giv
  e up any more land.
 DESCRIPTION:https://knoxlore.com/stories/nancy-ward-nanyehi/
 URL:https://knoxlore.com/stories/nancy-ward-nanyehi/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-02-1837-meigs-county-courthouse@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240502
+RRULE:FREQ=YEARLY
+SUMMARY:1837: Meigs County was organized and named for Return Jonathan Me
+ igs.
+DESCRIPTION:https://knoxlore.com/stories/meigs-county-courthouse/
+URL:https://knoxlore.com/stories/meigs-county-courthouse/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3186,6 +3219,18 @@ SUMMARY:1964: United Flight 823\, on the way to Knoxville\, crashed near
  Parrottsville. There were 39 people on it.
 DESCRIPTION:https://knoxlore.com/stories/united-flight-823-1964/
 URL:https://knoxlore.com/stories/united-flight-823-1964/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07-10-1890-six-girls-childrens-mission-1890@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240710
+RRULE:FREQ=YEARLY
+SUMMARY:1890: Six girls asked a Knoxville pastor for shelter\, the beginn
+ ing of the Children's Mission Home.
+DESCRIPTION:https://knoxlore.com/stories/six-girls-childrens-mission-1890
+ /
+URL:https://knoxlore.com/stories/six-girls-childrens-mission-1890/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4976,6 +5021,17 @@ URL:https://knoxlore.com/stories/gazette/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-10-1863-battle-of-blue-springs-1863@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241010
+RRULE:FREQ=YEARLY
+SUMMARY:1863: Union and Confederate forces fought all day at Blue Springs
+  in Greene County.
+DESCRIPTION:https://knoxlore.com/stories/battle-of-blue-springs-1863/
+URL:https://knoxlore.com/stories/battle-of-blue-springs-1863/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-10-1918-spanish-flu-1918@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241010
@@ -4995,6 +5051,17 @@ SUMMARY:1897: A Black congregation in Sevierville renamed itself New Sale
  m Baptist Church.
 DESCRIPTION:https://knoxlore.com/stories/isaac-dockery/
 URL:https://knoxlore.com/stories/isaac-dockery/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-11-1897-buffalo-bill-knoxville-shows@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241011
+RRULE:FREQ=YEARLY
+SUMMARY:1897: Buffalo Bill's Wild West played Knoxville\, by the Buffalo 
+ Bill Museum's list of show dates.
+DESCRIPTION:https://knoxlore.com/stories/buffalo-bill-knoxville-shows/
+URL:https://knoxlore.com/stories/buffalo-bill-knoxville-shows/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
