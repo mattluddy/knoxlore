@@ -11,7 +11,13 @@ On branch `claude/magical-hawking-v543l3`, not merged. No new stories.
 - This Day: 82 entries whose day was not in the story were checked. 67 confirmed, Karl Z. Morgan moved to September 27, a duplicate school dedication and an entry its story never mentions removed, 13 still unchecked. Confirmed days were written into many of those stories.
 - All source links were requested once. 15 are gone (404 or 410); they are listed in `docs/overnight/DEFERRED_TASKS.md`. No live replacement was verified.
 
-Checked: build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit (15 passed), node --check, and 109 changed story pages opened in Chromium at 390px and 1200px (no load or script errors, broken local images or sideways scrolling). The changes were checked by the agent that made them and spot-checked, not by a second full read. Not checked: tennesseeencyclopedia.net links (the site rate-limited the checker), Safari, Firefox, real phones, screen readers.
+A second round followed:
+- An independent re-read of the round's article edits (four fixes).
+- Most of the unworked December 24 open list: fort-anderson-militia-hill, trolley-416, robinson-mill-loudon (new title), norman-thomas-1934, chesterfield-mascot (summary) and first-concrete-highway (title no longer says "Tennessee's first").
+- The half-checked stories read line by line; small fixes in wrol-tv-1953, colonial-hotel, magnolia-avenue, neubert-springs and speedway.
+- Four drawings replaced with federal aerial photographs and USGS maps (christenberry-house, longs-drugstore, dante-saucer-1957, cavetts). 38 stories still use a drawing. **For Matt:** the public-domain wording on the two aerials and two maps follows the project's usual line; it was not read on the source pages, and the Planetary Computer NAIP record lists its license field as "proprietary" (USDA Farm Service Agency).
+
+Checked: build, export_v11, validate_phase1, validate_v11, seo_audit, inventory, test_submit (15 passed), node --check, and the changed story pages opened in Chromium at 390px and 1200px (no load or script errors, broken local images or sideways scrolling). The changes were checked by the agent that made them and spot-checked, not by a second full read. Not checked: tennesseeencyclopedia.net links (the site rate-limited the checker), Safari, Firefox, real phones, screen readers.
 
 ## 2026-12-25 (part 19): 14 new stories, more real pictures
 

@@ -19165,16 +19165,17 @@
     "illustration": true
   },
   "dante-saucer-1957": {
-    "path": "/assets/photos/dante-saucer-1957.webp",
+    "path": "/assets/photos/usgs-fountain-city-quad-1953-dante.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 64846,
-    "license": "Illustration",
+    "height": 800,
+    "bytes": 199512,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-dante-saucer-1957",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority, 1953",
+    "source": "https://ngmdb.usgs.gov/topoview/",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Fountain%20City_149844_1953_24000_geo.tif",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Fountain%20City_149844_1953_24000_geo.tif",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "bennett-jared-1915": {
     "path": "/assets/photos/bennett-jared-1915.webp",
@@ -19726,16 +19727,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "cavetts": {
-    "path": "/assets/photos/cavetts.webp",
+    "path": "/assets/photos/usgs-bearden-quad-1953-mars-hill.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 61184,
-    "license": "Illustration",
+    "height": 800,
+    "bytes": 163822,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-cavetts",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority, 1953",
+    "source": "https://ngmdb.usgs.gov/topoview/",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Bearden_143701_1953_24000_geo.tif",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Bearden_143701_1953_24000_geo.tif",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "theotis": {
     "path": "/assets/photos/ayres-hall.webp",
@@ -19765,16 +19767,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "christenberry-house": {
-    "path": "/assets/photos/christenberry-house.webp",
+    "path": "/assets/photos/christenberry-house-aerial.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 45780,
-    "license": "Illustration",
+    "height": 800,
+    "bytes": 81508,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-christenberry-house",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program, 2014",
+    "source": "https://planetarycomputer.microsoft.com/dataset/naip",
+    "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.95885,35.94829,-83.95545,35.95001.png?collection=naip&item=tn_m_3508301_nw_17_1_20140427_20140710&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1280&height=800",
+    "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.95885,35.94829,-83.95545,35.95001.png?collection=naip&item=tn_m_3508301_nw_17_1_20140427_20140710&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1280&height=800",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "bearden-christian-church": {
     "path": "/assets/photos/bearden-christian-church.webp",
@@ -20250,16 +20253,17 @@
     "illustration": true
   },
   "longs-drugstore": {
-    "path": "/assets/photos/longs-drugstore.webp",
+    "path": "/assets/photos/longs-drugstore-aerial.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 29934,
-    "license": "Illustration",
+    "height": 800,
+    "bytes": 84918,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-longs-drugstore",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.98207,35.93995,-83.97867,35.94167&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.98207,35.93995,-83.97867,35.94167&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.98207,35.93995,-83.97867,35.94167&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
   },
   "ben-hur-avenue": {
     "path": "/assets/photos/ben-hur-avenue.webp",
