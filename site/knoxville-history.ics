@@ -930,6 +930,18 @@ URL:https://knoxlore.com/stories/edward-terry-sanford/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-20-2002-j-allen-smith-house@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240220
+RRULE:FREQ=YEARLY
+SUMMARY:2002: The city refused a demolition permit for the J. Allen Smith
+  house while historic zoning was still being considered\, and the club t
+ hat owned it sued.
+DESCRIPTION:https://knoxlore.com/stories/j-allen-smith-house/
+URL:https://knoxlore.com/stories/j-allen-smith-house/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-21-1828-sequoyah-birthplace@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240221
@@ -1028,6 +1040,18 @@ URL:https://knoxlore.com/stories/st-marys-hospital/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-25-1815-friendsville-quakers-antislavery@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240225
+RRULE:FREQ=YEARLY
+SUMMARY:1815: Antislavery residents formed a manumission society at Lost 
+ Creek Meeting House\, by the date historian Oliver P. Temple gave.
+DESCRIPTION:https://knoxlore.com/stories/friendsville-quakers-antislavery
+ /
+URL:https://knoxlore.com/stories/friendsville-quakers-antislavery/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-26-1890-harriman-temperance-town@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240226
@@ -1058,6 +1082,17 @@ SUMMARY:1954: Bob Horton\, who had the idea for UT's All Sing contest\, c
  ame back to hand out the trophies.
 DESCRIPTION:https://knoxlore.com/stories/ut-all-sing/
 URL:https://knoxlore.com/stories/ut-all-sing/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-27-1864-walter-c-harriman@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240227
+RRULE:FREQ=YEARLY
+SUMMARY:1864: Walter C. Harriman and his New Hampshire party reached Knox
+ ville\, 20 days after setting out.
+DESCRIPTION:https://knoxlore.com/stories/walter-c-harriman/
+URL:https://knoxlore.com/stories/walter-c-harriman/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1160,6 +1195,17 @@ URL:https://knoxlore.com/stories/perkins-hall/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:03-07-1869-burrville-clinton@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240307
+RRULE:FREQ=YEARLY
+SUMMARY:1869: White residents of Clinton set a fire that burned the churc
+ h and school for freed people on Freedmen's Hill.
+DESCRIPTION:https://knoxlore.com/stories/burrville-clinton/
+URL:https://knoxlore.com/stories/burrville-clinton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:03-08-1909-lamar-house@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240308
@@ -1179,6 +1225,17 @@ SUMMARY:1968: Conservationist Harvey Broome died at his Knoxville home wh
  ile building a house for a wren.
 DESCRIPTION:https://knoxlore.com/stories/harvey-broome/
 URL:https://knoxlore.com/stories/harvey-broome/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03-09-1913-gem-theatre-vine@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240309
+RRULE:FREQ=YEARLY
+SUMMARY:1913: The Gem Theatre on Vine Avenue held a fundraiser for the Al
+ ice Johnson YMCA\, which Cal Johnson had established.
+DESCRIPTION:https://knoxlore.com/stories/gem-theatre-vine/
+URL:https://knoxlore.com/stories/gem-theatre-vine/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1236,6 +1293,28 @@ URL:https://knoxlore.com/stories/church-street-methodist/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:03-13-1899-lady-in-white@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240313
+RRULE:FREQ=YEARLY
+SUMMARY:1899: Mary Woody\, a widow tied to the Old Gray Cemetery's Lady i
+ n White story\, was found dead at home.
+DESCRIPTION:https://knoxlore.com/stories/lady-in-white/
+URL:https://knoxlore.com/stories/lady-in-white/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03-14-1929-elizabethton-rayon-strikes-1929@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240314
+RRULE:FREQ=YEARLY
+SUMMARY:1929: The Glanzstoff rayon plant at Elizabethton shut as the stri
+ ke spread.
+DESCRIPTION:https://knoxlore.com/stories/elizabethton-rayon-strikes-1929/
+URL:https://knoxlore.com/stories/elizabethton-rayon-strikes-1929/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:03-15-1882-rugby-baseball-1882@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240315
@@ -1288,6 +1367,17 @@ SUMMARY:1899: Tennessee required companies that paid workers in store ord
 DESCRIPTION:https://knoxlore.com/stories/knoxville-iron-company-v-harbiso
  n/
 URL:https://knoxlore.com/stories/knoxville-iron-company-v-harbison/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03-18-1929-elizabethton-rayon-strikes-1929@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240318
+RRULE:FREQ=YEARLY
+SUMMARY:1929: Workers at Elizabethton's Bemberg rayon plant struck in sym
+ pathy\, four days after the Glanzstoff plant shut.
+DESCRIPTION:https://knoxlore.com/stories/elizabethton-rayon-strikes-1929/
+URL:https://knoxlore.com/stories/elizabethton-rayon-strikes-1929/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1388,6 +1478,17 @@ SUMMARY:1886: Nathan Dougherty\, longtime UT engineering dean and a build
  er of its athletics\, was born in Virginia.
 DESCRIPTION:https://knoxlore.com/stories/nathan-dougherty/
 URL:https://knoxlore.com/stories/nathan-dougherty/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03-24-1839-red-clay-cherokee-removal@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240324
+RRULE:FREQ=YEARLY
+SUMMARY:1839: The last detachment of Cherokee on the forced removal west 
+ arrived.
+DESCRIPTION:https://knoxlore.com/stories/red-clay-cherokee-removal/
+URL:https://knoxlore.com/stories/red-clay-cherokee-removal/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1611,6 +1712,18 @@ URL:https://knoxlore.com/stories/mary-costa/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-06-1984-big-john-tate@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240406
+RRULE:FREQ=YEARLY
+SUMMARY:1984: The date set for Knoxville heavyweight Big John Tate's titl
+ e match with Larry Holmes\, called off after Tate hurt his shoulder spar
+ ring.
+DESCRIPTION:https://knoxlore.com/stories/big-john-tate/
+URL:https://knoxlore.com/stories/big-john-tate/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-07-1925-cal-johnson@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240407
@@ -1710,6 +1823,17 @@ URL:https://knoxlore.com/stories/ebb-cade/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-11-1865-madison-drake-knoxville-1864@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240411
+RRULE:FREQ=YEARLY
+SUMMARY:1865: Madison Drake\, who had escaped through Knoxville as a Unio
+ n prisoner\, got his discharge two days after Appomattox.
+DESCRIPTION:https://knoxlore.com/stories/madison-drake-knoxville-1864/
+URL:https://knoxlore.com/stories/madison-drake-knoxville-1864/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:04-12-2015-greek-knoxville@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240412
@@ -1784,6 +1908,39 @@ SUMMARY:2025: The Smokies beat Chattanooga 5-4 in their first game at Cov
  enant Health Park.
 DESCRIPTION:https://knoxlore.com/stories/covenant-health-park/
 URL:https://knoxlore.com/stories/covenant-health-park/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-16-1942-cherokee-dam@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240416
+RRULE:FREQ=YEARLY
+SUMMARY:1942: The first generating unit at Cherokee Dam went into commerc
+ ial service.
+DESCRIPTION:https://knoxlore.com/stories/cherokee-dam/
+URL:https://knoxlore.com/stories/cherokee-dam/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-17-1963-smoky-mountain-railroad@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240417
+RRULE:FREQ=YEARLY
+SUMMARY:1963: Directors and stockholders of the Smoky Mountain Railroad v
+ oted to give up the line.
+DESCRIPTION:https://knoxlore.com/stories/smoky-mountain-railroad/
+URL:https://knoxlore.com/stories/smoky-mountain-railroad/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04-18-1940-fort-loudoun-dam@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240418
+RRULE:FREQ=YEARLY
+SUMMARY:1940: President Franklin Roosevelt signed a bill with the first m
+ illion dollars for Fort Loudoun Dam.
+DESCRIPTION:https://knoxlore.com/stories/fort-loudoun-dam/
+URL:https://knoxlore.com/stories/fort-loudoun-dam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2027,6 +2184,17 @@ URL:https://knoxlore.com/stories/leconte-lodge/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:04-30-1974-pat-summitt@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240430
+RRULE:FREQ=YEARLY
+SUMMARY:1974: UT's Helen B. Watson wrote to Patricia Head\, a senior at U
+ T Martin\, about coaching the women's basketball team.
+DESCRIPTION:https://knoxlore.com/stories/pat-summitt/
+URL:https://knoxlore.com/stories/pat-summitt/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:05-01-1890-william-gibbs-mcadoo@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240501
@@ -2122,6 +2290,17 @@ SUMMARY:1903: Burton Hensley bought 2\,000 acres in Kentucky that include
  d the site of the Hensley Settlement.
 DESCRIPTION:https://knoxlore.com/stories/hensley-settlement/
 URL:https://knoxlore.com/stories/hensley-settlement/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-05-1861-strawberry-plains@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240505
+RRULE:FREQ=YEARLY
+SUMMARY:1861: Shooting broke out at Strawberry Plains between a Union ral
+ ly crowd and Alabama soldiers on a passing train.
+DESCRIPTION:https://knoxlore.com/stories/strawberry-plains/
+URL:https://knoxlore.com/stories/strawberry-plains/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2243,6 +2422,18 @@ SUMMARY:1901: The Wheat community dedicated the church later named the Ge
  orge Jones Memorial Church.
 DESCRIPTION:https://knoxlore.com/stories/george-jones-memorial-church/
 URL:https://knoxlore.com/stories/george-jones-memorial-church/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-13-1848-thomas-blanchard-traveling-carpenter@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240513
+RRULE:FREQ=YEARLY
+SUMMARY:1848: The date on a cornerstone\, taken out in 1952\, that names 
+ Jacob Newman as contractor of the School for the Deaf building.
+DESCRIPTION:https://knoxlore.com/stories/thomas-blanchard-traveling-carpe
+ nter/
+URL:https://knoxlore.com/stories/thomas-blanchard-traveling-carpenter/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2412,6 +2603,28 @@ URL:https://knoxlore.com/stories/newfound-gap/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:05-23-1836-red-clay-cherokee-removal@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240523
+RRULE:FREQ=YEARLY
+SUMMARY:1836: The U.S. Senate ratified the Treaty of New Echota by a sing
+ le vote\, the Tennessee Encyclopedia says.
+DESCRIPTION:https://knoxlore.com/stories/red-clay-cherokee-removal/
+URL:https://knoxlore.com/stories/red-clay-cherokee-removal/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-24-1925-jens-jensen-van-deventer-garden@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240524
+RRULE:FREQ=YEARLY
+SUMMARY:1925: Hugh Van Deventer\, who had hired landscape architect Jens 
+ Jensen to design a garden the year before\, died.
+DESCRIPTION:https://knoxlore.com/stories/jens-jensen-van-deventer-garden/
+URL:https://knoxlore.com/stories/jens-jensen-van-deventer-garden/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:05-25-1891-leonidas-houk@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240525
@@ -2430,6 +2643,39 @@ RRULE:FREQ=YEARLY
 SUMMARY:1913: St. John's Lutheran Church in Knoxville was dedicated.
 DESCRIPTION:https://knoxlore.com/stories/st-johns-lutheran/
 URL:https://knoxlore.com/stories/st-johns-lutheran/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-26-1945-stokely-van-camp@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240526
+RRULE:FREQ=YEARLY
+SUMMARY:1945: Canner William Stokely Sr.\, one of the founders of the fam
+ ily firm\, died at his home in Newport.
+DESCRIPTION:https://knoxlore.com/stories/stokely-van-camp/
+URL:https://knoxlore.com/stories/stokely-van-camp/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-27-1970-nixon-at-neyland-1970@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240527
+RRULE:FREQ=YEARLY
+SUMMARY:1970: It was announced that President Richard Nixon would be at N
+ eyland Stadium the next night.
+DESCRIPTION:https://knoxlore.com/stories/nixon-at-neyland-1970/
+URL:https://knoxlore.com/stories/nixon-at-neyland-1970/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05-28-1970-nixon-at-neyland-1970@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240528
+RRULE:FREQ=YEARLY
+SUMMARY:1970: President Richard Nixon spoke at Billy Graham's crusade in 
+ Neyland Stadium.
+DESCRIPTION:https://knoxlore.com/stories/nixon-at-neyland-1970/
+URL:https://knoxlore.com/stories/nixon-at-neyland-1970/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2783,6 +3029,27 @@ URL:https://knoxlore.com/stories/malfunction-junction/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:06-13-1982-athens-tennessee-wesleyan@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240613
+RRULE:FREQ=YEARLY
+SUMMARY:1982: The McMinn County Living Heritage Museum opened to the publ
+ ic in Athens.
+DESCRIPTION:https://knoxlore.com/stories/athens-tennessee-wesleyan/
+URL:https://knoxlore.com/stories/athens-tennessee-wesleyan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-14-1952-pat-summitt@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240614
+RRULE:FREQ=YEARLY
+SUMMARY:1952: Pat Summitt was born Patricia Sue Head.
+DESCRIPTION:https://knoxlore.com/stories/pat-summitt/
+URL:https://knoxlore.com/stories/pat-summitt/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:06-15-1948-norris@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240615
@@ -2824,6 +3091,17 @@ SUMMARY:1827: The oldest church congregation in Cades Cove began as a bra
  nch of the Wear's Cove church.
 DESCRIPTION:https://knoxlore.com/stories/cades-cove-churches/
 URL:https://knoxlore.com/stories/cades-cove-churches/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-17-1889-john-sevier-dug-up-1889@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240617
+RRULE:FREQ=YEARLY
+SUMMARY:1889: John Sevier's remains were exhumed in Alabama to be brought
+  to Knoxville.
+DESCRIPTION:https://knoxlore.com/stories/john-sevier-dug-up-1889/
+URL:https://knoxlore.com/stories/john-sevier-dug-up-1889/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2902,6 +3180,17 @@ SUMMARY:1925: Clarence Darrow spoke at Knoxville High School while John S
  copes sat in the balcony.
 DESCRIPTION:https://knoxlore.com/stories/scopes/
 URL:https://knoxlore.com/stories/scopes/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06-24-2013-foothills-parkway@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240624
+RRULE:FREQ=YEARLY
+SUMMARY:2013: The ribbon was cut on a new bridge in the long-unfinished s
+ ection of the Foothills Parkway\, and guests walked across.
+DESCRIPTION:https://knoxlore.com/stories/foothills-parkway/
+URL:https://knoxlore.com/stories/foothills-parkway/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3175,6 +3464,17 @@ SUMMARY:1914: The Queen Theatre opened in downtown Knoxville\, boasting o
  f its fresh air.
 DESCRIPTION:https://knoxlore.com/stories/queen-theatre/
 URL:https://knoxlore.com/stories/queen-theatre/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07-07-1937-alcoa-industry@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240707
+RRULE:FREQ=YEARLY
+SUMMARY:1937: A strike at the Alcoa plant broke into gunfire at the gate 
+ on the day the company tried to reopen\, and two men died.
+DESCRIPTION:https://knoxlore.com/stories/alcoa-industry/
+URL:https://knoxlore.com/stories/alcoa-industry/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -3584,6 +3884,17 @@ URL:https://knoxlore.com/stories/boomsday/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:07-29-1937-mcghee-tyson@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240729
+RRULE:FREQ=YEARLY
+SUMMARY:1937: The first flight reached the new McGhee Tyson Airport\, and
+  the Bearden airfield closed.
+DESCRIPTION:https://knoxlore.com/stories/mcghee-tyson/
+URL:https://knoxlore.com/stories/mcghee-tyson/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:07-30-1887-charles-dabney@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240730
@@ -3614,6 +3925,16 @@ SUMMARY:1961: The first Volunteer 500 was run at Bristol International Sp
  eedway.
 DESCRIPTION:https://knoxlore.com/stories/bristol-speedway-1961/
 URL:https://knoxlore.com/stories/bristol-speedway-1961/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:07-31-1940-cherokee-dam@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240731
+RRULE:FREQ=YEARLY
+SUMMARY:1940: Congress authorized Cherokee Dam.
+DESCRIPTION:https://knoxlore.com/stories/cherokee-dam/
+URL:https://knoxlore.com/stories/cherokee-dam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4135,6 +4456,17 @@ URL:https://knoxlore.com/stories/dolly-parton-knoxville/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:08-26-1933-little-greenbrier-school@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240826
+RRULE:FREQ=YEARLY
+SUMMARY:1933: The Tennessee Park Commission bought Little Greenbrier Scho
+ ol for the future national park.
+DESCRIPTION:https://knoxlore.com/stories/little-greenbrier-school/
+URL:https://knoxlore.com/stories/little-greenbrier-school/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:08-27-1772-gideon-blackburn@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240827
@@ -4351,6 +4683,17 @@ SUMMARY:2015: Knoxville held its last Boomsday fireworks show on the Tenn
  essee River.
 DESCRIPTION:https://knoxlore.com/stories/boomsday/
 URL:https://knoxlore.com/stories/boomsday/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-07-1861-julia-marcum@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240907
+RRULE:FREQ=YEARLY
+SUMMARY:1861: Confederate soldiers broke into Hiram Marcum's Scott County
+  farmhouse in the night.
+DESCRIPTION:https://knoxlore.com/stories/julia-marcum/
+URL:https://knoxlore.com/stories/julia-marcum/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4583,6 +4926,17 @@ URL:https://knoxlore.com/stories/shields-watkins-field/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:09-19-1942-robertsville@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240919
+RRULE:FREQ=YEARLY
+SUMMARY:1942: General Leslie Groves approved the East Tennessee site for 
+ the Manhattan Project.
+DESCRIPTION:https://knoxlore.com/stories/robertsville/
+URL:https://knoxlore.com/stories/robertsville/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:09-20-2018-friendship-bell@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240920
@@ -4645,6 +4999,17 @@ RRULE:FREQ=YEARLY
 SUMMARY:1980: Ronald Reagan waved at a man with a sandwich on Gay Street.
 DESCRIPTION:https://knoxlore.com/stories/reagan-gay-street-1980/
 URL:https://knoxlore.com/stories/reagan-gay-street-1980/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09-23-1918-fort-sanders-monuments@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240923
+RRULE:FREQ=YEARLY
+SUMMARY:1918: Veterans of the 79th New York Infantry gathered to see thei
+ r pink marble Fort Sanders monument uncovered.
+DESCRIPTION:https://knoxlore.com/stories/fort-sanders-monuments/
+URL:https://knoxlore.com/stories/fort-sanders-monuments/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4869,6 +5234,17 @@ URL:https://knoxlore.com/stories/evelyn-bryan-johnson/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-02-2023-jfg-coffee@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241002
+RRULE:FREQ=YEARLY
+SUMMARY:2023: The big JFG Coffee sign came down again and went into stora
+ ge.
+DESCRIPTION:https://knoxlore.com/stories/jfg-coffee/
+URL:https://knoxlore.com/stories/jfg-coffee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-03-1791-knoxville-city-flag@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241003
@@ -4931,6 +5307,17 @@ SUMMARY:1958: Explosions wrecked Clinton High School\, two years after it
   was desegregated.
 DESCRIPTION:https://knoxlore.com/stories/clinton-twelve/
 URL:https://knoxlore.com/stories/clinton-twelve/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-06-1780-kings-mountain-overmountain-men@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241006
+RRULE:FREQ=YEARLY
+SUMMARY:1780: Mounted Overmountain Men rode through a night of rain from 
+ the Cowpens toward Kings Mountain.
+DESCRIPTION:https://knoxlore.com/stories/kings-mountain-overmountain-men/
+URL:https://knoxlore.com/stories/kings-mountain-overmountain-men/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5328,6 +5715,16 @@ URL:https://knoxlore.com/stories/stokely-van-camp/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:10-25-1813-morganton@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241025
+RRULE:FREQ=YEARLY
+SUMMARY:1813: The legislature ordered the town of Morganton laid out.
+DESCRIPTION:https://knoxlore.com/stories/morganton/
+URL:https://knoxlore.com/stories/morganton/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:10-26-1928-ut-alma-mater@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241026
@@ -5722,6 +6119,17 @@ SUMMARY:1975: The Ijams bird sanctuary in South Knoxville became the nonp
  rofit Ijams Nature Center.
 DESCRIPTION:https://knoxlore.com/stories/ijams/
 URL:https://knoxlore.com/stories/ijams/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:11-09-1865-john-hendrix@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241109
+RRULE:FREQ=YEARLY
+SUMMARY:1865: John Hendrix\, later remembered as a prophet of Oak Ridge\,
+  was born in Anderson County.
+DESCRIPTION:https://knoxlore.com/stories/john-hendrix/
+URL:https://knoxlore.com/stories/john-hendrix/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6305,6 +6713,17 @@ URL:https://knoxlore.com/stories/tennessee-ernie-ford/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12-08-2025-john-noble-wilford@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241208
+RRULE:FREQ=YEARLY
+SUMMARY:2025: John Noble Wilford\, the Times science writer who grew up i
+ n Knoxville\, died in Charlottesville\, Virginia.
+DESCRIPTION:https://knoxlore.com/stories/john-noble-wilford/
+URL:https://knoxlore.com/stories/john-noble-wilford/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12-09-1911-cross-mountain-mine-disaster@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241209
@@ -6504,6 +6923,17 @@ URL:https://knoxlore.com/stories/jefferson-county-winter-battles/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:12-19-1911-cross-mountain-mine-disaster@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241219
+RRULE:FREQ=YEARLY
+SUMMARY:1911: The search after the Cross Mountain mine explosion ended wi
+ th the count of the dead at 84.
+DESCRIPTION:https://knoxlore.com/stories/cross-mountain-mine-disaster/
+URL:https://knoxlore.com/stories/cross-mountain-mine-disaster/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:12-20-1934-ut-jefferson-hall@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241220
@@ -6614,6 +7044,17 @@ SUMMARY:1862: The Union army disbanded William Clift's Seventh East Tenne
 DESCRIPTION:https://knoxlore.com/stories/william-clift-seventh-east-tenne
  ssee/
 URL:https://knoxlore.com/stories/william-clift-seventh-east-tennessee/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-27-1932-main-street-post-office@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241227
+RRULE:FREQ=YEARLY
+SUMMARY:1932: The cornerstone of the Main Street post office in Knoxville
+  was laid.
+DESCRIPTION:https://knoxlore.com/stories/main-street-post-office/
+URL:https://knoxlore.com/stories/main-street-post-office/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
