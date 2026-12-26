@@ -17,6 +17,8 @@ Settled, ignore the older lines below: walland-bridge closing date (county repla
 - knoxville-freshet (10-13): a History Project column supports the day; a later column that says an 1873 paper announced October 7 was not located.
 - oliver-springs (11-02): a 1936 study says "Sunday night, November 2", but that Sunday was November 1.
 - immmaculate (07-04): Knoxville's first train is July 4, 1855 in some stories and late June in others.
+- Court claims about people whose families may be living, unverified: butcher-bank-collapse (the 1985 guilty pleas, Jake Butcher's 20-year term and the paroles; its sources are blocked or gone).
+- Court claims with no checkable source: kid-curry, william-yardley, afro-american-league-1891, paul-y-anderson, mountain-dew.
 - Dead links: womens-basketball-hof (1996 takeover, quote, land and opening details) and butcher-bank-collapse (the February 8, 1983 sealed order) still rest on a dead page alone.
 - Small disagreements not settled: state-of-franklin (Sevier out on bail, or rescued), jgm-ramsey (which papers were lost), mcclung-survey (eight lots held back, six accounted for), silent-film-knoxville (first movie against first known motion pictures), cal-johnson against old-city (first Black movie theater, 1907 or 1908), Maude or Maud Powell, Keelin or Keelan, the Fleet Prison sentence in attakullakulla-london-1730.
 - first-methodist: Ford's organization is dated July 8, 1866 (Knoxville Focus) and June 1866 (Rule, 1900); the story gives both.
