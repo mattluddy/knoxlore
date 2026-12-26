@@ -1,0 +1,33 @@
+The Graphite Reactor at Oak Ridge was built to make plutonium. It was the pilot plant for the much larger reactors going up in Washington State. But whoever had designed it had also left some channels through its thick concrete shield, about five feet of it, so that people could get at what was inside. Out of those holes came neutrons. A physicist named Ernest Wollan wanted to use them to see where atoms are.
+
+## The idea
+
+Scientists already had a way to map the inside of a crystal. They shone X-rays through it and studied the pattern that scattered out. Neutrons also behave like waves, with a wavelength close to the spacing between atoms, so in theory they could do the same job. Experiments in 1936 had shown as much in a crude way. The trouble was that nobody had a source of neutrons nearly strong enough. A nuclear reactor changed that.
+
+Wollan had studied X-ray scattering under Arthur Compton at the University of Chicago. He had been at the Oak Ridge laboratory since it was formed during the war. The reactor there was then often called the Clinton Pile.
+
+## Turned by hand
+
+When the war ended, Wollan set out to build an instrument for studying full diffraction patterns. He had the base of the instrument he had used for his thesis at Chicago shipped to Oak Ridge. It had not been built to carry a neutron detector wrapped in heavy shielding. The answer was to hang the weight on cables from a swivel bearing in the ceiling.
+
+Everything was worked by hand, and collecting the data was a slow chore for Wollan and a colleague, R. B. Sawyer. Early in 1946 they produced the first neutron patterns from powdered salt, and from ordinary water and heavy water.
+
+That spring a visitor saw them. Clifford Shull, from Pittsburgh, had spent the war at an oil company laboratory in Beacon, New York, studying the catalysts used to make aviation fuel. He had been asked to join the atomic project, but the company would not let him go, and a manpower board sided with the company. In June 1946 he moved to Oak Ridge and joined Wollan.
+
+## Ice balls and Scotch tape
+
+The data came in painfully slowly. A young technician named Milton Marney helped, and so did two scientists from the Oak Ridge Training School, William Davidson and George Morton. Morton soon tired of the hand work and decided to make it turn itself. He rigged up motors, cam wheels and microswitches, with a recorder that printed the counts. It took months. When it was finished the machine could run without stopping.
+
+About half the time had been going into measuring background noise, which was as strong as the signal. The team kept improving the shielding and worked out, element by element, how strongly each one scattered neutrons.
+
+Then they went after hydrogen. X-rays are scattered by electrons, and a hydrogen atom has only one, so it is nearly invisible to them. Its nucleus scatters neutrons well. That mattered because hydrogen is everywhere, in water and in living things.
+
+Ice was a good test. X-rays had shown how the oxygen atoms in ice were arranged, but not where the hydrogen sat, and there were several competing ideas. The team made ice from heavy water by freezing vapor inside a tube, using a chiller cooled with dry ice and acetone that some people called the ice-ball machine. The pattern backed a model proposed by the chemist Linus Pauling.
+
+In 1949 a second instrument went in beside the first, this one designed for neutrons from the start. Shull later called it the first prototype of the neutron spectrometers used today. They also tried catching neutrons on photographic film, with a sheet of indium against it. Their first picture of this kind showed stripes, left by the Scotch tape that held the indium strips together. Shull pointed out that they had made the first neutron radiograph by accident.
+
+## The prize
+
+Neutron scattering grew into a tool used around the world to study everything from superconductors and plastics to the structure of viruses. In 1994, nearly half a century after he arrived in Oak Ridge, Clifford Shull shared the Nobel Prize in Physics with Bertram Brockhouse of Canada. Brockhouse had worked at the Chalk River reactor on how neutrons lose or gain energy when they scatter.
+
+Ernest Wollan had died in 1984. The Nobel is not given to the dead. Shull closed his Nobel lecture with the man who had introduced him to the work. They had worked together for nearly ten years, until Shull left in 1955 for the Massachusetts Institute of Technology. "I regret that he did not live long enough to share in the honors that have come to me," he said.

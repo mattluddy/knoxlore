@@ -554,6 +554,17 @@ URL:https://knoxlore.com/stories/brainerd-mission-mill/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:02-04-1939-tva@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240204
+RRULE:FREQ=YEARLY
+SUMMARY:1939: TVA announced a deal to buy Commonwealth & Southern's Tenne
+ ssee power properties from Wendell Willkie's company.
+DESCRIPTION:https://knoxlore.com/stories/tva/
+URL:https://knoxlore.com/stories/tva/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:02-05-1905-sprankle@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240205
@@ -1104,6 +1115,17 @@ SUMMARY:1974: Five days of streaking at the University of Tennessee began
   on the night of a panty raid.
 DESCRIPTION:https://knoxlore.com/stories/ut-streaking-1974/
 URL:https://knoxlore.com/stories/ut-streaking-1974/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02-29-1792-dragging-canoe@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240229
+RRULE:FREQ=YEARLY
+SUMMARY:1792: One account says the Cherokee war leader Dragging Canoe die
+ d at Running Water on this day\, while two others give March 1.
+DESCRIPTION:https://knoxlore.com/stories/dragging-canoe/
+URL:https://knoxlore.com/stories/dragging-canoe/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -4280,6 +4302,17 @@ URL:https://knoxlore.com/stories/tva/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:08-16-1863-fort-sanders@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20240816
+RRULE:FREQ=YEARLY
+SUMMARY:1863: General Ambrose Burnside left Camp Nelson\, Kentucky\, on t
+ he campaign into East Tennessee that took Knoxville in early September.
+DESCRIPTION:https://knoxlore.com/stories/fort-sanders/
+URL:https://knoxlore.com/stories/fort-sanders/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:08-17-1809-lebanon-in-fork@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240817
@@ -5690,6 +5723,17 @@ SUMMARY:1901: The U.S. Supreme Court ruled against the Knoxville Iron Com
 DESCRIPTION:https://knoxlore.com/stories/knoxville-iron-company-v-harbiso
  n/
 URL:https://knoxlore.com/stories/knoxville-iron-company-v-harbison/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10-22-1933-bulls-gap@knoxlore.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20241022
+RRULE:FREQ=YEARLY
+SUMMARY:1933: Lewis Hine\, working for TVA\, photographed Sarah J. Wilson
+ \, who had lived 91 years on a farm near Bulls Gap.
+DESCRIPTION:https://knoxlore.com/stories/bulls-gap/
+URL:https://knoxlore.com/stories/bulls-gap/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
