@@ -21136,5 +21136,44 @@
     "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Decatur_149706_1942_24000_geo.pdf",
     "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Decatur_149706_1942_24000_geo.pdf",
     "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "kingston-pike-road": {
+    "path": "/assets/photos/kingston-pike-road-photo.webp",
+    "width": 1195,
+    "height": 1500,
+    "bytes": 203820,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown; plate in Rule's Standard History of Knoxville (1900)",
+    "source": "https://archive.org/details/standardhistoryo00rule",
+    "remote": "https://archive.org/download/standardhistoryo00rule/page/leaf79_w1000.jpg",
+    "thumbnail": "https://archive.org/download/standardhistoryo00rule/page/leaf79_w1000.jpg",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "minvilla-fifth-avenue-motel": {
+    "path": "/assets/photos/minvilla-fifth-avenue-motel-photo.webp",
+    "width": 929,
+    "height": 666,
+    "bytes": 36218,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Company (1917), reproduced in the National Register nomination",
+    "source": "https://npgallery.nps.gov/GetAsset/eb3fc751-387e-4908-9ca5-a9b80fd8fcd4",
+    "remote": "https://npgallery.nps.gov/GetAsset/eb3fc751-387e-4908-9ca5-a9b80fd8fcd4",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/eb3fc751-387e-4908-9ca5-a9b80fd8fcd4",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "six-girls-childrens-mission-1890": {
+    "path": "/assets/photos/six-girls-childrens-mission-1890-photo.webp",
+    "width": 602,
+    "height": 336,
+    "bytes": 18872,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Company (1917); Library of Congress, Geography and Map Division, Sanborn Maps Collection",
+    "source": "https://www.loc.gov/item/sanborn08331_004/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0102/full/pct:25/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0102/full/pct:25/0/default.jpg",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
   }
 }

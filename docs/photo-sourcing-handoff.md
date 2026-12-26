@@ -142,3 +142,7 @@ Leads and warnings:
 - `Niota-depot-tn1.jpg` on Commons, for niota-depot.
 - The Smithsonian postcard that turns up for Ida Cox is probably not the singer. Do not use it without better evidence.
 - Commons, Openverse and the Library of Congress all rate-limit; wait and come back.
+- james-brown-arrest-knoxville-1972: Commons is said to hold a February 1973 Hamburg photo by Heinrich Klaffs under CC BY-SA 2.0. The Flickr original shows BY-NC-SA, which is not allowed. Check the license history before using it.
+- anne-davis-smokies: a 1925 photo of the park bill signing appears on a University of Michigan site (refused the request); the park archives may supply it.
+- armistice-day-knoxville's source, *Knox County in the World War* (archive.org), has April 1919 parade photos on pp.436-438.
+- The Christmas 1914-1916, night prowler and Swindoll stories need Chronicling America, which was returning errors.

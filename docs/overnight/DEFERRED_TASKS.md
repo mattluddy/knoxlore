@@ -165,7 +165,7 @@ Story ideas not written: Battle of Blue Springs (1863; the state tourism pages o
 
 Needs Matt:
 - **Publish.** This batch is on `claude/lucid-noether-11ihor`, not on `main`.
-- **`tellico-dam-construction` picture.** It looks colorized and machine-enhanced (smeared vehicles, warped details, a crescent mark in the sky), which would break the no-AI-images rule. It was left in place.
+- **`tellico-dam-construction` picture.** It looked colorized and machine-enhanced. Removed in the second round, below.
 - **Bumpass Cove draft, held** (`held/bumpass-cove-radioactive-inquiry.txt`). It names a real company in an allegation a federal inquiry did not substantiate, and its landfill closing month (July 1979) differs from `embreeville-mines` (December 1979).
 
 Facts to watch:
@@ -183,3 +183,13 @@ Later the same day:
 - **chug-rigsby** picture: matched by name only. It is the entry "Rigsby, Austin E." in *Knox County in the World War*, which does not mention the fire department. Confirm it is the same man.
 - **speedwell-academy, niota-depot, lea-springs-grainger** each rest mainly on one National Register nomination (1994, 1974, 1974), and describe the buildings as of then. Their present condition is not stated. No map pins were added for them.
 - **niota-depot** would be better with a photo. Wikimedia Commons lists `Niota-depot-tn1.jpg` (not viewed; the site was refusing requests). A black-and-white Flickr copy (photo 399398798) was not used because its date and authorship looked doubtful.
+
+## December 26, second round
+
+- **Tellico:** the altered construction photo and its Then & Now slider were removed. The U.S. Fish and Wildlife Service has a clean picture of the finished dam (flickr.com/photos/usfwshq/52390562686), not used because the Tellico story already has one.
+- **blythe-ferry** and **red-clay-cherokee-removal** differ on Hair Conrad's detachment: August 23 (2006 marker amendment) against August 28, and whether Daniel Colston replaced Conrad before or after leaving. The new story says accounts differ. Worth settling.
+- **nances-ferry** reports Blythe's Ferry as three-quarters of a mile across; the nomination says about 0.4 mile. The first is what a witness said at the time; nothing was changed.
+- **hales-bar-dam:** only the public summary of the 2023 engineering paper was readable. It and a 2014 Corps account disagree on whether the old lock was demolished; the story gives both.
+- **ocoee-no-2-flume:** nothing opened shows it is running today, and the story does not say so.
+- **kingston-pike-road** and **six-girls-childrens-mission-1890** rest on William Rule's 1900 history alone. Rule contradicts himself on when Lauritzen left his church; the story says so.
+- **minvilla-fifth-avenue-motel:** the source is from 2010, when the rehabilitation was still under way.
