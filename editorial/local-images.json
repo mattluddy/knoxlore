@@ -15250,16 +15250,17 @@
     ]
   },
   "wampus": {
-    "path": "/assets/photos/wampus.webp",
+    "path": "/assets/photos/wampus-photo.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 113880,
-    "license": "Illustration",
+    "height": 854,
+    "bytes": 277800,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-wampus",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a40d5e4b00f54eb3ee012",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Fountain%20City_149842_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Fountain%20City_149842_1935_24000_geo.pdf",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "uktena-ulunsuti": {
     "path": "/assets/photos/uktena-ulunsuti.webp",
@@ -15275,16 +15276,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "murderers-hollow-kingston-road": {
-    "path": "/assets/photos/murderers-hollow-kingston-road.webp",
-    "width": 1280,
-    "height": 705,
-    "bytes": 103836,
-    "license": "Illustration",
+    "path": "/assets/photos/murderers-hollow-kingston-road-photo.webp",
+    "width": 1239,
+    "height": 826,
+    "bytes": 96816,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-murderers-hollow-kingston-road",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a3f82e4b00f54eb3ebace",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Bearden_143698_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Bearden_143698_1935_24000_geo.pdf",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "red-dots-gay-street": {
     "path": "/assets/photos/red-dots-gay-street.webp",
@@ -19091,16 +19093,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "potters-field-coffins-1903": {
-    "path": "/assets/photos/potters-field-coffins-1903.webp",
+    "path": "/assets/photos/potters-field-coffins-1903-photo.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 78398,
-    "license": "Illustration",
+    "height": 854,
+    "bytes": 118338,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-potters-field-coffins-1903",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "USDA National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.90309,35.97406,-83.89874,35.97641&bboxSR=4326&imageSR=3857&size=1600,1067&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.90309,35.97406,-83.89874,35.97641&bboxSR=4326&imageSR=3857&size=1600,1067&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.90309,35.97406,-83.89874,35.97641&bboxSR=4326&imageSR=3857&size=1600,1067&format=jpg&f=image",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "exhilarating-gas-1823": {
     "path": "/assets/photos/exhilarating-gas-1823.webp",
@@ -19968,16 +19971,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "proffitts": {
-    "path": "/assets/photos/proffitts.webp",
+    "path": "/assets/photos/proffitts-photo.webp",
     "width": 1280,
-    "height": 705,
-    "bytes": 57738,
-    "license": "Illustration",
+    "height": 883,
+    "bytes": 214412,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore, 2026",
-    "source": "/sources/#photo-proffitts",
-    "modifications": "New drawing made for KnoxLore; not a historical image.",
-    "illustration": true
+    "artist": "Chilhowean yearbook (Maryville College junior class), 1927",
+    "source": "https://archive.org/details/chilhowean192721mary",
+    "remote": "https://archive.org/download/chilhowean192721mary/page/n201_w2400.jpg",
+    "thumbnail": "https://archive.org/download/chilhowean192721mary/page/n201_w2400.jpg",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "george-koval": {
     "path": "/assets/photos/elza.webp",
