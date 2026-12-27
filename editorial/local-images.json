@@ -21802,5 +21802,181 @@
       }
     ],
     "reuse_of": "etowah-railroad-town"
+  },
+  "sixteen-tunnel-morgan-county": {
+    "path": "/assets/photos/sixteen-tunnel-morgan-county.webp",
+    "width": 1280,
+    "height": 754,
+    "bytes": 254892,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36084_c6",
+    "remote": "https://archive.org/download/usgs_drg_tn_36084_c6/o36084c6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36084_c6/o36084c6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sixteen-tunnel-morgan-county-640.webp",
+        "width": 640,
+        "height": 377,
+        "bytes": 74452,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "embree-house-limestone-station": {
+    "path": "/assets/photos/embree-house-limestone-station.webp",
+    "width": 1280,
+    "height": 761,
+    "bytes": 225710,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_b5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_b5/o36082b5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_b5/o36082b5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/embree-house-limestone-station-640.webp",
+        "width": 640,
+        "height": 380,
+        "bytes": 74218,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ocoee-no-1-parksville-dam": {
+    "path": "/assets/photos/ocoee-no-1-parksville-dam.webp",
+    "width": 1280,
+    "height": 968,
+    "bytes": 398022,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_a6",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_a6/o35084a6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_a6/o35084a6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ocoee-no-1-parksville-dam-640.webp",
+        "width": 640,
+        "height": 484,
+        "bytes": 100050,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "reliance-hiwassee-river": {
+    "path": "/assets/photos/reliance-hiwassee-river.webp",
+    "width": 1280,
+    "height": 1212,
+    "bytes": 539288,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_b4",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_b4/o35084b4.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_b4/o35084b4.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/reliance-hiwassee-river-640.webp",
+        "width": 640,
+        "height": 606,
+        "bytes": 139540,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "earnest-farms-nolichucky": {
+    "path": "/assets/photos/v10-photo-054.webp",
+    "width": 960,
+    "height": 546,
+    "bytes": 167598,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Henry-earnest-house-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Henry-earnest-house-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Henry-earnest-house-tn1.jpg/960px-Henry-earnest-house-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "v10-photo-054"
+  },
+  "craigmiles-hall-and-house-cleveland": {
+    "path": "/assets/photos/cleveland-city-beautiful-club.webp",
+    "width": 779,
+    "height": 919,
+    "bytes": 133074,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Andrew Jameson",
+    "source": "https://commons.wikimedia.org/wiki/File:Craigmiles_Hall_Cleveland_TN.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Craigmiles_Hall_Cleveland_TN.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Craigmiles_Hall_Cleveland_TN.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "cleveland-city-beautiful-club"
+  },
+  "trinity-methodist-athens": {
+    "path": "/assets/photos/athens-tennessee-wesleyan.webp",
+    "width": 960,
+    "height": 638,
+    "bytes": 196100,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Nyttend",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_College,_Tennessee_Wesleyan_College.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Old_College%2C_Tennessee_Wesleyan_College.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Old_College%2C_Tennessee_Wesleyan_College.jpg/960px-Old_College%2C_Tennessee_Wesleyan_College.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/athens-tennessee-wesleyan-640.webp",
+        "width": 640,
+        "height": 425,
+        "bytes": 79534,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "athens-tennessee-wesleyan"
+  },
+  "bethel-methodist-church-morristown": {
+    "path": "/assets/photos/morristown-college.webp",
+    "width": 960,
+    "height": 585,
+    "bytes": 120162,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Bravidos",
+    "source": "https://commons.wikimedia.org/wiki/File:Remnants_of_Morristown_College.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/94/Remnants_of_Morristown_College.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Remnants_of_Morristown_College.jpg/960px-Remnants_of_Morristown_College.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/morristown-college-640.webp",
+        "width": 640,
+        "height": 390,
+        "bytes": 45646,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "morristown-college"
+  },
+  "jellico-commercial-historic-district": {
+    "path": "/assets/photos/jellico-dynamite-explosion-1906.webp",
+    "width": 1342,
+    "height": 1600,
+    "bytes": 329406,
+    "license": "Public domain",
+    "license_url": "https://www.loc.gov/collections/chronicling-america/about-this-collection/rights-and-access/",
+    "artist": "Topeka State Journal",
+    "source": "https://www.loc.gov/resource/sn82016014/1906-09-21/ed-1/?sp=1",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_forbes_ver01:data:sn82016014:00295870941:1906092101:0820/full/1600,/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_forbes_ver01:data:sn82016014:00295870941:1906092101:0820/full/1600,/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "jellico-dynamite-explosion-1906"
   }
 }

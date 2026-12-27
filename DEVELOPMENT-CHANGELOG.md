@@ -2,6 +2,20 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-27 (part 35): 24 new stories, 28 live stories finished (not published)
+
+Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run that Matt ended early.
+
+- 24 new stories (now 1,201), each 850 words or more, on historic places around East Tennessee. 22 have two or more opened sources; card-auto-company-cleveland and cocke-county-memorial-building have one. Three have a picture (two federal maps and a photo already on the site). No map pins yet.
+- 28 live stories finished. 20 were brought past 850 words with sourced additions, 6 got a second source (will-lenoir, tlanuwa-hawk-cliff-citico, hattie-love, john-eck-letters-fort-summit-1864, alfred-anderson, knoxville-mardi-gras), and craigmiles-hall-and-house-cleveland and embree-house-limestone-station got a picture.
+- Four part 34 stories got a picture and are finished: sixteen-tunnel-morgan-county, bethel-methodist-church-morristown, trinity-methodist-athens, jellico-commercial-historic-district.
+- 987 stories now count as finished (qa/finish_line.py).
+- Each writer checked its own text against its sources and one more reader read the new stories and every live addition. There was no independent line-by-line fact check.
+- Weak or narrow second sources: rocky-springs-presbyterian-church (cabin-rental blog), tlanuwa-hawk-cliff-citico (a 1916 reprint of Mooney), kay-ice-cream (food blog), ocoee-no-1-parksville-dam (TVA's page), tilson-farm-flag-pond, will-lenoir, hattie-love, john-eck-letters-fort-summit-1864 and alfred-anderson (background only).
+- To check in older text, not changed: christenberry-house says about 1913, a city report says 1920s; swans-bakery credits WBIR, e-WV credits WDIB; wbir-tower gives November 1 for the North Dakota tower, a search summary said August 1963; cherokee-national-forest and the first CCC camp.
+- To check in new text: the 3,000 Fords in card-auto-company-cleveland, where the story says the nomination's figure is probably a running total.
+- Checks run: build, both validators, SEO audit, inventory, form tests, and a load of six pages at phone or tablet width.
+
 ## 2026-12-27 (part 34): 28 new stories, 7 live stories finished (published Dec 27)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run.
