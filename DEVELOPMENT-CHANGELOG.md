@@ -2,6 +2,16 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-27 (part 36): ten-minute push on finished stories (not published)
+
+Written on `claude/lucid-dijkstra-603z3l`. No new stories. Aim: move the finished count.
+
+- 76 short live stories brought past 850 words from opened sources. A good part of the added text is background (the person, street, custom or event around the story), not new facts about the subject itself.
+- 68 stories got a real picture: 62 are crops of federal topographic maps placed from each National Register form's own coordinates or from the town, and 6 reuse a picture already on the site. The map sheets' years were not read, so captions say "20th-century". Maps show the area, not the building. Private homes, farms and graves were left without a map.
+- Second sources added where an opened page backs a fact in the story. Seven found links were judged too weak and not counted, with three more from batch two: christmas-1915, knoxville-christmas-1904, christmas-1921, usual-horrors-christmas-1899, thomas-addition-sevierville, washington-college-two-centuries, rhea-mims-hotel, central-methodist-third-avenue, idonia-nelson-diary-1898, gay-street-three-in-the-morning-1901.
+- Every addition was read once as a diff. No independent line-by-line fact check.
+- To check (sources disagree with existing text, nothing changed): johnson-city-tillinghast-golf (first nine 1919 or 1921; later holes 1940s or 1942), abston-garage-oliver-springs (1915 or 1922), johnson-city-tree-streets (whether Robert Young's cabin still stands at Winged Deer Park), pryor-brown-garage (stable fire 1913 or 1916), paper-box (when Park Avenue got its name), pattie-boyd (Bert Vincent's column began in 1933), chilhowee (fair closed 1918 or 1919), watts-bar-dam (lock and bridge dates), headless-sevier-statue (1889 or 1897), holbrook-college-ghost-1902 (college name in 1902), kings-alley (renewal dates), toreador-ely-bull-ride (when Jenkins became nationally known), morgan-county-courthouse-wartburg (1904 or 1905).
+
 ## 2026-12-27 (part 35): 24 new stories, 28 live stories finished (not published)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run that Matt ended early.

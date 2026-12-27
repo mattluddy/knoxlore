@@ -21978,5 +21978,1480 @@
     "thumbnail": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_forbes_ver01:data:sn82016014:00295870941:1906092101:0820/full/1600,/0/default.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added.",
     "reuse_of": "jellico-dynamite-explosion-1906"
+  },
+  "old-claiborne-county-jail": {
+    "path": "/assets/photos/old-claiborne-county-jail.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 210158,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36083_d5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36083_d5/o36083d5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_d5/o36083d5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/old-claiborne-county-jail-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 86996,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "camp-nakanawa-wigwam": {
+    "path": "/assets/photos/camp-nakanawa-wigwam.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 137020,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36085_a2",
+    "remote": "https://archive.org/download/usgs_drg_tn_36085_a2/o36085a2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36085_a2/o36085a2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/camp-nakanawa-wigwam-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 55510,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "kimsey-junior-college": {
+    "path": "/assets/photos/kimsey-junior-college.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 187432,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_a4",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_a4/o35084a4.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_a4/o35084a4.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/kimsey-junior-college-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 82904,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "nance-building-rutledge": {
+    "path": "/assets/photos/nance-building-rutledge.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 224890,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36083_c5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36083_c5/o36083c5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_c5/o36083c5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/nance-building-rutledge-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 89782,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "headricks-chapel-wears-valley": {
+    "path": "/assets/photos/headricks-chapel-wears-valley.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 217926,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_f6",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_f6/o35083f6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_f6/o35083f6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/headricks-chapel-wears-valley-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 87174,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bristol-stone-castle-stadium": {
+    "path": "/assets/photos/bristol-stone-castle-stadium.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 397024,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_e2",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_e2/o36082e2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e2/o36082e2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bristol-stone-castle-stadium-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 117938,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "hamilton-lay-store": {
+    "path": "/assets/photos/hamilton-lay-store.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 215124,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36083_c6",
+    "remote": "https://archive.org/download/usgs_drg_tn_36083_c6/o36083c6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_c6/o36083c6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/hamilton-lay-store-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 84526,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "south-market-historic-district": {
+    "path": "/assets/photos/south-market-historic-district.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 344296,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/south-market-historic-district-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 117394,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "seven-islands-methodist-church": {
+    "path": "/assets/photos/seven-islands-methodist-church.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 223032,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h6",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h6/o35083h6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h6/o35083h6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/seven-islands-methodist-church-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 82534,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "vose-school-alcoa": {
+    "path": "/assets/photos/vose-school-alcoa.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 224114,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_g8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_g8/o35083g8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_g8/o35083g8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/vose-school-alcoa-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 81990,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "crossville-highway-patrol-building": {
+    "path": "/assets/photos/crossville-highway-patrol-building.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 216778,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_h1",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_h1/o35085h1.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_h1/o35085h1.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/crossville-highway-patrol-building-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 87648,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "exchange-place-kingsport": {
+    "path": "/assets/photos/exchange-place-kingsport.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 275668,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_e4",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_e4/o36082e4.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e4/o36082e4.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/exchange-place-kingsport-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 105834,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "hardwick-woolen-mills": {
+    "path": "/assets/photos/hardwick-woolen-mills.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 253862,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_b8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_b8/o35084b8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_b8/o35084b8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/hardwick-woolen-mills-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 97484,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "cleveland-southern-railway-depot": {
+    "path": "/assets/photos/cleveland-southern-railway-depot.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 344990,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_b7",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_b7/o35084b7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_b7/o35084b7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/cleveland-southern-railway-depot-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 105992,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "rocky-springs-presbyterian-church": {
+    "path": "/assets/photos/rocky-springs-presbyterian-church.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 142732,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h6",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h6/o35083h6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h6/o35083h6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/rocky-springs-presbyterian-church-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 60572,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "palace-theater-crossville": {
+    "path": "/assets/photos/palace-theater-crossville.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 218216,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_h1",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_h1/o35085h1.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_h1/o35085h1.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/palace-theater-crossville-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 88226,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ross-marble-quarry": {
+    "path": "/assets/photos/ross-marble-quarry.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 238184,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h7",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h7/o35083h7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h7/o35083h7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ross-marble-quarry-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 92378,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "english-mountain-fire-tower": {
+    "path": "/assets/photos/english-mountain-fire-tower.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 261416,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h3/o35083h3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h3/o35083h3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/english-mountain-fire-tower-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 97960,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "indiana-avenue-maryville": {
+    "path": "/assets/photos/indiana-avenue-maryville.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 325444,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_g8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_g8/o35083g8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_g8/o35083g8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/indiana-avenue-maryville-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 105396,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "adair-gardens": {
+    "path": "/assets/photos/adair-gardens.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 349164,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36083_a8",
+    "remote": "https://archive.org/download/usgs_drg_tn_36083_a8/o36083a8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_a8/o36083a8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/adair-gardens-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 110990,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "george-washington-school-kingsport": {
+    "path": "/assets/photos/george-washington-school-kingsport.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 377396,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_e5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/george-washington-school-kingsport-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 113812,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lenoir-city-war-memorial-building": {
+    "path": "/assets/photos/lenoir-city-war-memorial-building.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 320268,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_g3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_g3/o35084g3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_g3/o35084g3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lenoir-city-war-memorial-building-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 111594,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "oak-grove-school-sharps-chapel": {
+    "path": "/assets/photos/oak-grove-school-sharps-chapel.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 192996,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36083_c7",
+    "remote": "https://archive.org/download/usgs_drg_tn_36083_c7/o36083c7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_c7/o36083c7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/oak-grove-school-sharps-chapel-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 78904,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "riverdale-historic-district": {
+    "path": "/assets/photos/riverdale-historic-district.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 222080,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h7",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h7/o35083h7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h7/o35083h7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/riverdale-historic-district-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 85950,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "copperhill-cemetery-and-town": {
+    "path": "/assets/photos/copperhill-cemetery-and-town.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 166832,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_34084_h3",
+    "remote": "https://archive.org/download/usgs_drg_tn_34084_h3/o34084h3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_34084_h3/o34084h3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/copperhill-cemetery-and-town-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 69264,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sevierville-post-office-1940": {
+    "path": "/assets/photos/sevierville-post-office-1940.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 192402,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_g5",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_g5/o35083g5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_g5/o35083g5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sevierville-post-office-1940-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 78216,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tanner-store-wartburg": {
+    "path": "/assets/photos/tanner-store-wartburg.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 254352,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36084_a5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36084_a5/o36084a5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36084_a5/o36084a5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tanner-store-wartburg-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 97500,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "first-methodist-church-gatlinburg": {
+    "path": "/assets/photos/first-methodist-church-gatlinburg.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 282208,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_f5",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_f5/o35083f5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_f5/o35083f5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/first-methodist-church-gatlinburg-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 110856,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "rose-school-morristown": {
+    "path": "/assets/photos/rose-school-morristown.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 386742,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36083_b3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36083_b3/o36083b3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_b3/o36083b3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/rose-school-morristown-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 118846,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "johnson-city-clinchfield-depot": {
+    "path": "/assets/photos/johnson-city-clinchfield-depot.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 376528,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_c3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_c3/o36082c3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_c3/o36082c3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/johnson-city-clinchfield-depot-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 112734,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "cowan-mcclung-building": {
+    "path": "/assets/photos/cowan-mcclung-building.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 346986,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/cowan-mcclung-building-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 116868,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "leftwich-thankful-st-paul": {
+    "path": "/assets/photos/leftwich-thankful-st-paul.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 376974,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_c3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_c3/o36082c3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_c3/o36082c3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/leftwich-thankful-st-paul-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 113418,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "southeastern-glass-building": {
+    "path": "/assets/photos/southeastern-glass-building.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 356490,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/southeastern-glass-building-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 118758,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ut-arboretum-oak-ridge": {
+    "path": "/assets/photos/ut-arboretum-oak-ridge.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 241678,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36084_a2",
+    "remote": "https://archive.org/download/usgs_drg_tn_36084_a2/o36084a2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36084_a2/o36084a2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-arboretum-oak-ridge-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 93590,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "forest-hills-boulevard": {
+    "path": "/assets/photos/forest-hills-boulevard.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 351916,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/forest-hills-boulevard-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 110166,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "asbury-methodist-church": {
+    "path": "/assets/photos/asbury-methodist-church.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 205244,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h7",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h7/o35083h7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h7/o35083h7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/asbury-methodist-church-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 82036,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "rockwood-highway-patrol-station": {
+    "path": "/assets/photos/rockwood-highway-patrol-station.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 262114,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_g6",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_g6/o35084g6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_g6/o35084g6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/rockwood-highway-patrol-station-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 107226,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "holston-hills-golf": {
+    "path": "/assets/photos/holston-hills-golf.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 266016,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h7",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h7/o35083h7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h7/o35083h7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/holston-hills-golf-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 94382,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "claiborne-county-courthouse-tazewell": {
+    "path": "/assets/photos/claiborne-county-courthouse-tazewell.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 210856,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36083_d5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36083_d5/o36083d5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_d5/o36083d5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/claiborne-county-courthouse-tazewell-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 86914,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "green-mcadoo-school": {
+    "path": "/assets/photos/green-mcadoo-school.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 287426,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36084_a2",
+    "remote": "https://archive.org/download/usgs_drg_tn_36084_a2/o36084a2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36084_a2/o36084a2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/green-mcadoo-school-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 104336,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "general-building": {
+    "path": "/assets/photos/general-building.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 342694,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/general-building-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 116864,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tazewell-methodist-stone-church": {
+    "path": "/assets/photos/tazewell-methodist-stone-church.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 210856,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36083_d5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36083_d5/o36083d5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_d5/o36083d5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tazewell-methodist-stone-church-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 86914,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "piney-flats": {
+    "path": "/assets/photos/piney-flats.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 197722,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_d3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_d3/o36082d3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_d3/o36082d3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/piney-flats-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 81014,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "abston-garage-oliver-springs": {
+    "path": "/assets/photos/abston-garage-oliver-springs.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 336440,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36084_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36084_a3/o36084a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36084_a3/o36084a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/abston-garage-oliver-springs-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 122040,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "scott-county-courthouses-huntsville": {
+    "path": "/assets/photos/scott-county-courthouses-huntsville.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 265322,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36084_d4",
+    "remote": "https://archive.org/download/usgs_drg_tn_36084_d4/o36084d4.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36084_d4/o36084d4.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/scott-county-courthouses-huntsville-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 101280,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "molyneux-chevrolet-rockwood-fire-hall": {
+    "path": "/assets/photos/molyneux-chevrolet-rockwood-fire-hall.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 271968,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_g6",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_g6/o35084g6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_g6/o35084g6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/molyneux-chevrolet-rockwood-fire-hall-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 110020,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "monroe-county-courthouse": {
+    "path": "/assets/photos/monroe-county-courthouse.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 194372,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_e3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_e3/o35084e3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_e3/o35084e3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/monroe-county-courthouse-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 83664,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "gibbs-drive-fountain-city": {
+    "path": "/assets/photos/gibbs-drive-fountain-city.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 400924,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36083_a8",
+    "remote": "https://archive.org/download/usgs_drg_tn_36083_a8/o36083a8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_a8/o36083a8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/gibbs-drive-fountain-city-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 114416,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "central-methodist-third-avenue": {
+    "path": "/assets/photos/central-methodist-third-avenue.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 343228,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/central-methodist-third-avenue-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 113490,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "cocke-county-courthouse": {
+    "path": "/assets/photos/cocke-county-courthouse.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 285306,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h2",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h2/o35083h2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h2/o35083h2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/cocke-county-courthouse-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 99506,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "thomas-addition-sevierville": {
+    "path": "/assets/photos/thomas-addition-sevierville.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 192402,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_g5",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_g5/o35083g5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_g5/o35083g5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/thomas-addition-sevierville-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 78216,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "morgan-county-courthouse-wartburg": {
+    "path": "/assets/photos/morgan-county-courthouse-wartburg.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 248560,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36084_a5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36084_a5/o36084a5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36084_a5/o36084a5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/morgan-county-courthouse-wartburg-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 95292,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "rhea-mims-hotel": {
+    "path": "/assets/photos/rhea-mims-hotel.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 285306,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h2",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h2/o35083h2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h2/o35083h2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/rhea-mims-hotel-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 99506,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "rockwood-kingston-avenue": {
+    "path": "/assets/photos/rockwood-kingston-avenue.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 269986,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_g6",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_g6/o35084g6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_g6/o35084g6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/rockwood-kingston-avenue-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 109568,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "johnson-city-tree-streets": {
+    "path": "/assets/photos/johnson-city-tree-streets.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 331974,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_c3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_c3/o36082c3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_c3/o36082c3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/johnson-city-tree-streets-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 105902,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "cocke-county-memorial-building": {
+    "path": "/assets/photos/cocke-county-memorial-building.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 285306,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h2",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h2/o35083h2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h2/o35083h2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/cocke-county-memorial-building-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 99506,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "washington-college-two-centuries": {
+    "path": "/assets/photos/washington-college-two-centuries.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 198004,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_b5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_b5/o36082b5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_b5/o36082b5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/washington-college-two-centuries-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 83076,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "card-auto-company-cleveland": {
+    "path": "/assets/photos/card-auto-company-cleveland.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 344830,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_b7",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_b7/o35084b7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_b7/o35084b7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/card-auto-company-cleveland-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 106814,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "louisville-river-port": {
+    "path": "/assets/photos/louisville-river-port.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 300298,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_g1",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_g1/o35084g1.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_g1/o35084g1.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/louisville-river-port-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 103802,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "abrams-creek-smoky-madtom": {
+    "path": "/assets/photos/abrams-creek-smoky-madtom.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 206302,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_e8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_e8/o35083e8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_e8/o35083e8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/abrams-creek-smoky-madtom-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 81578,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bentons-country-hams": {
+    "path": "/assets/photos/bentons-country-hams.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 183100,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_e3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_e3/o35084e3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_e3/o35084e3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bentons-country-hams-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 78588,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "elda-anderson": {
+    "path": "/assets/photos/x-10-graphite-reactor.webp",
+    "width": 960,
+    "height": 1011,
+    "bytes": 183876,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Ed Westcott / US Army / Manhattan Engineer District",
+    "source": "https://commons.wikimedia.org/wiki/File:X10_Reactor_Face.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/16/X10_Reactor_Face.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/X10_Reactor_Face.jpg/960px-X10_Reactor_Face.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "x-10-graphite-reactor"
+  },
+  "evil-dead-morristown": {
+    "path": "/assets/photos/morristown.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 184176,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AppalachianCentrist",
+    "source": "https://commons.wikimedia.org/wiki/File:MorristownMainSt.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c0/MorristownMainSt.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/MorristownMainSt.jpg/960px-MorristownMainSt.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/morristown-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 76016,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "morristown"
+  },
+  "johnson-city-sessions": {
+    "path": "/assets/photos/little-chicago-johnson-city-photo.webp",
+    "width": 1232,
+    "height": 800,
+    "bytes": 217436,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Tichnor Brothers / Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz71j",
+    "remote": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz71j",
+    "thumbnail": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cz71j",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "little-chicago-johnson-city"
+  },
+  "george-scarbrough-poet": {
+    "path": "/assets/photos/knoxville-southern-hiwassee-loop.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 118252,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Jamie Hargis",
+    "source": "https://commons.wikimedia.org/wiki/File:Knoxville_Southern_Railroad_Historic_District_1_Polk_County_Tennessee.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/69/Knoxville_Southern_Railroad_Historic_District_1_Polk_County_Tennessee.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Knoxville_Southern_Railroad_Historic_District_1_Polk_County_Tennessee.jpg/960px-Knoxville_Southern_Railroad_Historic_District_1_Polk_County_Tennessee.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-southern-hiwassee-loop-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 48790,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "knoxville-southern-hiwassee-loop"
+  },
+  "wheatlands-boyds-creek": {
+    "path": "/assets/photos/rocky-springs-presbyterian-church.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 142732,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h6",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h6/o35083h6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h6/o35083h6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/rocky-springs-presbyterian-church-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 60572,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "rocky-springs-presbyterian-church"
+  },
+  "contractors-supply-building": {
+    "path": "/assets/photos/contractors-supply-building.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 351060,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/contractors-supply-building-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 114094,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "james-herman-robinson": {
+    "path": "/assets/photos/urb-renewal.webp",
+    "width": 1280,
+    "height": 1189,
+    "bytes": 243826,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Company, 1917",
+    "source": "https://www.loc.gov/item/sanborn08331_004/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0023/400,200,5600,5200/pct:45/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0023/400,200,5600,5200/pct:45/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "reuse_of": "urb-renewal"
   }
 }

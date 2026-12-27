@@ -14,6 +14,8 @@ Everything was worked by hand, and collecting the data was a slow chore for Woll
 
 That spring a visitor saw them. Clifford Shull, from Pittsburgh, had spent the war at an oil company laboratory in Beacon, New York, studying the catalysts used to make aviation fuel. He had been asked to join the atomic project, but the company would not let him go, and a manpower board sided with the company. In June 1946 he moved to Oak Ridge and joined Wollan.
 
+Shull had come close to this work before. He studied at Carnegie Tech and then at New York University, where he helped build machines for accelerating particles and took his doctorate in June 1941. Other physicists in the same department were already testing how neutrons scattered from certain materials, using a modest beam from a small source. A decade later he found himself working on the same problem. When he moved to Tennessee, his wife, Martha, and their one-and-a-half-year-old son came with him.
+
 ## Ice balls and Scotch tape
 
 The data came in painfully slowly. A young technician named Milton Marney helped, and so did two scientists from the Oak Ridge Training School, William Davidson and George Morton. Morton soon tired of the hand work and decided to make it turn itself. He rigged up motors, cam wheels and microswitches, with a recorder that printed the counts. It took months. When it was finished the machine could run without stopping.
