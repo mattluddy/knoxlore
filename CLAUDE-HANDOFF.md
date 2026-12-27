@@ -43,7 +43,7 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 - The Liane Russell photo's rights are not fully certain (changelog part 28); Matt chose to publish it.
 - The Bumpass Cove draft is deliberately unpublished, in `docs/overnight/held`.
 - Outside the repo: a Cloudflare redirect rule sends www.knoxlore.com to knoxlore.com.
-- Matt's to-do list and progress bars are on the Notion page "Updates and fixes" under the KnoxLore project. The bars read the first number on each line.
+- Matt's to-do list and progress bars are on the Notion page "Updates and fixes" under the KnoxLore project. The bars read the first number on each line. Recount after a build with `python3 qa/tracker_counts.py` and paste the lines into Notion. The chart is Matt's private artifact, https://claude.ai/artifact/P8HJUxxuERTmcsVh3pVq2k; it reads Notion each time it opens, and another hand redesigned it, so do not overwrite its page.
 - Good next steps: find pictures for the stories that have none, replace drawings (search `Illustration · KnoxLore` in `editorial/images.json`), then more stories toward 1,500.
 - Picture files that no page used were removed on December 26. The old share cards in `site/assets/cards/` that no page points to were kept.
 
