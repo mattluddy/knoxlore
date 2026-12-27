@@ -2,7 +2,7 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-27 (part 34): 28 new stories, 7 live stories finished (not published)
+## 2026-12-27 (part 34): 28 new stories, 7 live stories finished (published Dec 27)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run.
 
@@ -14,7 +14,7 @@ Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run.
 - To check: whether Kingsport schools finished integrating in 1965 (nomination, attributed) or 1966 (search results only); whether Fort Patrick Henry's $951 an acre covers every tract; the Abston and Tanner listing dates, taken from search results.
 - Checks run: build, both validators, SEO audit, inventory, form tests, and a load of six pages at phone or tablet width.
 
-## 2026-12-27 (part 33): 20 new stories, 10 live stories improved (not published)
+## 2026-12-27 (part 33): 20 new stories, 10 live stories improved (published Dec 27)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed 10-minute run.
 
