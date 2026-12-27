@@ -2,6 +2,13 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-27 (part 32): toward 1,500 fleshed-out stories (on `claude/blissful-archimedes-5mttcw`, not on main)
+
+- 42 new stories (now 1,129), each 850 words or more. No pictures yet. Many rest on a single National Register nomination form.
+- 80 existing stories brought to 850 words or more with sourced additions. 1,020 stories now meet that length.
+- A second helper checked the new text, not exhaustively and often against the writer's saved copy of the source.
+- Checks run: build, both validators, SEO audit, inventory, form tests, phone-width load of the new pages.
+
 ## 2026-12-27 (part 31): decisions, four county photos, Lost Sea pin (published Dec 26)
 
 - Four county stories now lead with a photo already used on the site instead of an old map (Huntsville, Wartburg, Allardt, Erwin). Four unused map files removed.

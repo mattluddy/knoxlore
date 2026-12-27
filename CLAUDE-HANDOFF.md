@@ -37,6 +37,7 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 ## Status, December 26, 2026
 - On `main`: 1,086 stories; 17 pictures are drawings marked "Illustration". This holds everything through changelog part 28.
 - Matt asked for parts 25 to 28 to go live. That was for those batches only. Ask again before the next one.
+- On `claude/blissful-archimedes-5mttcw`, not yet on `main`: part 32 (1,129 stories). Ask Matt before merging.
 - Matt's goal (Dec 26): 1,500 fleshed-out stories (850 words or more), with the whole project kept under 10,000 tracked files (`git ls-files | wc -l`; 5,915 when set). No padding to reach the length.
 - Parts 29 to 31 (1,087 stories) were published to `main` on Matt's go-ahead (Dec 26). Matt wants publishes kept to a minimum; ask before the next one.
 - 18 of the newest stories have no picture yet. The Liane Russell photo's rights are not fully certain (changelog part 28); Matt chose to publish it. Stories still under 850 words: `docs/overnight/SHORT_STORIES.md`.
