@@ -253,3 +253,15 @@ Open facts:
 - taft-knoxville-1911: the November 11 visit falls after the exposition dates the library gives (September 11 to October 1). The article says so; no primary account was reached.
 
 Sites that refused automated requests on December 26, not necessarily dead links: knoxvillehistoryproject.org, upi.com, wbir.com, kgis.org, justia.com, tennesseeencyclopedia.net, knoxvilletn.gov, tn.gov, loc.gov, hmdb.org.
+
+## December 27: job round (supersedes the older lines above about these)
+
+- **Dead links:** the claims in womens-basketball-hof, john-hendrix, clover-hill-mill and carson-brewer that had no live source were re-sourced, reworded or removed, and the last 404 links on vendome, blue-circle-hamburgers and gallows-reanimation were dealt with. Some listed sources refuse automated requests (403), so they were not re-read; npshistory.com did not answer for black-history-upper-cumberland-plateau.
+- **Court claims:** each one in butcher-bank-collapse, kid-curry, william-yardley, afro-american-league-1891, paul-y-anderson and mountain-dew was verified from an opened source or removed. Still unchecked: the 1902 trial date and venue in kid-curry.
+- **This Day:** Staub (02-22) and Chamberlain (08-06) confirmed. Ijams (06-12), Pittman Center (08-15) and the Jackson letter (10-17) removed; the Jackson date is probably right and worth restoring if the letter can be opened.
+- **Dec 25 ideas and open facts:** all gone through. John Oliver cabin written. The 1943 bus station is dropped: nothing open describes the terminal. Cloudland Hotel thesis still unread (bot check). Bumpass Cove stays held for Matt.
+- **Dropped subjects:** sources are listed in `docs/overnight/SOURCES_FOR_DROPPED_SUBJECTS.md`. No stories written yet.
+- **Source disagreements:** NOT finished. George Masa and Crescent Bend now say accounts differ. EDITORIAL_NOTES.md and the later entries above were not swept.
+- **Contact form:** one test message (subject "Test message KL-1227-0445") was accepted and the mailer reported success on December 27. Matt still needs to confirm it arrived.
+- **County photos:** not done. Wikimedia Commons answered 429. Reuse candidates for four stories are recorded in the session only; Mountain City and Pikeville have no photo.
+

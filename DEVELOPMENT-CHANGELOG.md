@@ -2,6 +2,15 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-27 (part 29): closing listed jobs (on `claude/blissful-archimedes-5mttcw`, not on main)
+
+- One new story, the John Oliver cabin (now 1,087). It has no picture or map pin. Cades Cove corrected: John W. Oliver was a great-grandson.
+- Unsourced or dead-linked claims re-sourced, reworded or removed in ten stories; court claims in six verified or removed.
+- This Day: three entries with no openable source removed (June 12, August 15, October 17). Every day still has an entry.
+- Open facts gone through; details and what is still open are under "December 27" in `docs/overnight/DEFERRED_TASKS.md`. Sources for dropped subjects: `docs/overnight/SOURCES_FOR_DROPPED_SUBJECTS.md`.
+- A second helper checked the story, court, calendar and most link changes. The last three link fixes (vendome, blue-circle, gallows) had no second check.
+- Checks run: build, both validators, SEO audit, inventory, form tests. No browser test this round.
+
 ## 2026-12-27 (part 28): pictures for 10 of the new stories (merged to main)
 
 - 7 new image files: hellbender (USFWS), the X-10 reactor building in 1950 and Liane Russell (both from NPS pages), and scans from books for Kiffin Rockwell, Old Tassel (Timberlake's map), WUOT (Ayres Hall arch, 1922) and Swift Memorial College (1910). 3 reuse pictures already on the site: Rose Glen, the Kingsport Press strike and the Citico hawks.

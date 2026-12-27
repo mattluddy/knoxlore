@@ -3029,17 +3029,6 @@ URL:https://knoxlore.com/stories/b-29-crash-clingmans-dome-1946/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:06-12-1954-ijams@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20240612
-RRULE:FREQ=YEARLY
-SUMMARY:1954: H. P. Ijams\, whose riverside bird sanctuary grew into Ijam
- s Nature Center\, died.
-DESCRIPTION:https://knoxlore.com/stories/ijams/
-URL:https://knoxlore.com/stories/ijams/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:06-12-2009-malfunction-junction@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240612
@@ -4277,17 +4266,6 @@ SUMMARY:2002: A statue of John Sevier was found tipped over with its head
   and a hand missing.
 DESCRIPTION:https://knoxlore.com/stories/headless-sevier-statue/
 URL:https://knoxlore.com/stories/headless-sevier-statue/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:08-15-1921-pittman-center@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20240815
-RRULE:FREQ=YEARLY
-SUMMARY:1921: The Pittman Community Center opened to serve mountain famil
- ies in Sevier County.
-DESCRIPTION:https://knoxlore.com/stories/pittman-center/
-URL:https://knoxlore.com/stories/pittman-center/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5613,17 +5591,6 @@ SUMMARY:1982: Tennessee beats Alabama\, 35-28\, ending eleven straight lo
  sses in the series.
 DESCRIPTION:https://knoxlore.com/stories/johnny-majors/
 URL:https://knoxlore.com/stories/johnny-majors/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:10-17-1803-jackson-sevier-feud@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20241017
-RRULE:FREQ=YEARLY
-SUMMARY:1803: Andrew Jackson wrote to President Jefferson about his confr
- ontation with John Sevier.
-DESCRIPTION:https://knoxlore.com/stories/jackson-sevier-feud/
-URL:https://knoxlore.com/stories/jackson-sevier-feud/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
