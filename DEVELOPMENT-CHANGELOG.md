@@ -2,6 +2,18 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-27 (part 34): 28 new stories, 7 live stories finished (not published)
+
+Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run.
+
+- 28 new stories (now 1,177), each 850 words or more, on historic places in the counties around Knoxville. 24 have two or more opened sources; dr-fred-stone-hospital, abston-garage-oliver-springs, piney-flats and molyneux-chevrolet-rockwood-fire-hall have one. 7 have a picture (five federal maps, two photos already on the site). None has a map pin yet.
+- Pictures finished 7 live stories: knoxville-waterworks-fight, buckets-to-paid-firemen, cumberland-gap-town-english-boom, oneida-and-western-bridge, smokies-panther-question, boone-dam-sinkhole and watauga-dam-stopped-by-war. The Cumberland Gap and Oneida stories also got a new paragraph and a second source. The panther is a Florida one and its caption says it was not photographed in the Smokies.
+- 952 stories now count as finished (qa/finish_line.py).
+- Each writer checked its own text against its sources and one more reader read the stories. There was no independent line-by-line fact check. The English Mountain newspaper quotes were checked against the page image.
+- Second sources that are not independent: TVA's own lake pages (south-holston-dam, melton-hill-dam, fort-patrick-henry-dam, ocoee-no-3-dam) and the statewide study by the same authors (english-mountain-fire-tower). Narrow ones, covering one detail only: maden-hall-farm, nance-building-rutledge, bethel-methodist-church-morristown, trinity-methodist-athens.
+- To check: whether Kingsport schools finished integrating in 1965 (nomination, attributed) or 1966 (search results only); whether Fort Patrick Henry's $951 an acre covers every tract; the Abston and Tanner listing dates, taken from search results.
+- Checks run: build, both validators, SEO audit, inventory, form tests, and a load of six pages at phone or tablet width.
+
 ## 2026-12-27 (part 33): 20 new stories, 10 live stories improved (not published)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed 10-minute run.

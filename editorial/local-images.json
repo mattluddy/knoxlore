@@ -21492,5 +21492,315 @@
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "knoxville-waterworks-fight": {
+    "path": "/assets/photos/knoxville-waterworks-fight.webp",
+    "width": 1280,
+    "height": 899,
+    "bytes": 173056,
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Progressive Knoxville (Russell Harrison, 1904), Library of Congress copy",
+    "source": "https://archive.org/details/progressiveknoxv00knox/page/n28",
+    "remote": "https://archive.org/download/progressiveknoxv00knox/page/n28_w1700.jpg",
+    "thumbnail": "https://archive.org/download/progressiveknoxv00knox/page/n28_w1700.jpg",
+    "modifications": "Rotated, cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/knoxville-waterworks-fight-640.webp",
+        "width": 640,
+        "height": 450,
+        "bytes": 30424,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "buckets-to-paid-firemen": {
+    "path": "/assets/photos/fire-memorial.webp",
+    "width": 948,
+    "height": 748,
+    "bytes": 123024,
+    "license": "No known restrictions",
+    "license_url": "",
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/item/2016811019/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19724v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/det/4a10000/4a19000/4a19700/4a19724v.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/fire-memorial-640.webp",
+        "width": 640,
+        "height": 505,
+        "bytes": 50986,
+        "modifications": "Downscaled from the 948px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "fire-memorial"
+  },
+  "cumberland-gap-town-english-boom": {
+    "path": "/assets/photos/cumberland-gap.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 105332,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Famartin",
+    "source": "https://commons.wikimedia.org/wiki/File:2017-06-12_15_37_51_View_of_Cumberland_Gap_on_the_border_of_Kentucky_and_Virginia_from_the_town_of_Cumberland_Gap_in_Claiborne_County,_Tennessee.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f7/2017-06-12_15_37_51_View_of_Cumberland_Gap_on_the_border_of_Kentucky_and_Virginia_from_the_town_of_Cumberland_Gap_in_Claiborne_County%2C_Tennessee.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/2017-06-12_15_37_51_View_of_Cumberland_Gap_on_the_border_of_Kentucky_and_Virginia_from_the_town_of_Cumberland_Gap_in_Claiborne_County%2C_Tennessee.jpg/960px-2017-06-12_15_37_51_View_of_Cumberland_Gap_on_the_border_of_Kentucky_and_Virginia_from_the_town_of_Cumberland_Gap_in_Claiborne_County%2C_Tennessee.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "cumberland-gap"
+  },
+  "oneida-and-western-bridge": {
+    "path": "/assets/photos/oneida-and-western-bridge.webp",
+    "width": 1280,
+    "height": 852,
+    "bytes": 153810,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/3c0d9900-1dd8-b71c-077d-2f060df4b835",
+    "remote": "https://npgallery.nps.gov/GetAsset/3c0d9900-1dd8-b71c-077d-2f060df4b835",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/3c0d9900-1dd8-b71c-077d-2f060df4b835",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/oneida-and-western-bridge-640.webp",
+        "width": 640,
+        "height": 426,
+        "bytes": 29748,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "smokies-panther-question": {
+    "path": "/assets/photos/smokies-panther-question.webp",
+    "width": 1280,
+    "height": 853,
+    "bytes": 48384,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Rodney Cammauf, National Park Service",
+    "source": "https://npgallery.nps.gov/AssetDetail/17afa03e-845a-4ac8-bd7c-6902129ff13f",
+    "remote": "https://npgallery.nps.gov/GetAsset/17afa03e-845a-4ac8-bd7c-6902129ff13f",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/17afa03e-845a-4ac8-bd7c-6902129ff13f",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/smokies-panther-question-640.webp",
+        "width": 640,
+        "height": 426,
+        "bytes": 14092,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "boone-dam-sinkhole": {
+    "path": "/assets/photos/boone-dam-sinkhole.webp",
+    "width": 1280,
+    "height": 901,
+    "bytes": 366634,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_d4",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_d4/o36082d4.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_d4/o36082d4.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/boone-dam-sinkhole-640.webp",
+        "width": 640,
+        "height": 450,
+        "bytes": 100724,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "watauga-dam-stopped-by-war": {
+    "path": "/assets/photos/watauga-dam-stopped-by-war.webp",
+    "width": 1280,
+    "height": 921,
+    "bytes": 389320,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_c1",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_c1/o36082c1.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_c1/o36082c1.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/watauga-dam-stopped-by-war-640.webp",
+        "width": 640,
+        "height": 460,
+        "bytes": 93208,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "south-holston-dam": {
+    "path": "/assets/photos/south-holston-dam.webp",
+    "width": 1280,
+    "height": 882,
+    "bytes": 366392,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_e1",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_e1/o36082e1.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e1/o36082e1.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/south-holston-dam-640.webp",
+        "width": 640,
+        "height": 441,
+        "bytes": 82266,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "fort-patrick-henry-dam": {
+    "path": "/assets/photos/fort-patrick-henry-dam.webp",
+    "width": 1105,
+    "height": 730,
+    "bytes": 272312,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_d5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_d5/o36082d5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_d5/o36082d5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/fort-patrick-henry-dam-640.webp",
+        "width": 640,
+        "height": 423,
+        "bytes": 103622,
+        "modifications": "Downscaled from the 1105px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "melton-hill-dam": {
+    "path": "/assets/photos/melton-hill-dam.webp",
+    "width": 1280,
+    "height": 896,
+    "bytes": 360116,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_h3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_h3/o35084h3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_h3/o35084h3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/melton-hill-dam-640.webp",
+        "width": 640,
+        "height": 448,
+        "bytes": 94828,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ocoee-no-3-dam": {
+    "path": "/assets/photos/ocoee-no-3-dam.webp",
+    "width": 1280,
+    "height": 882,
+    "bytes": 333790,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_a4",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_a4/o35084a4.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_a4/o35084a4.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ocoee-no-3-dam-640.webp",
+        "width": 640,
+        "height": 441,
+        "bytes": 92920,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "chilhowee-dam-aluminum-powerhouse": {
+    "path": "/assets/photos/chilhowee-dam-aluminum-powerhouse.webp",
+    "width": 1280,
+    "height": 882,
+    "bytes": 419404,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_e1",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_e1/o35084e1.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_e1/o35084e1.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/chilhowee-dam-aluminum-powerhouse-640.webp",
+        "width": 640,
+        "height": 441,
+        "bytes": 94904,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bristol-slogan-sign": {
+    "path": "/assets/photos/bristol-sessions-1927.webp",
+    "width": 1280,
+    "height": 884,
+    "bytes": 61990,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Highsmith, Carol M., 1946-, photographer",
+    "source": "https://www.loc.gov/item/2011630771/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:12500:12577/full/pct:50/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:12500:12577/full/pct:50/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bristol-sessions-1927-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 24016,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/bristol-sessions-1927.webp",
+      "width": 1600,
+      "height": 1105,
+      "bytes": 103144,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    },
+    "reuse_of": "bristol-sessions-1927"
+  },
+  "etowah-carnegie-library": {
+    "path": "/assets/photos/etowah-railroad-town.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 89482,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Etowah-US411-tn2.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Etowah-US411-tn2.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Etowah-US411-tn2.jpg/960px-Etowah-US411-tn2.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/etowah-railroad-town-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 30838,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "reuse_of": "etowah-railroad-town"
   }
 }
