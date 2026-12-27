@@ -2,6 +2,13 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-27 (part 28): pictures for 10 of the new stories (on `claude/blissful-archimedes-5mttcw`, not on main)
+
+- 7 new image files: hellbender (USFWS), the X-10 reactor building in 1950 and Liane Russell (both from NPS pages), and scans from books for Kiffin Rockwell, Old Tassel (Timberlake's map), WUOT (Ayres Hall arch, 1922) and Swift Memorial College (1910). 3 reuse pictures already on the site: Rose Glen, the Kingsport Press strike and the Citico hawks.
+- The printed captions under the Rockwell, Ayres Hall and Swift College pictures were checked on the page scans.
+- Rights question for Matt: the Liane Russell photo is credited only to "U.S. Department of Energy" on the NPS page. If an Oak Ridge contractor made it, it may not be public domain.
+- 18 of the 28 new stories still have no picture. Wikimedia Commons answered 429 on the first request, so it was not searched; try it another day. y12.doe.gov answered 403 and loc.gov 503.
+
 ## 2026-12-26 (part 27): 28 new stories and two phone layout fixes (merged to main with parts 25 and 26)
 
 - 28 new stories (1058 to 1086), each written from opened sources and checked by a second agent. 28 of them have no picture yet; 2 have a map pin.
