@@ -2,6 +2,13 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-27 (part 30): recorded source disagreements now shown to readers (not on main)
+
+- Re-read the recorded disagreements in `docs/overnight/EDITORIAL_NOTES.md` story by story. Where a story, summary or This Day line stated one side flatly, it now says accounts differ or names the other figure.
+- Wording comes from the project notes; no sources were reopened. Most new edits had a second check.
+- Two have no recorded other side (Watauga negotiator, Sanford arboretum date), so those stories only say sources differ.
+- Checks run: build, both validators, SEO audit, inventory, form tests. No browser test this round.
+
 ## 2026-12-27 (part 29): closing listed jobs (on `claude/blissful-archimedes-5mttcw`, not on main)
 
 - One new story, the John Oliver cabin (now 1,087). It has no picture or map pin. Cades Cove corrected: John W. Oliver was a great-grandson.

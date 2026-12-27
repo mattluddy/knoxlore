@@ -107,7 +107,7 @@ DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240106
 RRULE:FREQ=YEARLY
 SUMMARY:1787: North Carolina created Hawkins County\, whose seat became R
- ogersville\, out of Sullivan County.
+ ogersville\, out of Sullivan County (one source gives 1786).
 DESCRIPTION:https://knoxlore.com/stories/rogersville/
 URL:https://knoxlore.com/stories/rogersville/
 TRANSP:TRANSPARENT
@@ -2308,8 +2308,8 @@ UID:05-04-1903-hensley-settlement@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240504
 RRULE:FREQ=YEARLY
-SUMMARY:1903: Burton Hensley bought 2\,000 acres in Kentucky that include
- d the site of the Hensley Settlement.
+SUMMARY:1903: By the park historian's account\, Burton Hensley bought 2\,
+ 000 acres in Kentucky that included the site of the Hensley Settlement.
 DESCRIPTION:https://knoxlore.com/stories/hensley-settlement/
 URL:https://knoxlore.com/stories/hensley-settlement/
 TRANSP:TRANSPARENT
@@ -3670,7 +3670,8 @@ DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240718
 RRULE:FREQ=YEARLY
 SUMMARY:1960: Seven downtown Knoxville lunch counters served customers of
-  every race for the first time.
+  every race for the first time (the Tennessee Encyclopedia dates the mer
+ chants' decision to July 12).
 DESCRIPTION:https://knoxlore.com/stories/sit-ins/
 URL:https://knoxlore.com/stories/sit-ins/
 TRANSP:TRANSPARENT
@@ -3866,8 +3867,8 @@ UID:07-28-1961-bristol-speedway-1961@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240728
 RRULE:FREQ=YEARLY
-SUMMARY:1961: The gates of Bristol International Speedway opened to the p
- ublic for the first time.
+SUMMARY:1961: The gates of Bristol International Speedway opened for its 
+ first big race weekend.
 DESCRIPTION:https://knoxlore.com/stories/bristol-speedway-1961/
 URL:https://knoxlore.com/stories/bristol-speedway-1961/
 TRANSP:TRANSPARENT
@@ -4186,7 +4187,7 @@ DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20240810
 RRULE:FREQ=YEARLY
 SUMMARY:1961: Pizza Palace\, a drive-in on Magnolia Avenue in Knoxville\,
-  opened.
+  opened (one account says 1960).
 DESCRIPTION:https://knoxlore.com/stories/pizza-palace/
 URL:https://knoxlore.com/stories/pizza-palace/
 TRANSP:TRANSPARENT
@@ -5457,8 +5458,8 @@ UID:10-11-1918-mcghee-tyson@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241011
 RRULE:FREQ=YEARLY
-SUMMARY:1918: McGhee Tyson of Knoxville\, a Navy flyer\, was lost in a co
- llision off the coast of England.
+SUMMARY:1918: McGhee Tyson of Knoxville\, a Navy flyer\, was lost when hi
+ s plane went down off the coast of England.
 DESCRIPTION:https://knoxlore.com/stories/mcghee-tyson/
 URL:https://knoxlore.com/stories/mcghee-tyson/
 TRANSP:TRANSPARENT
@@ -6215,7 +6216,8 @@ DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241112
 RRULE:FREQ=YEARLY
 SUMMARY:1924: The Tennessee School for the Deaf dedicated its new Island 
- Home campus\, with Governor Austin Peay presiding.
+ Home campus\, with Governor Austin Peay presiding (the National Register
+  nomination says November 24).
 DESCRIPTION:https://knoxlore.com/stories/tennessee-school-for-the-deaf/
 URL:https://knoxlore.com/stories/tennessee-school-for-the-deaf/
 TRANSP:TRANSPARENT
@@ -6564,8 +6566,9 @@ UID:12-01-1942-wheat@knoxlore.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20241201
 RRULE:FREQ=YEARLY
-SUMMARY:1942: A federal order displaced about a thousand residents of Whe
- at for the Oak Ridge project.
+SUMMARY:1942: A federal order\, dated December 1 by one Park Service acco
+ unt and November by another\, displaced about a thousand residents of Wh
+ eat for the Oak Ridge project.
 DESCRIPTION:https://knoxlore.com/stories/wheat/
 URL:https://knoxlore.com/stories/wheat/
 TRANSP:TRANSPARENT
@@ -6700,16 +6703,6 @@ SUMMARY:1890: A group met at the Hattie House hotel in Knoxville to organ
 DESCRIPTION:https://knoxlore.com/stories/lee-bum-mcclung-and-early-ut-foo
  tball/
 URL:https://knoxlore.com/stories/lee-bum-mcclung-and-early-ut-football/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:12-06-1901-grace-moore@knoxlore.com
-DTSTAMP:20261222T000000Z
-DTSTART;VALUE=DATE:20241206
-RRULE:FREQ=YEARLY
-SUMMARY:1901: Opera and film star Grace Moore was born in Cocke County.
-DESCRIPTION:https://knoxlore.com/stories/grace-moore/
-URL:https://knoxlore.com/stories/grace-moore/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
