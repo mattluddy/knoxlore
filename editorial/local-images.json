@@ -21448,5 +21448,49 @@
       }
     ],
     "reuse_of": "overhill-towns"
+  },
+  "john-oliver-cabin": {
+    "path": "/assets/photos/john-oliver-cabin.webp",
+    "width": 726,
+    "height": 490,
+    "bytes": 75782,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "M. Timothy, National Park Service",
+    "source": "https://www.nps.gov/places/john-oliver-place.htm",
+    "remote": "https://www.nps.gov/common/uploads/cropped_image/primary/BB059152-9BC1-7224-AA8B7F2C1BA478F1.jpg",
+    "thumbnail": "https://www.nps.gov/common/uploads/cropped_image/primary/BB059152-9BC1-7224-AA8B7F2C1BA478F1.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/john-oliver-cabin-640.webp",
+        "width": 640,
+        "height": 432,
+        "bytes": 50950,
+        "modifications": "Downscaled from the 726px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "smokies-river-otters-return": {
+    "path": "/assets/photos/smokies-river-otters-return.webp",
+    "width": 1280,
+    "height": 572,
+    "bytes": 138682,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tom Koerner, U.S. Fish and Wildlife Service",
+    "source": "https://www.fws.gov/story/2025-07/river-otter-revival",
+    "remote": "https://www.fws.gov/sites/default/files/banner_images/2021-12/NorthAmericanRiverOtter%29TomKoernerUSFWS%20%282%29.jpg",
+    "thumbnail": "https://www.fws.gov/sites/default/files/banner_images/2021-12/NorthAmericanRiverOtter%29TomKoernerUSFWS%20%282%29.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/smokies-river-otters-return-640.webp",
+        "width": 640,
+        "height": 286,
+        "bytes": 40344,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }

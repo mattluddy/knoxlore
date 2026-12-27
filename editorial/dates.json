@@ -4,6 +4,11 @@
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
+ "adair-gardens": {
+  "hash": "abbc8810f20e",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "adelia-lutz": {
   "hash": "abc49d49da15",
   "published": "2026-12-21",
@@ -175,9 +180,9 @@
   "updated": "2026-12-27"
  },
  "ar-brown-house-erwin": {
-  "hash": "737912831f0d",
+  "hash": "0ede0fb681ee",
   "published": "2026-12-25",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "arbeely-family": {
   "hash": "e547fda3dcd2",
@@ -197,6 +202,11 @@
  "art-and-architecture-building": {
   "hash": "e5ea060ce54b",
   "published": "2026-12-21",
+  "updated": "2026-12-27"
+ },
+ "asbury-methodist-church": {
+  "hash": "0c4c3295bafb",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "athens-tennessee-wesleyan": {
@@ -490,7 +500,7 @@
   "updated": "2026-12-23"
  },
  "boone-dam-sinkhole": {
-  "hash": "fd657e67952c",
+  "hash": "72e1c41fb72c",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -692,6 +702,11 @@
  "capital": {
   "hash": "985fdf89ca6d",
   "published": "2026-12-21",
+  "updated": "2026-12-27"
+ },
+ "captain-james-newman-house": {
+  "hash": "520cb0ecc822",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "captain-rule-vacation-1928": {
@@ -1114,6 +1129,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-27"
  },
+ "contractors-supply-building": {
+  "hash": "0a51a12d1e95",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "copper-basin-ducktown": {
   "hash": "e7ff732de46b",
   "published": "2026-12-22",
@@ -1158,6 +1178,11 @@
   "hash": "95bfd74efdd3",
   "published": "2026-12-23",
   "updated": "2026-12-23"
+ },
+ "cowan-mcclung-building": {
+  "hash": "62f7e0562951",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "craigmiles-hall-and-house-cleveland": {
   "hash": "0f74d85f5bf6",
@@ -1694,6 +1719,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-26"
  },
+ "forest-hills-boulevard": {
+  "hash": "1189dafee92e",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "fork-community-baseball": {
   "hash": "750cca0a6024",
   "published": "2026-12-21",
@@ -1909,6 +1939,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-23"
  },
+ "general-building": {
+  "hash": "75408bf835ce",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "george-barber": {
   "hash": "9a64ad448253",
   "published": "2026-12-21",
@@ -2055,9 +2090,9 @@
   "updated": "2026-12-27"
  },
  "hales-bar-dam": {
-  "hash": "c5def8e8af3e",
+  "hash": "cc794163ef6d",
   "published": "2026-12-25",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "haley": {
   "hash": "ca34d2ec81e8",
@@ -2278,6 +2313,11 @@
   "hash": "7d1a832aaf8d",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "hotpoint-living-conditioned-home": {
+  "hash": "8d4072e91324",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "house-hasson-hardware": {
   "hash": "90a5df341ea3",
@@ -2549,6 +2589,11 @@
   "published": "2026-12-23",
   "updated": "2026-12-26"
  },
+ "john-t-wilder-house-knoxville": {
+  "hash": "fa77786df19a",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "johnny-majors": {
   "hash": "b2f09dd3a367",
   "published": "2026-12-23",
@@ -2560,7 +2605,7 @@
   "updated": "2026-12-23"
  },
  "johnson-city-clinchfield-depot": {
-  "hash": "2e05c4dd0da9",
+  "hash": "e89f489a4fcc",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -3429,6 +3474,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-26"
  },
+ "maxwell-kirby-house-springs": {
+  "hash": "25fb38c2662a",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "may-justus": {
   "hash": "936b1831577f",
   "published": "2026-12-26",
@@ -3688,6 +3738,11 @@
   "hash": "fc72ef79d78a",
   "published": "2026-12-23",
   "updated": "2026-12-23"
+ },
+ "new-salem-methodist-church-stock-creek": {
+  "hash": "80b5b35c257f",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "newfound-gap": {
   "hash": "9aa12a95b19b",
@@ -4064,6 +4119,11 @@
   "published": "2026-12-22",
   "updated": "2026-12-27"
  },
+ "peters-house-grainger-avenue": {
+  "hash": "7aa0a099c20a",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "petro-worlds-fair": {
   "hash": "7160fd77acb9",
   "published": "2026-12-21",
@@ -4100,9 +4160,9 @@
   "updated": "2026-12-23"
  },
  "pikeville-south-main-street": {
-  "hash": "1407c957cf1b",
+  "hash": "c609e5bfd9ed",
   "published": "2026-12-25",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "pilot-company": {
   "hash": "e1ba4c290fa5",
@@ -4299,6 +4359,11 @@
   "published": "2026-12-22",
   "updated": "2026-12-23"
  },
+ "riverdale-historic-district": {
+  "hash": "25b1c6f855d3",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "riverdale-mill": {
   "hash": "8336d30d1d32",
   "published": "2026-12-22",
@@ -4388,6 +4453,11 @@
   "hash": "823235fcfcd6",
   "published": "2026-12-26",
   "updated": "2026-12-26"
+ },
+ "ross-marble-quarry": {
+  "hash": "872081d5e9ca",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "roxy-theatre-burlesque": {
   "hash": "be8f323fdfbd",
@@ -4490,9 +4560,9 @@
   "updated": "2026-12-22"
  },
  "scenic-drive-blows-ferry": {
-  "hash": "4b38170f0919",
+  "hash": "7be11e77b991",
   "published": "2026-12-21",
-  "updated": "2026-12-23"
+  "updated": "2026-12-27"
  },
  "science-hall-ut": {
   "hash": "222baf4a10d4",
@@ -4533,6 +4603,11 @@
   "hash": "2b1e70c33fd7",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "seven-islands-methodist-church": {
+  "hash": "f213b0e9b15f",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "sevier-county-origins": {
   "hash": "5d4073fda9e0",
@@ -4659,6 +4734,16 @@
   "published": "2026-12-21",
   "updated": "2026-12-24"
  },
+ "south-market-historic-district": {
+  "hash": "82a3b6c9f970",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "southeastern-glass-building": {
+  "hash": "b0c691c75596",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "southern-airways-49-oak-ridge-1972": {
   "hash": "991a5ff6d905",
   "published": "2026-12-23",
@@ -4768,6 +4853,11 @@
   "hash": "e653a0d33666",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "stratford-sterchi-mansion": {
+  "hash": "26c3906aa86b",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "strawberry-plains": {
   "hash": "a97aa4c28f06",
@@ -5057,6 +5147,11 @@
  "tremont": {
   "hash": "9c905173f806",
   "published": "2026-12-23",
+  "updated": "2026-12-27"
+ },
+ "trinity-methodist-lovenia-avenue": {
+  "hash": "70f48c3f0a29",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "trolley-416": {
@@ -5375,9 +5470,9 @@
   "updated": "2026-12-22"
  },
  "wartburg-presbyterian-church": {
-  "hash": "c2c9d379189c",
+  "hash": "e7da69db2a0f",
   "published": "2026-12-25",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "washington-college-two-centuries": {
   "hash": "a339c6469a8c",
@@ -5390,7 +5485,7 @@
   "updated": "2026-12-27"
  },
  "watauga-dam-stopped-by-war": {
-  "hash": "b4139d199a04",
+  "hash": "4b4570d405ec",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -5552,6 +5647,11 @@
  "william-yardley": {
   "hash": "9b08104776ff",
   "published": "2026-12-21",
+  "updated": "2026-12-27"
+ },
+ "winstead-family-bethel-cemetery": {
+  "hash": "4d35bdbe57eb",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "wivk-radio": {

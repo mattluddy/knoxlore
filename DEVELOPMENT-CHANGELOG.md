@@ -2,6 +2,18 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-27 (part 33): 20 new stories, 10 live stories improved (not published)
+
+Written on `claude/lucid-dijkstra-603z3l` in a timed 10-minute run.
+
+- 20 new stories (now 1,149), each 850 words or more, mostly Knox County National Register places. 16 have two or more opened sources; general-building, hotpoint-living-conditioned-home, maxwell-kirby-house-springs and new-salem-methodist-church-stock-creek do not. None has a picture or a map pin yet.
+- Second sources added to ar-brown-house-erwin, pikeville-south-main-street, scenic-drive-blows-ferry, wartburg-presbyterian-church, boone-dam-sinkhole, johnson-city-clinchfield-depot and watauga-dam-stopped-by-war. The last three still need a picture.
+- Public domain pictures added to john-oliver-cabin (National Park Service) and smokies-river-otters-return (U.S. Fish and Wildlife Service; not taken in the Smokies, and the caption says so).
+- hales-bar-dam brought past 850 words from a source it already used.
+- Each writer checked its own text against its sources, and one more reader read every story through. There was no independent line-by-line fact check.
+- To check: a Visit Knoxville page (403, not opened) reportedly mentions a 1919 fire at Asbury Methodist that the nomination does not. The new Bethel Cemetery story leaves out the acreage because mabry-house says four and the nomination says 2.4.
+- Dropped as too thin or already covered: Airplane Service Station, Park City Junior High School, Statesview, Christenberry Club Room.
+
 ## 2026-12-27 (part 32): toward 1,500 fleshed-out stories (published Dec 27)
 
 - 42 new stories (now 1,129), each 850 words or more. No pictures yet. Many rest on a single National Register nomination form.
