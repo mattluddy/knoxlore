@@ -2,7 +2,7 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-27 (part 32): toward 1,500 fleshed-out stories (on `claude/blissful-archimedes-5mttcw`, not on main)
+## 2026-12-27 (part 32): toward 1,500 fleshed-out stories (published Dec 27)
 
 - 42 new stories (now 1,129), each 850 words or more. No pictures yet. Many rest on a single National Register nomination form.
 - 80 existing stories brought to 850 words or more with sourced additions. 1,020 stories now meet that length.

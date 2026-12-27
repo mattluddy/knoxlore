@@ -1,5 +1,5 @@
 # KnoxLore handoff (current status)
-Updated December 26, 2026. Read this first, then `docs/history/PICKUP-2026-12-23.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
+Updated December 27, 2026. Read this first, then `docs/history/PICKUP-2026-12-23.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
 
 ## Rules
 - Edit `editorial/` and the generator scripts, never the HTML in `site/`. Hand-maintained assets: `site/assets/style-v11.css`, `app-v11.js`, `explore-v10.js`, `story-map.js`, `almanac.js`.
@@ -34,15 +34,24 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 ```
 `node qa/dev_server.mjs` serves the site with the real security headers and a fake mail and database service, so forms can be tested safely. `FAIL=1 node qa/dev_server.mjs 8789` shows the error state.
 
-## Status, December 26, 2026
-- On `main`: 1,086 stories; 17 pictures are drawings marked "Illustration". This holds everything through changelog part 28.
-- Matt asked for parts 25 to 28 to go live. That was for those batches only. Ask again before the next one.
-- On `claude/blissful-archimedes-5mttcw`, not yet on `main`: part 32 (1,129 stories). Ask Matt before merging.
-- Matt's goal (Dec 26): 1,500 fleshed-out stories (850 words or more), with the whole project kept under 10,000 tracked files (`git ls-files | wc -l`; 5,915 when set). No padding to reach the length.
-- Parts 29 to 31 (1,087 stories) were published to `main` on Matt's go-ahead (Dec 26). Matt wants publishes kept to a minimum; ask before the next one.
-- 18 of the newest stories have no picture yet. The Liane Russell photo's rights are not fully certain (changelog part 28); Matt chose to publish it. Stories still under 850 words: `docs/overnight/SHORT_STORIES.md`.
-- Good next steps: find pictures for the stories that have none, replace more of the 17 drawings (list them by searching `Illustration · KnoxLore` in `editorial/images.json`), then the story ideas and open facts under "December 25" and "December 26" in `docs/overnight/DEFERRED_TASKS.md`.
+## Status, December 27, 2026
+- On `main` and live: 1,129 stories (changelog through part 32). 1,020 are 850 words or more. 17 pictures are drawings marked "Illustration" and 61 of the newest stories have no picture.
+- Matt asked for everything to go live on Dec 27 (parts 29 to 32). That was for that work only. Publishes are kept to a minimum; ask before the next one.
+- Matt's goal (Dec 26): 1,500 fleshed-out stories (850 words or more), with the whole project kept under 10,000 tracked files (`git ls-files | wc -l`; about 6,000 now). No padding to reach the length. Still needed: 371 new stories and 109 lengthened.
+- Stories still under 850 words, with reasons: `docs/overnight/SHORT_STORIES.md`.
+- Most of the 42 part 32 stories rest on one source, mostly National Register nomination forms. The second check was not line by line in every case. A second independent source for these is worth finding.
+- The Liane Russell photo's rights are not fully certain (changelog part 28); Matt chose to publish it.
+- The Bumpass Cove draft is deliberately unpublished, in `docs/overnight/held`.
+- Outside the repo: a Cloudflare redirect rule sends www.knoxlore.com to knoxlore.com.
+- Matt's to-do list and progress bars are on the Notion page "Updates and fixes" under the KnoxLore project. The bars read the first number on each line.
+- Good next steps: find pictures for the stories that have none, replace drawings (search `Illustration · KnoxLore` in `editorial/images.json`), then more stories toward 1,500.
 - Picture files that no page used were removed on December 26. The old share cards in `site/assets/cards/` that no page points to were kept.
+
+## Writing toward 1,500
+- Read the source before writing a fact, and quote only words seen in it. A second pass checks new text against the source.
+- A site that answers with a bot check, CAPTCHA, 403 or 429 is left alone: no mirror, cache or second tool.
+- A new story needs a row in `topics.tsv`, its file in `articles/`, one reading guide, and a `places.tsv` row only with a sound location (never private homes, graves or wild caves).
+- Living people's private details stay out. Open cases are left as they are.
 
 ## Open work
 - Source conflicts and thin stories: `docs/overnight/EDITORIAL_NOTES.md`.

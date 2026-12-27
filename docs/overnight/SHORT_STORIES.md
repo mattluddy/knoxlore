@@ -1,6 +1,6 @@
 # Stories still under 850 words
 
-As of December 26, 2026: 188 stories. A story stays short when no further sourced fact was found; none should be padded to reach the number.
+As of December 27, 2026: 109 stories. A story stays short when no further sourced fact was found; none should be padded to reach the number.
 
 The reasons are the writing agents' own notes. "Blocked" sites refused automated requests on the day and may open in a browser.
 
@@ -34,6 +34,7 @@ The reasons are the writing agents' own notes. "Blocked" sites refused automated
 | 743 | north-central-show-grounds | no new facts on the lot itself beyond the History Project pieces |
 | 744 | francis-baker-market-square-1892 | only source is one column, now used up; newspapers behind bot check |
 | 746 | carl-sandburg-ut-1957 | The second check cut material as padding or unsupported. |
+| 746 | henry-morgan-green | reason not recorded |
 | 747 | middlebrook-ghost-1894 | single source (Neely 1997); loc.gov newspapers behind a bot check |
 | 748 | headless-sevier-statue | 780: remaining facts are about Sevier himself, not the statue |
 | 748 | metal-front-410-gay-street | no new facts found |
@@ -47,11 +48,12 @@ The reasons are the writing agents' own notes. "Blocked" sites refused automated
 | 759 | cumberland-creature | Beard background from War Department and Mooney pages added; nothing more on the 1794 sighting itself |
 | 760 | marshal-carlos | Unchanged: only source is blocked KHP; no other account opened |
 | 760 | pryor-brown-garage | KHP blocked; insideofknoxville and wate.com 403, knoxheritage.org bot check |
+| 761 | gallows-reanimation | Church date and clock tower only; other leads were loosely related; main source (KHP) is blocked |
 | 763 | chapman-highway-holiday-inn | listed sources hold no further motel facts |
-| 766 | gallows-reanimation | Church date and clock tower only; other leads were loosely related; main source (KHP) is blocked |
 | 767 | hemingway-telegram-1933 | The second check cut material as padding or unsupported. |
 | 769 | knoxville-summer-1915-real-city | only source is KHP, blocked today |
 | 770 | beaumont | unchanged; only other leads are blocked (knoxvillehistoryproject.org, kcdc.org 403) |
+| 771 | vendome | Unchanged: nothing new in openable sources; Lost and Found blog details stay held pending confirmation |
 | 773 | forest-avenue-lonsdale-christian-churches | thesis used up |
 | 775 | road-of-remembrance | no 1925 newspaper access; no new source on the memorial |
 | 776 | james-weir-devil-in-knoxville | The second check cut material as padding or unsupported. |
@@ -60,8 +62,8 @@ The reasons are the writing agents' own notes. "Blocked" sites refused automated
 | 779 | kings-alley | only source is the Knoxville History Project, blocked today; nothing added |
 | 780 | knoxville-cookbook-1900 | The second check cut material as padding or unsupported. |
 | 785 | chilhowee | sources are all Knoxville History Project, blocked today; nothing added |
-| 785 | freels-cabin | nomination and news items used up |
 | 786 | watts-bar-dam | tva.com 403; NPS npgallery 504 twice |
+| 787 | clover-hill-mill | The second check cut material as padding or unsupported. |
 | 788 | knoxville-suffrage-delegation-1920 | The second check cut material as padding or unsupported. |
 | 789 | chesterfield-mascot | unchanged; nomination used up, earlier searches found nothing more, npgallery 504 on refetch |
 | 790 | conjure | rests on one Knoxville History Project article (site blocked today); unchanged |
@@ -71,126 +73,45 @@ The reasons are the writing agents' own notes. "Blocked" sites refused automated
 | 791 | louis-drive-in | Readable sources used up; the Knoxville History Project page showed a bot check, so it was not reread. |
 | 792 | martin-parmelee-drummer-boy | Neely's column already used up; one search found no second source on Parmelee. |
 | 793 | toreador-ely-bull-ride | only source found is KHP, which is blocked |
-| 794 | ut-volunteers-nickname | The second check cut material as padding or unsupported. |
 | 795 | dashiell-hammett-finsterwald | Finsterwald tale rests on one retelling; more would be generic Hammett biography |
-| 795 | medical-arts-building | thin material; nomination and listing used up |
 | 795 | sartre-knoxville-1945 | Only two further facts in the opened pages bear on this visit. |
-| 796 | old-city-saloon-era | The second check cut material as padding or unsupported. |
 | 797 | dodson-house-paris-1900 | The second check cut material as padding or unsupported. |
 | 797 | harrisburg-covered-bridge | The second check cut material as padding or unsupported. |
-| 797 | knollwood | nomination already mined; marker is the only new source used |
-| 798 | buddys-barbq | no further solid facts in company, TV or legislative sources |
-| 799 | isaac-gammon | unchanged: main source site blocked, city page 403, Knoxville Mercury adds nothing solid |
 | 799 | lindbergh-forest | The second check cut material as padding or unsupported. |
 | 800 | christmas-1918 | only source is KHP, blocked today |
-| 801 | howell-nurseries | garden history and survey have no more on the site |
+| 801 | buddys-barbq | no further solid facts in company, TV or legislative sources |
 | 802 | campbells-station-battle | one new sourced fact; more battle detail from Woodbury would be bulk, and the encyclopedia site would not load |
 | 803 | western-plaza-lore | Planning report added; main source (KHP) is blocked |
-| 804 | bijou-second-balcony | cited pages yield no further balcony facts; KHP pages not requested |
-| 805 | walland-power-plant | The second check cut material as padding or unsupported. |
+| 804 | old-city-saloon-era | The second check cut material as padding or unsupported. |
+| 805 | neutrons-at-the-graphite-reactor | reason not recorded |
 | 805 | walnut-loo-laundry-greenlees | The second check cut material as padding or unsupported. |
-| 807 | buffat-homestead | no further solid facts found |
-| 807 | courthouse-spirit | The second check cut material as padding or unsupported. |
+| 806 | howell-nurseries | garden history and survey have no more on the site |
 | 807 | strong-hall-ghost | The second check cut material as padding or unsupported. |
 | 807 | tyson-mccarter-place | nomination nearly used up; loc.gov HABS search returned a bot check |
-| 809 | european-community-pavilion-1982 | No further solid facts about the pavilion; stopped |
-| 809 | otis-stephens | Obituary and Volopedia facts used up; nothing more of substance. |
-| 809 | ut-jefferson-hall | The second check cut material as padding or unsupported. |
-| 811 | vendome | Unchanged: nothing new in openable sources; Lost and Found blog details stay held pending confirmation |
-| 812 | mcclung-survey | nothing further that was not background |
 | 813 | christmas-1914 | only sources are KHP, blocked today |
 | 813 | lewis-buckner | The second check cut material as padding or unsupported. |
 | 814 | belcaro | The second check cut material as padding or unsupported. |
-| 816 | kenneth-hertel | The second check cut material as padding or unsupported. |
 | 817 | carnicus | The second check cut material as padding or unsupported. |
 | 817 | kay-ice-cream | no further solid facts; also fixed unsupported "He was from Iowa" (source gives only an Iowa State degree) |
-| 818 | fouche-block | sources exhausted |
-| 819 | barleys | The second check cut material as padding or unsupported. |
-| 819 | haslam-music-center | volopedia and university release facts on the building are used up |
-| 819 | stars-before-they-were-stars | The second check cut material as padding or unsupported. |
-| 820 | ut-alma-mater | The second check cut material as padding or unsupported. |
-| 821 | oliver-king-cockfight-1899 | The second check cut material as padding or unsupported. |
+| 819 | ut-jefferson-hall | The second check cut material as padding or unsupported. |
+| 822 | blue-circle-hamburgers | no further solid facts |
 | 823 | box-of-moonlight-knoxville | The second check cut material as padding or unsupported. |
-| 823 | fork-community-baseball | only source (ETHS) showed a bot check; left alone, nothing added |
+| 823 | fork-community-baseball | easttnhistory.org served a bot check |
 | 823 | presbyterian-ghost | no more new facts in sources opened; KHP printer's devil page showed a bot check |
-| 825 | colored-high-school | The second check cut material as padding or unsupported. |
-| 825 | dunbar-public-school-loudon | No reason recorded. |
 | 825 | fort-southwest-point | The second check cut material as padding or unsupported. |
-| 825 | hobos-on-the-strip | only the 1999 Metro Pulse interview reachable; KHP blocked, remtimeline.com 403 |
-| 825 | little-chicago-johnson-city | The second check cut material as padding or unsupported. |
-| 825 | mcclung-company | No reason recorded. |
-| 826 | blue-circle-hamburgers | no further solid facts |
 | 826 | christmas-1920 | only source is KHP, blocked today |
-| 826 | south-college | The second check cut material as padding or unsupported. |
 | 826 | town-of-west-knoxville | The second check cut material as padding or unsupported. |
-| 827 | art-and-architecture-building | No reason recorded. |
 | 828 | groundhog-day-knoxville | The second check cut material as padding or unsupported. |
-| 829 | ali-akbar-artist | Mercury recollections used up; no second account (see DEFERRED_TASKS). |
-| 830 | benjamin-morton-house | The second check cut material as padding or unsupported. |
 | 830 | city-stables-and-hack-cabs | The second check cut material as padding or unsupported. |
 | 830 | hales-bar-dam | Times Free Press shows sign-in wall, Corps history PDF gave a bot check |
 | 834 | dolly-parton-knoxville | The second check cut material as padding or unsupported. |
-| 834 | first-creek | Four words short; rest of Rule's detail is minor bridge and mill accounting. |
-| 834 | rankin-restaurant | The second check cut material as padding or unsupported. |
-| 834 | swans-bakery | No reason recorded. |
-| 835 | oak-ridge-laboratory | The second check cut material as padding or unsupported. |
-| 836 | first-concrete-highway | No reason recorded. |
-| 837 | big-ridge-state-park | The second check cut material as padding or unsupported. |
-| 837 | mcclung-museum-ut | The second check cut material as padding or unsupported. |
-| 837 | westmoreland-water-wheel | nomination used up |
-| 838 | aloha-oe-ceremony | No reason recorded. |
+| 834 | swans-bakery | easttnhistory.org served a bot check |
 | 838 | christenberry-house | The second check cut material as padding or unsupported. |
 | 838 | market-square-lights-1911 | both cited columns mined; rest would repeat |
-| 838 | meigs-county-courthouse | The second check cut material as padding or unsupported. |
 | 838 | wbir-tower | The second check cut material as padding or unsupported. |
-| 839 | austin-peay-building | The second check cut material as padding or unsupported. |
-| 839 | dobro-comes-to-knoxville | No reason recorded. |
-| 839 | knoxville-symphony | No reason recorded. |
-| 840 | highlander-center-new-market | Sourced additions used up; 3 more words would be filler |
 | 840 | knoxville-department-stores | The second check cut material as padding or unsupported. |
-| 840 | sinatra-softball-ut-1940 | The second check cut material as padding or unsupported. |
-| 840 | ut-all-sing | No reason recorded. |
-| 841 | lincoln-memorial-university | nomination facts used up; tennesseeencyclopedia.net not requested today |
-| 841 | riverdale-school | The second check cut material as padding or unsupported. |
-| 841 | sycamore-shoals-muster-1780 | enough solid march facts added; Tennessee Encyclopedia would not load |
-| 842 | b-29-crash-clingmans-dome-1946 | no further solid fact about the crash in the sources opened |
-| 842 | bonny-kate-sevier | remaining source material repeats the legend or concerns John Sevier |
-| 842 | crescent-bend | one thesis table added; other facts already on page |
-| 842 | fire-memorial | The second check cut material as padding or unsupported. |
-| 842 | kress-building | marketing brochure added; downtownknoxville.org returned 406 |
-| 842 | town-of-farragut | No reason recorded. |
-| 842 | weston-fulton-infirmary | No reason recorded. |
-| 843 | archie-campbell | Six words short; museum and Country Music Hall of Fame pages yield no more. |
-| 843 | buffalo-bill-knoxville-shows | The second check cut material as padding or unsupported. |
-| 843 | hugh-heiskell-forty-niner-1849 | The second check cut material as padding or unsupported. |
-| 843 | perrys-camp | nomination used up |
-| 843 | riviera-opening-1920 | No reason recorded. |
-| 844 | clover-hill-mill | The second check cut material as padding or unsupported. |
-| 844 | dolly-parton-statue-sevierville | No reason recorded. |
 | 845 | east-tennessee-historical-society | The second check cut material as padding or unsupported. |
-| 845 | gatlinburg-spaceneedle | unchanged: the dissertation tower material is already used; 5 more words would be padding |
-| 845 | hiram-chamberlain | encyclopedia and history-project sources blocked; other sources add nothing further on Chamberlain |
-| 845 | hooper-bald-wild-boars | The second check cut material as padding or unsupported. |
 | 845 | johnsons-south-side-racetrack | Unchanged: no new on-subject fact in openable sources |
-| 845 | vardy-community-school | No reason recorded. |
-| 846 | blount-college | The second check cut material as padding or unsupported. |
-| 846 | carson-brewer | The second check cut material as padding or unsupported. |
-| 846 | market-square-bell | The second check cut material as padding or unsupported. |
-| 846 | siege-supply-boats-french-broad | The second check cut material as padding or unsupported. |
-| 846 | woman-in-hiding-knoxville-film | The second check cut material as padding or unsupported. |
-| 847 | blairs-ferry | The second check cut material as padding or unsupported. |
-| 847 | cove-lake-park | tn.gov 403 on state plan; only Webb facts added |
-| 847 | east-tennessee-confederate-officers-1861 | added the only clear new facts on the officers (their postwar fate); more would be bulk |
-| 847 | knoxville-quilt-lillie-harvey | sources exhausted |
+| 847 | cove-lake-park | tn.gov PDF returned 403 |
 | 847 | matilda-1856-hysterectomy | The second check cut material as padding or unsupported. |
-| 847 | workers-club-summit-hill | no further solid facts |
-| 848 | alfred-mullett | other available detail is about unrelated federal buildings; one source served a bot check |
-| 848 | knoxville-business-college-building | no further solid facts in nomination, walking tour or college history |
-| 848 | sandy-mcnabb | Two words short; no further McNabb fact in opened pages. |
-| 848 | science-hall-ut | The second check cut material as padding or unsupported. |
-| 848 | ut-homecoming-origins | cited Volopedia page already fully used; unchanged |
 | 849 | cherokee-national-forest | The second check cut material as padding or unsupported. |
-| 849 | holy-ghost-church | one short; parish history site 403, no padding |
-| 849 | petro-worlds-fair | The second check cut material as padding or unsupported. |
-| 849 | samuel-mccammon-house | The second check cut material as padding or unsupported. |
-| 849 | tyson-house | The second check cut material as padding or unsupported. |
