@@ -2,11 +2,11 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-27 (part 28): pictures for 10 of the new stories (on `claude/blissful-archimedes-5mttcw`, not on main)
+## 2026-12-27 (part 28): pictures for 10 of the new stories (merged to main)
 
 - 7 new image files: hellbender (USFWS), the X-10 reactor building in 1950 and Liane Russell (both from NPS pages), and scans from books for Kiffin Rockwell, Old Tassel (Timberlake's map), WUOT (Ayres Hall arch, 1922) and Swift Memorial College (1910). 3 reuse pictures already on the site: Rose Glen, the Kingsport Press strike and the Citico hawks.
 - The printed captions under the Rockwell, Ayres Hall and Swift College pictures were checked on the page scans.
-- Rights question for Matt: the Liane Russell photo is credited only to "U.S. Department of Energy" on the NPS page. If an Oak Ridge contractor made it, it may not be public domain.
+- Rights question for Matt: the Liane Russell photo is credited only to "U.S. Department of Energy" on the NPS page. If an Oak Ridge contractor made it, it may not be public domain. Matt was told this on December 27 and asked for all ten pictures to go live.
 - 18 of the 28 new stories still have no picture. Wikimedia Commons answered 429 on the first request, so it was not searched; try it another day. y12.doe.gov answered 403 and loc.gov 503.
 
 ## 2026-12-26 (part 27): 28 new stories and two phone layout fixes (merged to main with parts 25 and 26)
@@ -18,7 +18,7 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 - Weaker points to revisit: some new stories rest mainly on one source (the 1826 Gay Street fire, the paid fire department, Tlanuwa, Rose Glen).
 - A writing agent reached PubMed material through Europe PMC after PubMed showed a bot check. The second check removed those sources and the claims that rested on them.
 
-## 2026-12-26 (part 26): pins and story length (on `claude/blissful-archimedes-5mttcw`, not on main)
+## 2026-12-26 (part 26): pins and story length (merged to main December 26)
 
 - Map: 17 more story pins (328 to 345 of 417 place stories). 72 stay off: 28 with no single spot, 21 private homes, 16 with no sound source, 5 graves, 2 caves.
 - Length: stories at 850 words or more went from 679 to 870 of 1,058. Each batch was checked by a second agent, which cut padding and unsupported lines.
@@ -26,7 +26,7 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 - Corrections found on the way include: the UT president's office has left Andy Holt Tower; Sanders, not Saunders (Lenoir Cotton Mill); Chapel on the Hill is three bays wide, not long; Bob Eberly was Jimmy Dorsey's singer; Greenlee's Bike Shop has closed; the Clifftop Park title no longer asserts a disputed year.
 - Open facts: `docs/overnight/DEFERRED_TASKS.md`, "December 26, fourth round".
 
-## 2026-12-26 (part 25): filling the gaps (on `claude/blissful-archimedes-5mttcw`, not on main)
+## 2026-12-26 (part 25): filling the gaps (merged to main December 26)
 
 - Map: 95 story pins added (233 to 328 of 417 place stories).
 - This Day: 40 empty dates filled from events the stories already state. Still empty: February 4, February 29, August 16, October 22.
