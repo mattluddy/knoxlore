@@ -2,7 +2,7 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-27 (part 31): decisions, four county photos, Lost Sea pin (not on main)
+## 2026-12-27 (part 31): decisions, four county photos, Lost Sea pin (published Dec 26)
 
 - Four county stories now lead with a photo already used on the site instead of an old map (Huntsville, Wartburg, Allardt, Erwin). Four unused map files removed.
 - Lost Sea pinned (346 of 423). Map note now says wild caves are left out.
@@ -10,14 +10,14 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 - Live change outside the repo: a Cloudflare redirect rule sends www.knoxlore.com to knoxlore.com.
 - Checks run: build, both validators, SEO audit, inventory, form tests, and a phone-width load of eight changed stories and the map.
 
-## 2026-12-27 (part 30): recorded source disagreements now shown to readers (not on main)
+## 2026-12-27 (part 30): recorded source disagreements now shown to readers (published Dec 26)
 
 - Re-read the recorded disagreements in `docs/overnight/EDITORIAL_NOTES.md` story by story. Where a story, summary or This Day line stated one side flatly, it now says accounts differ or names the other figure.
 - Wording comes from the project notes; no sources were reopened. Most new edits had a second check.
 - Two have no recorded other side (Watauga negotiator, Sanford arboretum date), so those stories only say sources differ.
 - Checks run: build, both validators, SEO audit, inventory, form tests. No browser test this round.
 
-## 2026-12-27 (part 29): closing listed jobs (on `claude/blissful-archimedes-5mttcw`, not on main)
+## 2026-12-27 (part 29): closing listed jobs (published Dec 26)
 
 - One new story, the John Oliver cabin (now 1,087). It has no picture or map pin. Cades Cove corrected: John W. Oliver was a great-grandson.
 - Unsourced or dead-linked claims re-sourced, reworded or removed in ten stories; court claims in six verified or removed.
