@@ -37,7 +37,7 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 ## Status, December 26, 2026
 - On `main`: 1,086 stories; 17 pictures are drawings marked "Illustration". This holds everything through changelog part 28.
 - Matt asked for parts 25 to 28 to go live. That was for those batches only. Ask again before the next one.
-- On `claude/blissful-archimedes-5mttcw`, not yet on `main`: parts 29 and 30 (1,087 stories). Matt wants publishes kept to a minimum; ask before merging.
+- On `claude/blissful-archimedes-5mttcw`, not yet on `main`: parts 29 to 31 (1,087 stories). Matt wants publishes kept to a minimum; ask before merging.
 - 18 of the newest stories have no picture yet. The Liane Russell photo's rights are not fully certain (changelog part 28); Matt chose to publish it. Stories still under 850 words: `docs/overnight/SHORT_STORIES.md`.
 - Good next steps: find pictures for the stories that have none, replace more of the 17 drawings (list them by searching `Illustration · KnoxLore` in `editorial/images.json`), then the story ideas and open facts under "December 25" and "December 26" in `docs/overnight/DEFERRED_TASKS.md`.
 - Picture files that no page used were removed on December 26. The old share cards in `site/assets/cards/` that no page points to were kept.

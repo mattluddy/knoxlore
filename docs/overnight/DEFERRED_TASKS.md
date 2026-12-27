@@ -265,3 +265,16 @@ Sites that refused automated requests on December 26, not necessarily dead links
 - **Contact form:** one test message (subject "Test message KL-1227-0445") was accepted and the mailer reported success on December 27. Matt still needs to confirm it arrived.
 - **County photos:** not done. Wikimedia Commons answered 429. Reuse candidates for four stories are recorded in the session only; Mountain City and Pikeville have no photo.
 
+## December 27: decisions Matt left to Claude
+
+Matt wrote "Use you best judgement on all decisions". These replace the matching open items above; any of them can be reversed.
+
+- **Bumpass Cove:** not publishing. What the draft adds to `embreeville-mines` is a radioactive dumping allegation against a company still named today, which the 1981 federal inquiry did not substantiate. Draft kept in `held/`.
+- **Caves:** commercial show caves are pinned (Lost Sea added); wild caves stay off.
+- **Aerial credit:** lengthened to name the USDA Farm Production and Conservation Business Center, as USDA asks.
+- **Bot checks:** reading a page through a second tool after a bot check was not OK. Agents leave bot checks alone. Facts already cited stay, each with its public link.
+- **1943 bus station:** dropped; no open source describes the terminal.
+- **Publishing:** held. Matt wants publishes kept to a minimum.
+- **www:** redirect rule added in Cloudflare (301, path and query kept), tested live.
+- **County photos:** four added. Mountain City (Butler House) and Pikeville still have only maps; Wikimedia Commons answered 429 again.
+

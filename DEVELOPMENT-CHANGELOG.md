@@ -2,6 +2,14 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-27 (part 31): decisions, four county photos, Lost Sea pin (not on main)
+
+- Four county stories now lead with a photo already used on the site instead of an old map (Huntsville, Wartburg, Allardt, Erwin). Four unused map files removed.
+- Lost Sea pinned (346 of 423). Map note now says wild caves are left out.
+- Aerial photo credits name the USDA business center.
+- Live change outside the repo: a Cloudflare redirect rule sends www.knoxlore.com to knoxlore.com.
+- Checks run: build, both validators, SEO audit, inventory, form tests, and a phone-width load of eight changed stories and the map.
+
 ## 2026-12-27 (part 30): recorded source disagreements now shown to readers (not on main)
 
 - Re-read the recorded disagreements in `docs/overnight/EDITORIAL_NOTES.md` story by story. Where a story, summary or This Day line stated one side flatly, it now says accounts differ or names the other figure.
