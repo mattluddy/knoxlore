@@ -2,6 +2,17 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-28 (part 37): 33 new stories (not published)
+
+Written on `claude/lucid-dijkstra-603z3l` in a timed ten-minute run.
+
+- 33 new stories (now 1,234), each 850 words or more, on historic places around East Tennessee, mostly from National Register nominations. Each has a federal topographic map crop as its picture. Maps show the area, not the building. All but henderson-chapel-rutledge list two or more opened sources.
+- Dropped as too thin: Meigs County Bank, Samuel A. Patton Building, Broad Street United Methodist (Cleveland), Cumberland Presbyterian Church of Loudon, Black Creek Fire Lookout Tower. Skipped as already covered: Ocoee No. 3, South Holston, Oliver Springs bank, Etowah.
+- Each writer checked its own text against its sources and one more reader read every story once. No independent line-by-line fact check.
+- Second sources that are not independent: peoples-bank-of-friendsville, happy-valley-school-blount-county, buzzards-roost-ducktown and ducktown-town-plan (companion National Register studies), brooks-general-store-rugby (same author), broylesville, first-united-presbyterian-athens, salem-church-washington-college, and the Encyclopedia of Scott County pages. Narrow ones, covering one or two details: shelby-street-post-office-bristol, first-presbyterian-cleveland, rockwood-post-office-deer, polk-county-courthouse-benton, friends-church-maryville, ocoee-street-historic-district-cleveland. Blogs: blue-springs-lutheran-church, washington-ferry-hastings-locke.
+- To check: the Benton contractor (OCR "Forcum-Oames", written Forcum-James); the November 1985 listing date for the Shelby Street post office (search result only); the sculptor's name Fabia Cotte at St. Luke's; the house counts in buzzards-roost-ducktown (our tally); when Maynardville State Bank finally closed; whether the Johnson City warehouse district was later reduced.
+- To check against older stories, nothing changed: washington-college-two-centuries says Nettie McCormick paid for Salem Church, the nomination says $3,500 of $10,073.76; swift-memorial-college has William Franklin as pastor until 1914, the St. Marks nomination says he retired in 1926; the casualty count for the Battle of Blue Springs differs from the live battle story.
+
 ## 2026-12-27 (part 36): ten-minute push on finished stories (not published)
 
 Written on `claude/lucid-dijkstra-603z3l`. No new stories. Aim: move the finished count.
