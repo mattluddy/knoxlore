@@ -2,15 +2,15 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-28 (part 41): 133 new stories (not published)
+## 2026-12-28 (part 41): 133 new stories (published Dec 27 with Matt's OK)
 133 new stories with USGS map pictures; 1,484 stories, 1,451 finished, 7,872 files. validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check all passed; 4 pages looked at. Fact checks were spot checks, not line by line; some sources were blocked (403/406/bot check) or partly paywalled, so claims resting only on them are unchecked. Two checkers reported reading locally saved copies of pages that now refuse requests (Tipton-Haynes, Magnavox, appalachianhistory); recheck those live before relying on them.
-Review before publishing:
+Still worth reviewing (published as is):
 - Thin or non-independent sources: nora-chambers (all Lee University), coker-creek-gold (two informal pages), old-roane-county-courthouse (one independent source), leonora-whitaker-christy-del-rio, clinton-pearl-rush, byrd-creek-dam, waldo-cohn, emma-bell-miles, shuttle-crafters, moonpie, brock-candy, holston-ordnance.
 - Sensitive: nickajack-cave (Johnny Cash suicidal intent; unnamed 1992 diver), phil-douglas (1922 arrest), mountain-city-fiddlers (Klan co-sponsorship, from a 2025 interview), mary-walker (names an interviewed person).
 - Possible overlaps: hales-bar-dam-leaks with hales-bar-dam; several stories share a paragraph with an older one (rugby, cumberland-gap, oak-ridge-85, Big Nine).
 - Many map points are estimates.
 
-## 2026-12-28 (part 40): 31 new stories (not published)
+## 2026-12-28 (part 40): 31 new stories (published Dec 27 with Matt's OK)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run given wholly to new stories.
 
@@ -19,7 +19,7 @@ Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run given wholly 
 - Narrow second sources (one point or a free opening only): first-congregational-lindsay-street, stone-fort-land-company-district, chattanooga-model-electric-home, oak-grove-school-chattanooga, bohannon-post-livingston, highland-park-methodist-south. Several others are Chattanoogan.com items, some reprinting state announcements.
 - To check: whether "A newspaper reported in February 1960" in first-congregational-lindsay-street is supported; the St. Elmo road is "Johnson Turnpike" there and "St. Elmo Turnpike" in the incline story.
 
-## 2026-12-28 (part 39): 49 new stories, 23 earlier and 15 new stories fact checked (not published)
+## 2026-12-28 (part 39): 49 new stories, 23 earlier and 15 new stories fact checked (published Dec 27 with Matt's OK)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run.
 
@@ -31,7 +31,7 @@ Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run.
 - Dropped as too thin or already covered: Bellview School, Forbus, Fentress jail, Kettlefoot tower, Morrison Farm, Whitwell church, Dunlap clubhouse and courthouse, Standing Stone, Richland, Preston Farm, Central United Methodist.
 - Still open, unchanged: morgan-county-courthouse, swans-bakery, chilhowee, holbrook college name, Maynardville bank closing, kings-alley.
 
-## 2026-12-28 (part 38): 37 new stories, 36 live stories finished further, 23 facts checked (not published)
+## 2026-12-28 (part 38): 37 new stories, 36 live stories finished further, 23 facts checked (published Dec 27 with Matt's OK)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run.
 
@@ -45,7 +45,7 @@ Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run.
 - Dropped as too thin: Neas Farm, Kitzmiller, Stone-Penn, Hill-Hance, Samuel George, Fowler Mill, Wiggins, Montrose Court, Kesterson-Watkins.
 - Each draft was read once by one more reader. No independent line-by-line fact check.
 
-## 2026-12-28 (part 37): 33 new stories (not published)
+## 2026-12-28 (part 37): 33 new stories (published Dec 27 with Matt's OK)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed ten-minute run.
 
@@ -56,7 +56,7 @@ Written on `claude/lucid-dijkstra-603z3l` in a timed ten-minute run.
 - To check: the Benton contractor (OCR "Forcum-Oames", written Forcum-James); the November 1985 listing date for the Shelby Street post office (search result only); the sculptor's name Fabia Cotte at St. Luke's; the house counts in buzzards-roost-ducktown (our tally); when Maynardville State Bank finally closed; whether the Johnson City warehouse district was later reduced.
 - To check against older stories, nothing changed: washington-college-two-centuries says Nettie McCormick paid for Salem Church, the nomination says $3,500 of $10,073.76; swift-memorial-college has William Franklin as pastor until 1914, the St. Marks nomination says he retired in 1926; the casualty count for the Battle of Blue Springs differs from the live battle story.
 
-## 2026-12-27 (part 36): ten-minute push on finished stories (not published)
+## 2026-12-27 (part 36): ten-minute push on finished stories (published Dec 27 with Matt's OK)
 
 Written on `claude/lucid-dijkstra-603z3l`. No new stories. Aim: move the finished count.
 
@@ -66,7 +66,7 @@ Written on `claude/lucid-dijkstra-603z3l`. No new stories. Aim: move the finishe
 - Every addition was read once as a diff. No independent line-by-line fact check.
 - To check (sources disagree with existing text, nothing changed): johnson-city-tillinghast-golf (first nine 1919 or 1921; later holes 1940s or 1942), abston-garage-oliver-springs (1915 or 1922), johnson-city-tree-streets (whether Robert Young's cabin still stands at Winged Deer Park), pryor-brown-garage (stable fire 1913 or 1916), paper-box (when Park Avenue got its name), pattie-boyd (Bert Vincent's column began in 1933), chilhowee (fair closed 1918 or 1919), watts-bar-dam (lock and bridge dates), headless-sevier-statue (1889 or 1897), holbrook-college-ghost-1902 (college name in 1902), kings-alley (renewal dates), toreador-ely-bull-ride (when Jenkins became nationally known), morgan-county-courthouse-wartburg (1904 or 1905).
 
-## 2026-12-27 (part 35): 24 new stories, 28 live stories finished (not published)
+## 2026-12-27 (part 35): 24 new stories, 28 live stories finished (published Dec 27 with Matt's OK)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run that Matt ended early.
 

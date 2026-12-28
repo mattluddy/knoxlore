@@ -37,7 +37,7 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 ## Status, December 27, 2026
 - On `main` and live: 1,129 stories (changelog through part 32). 1,020 are 850 words or more. 17 pictures are drawings marked "Illustration" and 61 of the newest stories have no picture.
 - Parts 33 and 34 were published Dec 27 with Matt's OK: 48 more stories (1,177 in all) and 17 live stories improved.
-- On branch `claude/lucid-dijkstra-603z3l`, not published: part 35, 24 more stories (1,201 in all) and 28 live stories finished, and part 36, about 138 stories finished with length, maps and second sources, and part 37, 33 more stories (1,234 in all), and part 38, 37 more stories (1,271 in all), part 39, 49 more (1,320 in all), part 40, 31 more (1,351 in all), and part 41, 133 more (1,484 in all). Still needed after it: 16 new stories.
+- Parts 35 to 41 were published Dec 27 with Matt's OK (1,484 stories): part 35, 24 more stories (1,201 in all) and 28 live stories finished, and part 36, about 138 stories finished with length, maps and second sources, and part 37, 33 more stories (1,234 in all), and part 38, 37 more stories (1,271 in all), part 39, 49 more (1,320 in all), part 40, 31 more (1,351 in all), and part 41, 133 more (1,484 in all). Still needed: 16 new stories.
 - Matt asked for everything to go live on Dec 27 (parts 29 to 32). That was for that work only. Publishes are kept to a minimum; ask before the next one.
 - Matt's goal (Dec 26): 1,500 fleshed-out stories (850 words or more), with the whole project kept under 10,000 tracked files (`git ls-files | wc -l`; about 6,000 now). No padding to reach the length. Still needed: 371 new stories and 109 lengthened.
 - Stories still under 850 words, with reasons: `docs/overnight/SHORT_STORIES.md`.
