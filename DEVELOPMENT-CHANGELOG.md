@@ -2,6 +2,11 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-28 (part 42): goal reached, 31 new stories and 28 finished (not published)
+31 new stories with USGS map pictures; 28 older stories got a map in place of a drawing or no picture. 1,515 stories, 1,510 finished, 8,086 files. validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check all passed; 4 pages and a sheet of the 31 older stories' maps looked at.
+Not finished (left short on purpose, sources do not support 850 words): sanderson-case, brown-case, fox-case, earl-terrell, quarry-case.
+Review before publishing: the maps for the older stories are area maps with coordinates estimated, not looked up, and several share the same downtown Knoxville crop. Fact checks were spot checks; some sources were blocked or paywalled (Peter Range family details, Bluff Furnace photo descriptions, Shaver and Grayson pages unchecked). yancey-brownlow-1860 rests on one partisan book. ephraim-dodd and medals-missionary-ridge rest mainly on one article each.
+
 ## 2026-12-28 (part 41): 133 new stories (published Dec 27 with Matt's OK)
 133 new stories with USGS map pictures; 1,484 stories, 1,451 finished, 7,872 files. validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check all passed; 4 pages looked at. Fact checks were spot checks, not line by line; some sources were blocked (403/406/bot check) or partly paywalled, so claims resting only on them are unchecked. Two checkers reported reading locally saved copies of pages that now refuse requests (Tipton-Haynes, Magnavox, appalachianhistory); recheck those live before relying on them.
 Still worth reviewing (published as is):
