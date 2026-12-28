@@ -2,6 +2,12 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-28 (part 45): real photos for map-led stories (not yet published)
+
+- 17 stories lead with a real photo, postcard or portrait in place of a map (887 to 904 of 1,515). Sources: Boston Public Library postcards marked "No known restrictions" (Digital Commonwealth), public-domain National Park Service images, and two pictures already in the archive.
+- Leads not used yet are in `docs/photo-sourcing-handoff.md`.
+- Validators, form tests and two sample story pages in Chromium were checked. Real phones, Safari and Firefox were not.
+
 ## 2026-12-28 (part 44): map pins for place stories (not yet published)
 
 - 196 pins added: 354 to 550 of 687 place stories (657 pins on the map in all).

@@ -173,3 +173,14 @@ Unverified Library of Congress HABS/HAER matches by title. View each picture and
 Set aside: a Neyland Stadium postcard marked only "No known restrictions" (`digitalcommonwealth.org/search/commonwealth:bz60d033h`), and a 2015 aerial for the 1920 Eastman works story.
 
 Map pins: many National Register forms give UTM coordinates, which need converting with the right datum. `old-grainger-county-jail`'s source 15000447 is a Rutledge church form, not the jail.
+
+## Update, December 28, 2026 (part 45: map-led stories)
+
+17 replaced. 611 still lead with a map, aerial or printed page. Most were matched only against the sources below by title, not searched one by one.
+
+- Digital Commonwealth: `search.json?q=<town>&f[genre_basic_ssim][]=Cards` works from the shell. Read the card itself: one Cumberland Gap card marked "No known restrictions" prints its own copyright notice and was not used.
+- NPGallery: ANJO, CHCH, MAPR, CUGA, BISO, OBED and GRSM listed; keep only items marked "Public domain".
+- loc.gov answered 429 twice. Its Tennessee building surveys (HABS/HAER) were indexed only in part (15 of 56 search pages). Unviewed matches: walnut-street-bridge-chattanooga tn0195, tivoli-theatre-chattanooga tn0076, trigg-smartt-building tn0077, k-25 tn0485 and tn0499, reliance-hiwassee-river tn0270 (bridge), andrew-johnson-national-cemetery tn0442, sabine-hill-taylor tn0009, rural-mount tn0072, chattanooga-national-cemetery tn0318, alexander-doak-hall-farm tn0053 (same house?), tipton-haynes-house tn0161, first-presbyterian-church-chattanooga tn0246 (same building?), embree-house-limestone-station tn0159 (same house?).
+- Wikimedia Commons was not tried.
+- Held back: first-methodist-church-gatlinburg (postcard may show an earlier building), mount-cammerer-fire-lookout (NPS view does not show the tower).
+- Do not reuse a lead file that other stories borrow (`reuse_of`), such as neyland-stadium, without moving ownership first.

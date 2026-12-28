@@ -26294,48 +26294,49 @@
     ]
   },
   "lookout-mountain-incline": {
-    "path": "/assets/photos/lookout-mountain-incline.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 336880,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/lookout-mountain-incline-photo.webp",
+    "width": 1280,
+    "height": 1981,
+    "bytes": 734228,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:s7526d32v",
+    "artist": "W. M. Cline Co., Chattanooga, Tennessee; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:s7526d32v",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021m546/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021m546/full/1400,/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/lookout-mountain-incline-640.webp",
+        "path": "/assets/photos/lookout-mountain-incline-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 117862,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 991,
+        "bytes": 156086,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
   "walnut-street-bridge-chattanooga": {
-    "path": "/assets/photos/walnut-street-bridge-chattanooga.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 339834,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/market-street-bridge-chattanooga-photo.webp",
+    "width": 1280,
+    "height": 812,
+    "bytes": 294398,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:vx021k248",
+    "artist": "W. M. Cline Co., Chattanooga, Tennessee; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:vx021k248",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021k25j/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021k25j/full/1400,/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/walnut-street-bridge-chattanooga-640.webp",
+        "path": "/assets/photos/market-street-bridge-chattanooga-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 107640,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 406,
+        "bytes": 59048,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "reuse_of": "market-street-bridge-chattanooga"
   },
   "clarence-jones-observatory": {
     "path": "/assets/photos/clarence-jones-observatory.webp",
@@ -26382,46 +26383,46 @@
     ]
   },
   "ruby-falls-lookout-mountain": {
-    "path": "/assets/photos/ruby-falls-lookout-mountain.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 355058,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/ruby-falls-lookout-mountain-photo.webp",
+    "width": 1280,
+    "height": 1997,
+    "bytes": 813604,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:vx021k26t",
+    "artist": "W. M. Cline Co., Chattanooga, Tennessee; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:vx021k26t",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021k273/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021k273/full/1400,/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/ruby-falls-lookout-mountain-640.webp",
+        "path": "/assets/photos/ruby-falls-lookout-mountain-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 117302,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 998,
+        "bytes": 163282,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
   "market-street-bridge-chattanooga": {
-    "path": "/assets/photos/market-street-bridge-chattanooga.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 348868,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/market-street-bridge-chattanooga-photo.webp",
+    "width": 1280,
+    "height": 812,
+    "bytes": 294398,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:vx021k248",
+    "artist": "W. M. Cline Co., Chattanooga, Tennessee; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:vx021k248",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021k25j/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021k25j/full/1400,/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/market-street-bridge-chattanooga-640.webp",
+        "path": "/assets/photos/market-street-bridge-chattanooga-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 108296,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 406,
+        "bytes": 59048,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
@@ -26448,24 +26449,24 @@
     ]
   },
   "chickamauga-dam-roosevelt": {
-    "path": "/assets/photos/chickamauga-dam-roosevelt.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 300608,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a2",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a2/o35085a2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a2/o35085a2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/chickamauga-dam-roosevelt-photo.webp",
+    "width": 1280,
+    "height": 817,
+    "bytes": 273868,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:vx021k583",
+    "artist": "Cline Photo Co., Chattanooga. Tenn; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:vx021k583",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021k59c/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021k59c/full/1400,/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/chickamauga-dam-roosevelt-640.webp",
+        "path": "/assets/photos/chickamauga-dam-roosevelt-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 91534,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 409,
+        "bytes": 52626,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
@@ -26492,24 +26493,24 @@
     ]
   },
   "w-road-waldens-ridge": {
-    "path": "/assets/photos/w-road-waldens-ridge.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 241704,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_b3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_b3/o35085b3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_b3/o35085b3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/w-road-waldens-ridge-photo.webp",
+    "width": 1280,
+    "height": 820,
+    "bytes": 250688,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:vx021j969",
+    "artist": "W. M. Cline Co., Chattanooga, Tennessee; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:vx021j969",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021j97k/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021j97k/full/1400,/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/w-road-waldens-ridge-640.webp",
+        "path": "/assets/photos/w-road-waldens-ridge-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 92718,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 410,
+        "bytes": 45980,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
@@ -27562,24 +27563,24 @@
     ]
   },
   "smokies-peregrine-falcons": {
-    "path": "/assets/photos/smokies-peregrine-falcons.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 261822,
+    "path": "/assets/photos/smokies-peregrine-falcons-photo.webp",
+    "width": 1280,
+    "height": 850,
+    "bytes": 79984,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_f4",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_f4/o35083f4.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_f4/o35083f4.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/GetAsset/4675a2c9-bf14-459c-aa7e-cba4a3ec830d",
+    "remote": "https://npgallery.nps.gov/GetAsset/4675a2c9-bf14-459c-aa7e-cba4a3ec830d",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/4675a2c9-bf14-459c-aa7e-cba4a3ec830d",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/smokies-peregrine-falcons-640.webp",
+        "path": "/assets/photos/smokies-peregrine-falcons-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 98538,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 425,
+        "bytes": 35096,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
@@ -27606,24 +27607,24 @@
     ]
   },
   "tennessee-bald-eagle-hacking": {
-    "path": "/assets/photos/tennessee-bald-eagle-hacking.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 304722,
+    "path": "/assets/photos/tennessee-bald-eagle-hacking-photo.webp",
+    "width": 1280,
+    "height": 850,
+    "bytes": 59030,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_h4",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_h4/o35083h4.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h4/o35083h4.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/GetAsset/e51c169a-90ac-4164-a3c6-1a1fb93468c4",
+    "remote": "https://npgallery.nps.gov/GetAsset/e51c169a-90ac-4164-a3c6-1a1fb93468c4",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/e51c169a-90ac-4164-a3c6-1a1fb93468c4",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/tennessee-bald-eagle-hacking-640.webp",
+        "path": "/assets/photos/tennessee-bald-eagle-hacking-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 72862,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 425,
+        "bytes": 23412,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
@@ -27892,24 +27893,24 @@
     ]
   },
   "joseph-hall-smoky-mountain-speech": {
-    "path": "/assets/photos/joseph-hall-smoky-mountain-speech.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 279104,
+    "path": "/assets/photos/joseph-hall-smoky-mountain-speech-photo.webp",
+    "width": 1280,
+    "height": 745,
+    "bytes": 165420,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_f5",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_f5/o35083f5.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_f5/o35083f5.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/GetAsset/f1401eb7-1dd8-b71c-0744-719f72abb7ee",
+    "remote": "https://npgallery.nps.gov/GetAsset/f1401eb7-1dd8-b71c-0744-719f72abb7ee",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/f1401eb7-1dd8-b71c-0744-719f72abb7ee",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/joseph-hall-smoky-mountain-speech-640.webp",
+        "path": "/assets/photos/joseph-hall-smoky-mountain-speech-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 110050,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 373,
+        "bytes": 42770,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
@@ -28434,24 +28435,24 @@
     ]
   },
   "andrews-raiders-chattanooga-knoxville-jails": {
-    "path": "/assets/photos/andrews-raiders-chattanooga-knoxville-jails.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 318224,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/andrews-raiders-chattanooga-knoxville-jails-photo.webp",
+    "width": 1280,
+    "height": 825,
+    "bytes": 234432,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:vx021k74g",
+    "artist": "W. M. Cline Co., Chattanooga, Tennessee; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:vx021k74g",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021k75r/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:vx021k75r/full/1400,/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/andrews-raiders-chattanooga-knoxville-jails-640.webp",
+        "path": "/assets/photos/andrews-raiders-chattanooga-knoxville-jails-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 109550,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 412,
+        "bytes": 50006,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
@@ -29270,24 +29271,24 @@
     ]
   },
   "beersheba-springs-mountain-resort": {
-    "path": "/assets/photos/beersheba-springs-mountain-resort.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 162744,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_d6",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_d6/o35085d6.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_d6/o35085d6.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/beersheba-springs-mountain-resort-photo.webp",
+    "width": 1280,
+    "height": 825,
+    "bytes": 267616,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:000000000",
+    "artist": "Cline Photo Co., Chattanooga. Tenn; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:000000000",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:000000018/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:000000018/full/1400,/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/beersheba-springs-mountain-resort-640.webp",
+        "path": "/assets/photos/beersheba-springs-mountain-resort-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 64648,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 413,
+        "bytes": 58908,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
@@ -29490,24 +29491,24 @@
     ]
   },
   "andrew-johnson-national-cemetery": {
-    "path": "/assets/photos/andrew-johnson-national-cemetery.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 304312,
+    "path": "/assets/photos/andrew-johnson-national-cemetery-photo.webp",
+    "width": 1280,
+    "height": 834,
+    "bytes": 112022,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_b7",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_b7/o36082b7.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_b7/o36082b7.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "artist": "Moody Studio postcard, National Park Service collection",
+    "source": "https://npgallery.nps.gov/GetAsset/36ce2070-1dd8-b71c-071b-55baf52d37c8",
+    "remote": "https://npgallery.nps.gov/GetAsset/36ce2070-1dd8-b71c-071b-55baf52d37c8",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/36ce2070-1dd8-b71c-071b-55baf52d37c8",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/andrew-johnson-national-cemetery-640.webp",
+        "path": "/assets/photos/andrew-johnson-national-cemetery-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 103552,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 417,
+        "bytes": 27574,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
@@ -30054,24 +30055,24 @@
     ]
   },
   "robert-cravens-house-lookout-mountain": {
-    "path": "/assets/photos/robert-cravens-house-lookout-mountain.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 363404,
+    "path": "/assets/photos/robert-cravens-house-lookout-mountain-photo.webp",
+    "width": 1280,
+    "height": 853,
+    "bytes": 193010,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "artist": "National Park Service",
+    "source": "https://npgallery.nps.gov/GetAsset/a754584f-6a58-4848-a692-23466e3ffe85",
+    "remote": "https://npgallery.nps.gov/GetAsset/a754584f-6a58-4848-a692-23466e3ffe85",
+    "thumbnail": "https://npgallery.nps.gov/GetAsset/a754584f-6a58-4848-a692-23466e3ffe85",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/robert-cravens-house-lookout-mountain-640.webp",
+        "path": "/assets/photos/robert-cravens-house-lookout-mountain-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 122160,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 427,
+        "bytes": 54030,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
@@ -30911,26 +30912,18 @@
     ]
   },
   "eben-alexander": {
-    "path": "/assets/photos/eben-alexander.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 338306,
+    "path": "/assets/photos/knoxville-footraces.webp",
+    "width": 926,
+    "height": 1179,
+    "bytes": 52134,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/eben-alexander-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 115028,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Yackety Yack, 1911",
+    "source": "https://archive.org/details/yacketyyackseria1911univ",
+    "remote": "https://archive.org/download/yacketyyackseria1911univ/page/n10_w2000.jpg",
+    "thumbnail": "https://archive.org/download/yacketyyackseria1911univ/page/n10_w2000.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "knoxville-footraces"
   },
   "thomas-humes": {
     "path": "/assets/photos/thomas-humes.webp",
@@ -30978,24 +30971,24 @@
     "reuse_of": "parson-brownlow"
   },
   "marr-field-lovell-field-chattanooga": {
-    "path": "/assets/photos/marr-field-lovell-field-chattanooga.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 171620,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a2",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a2/o35085a2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a2/o35085a2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/marr-field-lovell-field-chattanooga-photo.webp",
+    "width": 1280,
+    "height": 816,
+    "bytes": 212412,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cw42p",
+    "artist": "W. M. Cline Co., Chattanooga, Tennessee; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cw42p",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cw43z/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cw43z/full/1400,/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/marr-field-lovell-field-chattanooga-640.webp",
+        "path": "/assets/photos/marr-field-lovell-field-chattanooga-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 72380,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 408,
+        "bytes": 31450,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
@@ -31066,46 +31059,46 @@
     ]
   },
   "read-house-chattanooga": {
-    "path": "/assets/photos/read-house-chattanooga.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 317768,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/read-house-chattanooga-photo.webp",
+    "width": 1280,
+    "height": 819,
+    "bytes": 246390,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cw269",
+    "artist": "W. M. Cline Co., Chattanooga, Tennessee; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60cw269",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cw27k/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60cw27k/full/1400,/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/read-house-chattanooga-640.webp",
+        "path": "/assets/photos/read-house-chattanooga-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 109990,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 410,
+        "bytes": 58514,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
   "robert-sparks-walker-audubon-acres": {
-    "path": "/assets/photos/robert-sparks-walker-audubon-acres.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 143978,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a2",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a2/o35085a2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a2/o35085a2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/robert-sparks-walker-audubon-acres-photo.webp",
+    "width": 1280,
+    "height": 828,
+    "bytes": 293996,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:s7526d288",
+    "artist": "W. M. Cline Co., Chattanooga, Tennessee; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:s7526d288",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:s7526d29j/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:s7526d29j/full/1400,/0/default.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/robert-sparks-walker-audubon-acres-640.webp",
+        "path": "/assets/photos/robert-sparks-walker-audubon-acres-photo-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 62808,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 414,
+        "bytes": 70104,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ]
   },
