@@ -1,5 +1,5 @@
 # KnoxLore handoff (current status)
-Updated December 27, 2026. Read this first, then `docs/history/PICKUP-2026-12-23.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
+Updated December 28, 2026. Read this first, then `docs/history/PICKUP-2026-12-23.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
 
 ## Rules
 - Edit `editorial/` and the generator scripts, never the HTML in `site/`. Hand-maintained assets: `site/assets/style-v11.css`, `app-v11.js`, `explore-v10.js`, `story-map.js`, `almanac.js`.
@@ -34,19 +34,21 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 ```
 `node qa/dev_server.mjs` serves the site with the real security headers and a fake mail and database service, so forms can be tested safely. `FAIL=1 node qa/dev_server.mjs 8789` shows the error state.
 
-## Status, December 27, 2026
-- On `main` and live: 1,129 stories (changelog through part 32). 1,020 are 850 words or more. 17 pictures are drawings marked "Illustration" and 61 of the newest stories have no picture.
-- Parts 33 and 34 were published Dec 27 with Matt's OK: 48 more stories (1,177 in all) and 17 live stories improved.
-- Parts 35 to 41 were published Dec 27 with Matt's OK (1,484 stories): part 35, 24 more stories (1,201 in all) and 28 live stories finished, and part 36, about 138 stories finished with length, maps and second sources, and part 37, 33 more stories (1,234 in all), and part 38, 37 more stories (1,271 in all), part 39, 49 more (1,320 in all), part 40, 31 more (1,351 in all), and part 41, 133 more (1,484 in all). Published Dec 28 with Matt's OK: part 43, 8 real lead photos and 3 map pins. Published Dec 27 with Matt's OK: part 42, 31 new stories (1,515 in all) and 28 finished, so 1,510 are finished and the 1,500 goal is met.
+## Status, December 28, 2026
+- Live through changelog part 43 (published Dec 28 with Matt's OK): 1,515 stories, 1,510 finished, so the 1,500 goal is met. 8,070 tracked files of 10,000.
+- Every story has a real picture and two or more sources; 5 stay under 850 words.
+- Now being worked: stories that lead with a map or printed page (887 of 1,515 lead with something else) and map pins (354 of 687 place stories). Matt asked for both on Dec 28. Leads and source notes: the Dec 28 section of `docs/photo-sourcing-handoff.md`.
+- No invented or generated "historical" pictures. A story with no real photo keeps its real map.
+- The file count is a limit, not a goal; the all-projects dashboard no longer scores it.
 - Matt asked for everything to go live on Dec 27 (parts 29 to 32). That was for that work only. Publishes are kept to a minimum; ask before the next one.
-- Matt's goal (Dec 26): 1,500 fleshed-out stories (850 words or more), with the whole project kept under 10,000 tracked files (`git ls-files | wc -l`; about 6,000 now). No padding to reach the length. Still needed: 371 new stories and 109 lengthened.
+- Matt's goal (Dec 26): 1,500 fleshed-out stories (850 words or more), with the whole project kept under 10,000 tracked files. Met. No padding to reach the length.
 - Stories still under 850 words, with reasons: `docs/overnight/SHORT_STORIES.md`.
 - Most of the 42 part 32 stories rest on one source, mostly National Register nomination forms. The second check was not line by line in every case. A second independent source for these is worth finding.
 - The Liane Russell photo's rights are not fully certain (changelog part 28); Matt chose to publish it.
 - The Bumpass Cove draft is deliberately unpublished, in `docs/overnight/held`.
 - Outside the repo: a Cloudflare redirect rule sends www.knoxlore.com to knoxlore.com.
 - Matt's to-do list and progress bars are on the Notion page "Updates and fixes" under the KnoxLore project. The bars read the first number on each line.
-- Good next steps: find pictures for the stories that have none, replace drawings (search `Illustration · KnoxLore` in `editorial/images.json`), then more stories toward 1,500.
+- Good next steps: real photos for map-led stories, then map pins for the 333 place stories without one (never private homes, graves, wild caves or crime scenes).
 - Picture files that no page used were removed on December 26. The old share cards in `site/assets/cards/` that no page points to were kept.
 
 ## Writing toward 1,500

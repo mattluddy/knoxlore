@@ -146,3 +146,30 @@ Leads and warnings:
 - anne-davis-smokies: a 1925 photo of the park bill signing appears on a University of Michigan site (refused the request); the park archives may supply it.
 - armistice-day-knoxville's source, *Knox County in the World War* (archive.org), has April 1919 parade photos on pp.436-438.
 - The Christmas 1914-1916, night prowler and Swindoll stories need Chronicling America, which was returning errors.
+
+## Update, December 28, 2026 (part 43: map-led stories)
+
+A five-minute pass, so most of the map-led stories were never searched. 8 got real photos.
+
+Source access from the shell that day:
+- Wikimedia Commons API and Openverse answered 429. Leave them for a later day; do not work around it.
+- DPLA's API needs a key (403).
+- loc.gov (slow), NPGallery, archive.org and Digital Commonwealth answered. Digital Commonwealth has postcards and Civil War photos.
+- The NPS map service (mapservices.nps.gov) returned 502.
+
+Unverified Library of Congress HABS/HAER matches by title. View each picture and read its rights line first (`https://www.loc.gov/item/<id>/`):
+
+| Story | Item | Check |
+|---|---|---|
+| walnut-street-bridge-chattanooga | tn0195 | |
+| tivoli-theatre-chattanooga | tn0076 | |
+| chattanooga-national-cemetery | tn0318, tn0438 | |
+| tipton-haynes-house | tn0161 | |
+| first-presbyterian-church-chattanooga | tn0246 | same building? |
+| k-25 | tn0485, tn0499 | |
+| reliance-hiwassee-river | tn0270 | shows the bridge; does it show the village? |
+| embree-house-limestone-station | tn0159 | is the Old Stone House the Embree house? |
+
+Set aside: a Neyland Stadium postcard marked only "No known restrictions" (`digitalcommonwealth.org/search/commonwealth:bz60d033h`), and a 2015 aerial for the 1920 Eastman works story.
+
+Map pins: many National Register forms give UTM coordinates, which need converting with the right datum. `old-grainger-county-jail`'s source 15000447 is a Rutledge church form, not the jail.
