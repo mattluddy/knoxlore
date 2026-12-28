@@ -2,6 +2,20 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-28 (part 38): 37 new stories, 36 live stories finished further, 23 facts checked (not published)
+
+Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run.
+
+- 37 new stories (now 1,271), each 850 words or more with two or more opened sources, mostly from National Register nominations. 35 have a federal topographic map crop; arcadia-fain-plantation and rural-mount still need a picture. Maps show the area, not the building.
+- 36 live stories got a second opened source or more detail from the sources they had, and 19 live stories got an area map. Many second sources give background, not facts about the subject itself.
+- About 28 open doubts looked at. Corrected: blue-springs-lutheran-church, wbir-tower, washington-college-two-centuries, swift-memorial-college, george-washington-school-kingsport, watts-bar-dam, pryor-brown-garage, pattie-boyd, johnson-city-tree-streets, johnsons-mill-barren-creek-flood (August 2, not 8, by a report dated August 4), toreador-ely-bull-ride, johnson-city-warehouse-district, paper-box, elihu-embree-emancipator (Bishop Elijah Embree Hoss).
+- Still open, unchanged: morgan-county-courthouse, swans-bakery, chilhowee, holbrook college name, Maynardville bank closing, kings-alley. The Calderwood nomination gives the dam as 916 feet and 24 gates; calderwood-alcoa-village says 708 and 22.
+- ymca-spy: a draft second source (Listverse) disagreed with the story's dates, so it was not used.
+- Weak or not independent second sources: allen-birdwell-farm-greene-county, booker-farm-union-county, alexander-doak-hall-farm, keener-johnson-farm, broyles-darwin-house, greenberry-wilson-home-place, phillips-house-morristown, ae-perkins-house-jacksboro, aquone-judge-samuel-cole-williams, craig-marble-quarry-friendsville, center-abernathy-store-copperhill, blue-circle-hamburgers, body-in-the-box-1904, knoxville-christmas-1904, idonia-nelson-diary-1898.
+- The watkins-witt-house-arrowhill map point came from a hard-to-read coordinate.
+- Dropped as too thin: Neas Farm, Kitzmiller, Stone-Penn, Hill-Hance, Samuel George, Fowler Mill, Wiggins, Montrose Court, Kesterson-Watkins.
+- Each draft was read once by one more reader. No independent line-by-line fact check.
+
 ## 2026-12-28 (part 37): 33 new stories (not published)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed ten-minute run.

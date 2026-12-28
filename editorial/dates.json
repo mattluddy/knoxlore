@@ -29,6 +29,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-23"
  },
+ "ae-perkins-house-jacksboro": {
+  "hash": "7f3965eb626f",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "afro-american-league-1891": {
   "hash": "7d064d196d3e",
   "published": "2026-12-21",
@@ -74,6 +79,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-23"
  },
+ "alexander-doak-hall-farm": {
+  "hash": "08de0b5cdc30",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "alexander-guest-house": {
   "hash": "02115039007e",
   "published": "2026-12-21",
@@ -103,6 +113,11 @@
   "hash": "cd98b0fa4b39",
   "published": "2026-12-23",
   "updated": "2026-12-23"
+ },
+ "allen-birdwell-farm-greene-county": {
+  "hash": "27d77278052c",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "aloha-oe-ceremony": {
   "hash": "ead9623548a1",
@@ -184,6 +199,11 @@
   "published": "2026-12-23",
   "updated": "2026-12-27"
  },
+ "aquone-judge-samuel-cole-williams": {
+  "hash": "9601e1cc6fa6",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "ar-brown-house-erwin": {
   "hash": "0ede0fb681ee",
   "published": "2026-12-25",
@@ -193,6 +213,11 @@
   "hash": "e547fda3dcd2",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "arcadia-fain-plantation": {
+  "hash": "5647eeafe7fd",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "archie-campbell": {
   "hash": "8493bc4ef963",
@@ -470,7 +495,7 @@
   "updated": "2026-12-27"
  },
  "blount-county-before-the-war": {
-  "hash": "469a00215f48",
+  "hash": "8a909449dcbb",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -485,12 +510,12 @@
   "updated": "2026-12-24"
  },
  "blue-circle-hamburgers": {
-  "hash": "0021b90bceb8",
+  "hash": "0a3314d63d22",
   "published": "2026-12-22",
   "updated": "2026-12-27"
  },
  "blue-springs-lutheran-church": {
-  "hash": "0c36e201624f",
+  "hash": "d4eed9c22a07",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -515,13 +540,18 @@
   "updated": "2026-12-23"
  },
  "body-in-the-box-1904": {
-  "hash": "5f975862451a",
+  "hash": "a32d6f2518ce",
   "published": "2026-12-23",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "bonny-kate-sevier": {
   "hash": "f091d90186cb",
   "published": "2026-12-23",
+  "updated": "2026-12-27"
+ },
+ "booker-farm-union-county": {
+  "hash": "97d13af15753",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "boomsday": {
@@ -535,9 +565,9 @@
   "updated": "2026-12-27"
  },
  "box-of-moonlight-knoxville": {
-  "hash": "2e63dde223dd",
+  "hash": "2f704cd46131",
   "published": "2026-12-23",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "boyd-harvey-house": {
   "hash": "3153a5be5362",
@@ -605,7 +635,12 @@
   "updated": "2026-12-26"
  },
  "browns-mill-may-day": {
-  "hash": "65096d1cfc07",
+  "hash": "cf8f2e1a8954",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "broyles-darwin-house": {
+  "hash": "69875109e5b7",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -805,9 +840,9 @@
   "updated": "2026-12-27"
  },
  "carnival-negro-building": {
-  "hash": "786f90e97602",
+  "hash": "f28030cf2189",
   "published": "2026-12-21",
-  "updated": "2026-12-23"
+  "updated": "2026-12-27"
  },
  "carolyn-p-brown": {
   "hash": "522079c7443a",
@@ -884,8 +919,13 @@
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
+ "center-abernathy-store-copperhill": {
+  "hash": "b15aa8bd347c",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "central-methodist-third-avenue": {
-  "hash": "7811c4fbc9f8",
+  "hash": "fe0436d063d2",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -923,6 +963,11 @@
   "hash": "388619bbeae3",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "charles-owen-house-sweetwater": {
+  "hash": "3452438a894b",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "charlies-pie-shop": {
   "hash": "e9384762d60c",
@@ -995,9 +1040,9 @@
   "updated": "2026-12-27"
  },
  "christmas-1915": {
-  "hash": "79c260fd55f5",
+  "hash": "8701f20a6328",
   "published": "2026-12-21",
-  "updated": "2026-12-23"
+  "updated": "2026-12-27"
  },
  "christmas-1916": {
   "hash": "e013f5b2f0d9",
@@ -1020,9 +1065,9 @@
   "updated": "2026-12-27"
  },
  "christmas-1921": {
-  "hash": "5db727f170ff",
+  "hash": "022a88198184",
   "published": "2026-12-21",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "christmas-1924": {
   "hash": "94fe81995608",
@@ -1040,9 +1085,9 @@
   "updated": "2026-12-26"
  },
  "christmas-stump": {
-  "hash": "472667418211",
+  "hash": "980579002e4c",
   "published": "2026-12-21",
-  "updated": "2026-12-23"
+  "updated": "2026-12-27"
  },
  "christus-gardens": {
   "hash": "2dbfd3da5631",
@@ -1234,10 +1279,15 @@
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
+ "copperhill-newtown-company-houses": {
+  "hash": "5769d2eb76f1",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "corbin-rowe-christmas-1903": {
-  "hash": "eaf98cd4e4c1",
+  "hash": "f2417aac9f09",
   "published": "2026-12-23",
-  "updated": "2026-12-23"
+  "updated": "2026-12-27"
  },
  "cormac": {
   "hash": "65b360d2bbc9",
@@ -1276,6 +1326,11 @@
  },
  "cowan-mcclung-building": {
   "hash": "62f7e0562951",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "craig-marble-quarry-friendsville": {
+  "hash": "a4710558feff",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -1395,7 +1450,7 @@
   "updated": "2026-12-27"
  },
  "dave-miller-farmstead": {
-  "hash": "380e6989761e",
+  "hash": "db25d43ca63f",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -1412,6 +1467,11 @@
  "david-farragut-stoney-point": {
   "hash": "e8becb60b4f7",
   "published": "2026-12-21",
+  "updated": "2026-12-27"
+ },
+ "david-rankin-house": {
+  "hash": "3e00d66278ff",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "daylight-building": {
@@ -1500,7 +1560,12 @@
   "updated": "2026-12-25"
  },
  "dr-fred-stone-hospital": {
-  "hash": "ed13a91b9b18",
+  "hash": "9b3d62fba88e",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "dr-walter-thomison-dayton": {
+  "hash": "ff26f0ba0122",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -1614,6 +1679,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "edward-washington-king-house-bristol": {
+  "hash": "b4ebd98890d4",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "elda-anderson": {
   "hash": "2f9b5161d466",
   "published": "2026-12-26",
@@ -1625,9 +1695,14 @@
   "updated": "2026-12-26"
  },
  "elihu-embree-emancipator": {
-  "hash": "2eb514c36678",
+  "hash": "d19974fc9a71",
   "published": "2026-12-23",
-  "updated": "2026-12-23"
+  "updated": "2026-12-27"
+ },
+ "elijah-cate-house-niota": {
+  "hash": "44e31477b6e4",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "elijah-oliver-place": {
   "hash": "aafec7c41834",
@@ -1708,6 +1783,11 @@
   "hash": "2eeedadac17d",
   "published": "2026-12-23",
   "updated": "2026-12-23"
+ },
+ "erwin-depot-1925": {
+  "hash": "69c8d83ca7bc",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "estabrook-hall": {
   "hash": "78654b7f1465",
@@ -1841,6 +1921,11 @@
  },
  "first-national-bank-huntsville-tn": {
   "hash": "a0b4ed5ff576",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "first-national-bank-of-bristol": {
+  "hash": "0fd5794e3b66",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -2095,9 +2180,9 @@
   "updated": "2026-12-22"
  },
  "gay-street-fire-1826": {
-  "hash": "3dba2cf10fc5",
+  "hash": "1cc71a574d54",
   "published": "2026-12-26",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "gay-street-meteor-1860": {
   "hash": "48b90f95501a",
@@ -2105,9 +2190,9 @@
   "updated": "2026-12-23"
  },
  "gay-street-three-in-the-morning-1901": {
-  "hash": "03594c011351",
+  "hash": "f1007e45003a",
   "published": "2026-12-23",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "gazette": {
   "hash": "f0833a0f7034",
@@ -2155,7 +2240,7 @@
   "updated": "2026-12-26"
  },
  "george-washington-school-kingsport": {
-  "hash": "c76e6c973534",
+  "hash": "7b16d5cf833a",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -2259,10 +2344,20 @@
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
+ "greenberry-wilson-home-place": {
+  "hash": "7b3ec381abde",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "greeneville": {
   "hash": "affe2fed4521",
   "published": "2026-12-21",
   "updated": "2026-12-23"
+ },
+ "griffitts-house-greenback": {
+  "hash": "787cc0460d44",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "groundhog-day-knoxville": {
   "hash": "8191675bbf90",
@@ -2405,7 +2500,7 @@
   "updated": "2026-12-27"
  },
  "henderson-chapel-rutledge": {
-  "hash": "f0b62338423b",
+  "hash": "6a813b18eccf",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -2424,15 +2519,20 @@
   "published": "2026-12-23",
   "updated": "2026-12-26"
  },
+ "henry-hoss-house": {
+  "hash": "d6d9db5d5f91",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "henry-knox-knoxville-name": {
   "hash": "cd8c17bc0364",
   "published": "2026-12-22",
   "updated": "2026-12-22"
  },
  "henry-morgan-green": {
-  "hash": "118d829cd0a5",
+  "hash": "0652600207fa",
   "published": "2026-12-26",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "henry-stuart-letter-1776": {
   "hash": "0d7b61118fb4",
@@ -2470,7 +2570,7 @@
   "updated": "2026-12-27"
  },
  "hilltop-briscoe-lyons-view": {
-  "hash": "d97a9d5779b0",
+  "hash": "609e06465c01",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -2540,7 +2640,7 @@
   "updated": "2026-12-26"
  },
  "hotpoint-living-conditioned-home": {
-  "hash": "8d4072e91324",
+  "hash": "dba4d917183f",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -2590,9 +2690,9 @@
   "updated": "2026-12-27"
  },
  "idonia-nelson-diary-1898": {
-  "hash": "2b676a7bbd1d",
+  "hash": "ed3d587dfdce",
   "published": "2026-12-23",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "ijams": {
   "hash": "b42c8178244b",
@@ -2784,6 +2884,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-23"
  },
+ "john-mccroskey-glenloch-monroe-county": {
+  "hash": "3728dd849a46",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "john-mcpherson-hanging-1908": {
   "hash": "f23a98ab25eb",
   "published": "2026-12-23",
@@ -2865,17 +2970,17 @@
   "updated": "2026-12-27"
  },
  "johnson-city-tree-streets": {
-  "hash": "203dff5eb349",
+  "hash": "626cc04094c5",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "johnson-city-warehouse-district": {
-  "hash": "8d22bd881fa4",
+  "hash": "a7159ebc8478",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "johnsons-mill-barren-creek-flood": {
-  "hash": "1316d7ec1659",
+  "hash": "f164f4dcf2cc",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -2932,6 +3037,16 @@
  "kay-ice-cream": {
   "hash": "a9893eaee6af",
   "published": "2026-12-21",
+  "updated": "2026-12-27"
+ },
+ "keener-johnson-farm": {
+  "hash": "b00664b74f8d",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "keith-family-house-athens": {
+  "hash": "9af5ad5464ae",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "kenneth-hertel": {
@@ -3019,6 +3134,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-26"
  },
+ "knob-creek-historic-district": {
+  "hash": "d188500b2b94",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "knollwood": {
   "hash": "7f606b27886e",
   "published": "2026-12-21",
@@ -3085,9 +3205,9 @@
   "updated": "2026-12-23"
  },
  "knoxville-christmas-1904": {
-  "hash": "cab4cd160cb7",
+  "hash": "cf1858411061",
   "published": "2026-12-23",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "knoxville-christmas-parades": {
   "hash": "a121a17e69df",
@@ -3365,7 +3485,7 @@
   "updated": "2026-12-26"
  },
  "lawhon-cottage-prospect-place": {
-  "hash": "5a783c6cb57c",
+  "hash": "d8bb12fecc40",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -3408,6 +3528,11 @@
   "hash": "345abe0228d6",
   "published": "2026-12-23",
   "updated": "2026-12-26"
+ },
+ "leeper-farm-hamblen": {
+  "hash": "11839bc2f90e",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "leftwich-thankful-st-paul": {
   "hash": "dda37aac063b",
@@ -3695,9 +3820,9 @@
   "updated": "2026-12-23"
  },
  "marshal-carlos": {
-  "hash": "b2820bdcc4d6",
+  "hash": "488aa720aeee",
   "published": "2026-12-21",
-  "updated": "2026-12-23"
+  "updated": "2026-12-27"
  },
  "martin-condon-mayor-1888": {
   "hash": "11756d32aea7",
@@ -3745,7 +3870,7 @@
   "updated": "2026-12-27"
  },
  "maxwell-kirby-house-springs": {
-  "hash": "25fb38c2662a",
+  "hash": "644c8d7c888d",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -3768,6 +3893,11 @@
   "hash": "35c86ed604e5",
   "published": "2026-12-22",
   "updated": "2026-12-23"
+ },
+ "mcclatchey-gettys-farm-mcminn-county": {
+  "hash": "d5f3e4865be7",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "mcclung": {
   "hash": "f0970b9fe8bd",
@@ -3865,12 +3995,12 @@
   "updated": "2026-12-22"
  },
  "molyneux-chevrolet-rockwood-fire-hall": {
-  "hash": "9cc1fef4bd7e",
+  "hash": "82ab5f34cf49",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "monday-house-asbury": {
-  "hash": "b0fd6aaa4770",
+  "hash": "0500f3c668e4",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -3888,6 +4018,11 @@
   "hash": "82b5f712e56a",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "moore-family-farm-hawkins": {
+  "hash": "9c400a3c3271",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "morgan-county-courthouse-wartburg": {
   "hash": "208473bcc76b",
@@ -4035,7 +4170,7 @@
   "updated": "2026-12-23"
  },
  "new-salem-methodist-church-stock-creek": {
-  "hash": "80b5b35c257f",
+  "hash": "422205e9e1ed",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -4225,9 +4360,9 @@
   "updated": "2026-12-27"
  },
  "october-carnival": {
-  "hash": "3e84a4036057",
+  "hash": "e70065674609",
   "published": "2026-12-21",
-  "updated": "2026-12-22"
+  "updated": "2026-12-27"
  },
  "october-sky": {
   "hash": "3fcffc60ca5f",
@@ -4275,7 +4410,7 @@
   "updated": "2026-12-23"
  },
  "old-grainger-county-jail": {
-  "hash": "b533eaf9a801",
+  "hash": "aa95696fcdb5",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -4375,7 +4510,7 @@
   "updated": "2026-12-26"
  },
  "paper-box": {
-  "hash": "72410f051fc5",
+  "hash": "b19825a55c97",
   "published": "2026-12-21",
   "updated": "2026-12-27"
  },
@@ -4420,7 +4555,7 @@
   "updated": "2026-12-23"
  },
  "pattie-boyd": {
-  "hash": "0a08752f71b3",
+  "hash": "67175329ccc8",
   "published": "2026-12-21",
   "updated": "2026-12-27"
  },
@@ -4473,6 +4608,11 @@
   "hash": "4d528cd9a2d1",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "phillips-house-morristown": {
+  "hash": "1db08ded81c0",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "phipps-bend-nuclear-plant": {
   "hash": "072b778f2f3a",
@@ -4595,7 +4735,7 @@
   "updated": "2026-12-26"
  },
  "pryor-brown-garage": {
-  "hash": "c093549b427b",
+  "hash": "9ef8e377bc8f",
   "published": "2026-12-21",
   "updated": "2026-12-27"
  },
@@ -4674,8 +4814,13 @@
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
+ "renfro-allen-farm": {
+  "hash": "ac4bbeea1dd5",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "rhea-mims-hotel": {
-  "hash": "37954d08046d",
+  "hash": "9b807fc5f2ff",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -4839,6 +4984,11 @@
   "published": "2026-12-22",
   "updated": "2026-12-27"
  },
+ "rueben-brooks-farmstead-stoney-creek": {
+  "hash": "84abe2fe8c11",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "rugby": {
   "hash": "eaf9b29d1dbc",
   "published": "2026-12-21",
@@ -4849,6 +4999,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-26"
  },
+ "rural-mount": {
+  "hash": "1db87f71a192",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "russell-briscoe": {
   "hash": "8dc110ff164e",
   "published": "2026-12-21",
@@ -4858,6 +5013,11 @@
   "hash": "bbef5f9456f5",
   "published": "2026-12-23",
   "updated": "2026-12-23"
+ },
+ "rutledge-presbyterian-church": {
+  "hash": "cd812e9a34e4",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "salem-church-washington-college": {
   "hash": "78c6799615b5",
@@ -5009,13 +5169,18 @@
   "published": "2026-12-21",
   "updated": "2026-12-24"
  },
+ "shelbridge-johnson-city": {
+  "hash": "88e8074137ee",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "shelby-street-post-office-bristol": {
   "hash": "425628356fd1",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "shelving-rock-encampment": {
-  "hash": "c4633d08c841",
+  "hash": "cadfd96084c7",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -5043,6 +5208,11 @@
   "hash": "e2c6d6e2f9eb",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "simerly-butler-house": {
+  "hash": "4847849953a0",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "sinatra-softball-ut-1940": {
   "hash": "291a34a89595",
@@ -5254,6 +5424,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-26"
  },
+ "stop-tennessee-steel-seneker": {
+  "hash": "a4141f8a87c8",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "stratford-sterchi-mansion": {
   "hash": "26c3906aa86b",
   "published": "2026-12-27",
@@ -5345,9 +5520,9 @@
   "updated": "2026-12-27"
  },
  "swift-memorial-college": {
-  "hash": "0cc3f21d2546",
+  "hash": "633c158b907c",
   "published": "2026-12-26",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
  },
  "swiss-knoxville": {
   "hash": "f5ed68221ef8",
@@ -5460,7 +5635,7 @@
   "updated": "2026-12-27"
  },
  "thomas-addition-sevierville": {
-  "hash": "f5e1af044424",
+  "hash": "c405741c37dd",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -5515,7 +5690,7 @@
   "updated": "2026-12-26"
  },
  "toreador-ely-bull-ride": {
-  "hash": "75b76517f627",
+  "hash": "cbf6e6d845c4",
   "published": "2026-12-21",
   "updated": "2026-12-27"
  },
@@ -5665,9 +5840,9 @@
   "updated": "2026-12-22"
  },
  "usual-horrors-christmas-1899": {
-  "hash": "b5fad4259a00",
+  "hash": "a295d77642d6",
   "published": "2026-12-23",
-  "updated": "2026-12-23"
+  "updated": "2026-12-27"
  },
  "ut-airplanes": {
   "hash": "69553e4d8f91",
@@ -5790,7 +5965,7 @@
   "updated": "2026-12-23"
  },
  "valley-view-farm": {
-  "hash": "59d26a974e3e",
+  "hash": "0f0a46ad9e79",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -5879,6 +6054,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-23"
  },
+ "walter-cureton-house-newport": {
+  "hash": "2f24af1db6ef",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "wampus": {
   "hash": "86ca985f890d",
   "published": "2026-12-21",
@@ -5895,7 +6075,7 @@
   "updated": "2026-12-27"
  },
  "washington-college-two-centuries": {
-  "hash": "a339c6469a8c",
+  "hash": "b11e400f256b",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -5919,8 +6099,13 @@
   "published": "2026-12-21",
   "updated": "2026-12-24"
  },
+ "watkins-witt-house-arrowhill": {
+  "hash": "c022e682bfbe",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "watts-bar-dam": {
-  "hash": "5b1f4a6b7510",
+  "hash": "d33cd1f596ee",
   "published": "2026-12-21",
   "updated": "2026-12-27"
  },
@@ -5930,7 +6115,7 @@
   "updated": "2026-12-26"
  },
  "wbir-tower": {
-  "hash": "97bc6e488607",
+  "hash": "d47ecf279f2f",
   "published": "2026-12-22",
   "updated": "2026-12-27"
  },
