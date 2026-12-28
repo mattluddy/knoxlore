@@ -934,3 +934,9 @@ Full account: `docs/history/MORNING_REPORT.md` and `docs/history/OVERNIGHT_PROGR
 - Otis Stephens: his obituary gives his law degree as UT, 1983; the page now states this beside the Harvard claim.
 - Drafts of six other stories were dropped because main already held newer expansions of the same pages.
 - The build removed 43 generated text share cards for stories that now have photographs. No page refers to them.
+
+## 2026-12-28 (part 43) — real lead photos and map pins
+
+- 8 stories lead with a real photo in place of a map; all reuse pictures already recorded in the archive.
+- 3 map pins added from National Register nomination forms.
+- Published with Matt's OK.
