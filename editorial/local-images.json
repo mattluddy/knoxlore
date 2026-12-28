@@ -22502,26 +22502,18 @@
     ]
   },
   "ross-marble-quarry": {
-    "path": "/assets/photos/ross-marble-quarry.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 238184,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_h7",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_h7/o35083h7.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h7/o35083h7.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/ross-marble-quarry-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 92378,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/caves.webp",
+    "width": 768,
+    "height": 1024,
+    "bytes": 312784,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "Joel Kramer, 2011",
+    "source": "https://www.flickr.com/photos/75001512@N00/5318046592/",
+    "remote": "https://live.staticflickr.com/5001/5318046592_59fd55b5a5_b.jpg",
+    "thumbnail": "https://live.staticflickr.com/5001/5318046592_59fd55b5a5_b.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "caves"
   },
   "english-mountain-fire-tower": {
     "path": "/assets/photos/english-mountain-fire-tower.webp",
@@ -22656,26 +22648,27 @@
     ]
   },
   "riverdale-historic-district": {
-    "path": "/assets/photos/riverdale-historic-district.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 222080,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_h7",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_h7/o35083h7.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h7/o35083h7.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/riverdale-mill.webp",
+    "width": 960,
+    "height": 685,
+    "bytes": 237408,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Riverdale-mill-knox-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Riverdale-mill-knox-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Riverdale-mill-knox-tn1.jpg/960px-Riverdale-mill-knox-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/riverdale-historic-district-640.webp",
+        "path": "/assets/photos/riverdale-mill-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 85950,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 457,
+        "bytes": 101216,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "reuse_of": "riverdale-mill"
   },
   "copperhill-cemetery-and-town": {
     "path": "/assets/photos/copperhill-cemetery-and-town.webp",
@@ -24373,26 +24366,18 @@
     ]
   },
   "four-jefferson-county-houses": {
-    "path": "/assets/photos/four-jefferson-county-houses.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 209052,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36083_a4",
-    "remote": "https://archive.org/download/usgs_drg_tn_36083_a4/o36083a4.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_a4/o36083a4.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/four-jefferson-county-houses-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 87144,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/mossy-creek-jefferson-city.webp",
+    "width": 1280,
+    "height": 996,
+    "bytes": 291772,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Glenmore-Jefferson-City-tn1.jpg",
+    "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Glenmore-Jefferson-City-tn1.jpg/1280px-Glenmore-Jefferson-City-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Glenmore-Jefferson-City-tn1.jpg/1280px-Glenmore-Jefferson-City-tn1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "mossy-creek-jefferson-city"
   },
   "hotpoint-living-conditioned-home": {
     "path": "/assets/photos/hotpoint-living-conditioned-home.webp",
@@ -27519,26 +27504,18 @@
     ]
   },
   "thomas-amis-rogersville": {
-    "path": "/assets/photos/thomas-amis-rogersville.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 297144,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36083_d1",
-    "remote": "https://archive.org/download/usgs_drg_tn_36083_d1/o36083d1.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_d1/o36083d1.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/thomas-amis-rogersville-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 110604,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/rogersville.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 254220,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Amis-House-Rogersville-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/23/Amis-House-Rogersville-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Amis-House-Rogersville-tn1.jpg/960px-Amis-House-Rogersville-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "rogersville"
   },
   "nickajack-cave": {
     "path": "/assets/photos/nickajack-cave.webp",
@@ -28311,26 +28288,18 @@
     ]
   },
   "father-ryan-irish-hill": {
-    "path": "/assets/photos/father-ryan-irish-hill.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 324034,
+    "path": "/assets/photos/knoxville-halloween-history.webp",
+    "width": 719,
+    "height": 1280,
+    "bytes": 175340,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/father-ryan-irish-hill-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 110156,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Father Ryan's Poems, 1879",
+    "source": "https://archive.org/details/fatherryanpoems00ryanrich",
+    "remote": "https://archive.org/download/fatherryanpoems00ryanrich/page/n11.jpg",
+    "thumbnail": "https://archive.org/download/fatherryanpoems00ryanrich/page/n11.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "knoxville-halloween-history"
   },
   "judge-key-topside": {
     "path": "/assets/photos/judge-key-topside.webp",
@@ -29565,26 +29534,18 @@
     ]
   },
   "hughes-library-rugby": {
-    "path": "/assets/photos/hughes-library-rugby.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 213180,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36084_c6",
-    "remote": "https://archive.org/download/usgs_drg_tn_36084_c6/o36084c6.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36084_c6/o36084c6.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/hughes-library-rugby-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 84676,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/rugby.webp",
+    "width": 960,
+    "height": 685,
+    "bytes": 185884,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas-hughes-library-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Thomas-hughes-library-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Thomas-hughes-library-tn1.jpg/960px-Thomas-hughes-library-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "rugby"
   },
   "campbell-county-courthouses": {
     "path": "/assets/photos/campbell-county-courthouses.webp",
@@ -30269,26 +30230,25 @@
     ]
   },
   "old-roane-county-courthouse": {
-    "path": "/assets/photos/old-roane-county-courthouse.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 324836,
+    "path": "/assets/photos/roane-courthouse-habs.webp",
+    "width": 720,
+    "height": 540,
+    "bytes": 60666,
     "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35084_h5",
-    "remote": "https://archive.org/download/usgs_drg_tn_35084_h5/o35084h5.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_h5/o35084h5.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/old-roane-county-courthouse-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 111492,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "license_url": "https://www.loc.gov/legal/",
+    "artist": "Historic American Buildings Survey (Library of Congress)",
+    "source": "https://www.loc.gov/item/tn0112/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0100/tn0112/photos/153954pv.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/habshaer/tn/tn0100/tn0112/photos/153954pv.jpg",
+    "modifications": "Cropped to match the paired view, resized and encoded as WebP; no historical content added.",
+    "full": {
+      "path": "/assets/photos/full/roane-courthouse-habs.webp",
+      "width": 1024,
+      "height": 740,
+      "bytes": 107802,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    },
+    "reuse_of": "roane-courthouse-habs"
   },
   "kid-elberfeld-chattanooga-lookouts": {
     "path": "/assets/photos/kid-elberfeld-chattanooga-lookouts.webp",
@@ -30995,26 +30955,27 @@
     ]
   },
   "yancey-brownlow-1860": {
-    "path": "/assets/photos/yancey-brownlow-1860.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 346480,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "path": "/assets/photos/parson-brownlow.webp",
+    "width": 768,
+    "height": 992,
+    "bytes": 64808,
+    "license": "No known restrictions",
+    "license_url": "https://www.loc.gov/item/2017893832/",
+    "artist": "Brady-Handy photograph collection, Library of Congress",
+    "source": "https://www.loc.gov/item/2017893832/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/cwpbh/00100/00157v.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/cwpbh/00100/00157v.jpg",
+    "modifications": "Saved from the source page at screen size, resized and encoded as WebP; no historical content added.",
     "variants": [
       {
-        "path": "/assets/photos/yancey-brownlow-1860-640.webp",
+        "path": "/assets/photos/parson-brownlow-640.webp",
         "width": 640,
-        "height": 442,
-        "bytes": 117786,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+        "height": 827,
+        "bytes": 45856,
+        "modifications": "Downscaled from the 768px local WebP for small screens (srcset); no historical content added."
       }
-    ]
+    ],
+    "reuse_of": "parson-brownlow"
   },
   "marr-field-lovell-field-chattanooga": {
     "path": "/assets/photos/marr-field-lovell-field-chattanooga.webp",
