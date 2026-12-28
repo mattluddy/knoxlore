@@ -35,9 +35,9 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 `node qa/dev_server.mjs` serves the site with the real security headers and a fake mail and database service, so forms can be tested safely. `FAIL=1 node qa/dev_server.mjs 8789` shows the error state.
 
 ## Status, December 28, 2026
-- Live through changelog part 43 (published Dec 28 with Matt's OK): 1,515 stories, 1,510 finished, so the 1,500 goal is met. 8,070 tracked files of 10,000.
+- Live through changelog part 46 (published Dec 28 with Matt's OK): 1,515 stories, 1,510 finished, so the 1,500 goal is met. 8,070 tracked files of 10,000.
 - Every story has a real picture and two or more sources; 5 stay under 850 words.
-- Now being worked: stories that lead with a map or printed page (887 of 1,515 lead with something else) and map pins (550 of 687 on the branch after part 44, not yet live; the rest are explained in `docs/overnight/PIN_SKIPS.md`). Matt asked for both on Dec 28. Leads and source notes: the Dec 28 section of `docs/photo-sourcing-handoff.md`.
+- Now being worked: stories that lead with a map or printed page (942 of 1,515 lead with something else) and map pins (550 of 687, live; the rest are explained in `docs/overnight/PIN_SKIPS.md`). Matt asked for both on Dec 28. Leads and source notes: the Dec 28 section of `docs/photo-sourcing-handoff.md`.
 - No invented or generated "historical" pictures. A story with no real photo keeps its real map.
 - The file count is a limit, not a goal; the all-projects dashboard no longer scores it.
 - Matt asked for everything to go live on Dec 27 (parts 29 to 32). That was for that work only. Publishes are kept to a minimum; ask before the next one.

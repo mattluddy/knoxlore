@@ -184,3 +184,12 @@ Map pins: many National Register forms give UTM coordinates, which need converti
 - Wikimedia Commons was not tried.
 - Held back: first-methodist-church-gatlinburg (postcard may show an earlier building), mount-cammerer-fire-lookout (NPS view does not show the tower).
 - Do not reuse a lead file that other stories borrow (`reuse_of`), such as neyland-stadium, without moving ownership first.
+
+## Update, December 28, 2026 (part 46)
+
+38 more replaced; 573 still lead with a map, aerial or printed page.
+
+- Flickr search began failing after about 200 queries, so most county buildings, churches and houses were never searched there. The user warrenlemay has openly licensed photos of many Tennessee historic buildings.
+- Books published before 1931 worked well for Chattanooga and for portraits. Check who contributed an archive.org scan: items contributed by the Library of Congress were left out this pass.
+- Held back: hales-bar-dam and dunlap-coke-ovens (their picture records are tied to `editorial/new-photos-v10.tsv`), southern-potteries (photo shows a kiln worker, not the painters), lake sturgeon (release is in North Carolina).
+- courthouse-spirit's page already carries an engraving of the old courthouse that would make a better lead than its map.

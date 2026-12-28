@@ -2,13 +2,19 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-28 (part 45): real photos for map-led stories (not yet published)
+## 2026-12-28 (part 46): 38 more real photos; parts 44 to 46 published
+
+- 38 more stories lead with a real photo, portrait or engraving in place of a map or page (904 to 942 of 1,515). Sources: TVA, Corps of Engineers and other government photos, open-license Flickr, the National Park Service, books published before 1931, and pictures already in the archive.
+- Published parts 44 (map pins), 45 and 46 with Matt's OK.
+- Validators, form tests and sample story pages in Chromium were checked. Real phones, Safari and Firefox were not.
+
+## 2026-12-28 (part 45): real photos for map-led stories (published Dec 28 with part 46)
 
 - 17 stories lead with a real photo, postcard or portrait in place of a map (887 to 904 of 1,515). Sources: Boston Public Library postcards marked "No known restrictions" (Digital Commonwealth), public-domain National Park Service images, and two pictures already in the archive.
 - Leads not used yet are in `docs/photo-sourcing-handoff.md`.
 - Validators, form tests and two sample story pages in Chromium were checked. Real phones, Safari and Firefox were not.
 
-## 2026-12-28 (part 44): map pins for place stories (not yet published)
+## 2026-12-28 (part 44): map pins for place stories (published Dec 28 with part 46)
 
 - 196 pins added: 354 to 550 of 687 place stories (657 pins on the map in all).
 - 137 stay off, each with a reason in `docs/overnight/PIN_SKIPS.md`.
