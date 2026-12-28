@@ -2,6 +2,15 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-28 (part 40): 31 new stories (not published)
+
+Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run given wholly to new stories.
+
+- 31 new stories (now 1,351), each 850 words or more with two or more cited sources and a federal topographic map crop, mostly Chattanooga and Hamilton County from National Register nominations. Several map points are estimates; the maps show the area.
+- Every new story was spot-checked by a second reader against its nomination only (not the web sources); 2 small errors fixed (turnbull-ice-cream-cones-chattanooga, bachman-school-walden). This was not a line-by-line check.
+- Narrow second sources (one point or a free opening only): first-congregational-lindsay-street, stone-fort-land-company-district, chattanooga-model-electric-home, oak-grove-school-chattanooga, bohannon-post-livingston, highland-park-methodist-south. Several others are Chattanoogan.com items, some reprinting state announcements.
+- To check: whether "A newspaper reported in February 1960" in first-congregational-lindsay-street is supported; the St. Elmo road is "Johnson Turnpike" there and "St. Elmo Turnpike" in the incline story.
+
 ## 2026-12-28 (part 39): 49 new stories, 23 earlier and 15 new stories fact checked (not published)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run.

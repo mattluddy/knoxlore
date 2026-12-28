@@ -299,6 +299,11 @@
   "published": "2026-12-25",
   "updated": "2026-12-27"
  },
+ "bachman-school-walden": {
+  "hash": "786721bacf03",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "baker-peters": {
   "hash": "c7f7741e8293",
   "published": "2026-12-21",
@@ -574,6 +579,11 @@
   "published": "2026-12-23",
   "updated": "2026-12-27"
  },
+ "bohannon-post-livingston": {
+  "hash": "d7ea5e33596d",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "bonny-kate-sevier": {
   "hash": "f091d90186cb",
   "published": "2026-12-23",
@@ -663,6 +673,11 @@
   "hash": "b4abf47a1ff8",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "browns-ferry-tavern": {
+  "hash": "f3e5872ba197",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "browns-mill-may-day": {
   "hash": "cf8f2e1a8954",
@@ -1009,6 +1024,11 @@
   "published": "2026-12-23",
   "updated": "2026-12-23"
  },
+ "chattanooga-model-electric-home": {
+  "hash": "ff1978f46fd4",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "chattanooga-national-cemetery": {
   "hash": "873ed9966f7e",
   "published": "2026-12-27",
@@ -1016,6 +1036,11 @@
  },
  "chattanooga-plow-company": {
   "hash": "12eccdf11049",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "chattanooga-terminal-station": {
+  "hash": "75186996c219",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -1944,6 +1969,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-26"
  },
+ "faxon-thomas-mansion-hunter": {
+  "hash": "41c24115dafc",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "featherstonhaugh-knoxville-1834": {
   "hash": "7b7884c33648",
   "published": "2026-12-23",
@@ -1992,6 +2022,11 @@
  "first-concrete-highway": {
   "hash": "026fcd211c3f",
   "published": "2026-12-21",
+  "updated": "2026-12-27"
+ },
+ "first-congregational-lindsay-street": {
+  "hash": "05fe7819a5ac",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "first-creek": {
@@ -2479,6 +2514,11 @@
   "published": "2026-12-22",
   "updated": "2026-12-27"
  },
+ "hamilton-county-courthouse-fire-1910": {
+  "hash": "d1dc54d383bf",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "hamilton-lay-store": {
   "hash": "eb7155b2c9c0",
   "published": "2026-12-27",
@@ -2518,6 +2558,11 @@
   "hash": "4fc229700ffa",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "hardwick-farms-cleveland": {
+  "hash": "fd647792a324",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "hardwick-woolen-mills": {
   "hash": "0641315ca484",
@@ -2653,6 +2698,11 @@
   "hash": "f9b2e83d0a42",
   "published": "2026-12-21",
   "updated": "2026-12-23"
+ },
+ "highland-park-methodist-south": {
+  "hash": "9a9893740c1c",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "highlander-center-new-market": {
   "hash": "05c85d4d053e",
@@ -2837,6 +2887,11 @@
  "isaac-gammon": {
   "hash": "3fd329bf6a1e",
   "published": "2026-12-21",
+  "updated": "2026-12-27"
+ },
+ "isbester-house-chattanooga": {
+  "hash": "6d45049c50da",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "island-home": {
@@ -3113,6 +3168,11 @@
   "hash": "dc14929ab67b",
   "published": "2026-12-23",
   "updated": "2026-12-23"
+ },
+ "judge-will-cummings": {
+  "hash": "bafd9c75789a",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "julia-marcum": {
   "hash": "d5f81d146f69",
@@ -3934,6 +3994,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-25"
  },
+ "market-and-main-terminal-station-district": {
+  "hash": "c0c3eef55c29",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "market-square-bell": {
   "hash": "8ed7d279dcd5",
   "published": "2026-12-23",
@@ -4148,6 +4213,21 @@
   "hash": "d09a71d4dae4",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "missionary-ridge-crest-road-neighborhood": {
+  "hash": "89de7c14c663",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "missionary-ridge-railroad-tunnel": {
+  "hash": "d0579acddb4c",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "mlk-boulevard-big-nine-chattanooga": {
+  "hash": "e0540cb06131",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "mlk-knoxville-college-1960": {
   "hash": "eb79e0356158",
@@ -4432,6 +4512,11 @@
  "north-shore-road": {
   "hash": "9e67106a6a19",
   "published": "2026-12-23",
+  "updated": "2026-12-27"
+ },
+ "oak-grove-school-chattanooga": {
+  "hash": "933e0e657a77",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "oak-grove-school-sharps-chapel": {
@@ -4729,6 +4814,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-23"
  },
+ "patten-parkway-chattanooga-first-coca-cola-bottling": {
+  "hash": "6d366180e420",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "pattie-boyd": {
   "hash": "67175329ccc8",
   "published": "2026-12-21",
@@ -4846,6 +4936,11 @@
  },
  "piney-flats": {
   "hash": "5d794f3919d0",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "pioneer-hall-pleasant-hill": {
+  "hash": "1e1e61bea090",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -5169,6 +5264,11 @@
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
+ "rosss-landing-chattanooga": {
+  "hash": "0f45cf22e1e4",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "roxy-theatre-burlesque": {
   "hash": "be8f323fdfbd",
   "published": "2026-12-23",
@@ -5224,6 +5324,11 @@
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
+ "sabine-hill-taylor": {
+  "hash": "3266f2645085",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "salem-church-washington-college": {
   "hash": "78c6799615b5",
   "published": "2026-12-27",
@@ -5253,6 +5358,11 @@
   "hash": "bfdd229f585c",
   "published": "2026-12-21",
   "updated": "2026-12-25"
+ },
+ "sanda-hosiery-mills": {
+  "hash": "8db450808c82",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "sanderson-case": {
   "hash": "5512bae4c578",
@@ -5328,6 +5438,11 @@
   "hash": "b5cb70c5977a",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "sequatchie-county-courthouse": {
+  "hash": "24cc38113e42",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "sequoyah-birthplace": {
   "hash": "79c2520efd80",
@@ -5529,6 +5644,11 @@
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
+ "southern-4501-steam-locomotive": {
+  "hash": "79a0a26e67bf",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "southern-airways-49-oak-ridge-1972": {
   "hash": "991a5ff6d905",
   "published": "2026-12-23",
@@ -5577,6 +5697,11 @@
  "spring-city-bus-train-collision": {
   "hash": "5f49d878e397",
   "published": "2026-12-23",
+  "updated": "2026-12-27"
+ },
+ "st-elmo-chattanooga-suburb-named-for-a-novel": {
+  "hash": "ba292bfc466e",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "st-johns-cathedral": {
@@ -5653,6 +5778,11 @@
   "hash": "e653a0d33666",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "stone-fort-land-company-district": {
+  "hash": "d7e59d77a850",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "stop-tennessee-steel-seneker": {
   "hash": "a4141f8a87c8",
@@ -5909,6 +6039,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-23"
  },
+ "tivoli-theatre-chattanooga": {
+  "hash": "3082ae4f163e",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "tlanuwa-hawk-cliff-citico": {
   "hash": "30ddcc312a61",
   "published": "2026-12-26",
@@ -5969,6 +6104,16 @@
   "published": "2026-12-23",
   "updated": "2026-12-27"
  },
+ "trew-store-delano": {
+  "hash": "cbc78eedd5d0",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "trigg-smartt-building": {
+  "hash": "674d8d2c1b52",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "trinity-methodist-athens": {
   "hash": "23611d6b815f",
   "published": "2026-12-27",
@@ -6008,6 +6153,11 @@
   "hash": "b54ff2fc4e6a",
   "published": "2026-12-21",
   "updated": "2026-12-23"
+ },
+ "turnbull-ice-cream-cones-chattanooga": {
+  "hash": "5718f14c8a3c",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "tusculum-greeneville-colleges": {
   "hash": "2c96754093c4",
@@ -6582,6 +6732,11 @@
  "y-12-break-in": {
   "hash": "202180a23967",
   "published": "2026-12-23",
+  "updated": "2026-12-27"
+ },
+ "yanceys-tavern-island-road": {
+  "hash": "0c982a849f9f",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "ymca-spy": {

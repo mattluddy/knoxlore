@@ -26643,5 +26643,687 @@
         "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "highland-park-methodist-south": {
+    "path": "/assets/photos/highland-park-methodist-south.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 377434,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/highland-park-methodist-south-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 110864,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "first-congregational-lindsay-street": {
+    "path": "/assets/photos/first-congregational-lindsay-street.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 323450,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/first-congregational-lindsay-street-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 109978,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bohannon-post-livingston": {
+    "path": "/assets/photos/bohannon-post-livingston.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 230108,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36085_d3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36085_d3/o36085d3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36085_d3/o36085d3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bohannon-post-livingston-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 92708,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "browns-ferry-tavern": {
+    "path": "/assets/photos/browns-ferry-tavern.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 215146,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/browns-ferry-tavern-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 79162,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "chattanooga-terminal-station": {
+    "path": "/assets/photos/chattanooga-terminal-station.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 342864,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/chattanooga-terminal-station-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 112226,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tivoli-theatre-chattanooga": {
+    "path": "/assets/photos/tivoli-theatre-chattanooga.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 321022,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tivoli-theatre-chattanooga-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 109442,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sequatchie-county-courthouse": {
+    "path": "/assets/photos/sequatchie-county-courthouse.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 183004,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_c4",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_c4/o35085c4.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_c4/o35085c4.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sequatchie-county-courthouse-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 77242,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "faxon-thomas-mansion-hunter": {
+    "path": "/assets/photos/faxon-thomas-mansion-hunter.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 324180,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/faxon-thomas-mansion-hunter-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 107316,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sabine-hill-taylor": {
+    "path": "/assets/photos/sabine-hill-taylor.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 300460,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_c2",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_c2/o36082c2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_c2/o36082c2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sabine-hill-taylor-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 99692,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "southern-4501-steam-locomotive": {
+    "path": "/assets/photos/southern-4501-steam-locomotive.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 277600,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/southern-4501-steam-locomotive-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 95266,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "hardwick-farms-cleveland": {
+    "path": "/assets/photos/hardwick-farms-cleveland.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 145178,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_b7",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_b7/o35084b7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_b7/o35084b7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/hardwick-farms-cleveland-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 63814,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sanda-hosiery-mills": {
+    "path": "/assets/photos/sanda-hosiery-mills.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 345176,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_b7",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_b7/o35084b7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_b7/o35084b7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sanda-hosiery-mills-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 106386,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bachman-school-walden": {
+    "path": "/assets/photos/bachman-school-walden.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 196872,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_b3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_b3/o35085b3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_b3/o35085b3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bachman-school-walden-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 80210,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "judge-will-cummings": {
+    "path": "/assets/photos/judge-will-cummings.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 309950,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/judge-will-cummings-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 112710,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "isbester-house-chattanooga": {
+    "path": "/assets/photos/isbester-house-chattanooga.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 333002,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/isbester-house-chattanooga-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 109586,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "missionary-ridge-crest-road-neighborhood": {
+    "path": "/assets/photos/missionary-ridge-crest-road-neighborhood.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 399280,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/missionary-ridge-crest-road-neighborhood-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 115684,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "st-elmo-chattanooga-suburb-named-for-a-novel": {
+    "path": "/assets/photos/st-elmo-chattanooga-suburb-named-for-a-novel.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 306502,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_34085_h3",
+    "remote": "https://archive.org/download/usgs_drg_tn_34085_h3/o34085h3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_34085_h3/o34085h3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/st-elmo-chattanooga-suburb-named-for-a-novel-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 103362,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "market-and-main-terminal-station-district": {
+    "path": "/assets/photos/market-and-main-terminal-station-district.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 341472,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/market-and-main-terminal-station-district-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 112442,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "missionary-ridge-railroad-tunnel": {
+    "path": "/assets/photos/missionary-ridge-railroad-tunnel.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 289916,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a2",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a2/o35085a2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a2/o35085a2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/missionary-ridge-railroad-tunnel-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 109374,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "turnbull-ice-cream-cones-chattanooga": {
+    "path": "/assets/photos/turnbull-ice-cream-cones-chattanooga.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 337512,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/turnbull-ice-cream-cones-chattanooga-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 110122,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "patten-parkway-chattanooga-first-coca-cola-bottling": {
+    "path": "/assets/photos/patten-parkway-chattanooga-first-coca-cola-bottling.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 322230,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/patten-parkway-chattanooga-first-coca-cola-bottling-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 110642,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "oak-grove-school-chattanooga": {
+    "path": "/assets/photos/oak-grove-school-chattanooga.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 369162,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/oak-grove-school-chattanooga-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 109912,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "stone-fort-land-company-district": {
+    "path": "/assets/photos/stone-fort-land-company-district.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 320836,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/stone-fort-land-company-district-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 110126,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "trew-store-delano": {
+    "path": "/assets/photos/trew-store-delano.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 157874,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_c5",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_c5/o35084c5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_c5/o35084c5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/trew-store-delano-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 66532,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "yanceys-tavern-island-road": {
+    "path": "/assets/photos/yanceys-tavern-island-road.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 287622,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_e4",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_e4/o36082e4.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e4/o36082e4.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/yanceys-tavern-island-road-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 110062,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "chattanooga-model-electric-home": {
+    "path": "/assets/photos/chattanooga-model-electric-home.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 358290,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/chattanooga-model-electric-home-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 107966,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "rosss-landing-chattanooga": {
+    "path": "/assets/photos/rosss-landing-chattanooga.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 326492,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/rosss-landing-chattanooga-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 107662,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "mlk-boulevard-big-nine-chattanooga": {
+    "path": "/assets/photos/mlk-boulevard-big-nine-chattanooga.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 333934,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/mlk-boulevard-big-nine-chattanooga-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 111742,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "hamilton-county-courthouse-fire-1910": {
+    "path": "/assets/photos/hamilton-county-courthouse-fire-1910.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 317890,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/hamilton-county-courthouse-fire-1910-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 109300,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "pioneer-hall-pleasant-hill": {
+    "path": "/assets/photos/pioneer-hall-pleasant-hill.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 183692,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_h2",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_h2/o35085h2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_h2/o35085h2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/pioneer-hall-pleasant-hill-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 76912,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "trigg-smartt-building": {
+    "path": "/assets/photos/trigg-smartt-building.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 318496,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/trigg-smartt-building-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 108748,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }
