@@ -2,6 +2,13 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-28 (part 44): map pins for place stories (not yet published)
+
+- 196 pins added: 354 to 550 of 687 place stories (657 pins on the map in all).
+- 137 stay off, each with a reason in `docs/overnight/PIN_SKIPS.md`.
+- Every new pin passed a Census county check. Positions come from nomination forms, the Census geocoder, USGS place names and other pages; many are approximate, and many "open" statuses rest on old nominations.
+- Project validators passed and the map loaded in Chromium. Pins were not each checked by eye, and real phones, Safari and Firefox were not tested.
+
 ## 2026-12-28 (part 42): goal reached, 31 new stories and 28 finished (published Dec 27 with Matt's OK)
 31 new stories with USGS map pictures; 28 older stories got a map in place of a drawing or no picture. 1,515 stories, 1,510 finished, 8,086 files. validate_phase1, validate_v11, seo_audit, inventory, test_submit, node --check all passed; 4 pages and a sheet of the 31 older stories' maps looked at.
 Not finished (left short on purpose, sources do not support 850 words): sanderson-case, brown-case, fox-case, earl-terrell, quarry-case.

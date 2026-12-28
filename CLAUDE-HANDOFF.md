@@ -37,7 +37,7 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 ## Status, December 28, 2026
 - Live through changelog part 43 (published Dec 28 with Matt's OK): 1,515 stories, 1,510 finished, so the 1,500 goal is met. 8,070 tracked files of 10,000.
 - Every story has a real picture and two or more sources; 5 stay under 850 words.
-- Now being worked: stories that lead with a map or printed page (887 of 1,515 lead with something else) and map pins (354 of 687 place stories). Matt asked for both on Dec 28. Leads and source notes: the Dec 28 section of `docs/photo-sourcing-handoff.md`.
+- Now being worked: stories that lead with a map or printed page (887 of 1,515 lead with something else) and map pins (550 of 687 on the branch after part 44, not yet live; the rest are explained in `docs/overnight/PIN_SKIPS.md`). Matt asked for both on Dec 28. Leads and source notes: the Dec 28 section of `docs/photo-sourcing-handoff.md`.
 - No invented or generated "historical" pictures. A story with no real photo keeps its real map.
 - The file count is a limit, not a goal; the all-projects dashboard no longer scores it.
 - Matt asked for everything to go live on Dec 27 (parts 29 to 32). That was for that work only. Publishes are kept to a minimum; ask before the next one.
@@ -48,7 +48,7 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 - The Bumpass Cove draft is deliberately unpublished, in `docs/overnight/held`.
 - Outside the repo: a Cloudflare redirect rule sends www.knoxlore.com to knoxlore.com.
 - Matt's to-do list and progress bars are on the Notion page "Updates and fixes" under the KnoxLore project. The bars read the first number on each line.
-- Good next steps: real photos for map-led stories, then map pins for the 333 place stories without one (never private homes, graves, wild caves or crime scenes).
+- Good next steps: real photos for map-led stories, then only the map pins that `docs/overnight/PIN_SKIPS.md` could still resolve (never private homes, graves, wild caves or crime scenes).
 - Picture files that no page used were removed on December 26. The old share cards in `site/assets/cards/` that no page points to were kept.
 
 ## Writing toward 1,500
