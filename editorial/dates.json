@@ -59,6 +59,11 @@
   "published": "2026-12-23",
   "updated": "2026-12-23"
  },
+ "aj-wright-farm-shady-valley": {
+  "hash": "3044b3fbc565",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "albert-milani-eagles": {
   "hash": "81b5d311cfb1",
   "published": "2026-12-21",
@@ -99,6 +104,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-27"
  },
+ "alfred-johnson-farm": {
+  "hash": "4d07b5e3fa25",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "alfred-mullett": {
   "hash": "4c2da43a3772",
   "published": "2026-12-21",
@@ -114,6 +124,11 @@
   "published": "2026-12-23",
   "updated": "2026-12-23"
  },
+ "allardt-presbyterian-church": {
+  "hash": "266b1e68cea7",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "allen-birdwell-farm-greene-county": {
   "hash": "27d77278052c",
   "published": "2026-12-27",
@@ -122,6 +137,11 @@
  "aloha-oe-ceremony": {
   "hash": "ead9623548a1",
   "published": "2026-12-21",
+  "updated": "2026-12-27"
+ },
+ "alpine-institute-overton-county": {
+  "hash": "eea1d984bbc3",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "alum-cave": {
@@ -215,7 +235,7 @@
   "updated": "2026-12-26"
  },
  "arcadia-fain-plantation": {
-  "hash": "5647eeafe7fd",
+  "hash": "a99f6c9284a4",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -478,6 +498,16 @@
   "hash": "66d22f8b47a1",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "bledsoe-county-courthouse": {
+  "hash": "946a8aa41ebf",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "bledsoe-county-jail-pikeville": {
+  "hash": "f42c165781d3",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "blizzard-1993": {
   "hash": "f7809762f900",
@@ -760,9 +790,9 @@
   "updated": "2026-12-22"
  },
  "calderwood-alcoa-village": {
-  "hash": "d9819f55756d",
+  "hash": "958b96bf32ad",
   "published": "2026-12-21",
-  "updated": "2026-12-23"
+  "updated": "2026-12-27"
  },
  "calutron-girls": {
   "hash": "3080081dc152",
@@ -810,7 +840,7 @@
   "updated": "2026-12-23"
  },
  "card-auto-company-cleveland": {
-  "hash": "b1dad3b0298b",
+  "hash": "e1f743a97c2f",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -979,6 +1009,16 @@
   "published": "2026-12-23",
   "updated": "2026-12-23"
  },
+ "chattanooga-national-cemetery": {
+  "hash": "873ed9966f7e",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "chattanooga-plow-company": {
+  "hash": "12eccdf11049",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "cherokee-boulevard-mound": {
   "hash": "23c9824bfa8f",
   "published": "2026-12-23",
@@ -1013,6 +1053,11 @@
   "hash": "bb19e09d04c2",
   "published": "2026-12-22",
   "updated": "2026-12-22"
+ },
+ "chickamauga-dam-roosevelt": {
+  "hash": "7834a3eed958",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "chilhowee": {
   "hash": "cebea4c0e643",
@@ -1144,6 +1189,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-25"
  },
+ "clarence-jones-observatory": {
+  "hash": "0c48627dd378",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "clayton-homes": {
   "hash": "d198ffd40107",
   "published": "2026-12-22",
@@ -1225,7 +1275,7 @@
   "updated": "2026-12-27"
  },
  "cocke-county-memorial-building": {
-  "hash": "48cecbc8224e",
+  "hash": "61c0c6a7dc20",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -1564,6 +1614,16 @@
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
+ "dr-james-ross-house-pikeville": {
+  "hash": "dea892e04f63",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "dr-vaught-office-shouns": {
+  "hash": "99d654d68754",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "dr-walter-thomison-dayton": {
   "hash": "ff26f0ba0122",
   "published": "2026-12-27",
@@ -1599,6 +1659,11 @@
   "published": "2026-12-25",
   "updated": "2026-12-26"
  },
+ "dunlap-community-building-nya": {
+  "hash": "f46e6c2a60b1",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "earl-henry-bird-artist": {
   "hash": "c4753eb35c49",
   "published": "2026-12-21",
@@ -1623,6 +1688,11 @@
   "hash": "ba36a8fbd1cc",
   "published": "2026-12-23",
   "updated": "2026-12-26"
+ },
+ "east-hill-cemetery-bristol": {
+  "hash": "0a90c8b5727f",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "east-tennessee-bridge-burning-1861": {
   "hash": "424edc196988",
@@ -1700,7 +1770,7 @@
   "updated": "2026-12-27"
  },
  "elijah-cate-house-niota": {
-  "hash": "44e31477b6e4",
+  "hash": "d8cf1aa8ef3d",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -1767,6 +1837,11 @@
  "emory-place": {
   "hash": "777a1aab8624",
   "published": "2026-12-21",
+  "updated": "2026-12-27"
+ },
+ "engel-stadium-chattanooga": {
+  "hash": "0fb607fc19d9",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "englewood-mills": {
@@ -1854,6 +1929,16 @@
   "published": "2026-12-21",
   "updated": "2026-12-23"
  },
+ "fairmount-bristol": {
+  "hash": "5f417653108d",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "fall-creek-falls-fire-tower": {
+  "hash": "4178b58b4265",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "farragut-hotel": {
   "hash": "ed2fb0a6df1e",
   "published": "2026-12-21",
@@ -1888,6 +1973,11 @@
   "hash": "4272b9ee2705",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "first-baptist-church-knoxville": {
+  "hash": "92b2f558843a",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "first-breweries": {
   "hash": "0960124b541b",
@@ -2355,7 +2445,7 @@
   "updated": "2026-12-23"
  },
  "griffitts-house-greenback": {
-  "hash": "787cc0460d44",
+  "hash": "d2d388698c26",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -2569,6 +2659,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-27"
  },
+ "hill-road-trail-of-tears": {
+  "hash": "d09bf6a8e48b",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "hilltop-briscoe-lyons-view": {
   "hash": "609e06465c01",
   "published": "2026-12-27",
@@ -2597,6 +2692,11 @@
  "holbrook-college-ghost-1902": {
   "hash": "19d61d917f0e",
   "published": "2026-12-23",
+  "updated": "2026-12-27"
+ },
+ "holston-avenue-bristol": {
+  "hash": "bc2d91cd3975",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "holston-hills-golf": {
@@ -2769,6 +2869,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "james-beaty-store-grimsley": {
+  "hash": "5458fd3f2367",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "james-booker-knoxville-recording": {
   "hash": "dea46d3b90d2",
   "published": "2026-12-21",
@@ -2858,6 +2963,11 @@
   "hash": "5ad47e472a31",
   "published": "2026-12-21",
   "updated": "2026-12-25"
+ },
+ "john-bridgman-house-pikeville": {
+  "hash": "80f15fd6facd",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "john-cullum": {
   "hash": "2207f4dfb324",
@@ -3049,6 +3159,11 @@
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
+ "kellys-ferry-marion-county": {
+  "hash": "da1493f8fc60",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "kenneth-hertel": {
   "hash": "ac8cf60186f2",
   "published": "2026-12-21",
@@ -3063,6 +3178,11 @@
   "hash": "e76601571d15",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "ketners-mill-sequatchie-river": {
+  "hash": "3833e0600124",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "kid-curry": {
   "hash": "644b5b50f045",
@@ -3589,6 +3709,11 @@
   "published": "2026-12-22",
   "updated": "2026-12-26"
  },
+ "lincoln-school-pikeville": {
+  "hash": "0ce50db84f44",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "lindbergh-forest": {
   "hash": "c5e31b2b6142",
   "published": "2026-12-21",
@@ -3643,6 +3768,11 @@
   "hash": "c79f2fde25f5",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "lookout-mountain-incline": {
+  "hash": "975f33e3ae12",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "lora-blevins-farmstead": {
   "hash": "6fc923fbd891",
@@ -3712,6 +3842,11 @@
  "lynnhurst-cemetery-latin": {
   "hash": "0be0b474b410",
   "published": "2026-12-23",
+  "updated": "2026-12-27"
+ },
+ "ma-helm-house-riceville": {
+  "hash": "9f7c8a6b1a1c",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "mabry-apparition": {
@@ -3789,6 +3924,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-23"
  },
+ "marion-post-62-south-pittsburg": {
+  "hash": "cd341a4ef635",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "market": {
   "hash": "5423a37d2b30",
   "published": "2026-12-21",
@@ -3813,6 +3953,11 @@
   "hash": "f12c6648d321",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "market-street-bridge-chattanooga": {
+  "hash": "e6dfbd6cd6e9",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "marshal-andy": {
   "hash": "7f5688df59f8",
@@ -3884,6 +4029,11 @@
   "published": "2026-12-22",
   "updated": "2026-12-26"
  },
+ "maymead-farm": {
+  "hash": "c307a597490c",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "maynardville-state-bank": {
   "hash": "129b46130918",
   "published": "2026-12-27",
@@ -3895,7 +4045,7 @@
   "updated": "2026-12-23"
  },
  "mcclatchey-gettys-farm-mcminn-county": {
-  "hash": "d5f3e4865be7",
+  "hash": "cdedd2b8e111",
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
@@ -3928,6 +4078,11 @@
   "hash": "b518fa5321f6",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "mcnabb-mines-shake-rag": {
+  "hash": "4a51b79490da",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "mechanics-bank-knoxville": {
   "hash": "ce21f03d346b",
@@ -3967,6 +4122,11 @@
  "middlebrook-ghost-1894": {
   "hash": "bc4ef2601401",
   "published": "2026-12-23",
+  "updated": "2026-12-27"
+ },
+ "miller-brothers-chattanooga": {
+  "hash": "38f453348409",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "miller-department-store": {
@@ -4048,6 +4208,11 @@
   "hash": "faa9ebc1c0dd",
   "published": "2026-12-23",
   "updated": "2026-12-23"
+ },
+ "mount-cammerer-fire-lookout": {
+  "hash": "7a9adceb946f",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "mountain-dew": {
   "hash": "9ec26a6ed44c",
@@ -4193,6 +4358,11 @@
   "hash": "ad221aa4793d",
   "published": "2026-12-26",
   "updated": "2026-12-26"
+ },
+ "nickajack-dam-marion-county": {
+  "hash": "a80295d7d536",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "night-prowler-fountain-city-1918": {
   "hash": "e2dcd50bc6a6",
@@ -4373,6 +4543,11 @@
   "hash": "3ad2d4e9af7b",
   "published": "2026-12-23",
   "updated": "2026-12-26"
+ },
+ "officer-farm-killings-1864": {
+  "hash": "597fcc62edab",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "old-bean-station": {
   "hash": "2737410644fa",
@@ -4624,6 +4799,16 @@
   "published": "2026-12-21",
   "updated": "2026-12-22"
  },
+ "pickett-county-courthouse-byrdstown": {
+  "hash": "5330c63b9140",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "pickett-state-park-ccc": {
+  "hash": "91f66ea07053",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "pierce-chapel-ame-cemetery": {
   "hash": "a342fb2dea28",
   "published": "2026-12-27",
@@ -4638,6 +4823,11 @@
   "hash": "3fffeb826c95",
   "published": "2026-12-21",
   "updated": "2026-12-23"
+ },
+ "pikeville-chapel-ame-zion-church": {
+  "hash": "b66f310224bf",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "pikeville-south-main-street": {
   "hash": "c609e5bfd9ed",
@@ -4713,6 +4903,11 @@
   "hash": "86f86d61eafe",
   "published": "2026-12-21",
   "updated": "2026-12-26"
+ },
+ "price-public-elementary-school": {
+  "hash": "8a8bac861f95",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "pride-of-the-southland-band": {
   "hash": "97b06dfd63bc",
@@ -4833,6 +5028,11 @@
   "hash": "a705f4242e5f",
   "published": "2026-12-21",
   "updated": "2026-12-23"
+ },
+ "richard-hardy-memorial-school": {
+  "hash": "848eec0b9a2a",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "richard-marius": {
   "hash": "ffb095db3480",
@@ -4978,6 +5178,11 @@
   "hash": "3e6f027ec872",
   "published": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ "ruby-falls-lookout-mountain": {
+  "hash": "b1f0ab561fbc",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "ruby-tuesday": {
   "hash": "d65d52c88846",
@@ -5169,6 +5374,11 @@
   "published": "2026-12-21",
   "updated": "2026-12-24"
  },
+ "shavin-house-frank-lloyd-wright": {
+  "hash": "8872cd2f74d2",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "shelbridge-johnson-city": {
   "hash": "88e8074137ee",
   "published": "2026-12-27",
@@ -5197,6 +5407,16 @@
  "siege-supply-boats-french-broad": {
   "hash": "0bb8fb8d58e8",
   "published": "2026-12-21",
+  "updated": "2026-12-27"
+ },
+ "signal-knitting-mills": {
+  "hash": "d47ae7032829",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
+ "signal-mountain-grammar-school": {
+  "hash": "ecfbb73a9037",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "signor-grimaldi": {
@@ -5299,6 +5519,11 @@
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
+ "south-pittsburg": {
+  "hash": "fbb7c08680aa",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "southeastern-glass-building": {
   "hash": "b0c691c75596",
   "published": "2026-12-27",
@@ -5378,6 +5603,11 @@
   "hash": "7ed3ffa5be05",
   "published": "2026-12-23",
   "updated": "2026-12-26"
+ },
+ "standard-coosa-thatcher-mills": {
+  "hash": "fa44c9c47f54",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "standard-knitting-mill": {
   "hash": "4c023157354b",
@@ -5593,6 +5823,11 @@
   "hash": "0682d5fb076b",
   "published": "2026-12-22",
   "updated": "2026-12-23"
+ },
+ "tennessee-military-institute-sweetwater": {
+  "hash": "6b979f7977a5",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
  },
  "tennessee-school-for-the-deaf": {
   "hash": "54d34f3b215a",
@@ -6014,6 +6249,11 @@
   "published": "2026-12-27",
   "updated": "2026-12-27"
  },
+ "w-road-waldens-ridge": {
+  "hash": "64442b7f1b2a",
+  "published": "2026-12-27",
+  "updated": "2026-12-27"
+ },
  "walk-in-the-spring-rain": {
   "hash": "756118dbcd42",
   "published": "2026-12-23",
@@ -6047,6 +6287,11 @@
  "walnut-loo-laundry-greenlees": {
   "hash": "4a045baf3108",
   "published": "2026-12-21",
+  "updated": "2026-12-27"
+ },
+ "walnut-street-bridge-chattanooga": {
+  "hash": "3d3b7e9e18df",
+  "published": "2026-12-27",
   "updated": "2026-12-27"
  },
  "walter-c-harriman": {
@@ -6340,9 +6585,9 @@
   "updated": "2026-12-27"
  },
  "ymca-spy": {
-  "hash": "d5136414bfc2",
+  "hash": "ec68782fb72f",
   "published": "2026-12-21",
-  "updated": "2026-12-22"
+  "updated": "2026-12-27"
  },
  "york-institute": {
   "hash": "013c303b1ac4",

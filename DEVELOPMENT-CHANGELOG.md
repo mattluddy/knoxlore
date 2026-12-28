@@ -2,6 +2,18 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-28 (part 39): 49 new stories, 23 earlier and 15 new stories fact checked (not published)
+
+Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run.
+
+- 49 new stories (now 1,320), each 850 words or more with two or more opened sources and a federal topographic map crop, mostly from National Register nominations: Chattanooga, Marion, Bledsoe, Sequatchie, Johnson, Sullivan, Overton, Pickett and Fentress counties and others. Maps show the area, not the building.
+- Line-by-line fact check by separate readers: 23 stories from part 38 and earlier (4 small errors in 4 stories, plus calderwood-alcoa-village, now 916 feet, 24 gates and a tunnel of about 2,150 feet, which closes that open doubt) and 15 of the new ones (1 error, hill-road-trail-of-tears). The other 34 new stories were read once by one more reader only.
+- Second sources added: cocke-county-memorial-building, card-auto-company-cleveland, ymca-spy (also lengthened; its new sources do not name Othmer). Maps added to rural-mount, arcadia-fain-plantation, smallpox-camp-east-knoxville and eight more live stories.
+- Not independent or narrow second sources: dr-vaught-office-shouns, maymead-farm, alfred-johnson-farm, james-beaty-store-grimsley, dunlap-community-building-nya, aj-wright-farm-shady-valley, signal-knitting-mills, chattanooga-national-cemetery, ketners-mill-sequatchie-river, marion-post-62-south-pittsburg, first-baptist-church-knoxville, signal-mountain-grammar-school, shavin-house-frank-lloyd-wright.
+- To check: the Fairmount hotel fire (1901 in the nomination, 1900 in search results not opened); the mason's name Denton Skile in the Shavin story; the Hales Bar leak figure (2,000 cubic feet per second in the Nickajack nomination, up to 1,700 in hales-bar-dam); whether Allardt Presbyterian was later delisted. henry-hoss-house and ae-perkins-house-jacksboro each cite a TNGenWeb page that refused the checker.
+- Dropped as too thin or already covered: Bellview School, Forbus, Fentress jail, Kettlefoot tower, Morrison Farm, Whitwell church, Dunlap clubhouse and courthouse, Standing Stone, Richland, Preston Farm, Central United Methodist.
+- Still open, unchanged: morgan-county-courthouse, swans-bakery, chilhowee, holbrook college name, Maynardville bank closing, kings-alley.
+
 ## 2026-12-28 (part 38): 37 new stories, 36 live stories finished further, 23 facts checked (not published)
 
 Written on `claude/lucid-dijkstra-603z3l` in a timed 15-minute run.
