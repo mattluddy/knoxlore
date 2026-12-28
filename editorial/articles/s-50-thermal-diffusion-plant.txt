@@ -1,0 +1,35 @@
+Philip Abelson's idea could be described with three pipes, one inside another. Put heat in the middle and cooling water on the outside, fill the space between with a uranium compound, and wait. The lighter uranium drifts toward the hot wall and climbs, while the heavier sinks. "It worked!" Abelson said, recalling it years later.
+
+It did not work very well, or at least not quickly or cheaply. But in 1944 the people trying to build an atomic bomb were not in a position to turn anything down, and for that reason a forest of Abelson's columns went up in East Tennessee.
+
+## The Navy's experiment
+
+Abelson, a physicist, had been looking into ways to separate uranium isotopes since before the Manhattan Project took shape, reading up on the subject at the Library of Congress in his evenings and weekends. In 1941 he moved to the Naval Research Laboratory, and later the work grew into a plant at the Philadelphia Navy Yard. The Navy was interested in nuclear power for submarines.
+
+The bomb project was an Army program, and the Navy had been kept out of it. Leaders of the bomb effort knew of Abelson's work and doubted that it could matter soon enough. Then in the spring and summer of 1944 K-25, the huge gaseous diffusion plant at Oak Ridge, ran into serious trouble. J. Robert Oppenheimer, the director at Los Alamos, saw a way around it. If Abelson's process could enrich uranium even a little, that product could be fed into Y-12, the electromagnetic plant, until K-25 was working.
+
+Abelson later described being told to go to the Warner Theatre one evening and sit in the balcony, where a man would identify himself. The man was William "Deak" Parsons. Parsons soon left for Los Alamos, and before long General Leslie Groves and advisers turned up at the Naval Research Laboratory.
+
+## Steam on hand
+
+Oak Ridge had what the process needed most, which was steam. The powerhouse built for K-25 was nearly finished, and its boilers could feed the columns before K-25 itself was ready to draw on them for power. So the new plant, code named S-50, was placed beside it, at the K-25 site.
+
+Groves wanted it fast. The contractor was the H. K. Ferguson Company of Cleveland. Historian Ray Smith tells the story this way: when the company said a plant could not be built in 90 days, Groves looked the man in the eye and answered, "You have 80 days." A Department of Energy account says instead that the company was given 90 days, and accounts also differ on when the clock started. The size was a great leap. One federal account says Abelson's plant contained 100 columns, though Abelson himself recalled a decision to build one of 300. Oak Ridge was to have 2,142.
+
+Operations began on September 16, 1944. By January 1945 S-50 was producing slightly enriched uranium, and it reached full production by March 15.
+
+## The day in Philadelphia
+
+The hazard of the work had already been shown. In late August 1944, ten soldiers in the Army's Special Engineer Detachment at Oak Ridge were asked to volunteer for a job they were told little about, except that it was very dangerous and needed for the war. Any who did not wish to go could leave the room. None did. They were sent to the Navy Yard in Philadelphia.
+
+One of them, Private Arnold Kramish, was there about a week. On September 2 a cylinder of uranium hexafluoride exploded and broke steam pipes nearby. Gas and steam combined into a scalding, radioactive cloud of acid. Two young chemists, Peter Bragg and Douglas Meigs, were killed. Kramish and others were badly hurt, and a soldier named John Hoffman dragged the victims out.
+
+The secrecy lasted a long time. Kramish wrote about the accident in the Washington Post in December 1991, and in June 1993 the Navy presented a civilian service award to Peter Bragg's brothers. His mother had died by then. She had kept what she called her "grief box" of his things for nearly 50 years. A writer of the Energy Department's local account noted that no one had yet fought for the same recognition for Meigs.
+
+## A small push that counted
+
+At Oak Ridge the idea was to run the plants in a chain. S-50 raised the share of uranium 235 only slightly, to around one or two percent. That product went into K-25, which raised it to about 20 percent, and then into the Beta calutrons at Y-12 for the last step. By April 1945 the chain was running, and it supplied the enriched uranium for the first atomic bomb.
+
+How much difference S-50 made depends on whom you ask. Abelson said he believed testimony before Congress had put it at seven days off the length of the war. The Energy Department account puts it at about three weeks. Abelson gave the plant's cost as $25 million and set that against a war he figured was costing a billion dollars a day, along with the lives.
+
+S-50 used enormous amounts of energy for a small gain. It was shut down after the war and later demolished. The Energy Department account says it is often overlooked in the history of Oak Ridge, which is easy to understand. It was built in a rush to fill a gap, did its job for a matter of months and was gone.
