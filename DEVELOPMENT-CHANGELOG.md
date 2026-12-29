@@ -2,6 +2,12 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-29 (part 47): real photos for the Mountain City and Pikeville stories
+
+- butler-house-mountain-city and pikeville-south-main-street now lead with a real photo (Brian Stansberry, Wikimedia Commons, CC BY 3.0); each old map stays lower on the page. Non-map leads: 942 to 944 of 1,515. 8,115 files.
+- Validators, SEO audit, inventory, form tests and the JS check passed.
+- Next leads: the same Commons category has CC BY 3.0 photos for the Pikeville jail, Ross house, AME Zion church and Lincoln School stories.
+
 ## 2026-12-28 (part 46): 38 more real photos; parts 44 to 46 published
 
 - 38 more stories lead with a real photo, portrait or engraving in place of a map or page (904 to 942 of 1,515). Sources: TVA, Corps of Engineers and other government photos, open-license Flickr, the National Park Service, books published before 1931, and pictures already in the archive.

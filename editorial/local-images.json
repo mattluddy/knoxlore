@@ -21351,30 +21351,30 @@
     "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
   },
   "butler-house-mountain-city": {
-    "path": "/assets/photos/butler-house-mountain-city-photo.webp",
-    "width": 1100,
-    "height": 737,
-    "bytes": 109598,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey",
-    "source": "https://www.sciencebase.gov/catalog/item/5a8a421be4b00f54eb3f052b",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Mountain%20City_150152_1935_24000_geo.pdf",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Mountain%20City_150152_1935_24000_geo.pdf",
-    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+    "path": "/assets/photos/butler-house-mountain-city.webp",
+    "width": 960,
+    "height": 568,
+    "bytes": 166178,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Roderick-butler-house-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Roderick-butler-house-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Roderick-butler-house-tn1.jpg/960px-Roderick-butler-house-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "pikeville-south-main-street": {
-    "path": "/assets/photos/pikeville-south-main-street-photo.webp",
-    "width": 1200,
-    "height": 804,
-    "bytes": 97350,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey",
-    "source": "https://www.sciencebase.gov/catalog/item/5a8a428ae4b00f54eb3f0f5f",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Pikeville_155470_1935_24000_geo.pdf",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Pikeville_155470_1935_24000_geo.pdf",
-    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+    "path": "/assets/photos/pikeville-south-main-street.webp",
+    "width": 960,
+    "height": 551,
+    "bytes": 102244,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Pikeville-south-main-house-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/df/Pikeville-south-main-house-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Pikeville-south-main-house-tn1.jpg/960px-Pikeville-south-main-house-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "old-scott-county-jail": {
     "path": "/assets/photos/huntsville-old-jail.webp",
@@ -31350,5 +31350,31 @@
         "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "butler-house-mountain-city-map": {
+    "path": "/assets/photos/butler-house-mountain-city-photo.webp",
+    "width": 1100,
+    "height": 737,
+    "bytes": 109598,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a421be4b00f54eb3f052b",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Mountain%20City_150152_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Mountain%20City_150152_1935_24000_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "pikeville-south-main-street-map": {
+    "path": "/assets/photos/pikeville-south-main-street-photo.webp",
+    "width": 1200,
+    "height": 804,
+    "bytes": 97350,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a428ae4b00f54eb3f0f5f",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Pikeville_155470_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Pikeville_155470_1935_24000_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
   }
 }

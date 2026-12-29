@@ -1659,7 +1659,7 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 5662 | /guides/difficult-history/ |
 | 6164 | /guides/industry/ |
 | 6389 | /guides/civic-institutions/ |
-| 7468 | /guides/historic-architecture/ |
+| 7470 | /guides/historic-architecture/ |
 | 8202 | /map/ |
 | 8675 | /east-tennessee/ |
 | 10225 | /people/ |
@@ -1669,8 +1669,8 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 19780 | /history/ |
 | 22403 | /places/ |
 | 48242 | /timeline/ |
-| 56112 | /gallery/ |
-| 56375 | /museum/ |
+| 56198 | /gallery/ |
+| 56459 | /museum/ |
 | 58491 | /archive/ |
 | 58501 | /discovery/ |
-| 71639 | /sources/ |
+| 71723 | /sources/ |
