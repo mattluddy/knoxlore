@@ -1647,7 +1647,7 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 4010 | /lost-knoxville/ |
 | 4039 | /decades/1930s/ |
 | 4168 | /quiz/ |
-| 4422 | /guides/churches/ |
+| 4437 | /guides/churches/ |
 | 4908 | /decades/1940s/ |
 | 4959 | /guides/university/ |
 | 5118 | /decades/1910s/ |
@@ -1656,10 +1656,10 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 5288 | /guides/east-tennessee-travel/ |
 | 5433 | /decades/1900s/ |
 | 5643 | /decades/1920s/ |
-| 5662 | /guides/difficult-history/ |
+| 5678 | /guides/difficult-history/ |
 | 6164 | /guides/industry/ |
-| 6389 | /guides/civic-institutions/ |
-| 7470 | /guides/historic-architecture/ |
+| 6407 | /guides/civic-institutions/ |
+| 7485 | /guides/historic-architecture/ |
 | 8202 | /map/ |
 | 8675 | /east-tennessee/ |
 | 10225 | /people/ |
@@ -1669,8 +1669,8 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 19780 | /history/ |
 | 22403 | /places/ |
 | 48242 | /timeline/ |
-| 56198 | /gallery/ |
-| 56459 | /museum/ |
+| 56370 | /gallery/ |
+| 56639 | /museum/ |
 | 58491 | /archive/ |
 | 58501 | /discovery/ |
-| 71723 | /sources/ |
+| 71895 | /sources/ |

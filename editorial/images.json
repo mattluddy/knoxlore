@@ -8784,21 +8784,21 @@
     0
   ],
   "bledsoe-county-jail-pikeville": [
-    "o35085e2.jpg",
-    "Pikeville on a 20th-century federal topographic map",
-    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    "Bledsoe-county-jail-tn1.jpg",
+    "The old Bledsoe County Jail in Pikeville, a two-story building faced in natural stone, with a stepped roofline and a long front porch, photographed in February 2010",
+    "CC BY 3.0 · Brian Stansberry",
     0
   ],
   "pikeville-chapel-ame-zion-church": [
-    "o35085e2.jpg",
-    "Pikeville on a 20th-century federal topographic map",
-    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    "Pikeville-ame-zion-church-tn1.jpg",
+    "Pikeville Chapel AME Zion Church, a white wooden church on a stone foundation with a small belfry over the entrance, photographed in February 2010",
+    "CC BY 3.0 · Brian Stansberry",
     0
   ],
   "lincoln-school-pikeville": [
-    "o35085e2.jpg",
-    "Pikeville on a 20th-century federal topographic map",
-    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    "Lincoln-school-pikeville-tn1.jpg",
+    "Lincoln School in Pikeville, a long white wooden building with rows of tall windows and its name over the front door, photographed in February 2010",
+    "CC BY 3.0 · Brian Stansberry",
     0
   ],
   "john-bridgman-house-pikeville": [
@@ -8820,9 +8820,9 @@
     0
   ],
   "dr-james-ross-house-pikeville": [
-    "o35085e2.jpg",
-    "Pikeville on a 20th-century federal topographic map",
-    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    "James-ross-house-tn1.jpg",
+    "Dr. Ross's house in Pikeville, a blue two-story frame house with a pair of arched windows in its front gable, photographed in February 2010",
+    "CC BY 3.0 · Brian Stansberry",
     0
   ],
   "james-beaty-store-grimsley": [
@@ -10395,6 +10395,30 @@
     "pikeville-south-main-street-photo.webp",
     "Pikeville on the 1935 Pikeville quadrangle (crop). The map does not name the streets; small squares mark buildings, and a school symbol sits near the bottom.",
     "Public domain · U.S. Geological Survey",
+    0
+  ],
+  "bledsoe-county-jail-pikeville-map": [
+    "bledsoe-county-jail-pikeville.webp",
+    "Pikeville on a 20th-century federal topographic map",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    0
+  ],
+  "dr-james-ross-house-pikeville-map": [
+    "dr-james-ross-house-pikeville.webp",
+    "Pikeville on a 20th-century federal topographic map",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    0
+  ],
+  "pikeville-chapel-ame-zion-church-map": [
+    "pikeville-chapel-ame-zion-church.webp",
+    "Pikeville on a 20th-century federal topographic map",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    0
+  ],
+  "lincoln-school-pikeville-map": [
+    "lincoln-school-pikeville.webp",
+    "Pikeville on a 20th-century federal topographic map",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
     0
   ]
 }

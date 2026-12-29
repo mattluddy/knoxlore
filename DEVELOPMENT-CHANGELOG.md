@@ -2,11 +2,11 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-29 (part 47): real photos for the Mountain City and Pikeville stories
+## 2026-12-29 (part 47): real photos for the Mountain City story and five Pikeville stories
 
-- butler-house-mountain-city and pikeville-south-main-street now lead with a real photo (Brian Stansberry, Wikimedia Commons, CC BY 3.0); each old map stays lower on the page. Non-map leads: 942 to 944 of 1,515. 8,115 files.
+- butler-house-mountain-city, pikeville-south-main-street, bledsoe-county-jail-pikeville, dr-james-ross-house-pikeville, pikeville-chapel-ame-zion-church and lincoln-school-pikeville now lead with a real photo (Brian Stansberry, Wikimedia Commons, CC BY 3.0); each old map stays lower on the page. Non-map leads: 942 to 948 of 1,515. 8,123 files.
 - Validators, SEO audit, inventory, form tests and the JS check passed.
-- Next leads: the same Commons category has CC BY 3.0 photos for the Pikeville jail, Ross house, AME Zion church and Lincoln School stories.
+- Next leads: john-bridgman-house-pikeville and bledsoe-county-courthouse still lead with a map. No file named for either was seen in Commons' Pikeville, Tennessee category (the last few files were not read).
 
 ## 2026-12-28 (part 46): 38 more real photos; parts 44 to 46 published
 

@@ -25525,70 +25525,43 @@
     ]
   },
   "bledsoe-county-jail-pikeville": {
-    "path": "/assets/photos/bledsoe-county-jail-pikeville.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 137524,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_e2",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/bledsoe-county-jail-pikeville-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 57742,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/bledsoe-county-jail-pikeville-photo.webp",
+    "width": 960,
+    "height": 511,
+    "bytes": 144470,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Bledsoe-county-jail-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Bledsoe-county-jail-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Bledsoe-county-jail-tn1.jpg/960px-Bledsoe-county-jail-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "pikeville-chapel-ame-zion-church": {
-    "path": "/assets/photos/pikeville-chapel-ame-zion-church.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 141974,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_e2",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/pikeville-chapel-ame-zion-church-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 59490,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/pikeville-chapel-ame-zion-church-photo.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 227724,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Pikeville-ame-zion-church-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/88/Pikeville-ame-zion-church-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Pikeville-ame-zion-church-tn1.jpg/960px-Pikeville-ame-zion-church-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "lincoln-school-pikeville": {
-    "path": "/assets/photos/lincoln-school-pikeville.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 138414,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_e2",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/lincoln-school-pikeville-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 58338,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/lincoln-school-pikeville-photo.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 140956,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln-school-pikeville-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Lincoln-school-pikeville-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Lincoln-school-pikeville-tn1.jpg/960px-Lincoln-school-pikeville-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "john-bridgman-house-pikeville": {
     "path": "/assets/photos/john-bridgman-house-pikeville.webp",
@@ -25657,26 +25630,17 @@
     ]
   },
   "dr-james-ross-house-pikeville": {
-    "path": "/assets/photos/dr-james-ross-house-pikeville.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 140864,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_e2",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/dr-james-ross-house-pikeville-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 58648,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/dr-james-ross-house-pikeville-photo.webp",
+    "width": 960,
+    "height": 692,
+    "bytes": 179448,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:James-ross-house-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/60/James-ross-house-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/James-ross-house-tn1.jpg/960px-James-ross-house-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "james-beaty-store-grimsley": {
     "path": "/assets/photos/james-beaty-store-grimsley.webp",
@@ -31376,5 +31340,93 @@
     "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Pikeville_155470_1935_24000_geo.pdf",
     "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Pikeville_155470_1935_24000_geo.pdf",
     "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "bledsoe-county-jail-pikeville-map": {
+    "path": "/assets/photos/bledsoe-county-jail-pikeville.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 137524,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_e2",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bledsoe-county-jail-pikeville-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 57742,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "dr-james-ross-house-pikeville-map": {
+    "path": "/assets/photos/dr-james-ross-house-pikeville.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 140864,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_e2",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/dr-james-ross-house-pikeville-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 58648,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "pikeville-chapel-ame-zion-church-map": {
+    "path": "/assets/photos/pikeville-chapel-ame-zion-church.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 141974,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_e2",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/pikeville-chapel-ame-zion-church-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 59490,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "lincoln-school-pikeville-map": {
+    "path": "/assets/photos/lincoln-school-pikeville.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 138414,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_e2",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_e2/o35085e2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/lincoln-school-pikeville-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 58338,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   }
 }
