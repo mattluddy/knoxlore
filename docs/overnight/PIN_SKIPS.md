@@ -104,7 +104,6 @@ nickajack-cave|cave|wild cave, gray bat refuge
 norris-freeway|no-single-place|21-mile road
 old-harrison|held-back|point was a state park address, not the submerged town
 oldtown-odell-house|private-home|Brick house; no source shows it is anything but a residence
-oneida-and-western-bridge|held-back|point was a nearby rapids, bridge position assumed
 peter-range-stone-house-knob-creek|private-home|nomination: private residence; gift shop was only a 1983 plan
 peters-house-grainger-avenue|private-home|nomination: single dwelling; story: later owner restored porch
 phillips-house-morristown|private-home|Bed and breakfast with owner in 1996; current use not confirmed
