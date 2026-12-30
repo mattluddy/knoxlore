@@ -65,7 +65,6 @@ hilltop-briscoe-lyons-view|private-home|story calls it a private residence; nomi
 hobos-on-the-strip|no-sound-location|Sources say only 'next to Athletic House' on the Strip; no address found
 hotpoint-living-conditioned-home|private-home|private home
 jens-jensen-van-deventer-garden|private-home|Story says the property is private and lived in
-john-oliver-cabin|held-back|only a trailhead from a third-party hiking page
 john-t-wilder-house-knoxville|private-home|nomination: single dwelling
 john-winton-house-martel|private-home|Nomination current use single dwelling (18350 Martel Road)
 keener-johnson-farm|private-home|Family farm
@@ -112,7 +111,6 @@ phillips-house-morristown|private-home|Bed and breakfast with owner in 1996; cur
 proffitts|no-single-place|Company with many stores
 renfro-allen-farm|private-home|Family farm
 road-of-remembrance|no-single-place|Roadside planting along miles of Kingston Pike
-robert-cravens-house-lookout-mountain|held-back|position from a tourism listing may be 460 m off
 rockwood-harriman-christian-churches|no-single-place|Churches in two towns
 rose-glen-brabsons-ferry|private-home|story says both places are private property; also a family graveyard
 rural-mount|private-home|1975 nomination: private residence; story says empty house in private pasture, no sign it became public
