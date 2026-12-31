@@ -5454,9 +5454,9 @@
     0
   ],
   "treaty-long-island-holston-1777": [
-    "long-island-of-the-holston-taylor-1909.jpg",
-    "The Long Island of the Holston at Kingsport, where the 1777 treaty was made, in a keyed view printed in 1909",
-    "Public domain · Oliver Taylor, Historic Sullivan, 1909",
+    "treaty-long-island-holston-1777-art.webp",
+    "Illustration for KnoxLore, not a historical picture: Cherokee headmen and colonial commissioners in council on a river island in 1777",
+    "Illustration · KnoxLore",
     0
   ],
   "stokely-van-camp": [
@@ -5718,9 +5718,9 @@
     0
   ],
   "jacob-building-rock": [
-    "Sanborn Chilhowee Park 1950.jpg",
-    "Chilhowee Park’s main exhibit building, known as the Jacob Building, with its mezzanines marked, on a fire-insurance map corrected to 1950",
-    "Public domain · Sanborn Map Co., 1950",
+    "jacob-building-rock-art.webp",
+    "Illustration for KnoxLore, not a historical picture: Black couples dancing at a 1950s rock 'n' roll show while white spectators watch from a balcony",
+    "Illustration · KnoxLore",
     0
   ],
   "sit-ins": [
@@ -5760,9 +5760,9 @@
     0
   ],
   "fork-community-baseball": [
-    "fork-of-the-river-mount-harmony-usgs-1953.jpg",
-    "The Fork between the Holston and French Broad rivers on a 1953 topographic map, with Mount Harmony Church at upper right",
-    "Public domain · U.S. Geological Survey and Tennessee Valley Authority, 1953",
+    "fork-community-baseball-art.webp",
+    "Illustration for KnoxLore, not a historical picture: a farm community ball game in a mule pasture between two rivers",
+    "Illustration · KnoxLore",
     0
   ],
   "big-south-fork-country-churches": [
@@ -12489,6 +12489,18 @@
     "ut-armory-field-house.webp",
     "Stokely Athletics Center, the long gray-roofed building at center, in a June 2012 aerial photograph, six months before it closed",
     "Public domain · USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2012",
+    0
+  ],
+  "fork-community-baseball-map": [
+    "fork-community-baseball.webp",
+    "The Fork between the Holston and French Broad rivers on a 1953 topographic map, with Mount Harmony Church at upper right",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority, 1953",
+    0
+  ],
+  "treaty-long-island-holston-1777-map": [
+    "treaty-long-island-holston-1777.webp",
+    "The Long Island of the Holston at Kingsport, where the 1777 treaty was made, in a keyed view printed in 1909",
+    "Public domain · Oliver Taylor, Historic Sullivan, 1909",
     0
   ]
 }

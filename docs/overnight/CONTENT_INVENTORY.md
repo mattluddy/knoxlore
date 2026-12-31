@@ -1621,11 +1621,11 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 2158 | /questions/ |
 | 2164 | /guides/media/ |
 | 2276 | /dark-history/ |
-| 2443 | /guides/live-music/ |
+| 2439 | /guides/live-music/ |
 | 2475 | /guides/smokies-communities/ |
 | 2551 | /guides/smokies-conservation/ |
 | 2557 | /short-history/ |
-| 2633 | /guides/indigenous-homelands/ |
+| 2624 | /guides/indigenous-homelands/ |
 | 2640 | /guides/recorded-music/ |
 | 2757 | /guides/folklore/ |
 | 2842 | /decades/1950s/ |
@@ -1634,7 +1634,7 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 3185 | /guides/creative-knoxville/ |
 | 3194 | /guides/secret-city/ |
 | 3255 | /latest/ |
-| 3340 | /guides/sports/ |
+| 3327 | /guides/sports/ |
 | 3367 | /guides/neighborhood-design/ |
 | 3370 | /businesses/ |
 | 3394 | /lore-map/ |
@@ -1671,6 +1671,6 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 48242 | /timeline/ |
 | 58491 | /archive/ |
 | 58501 | /discovery/ |
-| 66848 | /gallery/ |
-| 68288 | /museum/ |
-| 81797 | /sources/ |
+| 66944 | /gallery/ |
+| 68398 | /museum/ |
+| 81837 | /sources/ |

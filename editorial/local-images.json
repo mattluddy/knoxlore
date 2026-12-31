@@ -16193,17 +16193,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "treaty-long-island-holston-1777": {
-    "path": "/assets/photos/treaty-long-island-holston-1777.webp",
-    "width": 1280,
-    "height": 821,
-    "bytes": 122180,
-    "license": "Public domain",
+    "path": "/assets/photos/treaty-long-island-holston-1777-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 163190,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Oliver Taylor, Historic Sullivan, 1909",
-    "source": "https://archive.org/details/historicsullivan00tayl",
-    "remote": "https://archive.org/download/historicsullivan00tayl/page/n90.jpg",
-    "thumbnail": "https://archive.org/download/historicsullivan00tayl/page/n90.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
   },
   "stokely-van-camp": {
     "path": "/assets/photos/stokely-van-camp.webp",
@@ -16757,18 +16756,16 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "jacob-building-rock": {
-    "path": "/assets/photos/chilhowee-park-wrestling.webp",
-    "width": 1280,
-    "height": 1199,
-    "bytes": 107618,
-    "license": "Public domain",
+    "path": "/assets/photos/jacob-building-rock-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 84398,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Sanborn Map Co., 1950",
-    "source": "https://www.loc.gov/item/sanborn08331_008/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0212/pct:36,21,50,39/pct:100/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0212/pct:36,21,50,39/pct:100/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "reuse_of": "chilhowee-park-wrestling-map"
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
   },
   "sit-ins": {
     "path": "/assets/photos/richs-store-of-tomorrow.webp",
@@ -16850,17 +16847,16 @@
     "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
   },
   "fork-community-baseball": {
-    "path": "/assets/photos/fork-community-baseball.webp",
-    "width": 1280,
-    "height": 742,
-    "bytes": 310958,
-    "license": "Public domain",
+    "path": "/assets/photos/fork-community-baseball-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 133574,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority, 1953",
-    "source": "https://ngmdb.usgs.gov/topoview/",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153138_1953_24000_geo.pdf",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153138_1953_24000_geo.pdf",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
   },
   "big-south-fork-country-churches": {
     "path": "/assets/photos/big-south-fork-country-churches.webp",
@@ -35846,6 +35842,32 @@
     "source": "https://planetarycomputer.microsoft.com/dataset/naip",
     "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
     "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "fork-community-baseball-map": {
+    "path": "/assets/photos/fork-community-baseball.webp",
+    "width": 1280,
+    "height": 742,
+    "bytes": 310958,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority, 1953",
+    "source": "https://ngmdb.usgs.gov/topoview/",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153138_1953_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153138_1953_24000_geo.pdf",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "treaty-long-island-holston-1777-map": {
+    "path": "/assets/photos/treaty-long-island-holston-1777.webp",
+    "width": 1280,
+    "height": 821,
+    "bytes": 122180,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Oliver Taylor, Historic Sullivan, 1909",
+    "source": "https://archive.org/details/historicsullivan00tayl",
+    "remote": "https://archive.org/download/historicsullivan00tayl/page/n90.jpg",
+    "thumbnail": "https://archive.org/download/historicsullivan00tayl/page/n90.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
   }
 }

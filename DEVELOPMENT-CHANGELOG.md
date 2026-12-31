@@ -4,7 +4,7 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 
 ## 2026-12-31 (part 49): 27 labeled drawings
 
-- December 31, later: 7 more labeled illustrations (34 in all).
+- December 31, later: 15 more labeled illustrations (42 in all).
 
 - 27 history and legend stories lead with a new drawing in the style of their period, captioned as not a historical picture. The maps they replace stay on the page.
 - Editorial standards page now says the site does this.
