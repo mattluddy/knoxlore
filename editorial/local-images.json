@@ -122,16 +122,18 @@
     "reuse_of": "lamar-house"
   },
   "courthouse-spirit": {
-    "path": "/assets/photos/courthouse-spirit-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 178306,
-    "license": "Illustration",
+    "path": "/assets/photos/courthouse-engraving.webp",
+    "width": 383,
+    "height": 390,
+    "bytes": 32938,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "Unknown engraver (signature illegible)",
+    "source": "https://commons.wikimedia.org/wiki/File:Knox-county-tn-courthouse-1842-86.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Knox-county-tn-courthouse-1842-86.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Knox-county-tn-courthouse-1842-86.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "reuse_of": "courthouse-engraving"
   },
   "blount": {
     "path": "/assets/photos/blount.webp",
@@ -10978,16 +10980,33 @@
     }
   },
   "ut-creamery": {
-    "path": "/assets/photos/ut-creamery-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 136664,
-    "license": "Illustration",
+    "path": "/assets/photos/ut-creamery.webp",
+    "width": 1280,
+    "height": 977,
+    "bytes": 251860,
+    "license": "Public domain (published 1922)",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "The Volunteer, University of Tennessee yearbook, 1922",
+    "source": "https://archive.org/details/volunteer1922univ/page/n39",
+    "remote": "https://archive.org/download/volunteer1922univ/page/n39_w1800.jpg",
+    "thumbnail": "https://archive.org/download/volunteer1922univ/page/n39_w1800.jpg",
+    "modifications": "Rotated, Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-creamery-640.webp",
+        "width": 640,
+        "height": 488,
+        "bytes": 47812,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/ut-creamery.webp",
+      "width": 1600,
+      "height": 1221,
+      "bytes": 514978,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
   },
   "strong-hall-ghost": {
     "path": "/assets/photos/strong-hall-ghost.webp",
@@ -15253,16 +15272,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "spearfinger": {
-    "path": "/assets/photos/spearfinger-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 159094,
-    "license": "Illustration",
+    "path": "/assets/photos/spearfinger.webp",
+    "width": 930,
+    "height": 1280,
+    "bytes": 85944,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "James Mooney, Bureau of American Ethnology",
+    "source": "https://archive.org/details/mythsofcherokee00moon",
+    "remote": "https://archive.org/download/mythsofcherokee00moon/page/n268_w1600.jpg",
+    "thumbnail": "https://archive.org/download/mythsofcherokee00moon/page/n268_w1600.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "jail-riot-1921": {
     "path": "/assets/photos/jail-riot-1921.webp",
@@ -15573,16 +15593,17 @@
     "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "wnox-auditorium": {
-    "path": "/assets/photos/wnox-auditorium-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 80376,
-    "license": "Illustration",
+    "path": "/assets/photos/wnox-auditorium.webp",
+    "width": 1000,
+    "height": 750,
+    "bytes": 44710,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2014",
+    "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tn_m_3608357_se_17_1_20140427_20140710",
+    "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.91955519900564,36.014387711103126,-83.91711190810504,36.01586992454186/1000x750.jpg?collection=naip&item=tn_m_3608357_se_17_1_20140427_20140710&assets=image&asset_bidx=image%7C1%2C2%2C3",
+    "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.91955519900564,36.014387711103126,-83.91711190810504,36.01586992454186/1000x750.jpg?collection=naip&item=tn_m_3608357_se_17_1_20140427_20140710&assets=image&asset_bidx=image%7C1%2C2%2C3",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "bicentennial-park": {
     "path": "/assets/photos/bicentennial-park-photo.webp",
@@ -15727,16 +15748,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "speedway": {
-    "path": "/assets/photos/speedway-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 124208,
-    "license": "Illustration",
+    "path": "/assets/photos/speedway.webp",
+    "width": 1280,
+    "height": 880,
+    "bytes": 181132,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2021",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "lindbergh-forest": {
     "path": "/assets/photos/lindbergh-forest-photo.webp",
@@ -15752,16 +15774,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "fairmont-emoriland": {
-    "path": "/assets/photos/fairmont-emoriland-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 165874,
-    "license": "Illustration",
+    "path": "/assets/photos/fairmont-emoriland.webp",
+    "width": 1280,
+    "height": 880,
+    "bytes": 261034,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2021",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9342694.251602279%2C4301229.433417331%2C-9341458.065937998%2C4302079.311061524&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9342694.251602279%2C4301229.433417331%2C-9341458.065937998%2C4302079.311061524&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9342694.251602279%2C4301229.433417331%2C-9341458.065937998%2C4302079.311061524&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "paper-box": {
     "path": "/assets/photos/paper-box.webp",
@@ -16129,16 +16152,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "mcclung-survey": {
-    "path": "/assets/photos/mcclung-survey-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 171476,
-    "license": "Illustration",
+    "path": "/assets/photos/mcclung-survey.webp",
+    "width": 990,
+    "height": 1280,
+    "bytes": 126444,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "William Rule, ed., Standard History of Knoxville, 1900",
+    "source": "https://archive.org/details/standardhistoryo00rule",
+    "remote": "https://archive.org/download/standardhistoryo00rule/page/n78.jpg",
+    "thumbnail": "https://archive.org/download/standardhistoryo00rule/page/n78.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "afro-american-league-1891": {
     "path": "/assets/photos/afro-american-league-1891.webp",
@@ -16193,16 +16217,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "treaty-long-island-holston-1777": {
-    "path": "/assets/photos/treaty-long-island-holston-1777-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 163190,
-    "license": "Illustration",
+    "path": "/assets/photos/treaty-long-island-holston-1777.webp",
+    "width": 1280,
+    "height": 821,
+    "bytes": 122180,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "Oliver Taylor, Historic Sullivan, 1909",
+    "source": "https://archive.org/details/historicsullivan00tayl",
+    "remote": "https://archive.org/download/historicsullivan00tayl/page/n90.jpg",
+    "thumbnail": "https://archive.org/download/historicsullivan00tayl/page/n90.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "stokely-van-camp": {
     "path": "/assets/photos/stokely-van-camp.webp",
@@ -16706,28 +16731,30 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "upper-cumberland-burial-traditions": {
-    "path": "/assets/photos/upper-cumberland-burial-traditions-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 216638,
-    "license": "Illustration",
+    "path": "/assets/photos/upper-cumberland-burial-traditions.webp",
+    "width": 930,
+    "height": 1280,
+    "bytes": 234370,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "National Park Service (report by Tom Des Jean), 2012",
+    "source": "https://www.npshistory.com/publications/biso/burial-traditions.pdf",
+    "remote": "https://www.npshistory.com/publications/biso/burial-traditions.pdf",
+    "thumbnail": "https://www.npshistory.com/publications/biso/burial-traditions.pdf",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "brynyffynon": {
-    "path": "/assets/photos/brynyffynon-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 208444,
-    "license": "Illustration",
+    "path": "/assets/photos/brynyffynon.webp",
+    "width": 440,
+    "height": 609,
+    "bytes": 19564,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "Gwaith Samuel Roberts (Ab Owen), 1906",
+    "source": "https://www.gutenberg.org/ebooks/14354",
+    "remote": "https://www.gutenberg.org/cache/epub/14354/images/sr1b.jpg",
+    "thumbnail": "https://www.gutenberg.org/cache/epub/14354/images/sr1b.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "hawkins-county-marble": {
     "path": "/assets/photos/hawkins-county-marble.webp",
@@ -16835,16 +16862,17 @@
     "reuse_of": "tyson-house"
   },
   "blizzard-1993": {
-    "path": "/assets/photos/blizzard-1993-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 151032,
-    "license": "Illustration",
+    "path": "/assets/photos/blizzard-1993-photo.webp",
+    "width": 1289,
+    "height": 839,
+    "bytes": 85436,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "National Weather Service, Huntsville",
+    "source": "https://www.weather.gov/hun/hunsur_1993_03_12-14",
+    "remote": "https://www.weather.gov/images/hun/93_snowpack.PNG",
+    "thumbnail": "https://www.weather.gov/images/hun/93_snowpack.PNG",
+    "modifications": "Encoded as WebP; no historical content added."
   },
   "fork-community-baseball": {
     "path": "/assets/photos/fork-community-baseball-art.webp",
@@ -16910,16 +16938,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "ut-armory-field-house": {
-    "path": "/assets/photos/ut-armory-field-house-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 106036,
-    "license": "Illustration",
+    "path": "/assets/photos/ut-armory-field-house.webp",
+    "width": 1120,
+    "height": 848,
+    "bytes": 191616,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2012",
+    "source": "https://planetarycomputer.microsoft.com/dataset/naip",
+    "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
+    "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "splinter-hall-postwar-barracks": {
     "path": "/assets/photos/splinter-hall-postwar-barracks-art.webp",
@@ -17355,16 +17384,17 @@
     ]
   },
   "burlington": {
-    "path": "/assets/photos/burlington-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 137214,
-    "license": "Illustration",
+    "path": "/assets/photos/burlington.webp",
+    "width": 1280,
+    "height": 880,
+    "bytes": 141044,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2021",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "peabody": {
     "path": "/assets/photos/peabody.webp",
@@ -17457,16 +17487,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "western-plaza-lore": {
-    "path": "/assets/photos/western-plaza-lore-art.webp",
-    "width": 1200,
-    "height": 800,
-    "bytes": 148078,
-    "license": "Illustration",
+    "path": "/assets/photos/western-plaza-lore.webp",
+    "width": 833,
+    "height": 728,
+    "bytes": 75244,
+    "license": "Public domain",
     "license_url": "",
-    "artist": "KnoxLore",
-    "source": "",
-    "illustration": true,
-    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "pizza-palace": {
     "path": "/assets/photos/pizza-palace.webp",
@@ -35403,19 +35434,6 @@
     "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Bearden_143701_1953_24000_geo.tif",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
-  "spearfinger-map": {
-    "path": "/assets/photos/spearfinger.webp",
-    "width": 930,
-    "height": 1280,
-    "bytes": 85944,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "James Mooney, Bureau of American Ethnology",
-    "source": "https://archive.org/details/mythsofcherokee00moon",
-    "remote": "https://archive.org/download/mythsofcherokee00moon/page/n268_w1600.jpg",
-    "thumbnail": "https://archive.org/download/mythsofcherokee00moon/page/n268_w1600.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
-  },
   "conjure-map": {
     "path": "/assets/photos/conjure.webp",
     "width": 1280,
@@ -35429,45 +35447,6 @@
     "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0021/full/pct:100/0/default.jpg",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
-  "mcclung-survey-map": {
-    "path": "/assets/photos/mcclung-survey.webp",
-    "width": 990,
-    "height": 1280,
-    "bytes": 126444,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "William Rule, ed., Standard History of Knoxville, 1900",
-    "source": "https://archive.org/details/standardhistoryo00rule",
-    "remote": "https://archive.org/download/standardhistoryo00rule/page/n78.jpg",
-    "thumbnail": "https://archive.org/download/standardhistoryo00rule/page/n78.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
-  },
-  "burlington-map": {
-    "path": "/assets/photos/burlington.webp",
-    "width": 1280,
-    "height": 880,
-    "bytes": 141044,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2021",
-    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "modifications": "Resized and encoded as WebP; no historical content added."
-  },
-  "speedway-map": {
-    "path": "/assets/photos/speedway.webp",
-    "width": 1280,
-    "height": 880,
-    "bytes": 181132,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2021",
-    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "modifications": "Resized and encoded as WebP; no historical content added."
-  },
   "staubs-map": {
     "path": "/assets/photos/staubs.webp",
     "width": 313,
@@ -35479,19 +35458,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:Staub-theatre-knoxville-1886-tn1.jpg",
     "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Staub-theatre-knoxville-1886-tn1.jpg",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Staub-theatre-knoxville-1886-tn1.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
-  },
-  "wnox-auditorium-map": {
-    "path": "/assets/photos/wnox-auditorium.webp",
-    "width": 1000,
-    "height": 750,
-    "bytes": 44710,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2014",
-    "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tn_m_3608357_se_17_1_20140427_20140710",
-    "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.91955519900564,36.014387711103126,-83.91711190810504,36.01586992454186/1000x750.jpg?collection=naip&item=tn_m_3608357_se_17_1_20140427_20140710&assets=image&asset_bidx=image%7C1%2C2%2C3",
-    "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.91955519900564,36.014387711103126,-83.91711190810504,36.01586992454186/1000x750.jpg?collection=naip&item=tn_m_3608357_se_17_1_20140427_20140710&assets=image&asset_bidx=image%7C1%2C2%2C3",
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "early-knoxville-baseball-map": {
@@ -35568,19 +35534,6 @@
       }
     ]
   },
-  "western-plaza-lore-map": {
-    "path": "/assets/photos/western-plaza-lore.webp",
-    "width": 833,
-    "height": 728,
-    "bytes": 75244,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program",
-    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
-    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
-    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
-  },
   "knoxville-general-hospital-map": {
     "path": "/assets/photos/knoxville-general-hospital.webp",
     "width": 1280,
@@ -35606,35 +35559,6 @@
     "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153133_1940_24000_geo.pdf",
     "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153133_1940_24000_geo.pdf",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
-  },
-  "ut-creamery-map": {
-    "path": "/assets/photos/ut-creamery.webp",
-    "width": 1280,
-    "height": 977,
-    "bytes": 251860,
-    "license": "Public domain (published 1922)",
-    "license_url": "",
-    "artist": "The Volunteer, University of Tennessee yearbook, 1922",
-    "source": "https://archive.org/details/volunteer1922univ/page/n39",
-    "remote": "https://archive.org/download/volunteer1922univ/page/n39_w1800.jpg",
-    "thumbnail": "https://archive.org/download/volunteer1922univ/page/n39_w1800.jpg",
-    "modifications": "Rotated, Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/ut-creamery-640.webp",
-        "width": 640,
-        "height": 488,
-        "bytes": 47812,
-        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
-      }
-    ],
-    "full": {
-      "path": "/assets/photos/full/ut-creamery.webp",
-      "width": 1600,
-      "height": 1221,
-      "bytes": 514978,
-      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
-    }
   },
   "first-breweries-map": {
     "path": "/assets/photos/first-breweries.webp",
@@ -35662,19 +35586,6 @@
     "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311903:08331_1903-0009/full/pct:100/0/default.jpg",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
-  "fairmont-emoriland-map": {
-    "path": "/assets/photos/fairmont-emoriland.webp",
-    "width": 1280,
-    "height": 880,
-    "bytes": 261034,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2021",
-    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9342694.251602279%2C4301229.433417331%2C-9341458.065937998%2C4302079.311061524&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9342694.251602279%2C4301229.433417331%2C-9341458.065937998%2C4302079.311061524&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9342694.251602279%2C4301229.433417331%2C-9341458.065937998%2C4302079.311061524&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "modifications": "Resized and encoded as WebP; no historical content added."
-  },
   "scenic-drive-blows-ferry-map": {
     "path": "/assets/photos/scenic-drive-blows-ferry.webp",
     "width": 1280,
@@ -35687,19 +35598,6 @@
     "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147952_1936_24000_geo.tif",
     "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147952_1936_24000_geo.tif",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
-  },
-  "upper-cumberland-burial-traditions-map": {
-    "path": "/assets/photos/upper-cumberland-burial-traditions.webp",
-    "width": 930,
-    "height": 1280,
-    "bytes": 234370,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "National Park Service (report by Tom Des Jean), 2012",
-    "source": "https://www.npshistory.com/publications/biso/burial-traditions.pdf",
-    "remote": "https://www.npshistory.com/publications/biso/burial-traditions.pdf",
-    "thumbnail": "https://www.npshistory.com/publications/biso/burial-traditions.pdf",
-    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "william-clift-seventh-east-tennessee-map": {
     "path": "/assets/photos/william-clift-seventh-east-tennessee.webp",
@@ -35752,19 +35650,6 @@
     "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Fountain%20City_149844_1953_24000_geo.tif",
     "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Fountain%20City_149844_1953_24000_geo.tif",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
-  },
-  "brynyffynon-map": {
-    "path": "/assets/photos/brynyffynon.webp",
-    "width": 440,
-    "height": 609,
-    "bytes": 19564,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Gwaith Samuel Roberts (Ab Owen), 1906",
-    "source": "https://www.gutenberg.org/ebooks/14354",
-    "remote": "https://www.gutenberg.org/cache/epub/14354/images/sr1b.jpg",
-    "thumbnail": "https://www.gutenberg.org/cache/epub/14354/images/sr1b.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "first-concrete-highway-map": {
     "path": "/assets/photos/first-concrete-highway.webp",
@@ -35831,19 +35716,6 @@
     "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0202/pct:56,20,28,22/pct:100/0/default.jpg",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
-  "ut-armory-field-house-map": {
-    "path": "/assets/photos/ut-armory-field-house.webp",
-    "width": 1120,
-    "height": 848,
-    "bytes": 191616,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2012",
-    "source": "https://planetarycomputer.microsoft.com/dataset/naip",
-    "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
-    "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
-    "modifications": "Resized and encoded as WebP; no historical content added."
-  },
   "fork-community-baseball-map": {
     "path": "/assets/photos/fork-community-baseball.webp",
     "width": 1280,
@@ -35856,18 +35728,5 @@
     "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153138_1953_24000_geo.pdf",
     "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153138_1953_24000_geo.pdf",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
-  },
-  "treaty-long-island-holston-1777-map": {
-    "path": "/assets/photos/treaty-long-island-holston-1777.webp",
-    "width": 1280,
-    "height": 821,
-    "bytes": 122180,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Oliver Taylor, Historic Sullivan, 1909",
-    "source": "https://archive.org/details/historicsullivan00tayl",
-    "remote": "https://archive.org/download/historicsullivan00tayl/page/n90.jpg",
-    "thumbnail": "https://archive.org/download/historicsullivan00tayl/page/n90.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
   }
 }
