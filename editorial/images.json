@@ -5310,9 +5310,9 @@
     0
   ],
   "charlies-pie-shop": [
-    "Sanborn North Central bakery 1950.jpg",
-    "The bakery at 2201-2203 North Central, where Charlie’s Pie Shop stood, on a fire-insurance map corrected to 1950",
-    "Public domain · Sanborn Map Co., 1950",
+    "charlies-pie-shop-art.webp",
+    "Illustration for KnoxLore, not a historical picture: bakers filling racks with pies in a 1940s pie bakery",
+    "Illustration · KnoxLore",
     0
   ],
   "knoxville-greenways": [
@@ -5754,9 +5754,9 @@
     0
   ],
   "blizzard-1993": [
-    "noaa-snowfall-map-march-1993.jpg",
-    "NOAA’s map of snowfall totals from the March 11–13, 1993, storm, with East Tennessee in the band of heavy snow",
-    "Public domain · NOAA Climate.gov, data from NCEI",
+    "blizzard-1993-art.webp",
+    "Illustration for KnoxLore, not a historical picture: neighbors walking a buried city street after the March 1993 snowstorm",
+    "Illustration · KnoxLore",
     0
   ],
   "fork-community-baseball": [
@@ -5790,15 +5790,15 @@
     0
   ],
   "ut-armory-field-house": [
-    "stokely-athletics-center-aerial-2012.jpg",
-    "Stokely Athletics Center, the long gray-roofed building at center, in a June 2012 aerial photograph, six months before it closed",
-    "Public domain · USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2012",
+    "ut-armory-field-house-art.webp",
+    "Illustration for KnoxLore, not a historical picture: a college basketball game in a brick armory gymnasium",
+    "Illustration · KnoxLore",
     0
   ],
   "splinter-hall-postwar-barracks": [
-    "science-hall-chemical-laboratory-barracks-sanborn-1950.jpg",
-    "The Hill on a fire-insurance map corrected to 1950, with the long frame \"Chemical Laboratory\" just behind Science Hall, where the story places Splinter Hall",
-    "Public domain · Sanborn Map Company, 1950",
+    "splinter-hall-postwar-barracks-art.webp",
+    "Illustration for KnoxLore, not a historical picture: students arriving at plain barracks housing after World War Two",
+    "Illustration · KnoxLore",
     0
   ],
   "trolley-416": [
@@ -6156,9 +6156,9 @@
     0
   ],
   "street-photographers": [
-    "Gay Street looking north linen postcard.jpg",
-    "Gay Street on a postcard of the 1930s or early 1940s, when street photographers were working its sidewalks. This is a printed view, not one of their pictures.",
-    "No known restrictions · Standard Souvenirs & Novelties postcard, Boston Public Library",
+    "street-photographers-art.webp",
+    "Illustration for KnoxLore, not a historical picture: a sidewalk snapshot photographer at work on a downtown street around 1941",
+    "Illustration · KnoxLore",
     0
   ],
   "berry-hall": [
@@ -12465,6 +12465,30 @@
     "october-carnival.webp",
     "A Southern Railway notice offering one-fare excursion tickets to Knoxville for the Free Street Fair and Trade Carnival of October 1899, as printed in a Middlesboro, Kentucky, newspaper",
     "Public domain · The Middlesborough News, September 30, 1899",
+    0
+  ],
+  "blizzard-1993-map": [
+    "blizzard-1993.webp",
+    "NOAA’s map of snowfall totals from the March 11–13, 1993, storm, with East Tennessee in the band of heavy snow",
+    "Public domain · NOAA Climate.gov, data from NCEI",
+    0
+  ],
+  "charlies-pie-shop-map": [
+    "charlies-pie-shop.webp",
+    "The bakery at 2201-2203 North Central, where Charlie’s Pie Shop stood, on a fire-insurance map corrected to 1950",
+    "Public domain · Sanborn Map Co., 1950",
+    0
+  ],
+  "splinter-hall-postwar-barracks-map": [
+    "splinter-hall-postwar-barracks.webp",
+    "The Hill on a fire-insurance map corrected to 1950, with the long frame \"Chemical Laboratory\" just behind Science Hall, where the story places Splinter Hall",
+    "Public domain · Sanborn Map Company, 1950",
+    0
+  ],
+  "ut-armory-field-house-map": [
+    "ut-armory-field-house.webp",
+    "Stokely Athletics Center, the long gray-roofed building at center, in a June 2012 aerial photograph, six months before it closed",
+    "Public domain · USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2012",
     0
   ]
 }

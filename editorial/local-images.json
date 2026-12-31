@@ -15879,17 +15879,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "charlies-pie-shop": {
-    "path": "/assets/photos/charlies-pie-shop.webp",
-    "width": 1280,
-    "height": 670,
-    "bytes": 47264,
-    "license": "Public domain",
+    "path": "/assets/photos/charlies-pie-shop-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 116022,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Sanborn Map Co., 1950",
-    "source": "https://www.loc.gov/item/sanborn08331_007/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195001A:08331_01A_1950-0107/full/pct:100/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195001A:08331_01A_1950-0107/full/pct:100/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
   },
   "knoxville-greenways": {
     "path": "/assets/photos/knoxville-greenways.webp",
@@ -16839,17 +16838,16 @@
     "reuse_of": "tyson-house"
   },
   "blizzard-1993": {
-    "path": "/assets/photos/blizzard-1993.webp",
-    "width": 1229,
-    "height": 926,
-    "bytes": 58970,
-    "license": "Public domain",
+    "path": "/assets/photos/blizzard-1993-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 151032,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "NOAA Climate.gov, data from NCEI",
-    "source": "https://www.ncei.noaa.gov/news/1993-snow-storm-of-the-century",
-    "remote": "https://www.ncei.noaa.gov/sites/default/files/sites/default/files/march-11-13-1993-rsi-climate-gov.jpg",
-    "thumbnail": "https://www.ncei.noaa.gov/sites/default/files/sites/default/files/march-11-13-1993-rsi-climate-gov.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
   },
   "fork-community-baseball": {
     "path": "/assets/photos/fork-community-baseball.webp",
@@ -16916,30 +16914,28 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "ut-armory-field-house": {
-    "path": "/assets/photos/ut-armory-field-house.webp",
-    "width": 1120,
-    "height": 848,
-    "bytes": 191616,
-    "license": "Public domain",
+    "path": "/assets/photos/ut-armory-field-house-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 106036,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2012",
-    "source": "https://planetarycomputer.microsoft.com/dataset/naip",
-    "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
-    "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
   },
   "splinter-hall-postwar-barracks": {
-    "path": "/assets/photos/splinter-hall-postwar-barracks.webp",
-    "width": 1280,
-    "height": 1207,
-    "bytes": 127334,
-    "license": "Public domain",
+    "path": "/assets/photos/splinter-hall-postwar-barracks-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 115726,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Sanborn Map Company, 1950",
-    "source": "https://www.loc.gov/item/sanborn08331_008/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0202/pct:56,20,28,22/pct:100/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0202/pct:56,20,28,22/pct:100/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
   },
   "trolley-416": {
     "path": "/assets/photos/trolley-416.webp",
@@ -17749,18 +17745,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "street-photographers": {
-    "path": "/assets/photos/toreador-ely-bull-ride.webp",
-    "width": 1280,
-    "height": 828,
-    "bytes": 318566,
-    "license": "No known restrictions",
+    "path": "/assets/photos/street-photographers-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 172534,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Standard Souvenirs & Novelties postcard, Boston Public Library",
-    "source": "https://ark.digitalcommonwealth.org/ark:/50959/bz60d029x",
-    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d030p/full/full/0/default.jpg",
-    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d030p/full/full/0/default.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added.",
-    "reuse_of": "toreador-ely-bull-ride"
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP."
   },
   "berry-hall": {
     "path": "/assets/photos/neyland-stadium.webp",
@@ -18626,7 +18620,7 @@
     "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
     "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
     "modifications": "Resized and encoded as WebP; no historical content added.",
-    "reuse_of": "ut-armory-field-house"
+    "reuse_of": "ut-armory-field-house-map"
   },
   "mahala-mullins": {
     "path": "/assets/photos/mahala-mullins.webp",
@@ -35801,5 +35795,57 @@
     "remote": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_greyhound_ver01:data:sn86069452:00516998374:1899093001:0869/pct:8.50,54.80,22.30,38.00/pct:100/0/default.jpg",
     "thumbnail": "https://tile.loc.gov/image-services/iiif/service:ndnp:kyu:batch_kyu_greyhound_ver01:data:sn86069452:00516998374:1899093001:0869/pct:8.50,54.80,22.30,38.00/pct:100/0/default.jpg",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "blizzard-1993-map": {
+    "path": "/assets/photos/blizzard-1993.webp",
+    "width": 1229,
+    "height": 926,
+    "bytes": 58970,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "NOAA Climate.gov, data from NCEI",
+    "source": "https://www.ncei.noaa.gov/news/1993-snow-storm-of-the-century",
+    "remote": "https://www.ncei.noaa.gov/sites/default/files/sites/default/files/march-11-13-1993-rsi-climate-gov.jpg",
+    "thumbnail": "https://www.ncei.noaa.gov/sites/default/files/sites/default/files/march-11-13-1993-rsi-climate-gov.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "charlies-pie-shop-map": {
+    "path": "/assets/photos/charlies-pie-shop.webp",
+    "width": 1280,
+    "height": 670,
+    "bytes": 47264,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Co., 1950",
+    "source": "https://www.loc.gov/item/sanborn08331_007/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195001A:08331_01A_1950-0107/full/pct:100/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195001A:08331_01A_1950-0107/full/pct:100/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "splinter-hall-postwar-barracks-map": {
+    "path": "/assets/photos/splinter-hall-postwar-barracks.webp",
+    "width": 1280,
+    "height": 1207,
+    "bytes": 127334,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Company, 1950",
+    "source": "https://www.loc.gov/item/sanborn08331_008/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0202/pct:56,20,28,22/pct:100/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0202/pct:56,20,28,22/pct:100/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "ut-armory-field-house-map": {
+    "path": "/assets/photos/ut-armory-field-house.webp",
+    "width": 1120,
+    "height": 848,
+    "bytes": 191616,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2012",
+    "source": "https://planetarycomputer.microsoft.com/dataset/naip",
+    "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
+    "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.93240,35.94940,-83.92620,35.95320.png?collection=naip&item=tn_m_3508301_ne_17_1_20120627_20120911&assets=image&asset_bidx=image%7C1%2C2%2C3&width=1120&height=848",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   }
 }
