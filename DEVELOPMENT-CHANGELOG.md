@@ -2,7 +2,14 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-30 (part 48): 313 real photos and one map pin (branch photos-pins-dec30, not published)
+## 2026-12-31 (part 49): 27 labeled drawings
+
+- 27 history and legend stories lead with an AI-made drawing in the style of their period, captioned as not a historical picture. The maps they replace stay on the page.
+- Editorial standards page now says the site does this.
+- Second pass: removed a pistol from the marshal drawing, blanked invented shop signs, brightened one dark scene, held back four drawings.
+- Published with part 48, with Matt's OK.
+
+## 2026-12-30 (part 48): 313 real photos and one map pin (published December 31)
 
 - 313 stories that led with a map or printed page now lead with a real photo (948 to 1,261 of 1,515).
 - Final batch: Commons category and file-name lookups (`generator=categorymembers` / `allimages`), which work when Commons search is busy, plus more Library of Congress and article pictures. Where a story's picture was shared by another story (`reuse_of`), the old entry moved to `<slug>-map` and the borrower was repointed to it.

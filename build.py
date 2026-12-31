@@ -17,7 +17,7 @@ images={
 more_images=json.loads((ED/'images.json').read_text())
 local_images=json.loads((ED/'local-images.json').read_text()) if (ED/'local-images.json').exists() else {}
 local_by_path={r['path']:r for r in local_images.values() if not r.get('reuse_of')}
-REUSED={k for k,r in local_images.items() if r.get('reuse_of') or r.get('illustration')}  # a story's lead photo that repeats an archive image; listed once in the gallery and museum
+REUSED={k for k,r in local_images.items() if r.get('reuse_of')}  # a story's lead photo that repeats an archive image; listed once in the gallery and museum
 image_meta=json.loads((ED/'image-meta.json').read_text()) if (ED/'image-meta.json').exists() else {}
 import thumbs
 from typography import curl,curl_html
@@ -50,7 +50,7 @@ def image_data(k):
   r=local_images[k];a=more_images[k][1] if k in more_images else images[k][2]
   legacy_credit=more_images[k][2] if k in more_images else images[k][3]
   creator=r['artist'] or legacy_credit.split('·',1)[-1].strip()
-  return r['path'],a,r['license']+' · '+creator,r['source']
+  return r['path'],a,r['license']+' · '+creator,r['source'] or '/sources/#photo-'+k  # a drawing has no outside source
  if k in more_images:
   f,a,l,size=more_images[k]; size=auto_size(f,size); h=hashlib.md5(f.replace(' ','_').encode()).hexdigest()
   name=quote(f.replace(' ','_')); p=h[0]+'/'+h[:2]
@@ -347,7 +347,7 @@ for name,desc,slugs in collections_data:
 coll+='<section class="section"><h2>Special collections</h2><div class="experience-grid">'+''.join(f'<a class="explore-card" href="/{slug}/"><h3>{title}</h3><span>Explore collection ↗</span></a>' for slug,title in [('unsolved','Unsolved Knoxville'),('after-dark','Knoxville after dark'),('beneath','Beneath Knoxville'),('dark-history','Difficult history'),('forgotten-towns','Forgotten towns'),('never-was','Knoxville that never was'),('appalachian-lore','Appalachian lore'),('vintage','Vintage Knoxville'),('historic-homes','Historic homes'),('neighborhoods','Neighborhood histories'),('christmas','Christmas in Knoxville'),('sports-history','Knoxville sports history'),('movies','Knoxville at the movies'),('visitors','Famous visitors'),('east-tennessee','Beyond Knoxville')])+'</div></section>'
 page('/collections/','Knoxville history reading collections','Explore themed Knoxville history collections, hauntings, lost places, industrial history and regional history.',coll+'</div>')
 all_photos=[k for k in dict.fromkeys([*images,*more_images]) if k not in REUSED]
-gallery='<div class="shell"><div class="pagehead"><p class="eyebrow">The visual archive</p><h1>Knoxville in photographs &amp; maps</h1><p>'+str(len(all_photos))+' credited archival and documentary images. Browse historical photographs, illustrated maps, portraits and later views. Each caption links to a source record and reuse terms.</p></div><div class="searchbox"><div><label for="photo-search">Search captions, dates or creators</label><input id="photo-search" type="search" placeholder="Gay Street, 1941, Westcott…"></div><div><label for="photo-group">Collection</label><select id="photo-group"><option value="">All collections</option>'+options(sorted({photo_group(k) for k in all_photos}))+'</select></div><div><label for="photo-license">Reuse status</label><select id="photo-license"><option value="">All records</option><option value="pd">U.S. public domain or CC0</option><option value="cc">Creative Commons attribution</option><option value="other">Other or check source</option></select></div></div><div class="filterbar"><p id="photo-count" aria-live="polite">'+str(len(all_photos))+' images</p><button class="btn alt" id="photo-reset" type="button">Clear filters</button></div><section class="gallery-grid photo-archive">'
+gallery='<div class="shell"><div class="pagehead"><p class="eyebrow">The visual archive</p><h1>Knoxville in photographs &amp; maps</h1><p>'+str(len(all_photos))+' credited images. Browse historical photographs, maps, portraits, later views and clearly labeled illustrations. Archival images link to a source record and reuse terms.</p></div><div class="searchbox"><div><label for="photo-search">Search captions, dates or creators</label><input id="photo-search" type="search" placeholder="Gay Street, 1941, Westcott…"></div><div><label for="photo-group">Collection</label><select id="photo-group"><option value="">All collections</option>'+options(sorted({photo_group(k) for k in all_photos}))+'</select></div><div><label for="photo-license">Reuse status</label><select id="photo-license"><option value="">All records</option><option value="pd">U.S. public domain or CC0</option><option value="cc">Creative Commons attribution</option><option value="other">Other or check source</option></select></div></div><div class="filterbar"><p id="photo-count" aria-live="polite">'+str(len(all_photos))+' images</p><button class="btn alt" id="photo-reset" type="button">Clear filters</button></div><section class="gallery-grid photo-archive">'
 for k in [*reversed(new_photos),*[k for k in all_photos if k not in new_photos]]:
  group=photo_group(k); r=photo_related(k)
  license_text=image_data(k)[2].lower()

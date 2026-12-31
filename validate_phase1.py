@@ -18,7 +18,7 @@ for key,r in images.items():
  p=SITE/r['path'].lstrip('/')
  if not p.is_file() or p.stat().st_size!=r['bytes']:errors.append(f'Incorrect image {key}')
  if not p.read_bytes().startswith(b'RIFF') or p.read_bytes()[8:12]!=b'WEBP':errors.append(f'Invalid WebP {key}')
- if not r['source'] or not r['license'] or (r['license'].startswith('CC BY') and (not r['artist'] or not r['license_url'])):errors.append(f'Invalid credit {key}')
+ if not (r['source'] or r.get('illustration')) or not r['license'] or (r['license'].startswith('CC BY') and (not r['artist'] or not r['license_url'])):errors.append(f'Invalid credit {key}')
 for f in SITE.rglob('*.html'):
  if f.name=='404.html': continue  # not-found page: noindex, no canonical/og:url by design (checked in validate_v11)
  d=Doc();d.feed(f.read_text());stats['pages']+=1

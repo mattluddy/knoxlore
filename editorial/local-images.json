@@ -74,17 +74,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "staubs": {
-    "path": "/assets/photos/staubs.webp",
-    "width": 313,
-    "height": 251,
-    "bytes": 19048,
-    "license": "Public domain",
+    "path": "/assets/photos/staubs-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 179132,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "H. Wellge (drawing); Beck & Pauli (lithograph)",
-    "source": "https://commons.wikimedia.org/wiki/File:Staub-theatre-knoxville-1886-tn1.jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Staub-theatre-knoxville-1886-tn1.jpg",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Staub-theatre-knoxville-1886-tn1.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "gay-bridge": {
     "path": "/assets/photos/gay-bridge.webp",
@@ -123,17 +122,16 @@
     "reuse_of": "lamar-house"
   },
   "courthouse-spirit": {
-    "path": "/assets/photos/courthouse-spirit.webp",
-    "width": 461,
-    "height": 320,
-    "bytes": 29608,
-    "license": "Public domain",
+    "path": "/assets/photos/courthouse-spirit-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 178306,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "A. Ruger (drawing), Merchants Lithography Company (lithograph)",
-    "source": "https://commons.wikimedia.org/wiki/File:Knox-county-courthouse-1871-tn1.jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Knox-county-courthouse-1871-tn1.jpg",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Knox-county-courthouse-1871-tn1.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "blount": {
     "path": "/assets/photos/blount.webp",
@@ -7514,7 +7512,7 @@
     "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Staub-theatre-knoxville-1886-tn1.jpg",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Staub-theatre-knoxville-1886-tn1.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added.",
-    "reuse_of": "staubs"
+    "reuse_of": "staubs-map"
   },
   "knoxville-railroad-convention-1836": {
     "path": "/assets/photos/knoxville-railroad-convention-1836-photo.webp",
@@ -10982,33 +10980,16 @@
     }
   },
   "ut-creamery": {
-    "path": "/assets/photos/ut-creamery.webp",
-    "width": 1280,
-    "height": 977,
-    "bytes": 251860,
-    "license": "Public domain (published 1922)",
+    "path": "/assets/photos/ut-creamery-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 136664,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "The Volunteer, University of Tennessee yearbook, 1922",
-    "source": "https://archive.org/details/volunteer1922univ/page/n39",
-    "remote": "https://archive.org/download/volunteer1922univ/page/n39_w1800.jpg",
-    "thumbnail": "https://archive.org/download/volunteer1922univ/page/n39_w1800.jpg",
-    "modifications": "Rotated, Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/ut-creamery-640.webp",
-        "width": 640,
-        "height": 488,
-        "bytes": 47812,
-        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
-      }
-    ],
-    "full": {
-      "path": "/assets/photos/full/ut-creamery.webp",
-      "width": 1600,
-      "height": 1221,
-      "bytes": 514978,
-      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
-    }
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "strong-hall-ghost": {
     "path": "/assets/photos/strong-hall-ghost.webp",
@@ -15171,17 +15152,16 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "murderers-hollow-kingston-road": {
-    "path": "/assets/photos/murderers-hollow-kingston-road-photo.webp",
-    "width": 1239,
-    "height": 826,
-    "bytes": 96816,
-    "license": "Public domain",
+    "path": "/assets/photos/murderers-hollow-kingston-road-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 127358,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://www.sciencebase.gov/catalog/item/5a8a3f82e4b00f54eb3ebace",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Bearden_143698_1935_24000_geo.pdf",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Bearden_143698_1935_24000_geo.pdf",
-    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "red-dots-gay-street": {
     "path": "/assets/photos/red-dots-gay-street.webp",
@@ -15275,17 +15255,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "spearfinger": {
-    "path": "/assets/photos/spearfinger.webp",
-    "width": 930,
-    "height": 1280,
-    "bytes": 85944,
-    "license": "Public domain",
+    "path": "/assets/photos/spearfinger-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 159094,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "James Mooney, Bureau of American Ethnology",
-    "source": "https://archive.org/details/mythsofcherokee00moon",
-    "remote": "https://archive.org/download/mythsofcherokee00moon/page/n268_w1600.jpg",
-    "thumbnail": "https://archive.org/download/mythsofcherokee00moon/page/n268_w1600.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "jail-riot-1921": {
     "path": "/assets/photos/jail-riot-1921.webp",
@@ -15327,17 +15306,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "bearden-airfield": {
-    "path": "/assets/photos/bearden-airfield.webp",
-    "width": 1280,
-    "height": 853,
-    "bytes": 233168,
-    "license": "Public domain",
+    "path": "/assets/photos/bearden-airfield-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 139544,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "USGS and Tennessee Valley Authority, 1936",
-    "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Knoxville_147952_1936_24000_geo.pdf",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Knoxville_147952_1936_24000_geo.pdf",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Knoxville_147952_1936_24000_geo.pdf",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "weston-fulton-infirmary": {
     "path": "/assets/photos/weston-fulton-infirmary.webp",
@@ -15405,17 +15383,16 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "conjure": {
-    "path": "/assets/photos/conjure.webp",
-    "width": 1280,
-    "height": 1280,
-    "bytes": 129132,
-    "license": "Public domain",
+    "path": "/assets/photos/conjure-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 196420,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Sanborn Map Co., 1917",
-    "source": "https://www.loc.gov/item/sanborn08331_004/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0021/full/pct:100/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0021/full/pct:100/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "wnox": {
     "path": "/assets/photos/wnox.webp",
@@ -15470,17 +15447,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "knoxville-general-hospital": {
-    "path": "/assets/photos/knoxville-general-hospital.webp",
-    "width": 1280,
-    "height": 881,
-    "bytes": 73326,
-    "license": "Public domain",
+    "path": "/assets/photos/knoxville-general-hospital-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 80300,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Sanborn Map Company, 1917",
-    "source": "https://www.loc.gov/item/sanborn08331_004/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0060/full/pct:100/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0060/full/pct:100/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "colored-high-school": {
     "path": "/assets/photos/colored-high-school.webp",
@@ -15561,17 +15537,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "neubert-springs": {
-    "path": "/assets/photos/neubert-springs.webp",
-    "width": 1280,
-    "height": 738,
-    "bytes": 281064,
-    "license": "Public domain",
+    "path": "/assets/photos/neubert-springs-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 146730,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority, 1940",
-    "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153133_1940_24000_geo.pdf",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153133_1940_24000_geo.pdf",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153133_1940_24000_geo.pdf",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "miller-department-store": {
     "path": "/assets/photos/miller-department-store.webp",
@@ -15600,17 +15575,16 @@
     "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
   },
   "wnox-auditorium": {
-    "path": "/assets/photos/wnox-auditorium.webp",
-    "width": 1000,
-    "height": 750,
-    "bytes": 44710,
-    "license": "Public domain",
+    "path": "/assets/photos/wnox-auditorium-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 80376,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2014",
-    "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tn_m_3608357_se_17_1_20140427_20140710",
-    "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.91955519900564,36.014387711103126,-83.91711190810504,36.01586992454186/1000x750.jpg?collection=naip&item=tn_m_3608357_se_17_1_20140427_20140710&assets=image&asset_bidx=image%7C1%2C2%2C3",
-    "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.91955519900564,36.014387711103126,-83.91711190810504,36.01586992454186/1000x750.jpg?collection=naip&item=tn_m_3608357_se_17_1_20140427_20140710&assets=image&asset_bidx=image%7C1%2C2%2C3",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "bicentennial-park": {
     "path": "/assets/photos/bicentennial-park-photo.webp",
@@ -15626,17 +15600,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "downtown-bowling-alleys": {
-    "path": "/assets/photos/downtown-bowling-alleys.webp",
-    "width": 1280,
-    "height": 676,
-    "bytes": 96512,
-    "license": "Public domain",
+    "path": "/assets/photos/downtown-bowling-alleys-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 197348,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Sanborn Map Company, 1903",
-    "source": "https://www.loc.gov/item/sanborn08331_003/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311903:08331_1903-0009/full/pct:100/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311903:08331_1903-0009/full/pct:100/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "ella-gurus": {
     "path": "/assets/photos/ella-gurus.webp",
@@ -15756,17 +15729,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "speedway": {
-    "path": "/assets/photos/speedway.webp",
-    "width": 1280,
-    "height": 880,
-    "bytes": 181132,
-    "license": "Public domain",
+    "path": "/assets/photos/speedway-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 124208,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2021",
-    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "lindbergh-forest": {
     "path": "/assets/photos/lindbergh-forest-photo.webp",
@@ -15782,17 +15754,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "fairmont-emoriland": {
-    "path": "/assets/photos/fairmont-emoriland.webp",
-    "width": 1280,
-    "height": 880,
-    "bytes": 261034,
-    "license": "Public domain",
+    "path": "/assets/photos/fairmont-emoriland-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 165874,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2021",
-    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9342694.251602279%2C4301229.433417331%2C-9341458.065937998%2C4302079.311061524&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9342694.251602279%2C4301229.433417331%2C-9341458.065937998%2C4302079.311061524&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9342694.251602279%2C4301229.433417331%2C-9341458.065937998%2C4302079.311061524&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "paper-box": {
     "path": "/assets/photos/paper-box.webp",
@@ -15834,17 +15805,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "caswell-baseball": {
-    "path": "/assets/photos/caswell-baseball.webp",
-    "width": 1280,
-    "height": 880,
-    "bytes": 102738,
-    "license": "Public domain",
+    "path": "/assets/photos/caswell-baseball-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 110980,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "U.S. Geological Survey, Knoxville quadrangle, 1966",
-    "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147956_1966_24000_geo.tif",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147956_1966_24000_geo.tif",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147956_1966_24000_geo.tif",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "vestal": {
     "path": "/assets/photos/vestal.webp",
@@ -15860,17 +15830,16 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "scenic-drive-blows-ferry": {
-    "path": "/assets/photos/scenic-drive-blows-ferry.webp",
-    "width": 1280,
-    "height": 880,
-    "bytes": 166256,
-    "license": "Public domain",
+    "path": "/assets/photos/scenic-drive-blows-ferry-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 137298,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "U.S. Geological Survey, Knoxville quadrangle, 1936",
-    "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147952_1936_24000_geo.tif",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147952_1936_24000_geo.tif",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147952_1936_24000_geo.tif",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "gobblers-knob": {
     "path": "/assets/photos/gobblers-knob.webp",
@@ -16163,17 +16132,16 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "mcclung-survey": {
-    "path": "/assets/photos/mcclung-survey.webp",
-    "width": 990,
-    "height": 1280,
-    "bytes": 126444,
-    "license": "Public domain",
+    "path": "/assets/photos/mcclung-survey-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 171476,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "William Rule, ed., Standard History of Knoxville, 1900",
-    "source": "https://archive.org/details/standardhistoryo00rule",
-    "remote": "https://archive.org/download/standardhistoryo00rule/page/n78.jpg",
-    "thumbnail": "https://archive.org/download/standardhistoryo00rule/page/n78.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "afro-american-league-1891": {
     "path": "/assets/photos/afro-american-league-1891.webp",
@@ -16267,30 +16235,28 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "first-breweries": {
-    "path": "/assets/photos/first-breweries.webp",
-    "width": 1158,
-    "height": 1280,
-    "bytes": 105374,
-    "license": "Public domain",
+    "path": "/assets/photos/first-breweries-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 167954,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Sanborn-Perris Map Co., 1890",
-    "source": "https://www.loc.gov/item/sanborn08331_002/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311890:08331_1890-0021/full/pct:100/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311890:08331_1890-0021/full/pct:100/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "early-knoxville-baseball": {
-    "path": "/assets/photos/early-knoxville-baseball.webp",
-    "width": 1280,
-    "height": 807,
-    "bytes": 346840,
-    "license": "Public domain",
+    "path": "/assets/photos/early-knoxville-baseball-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 252718,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Bird's eye view of the city of Knoxville, 1871 (Merchants Lithographing Co.)",
-    "source": "https://www.loc.gov/item/73694529/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396:g3964:g3964k:pm008990/full/pct:50/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396:g3964:g3964k:pm008990/full/pct:50/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "knoxville-reds-1879": {
     "path": "/assets/photos/knoxville-footraces.webp",
@@ -16359,17 +16325,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "william-clift-seventh-east-tennessee": {
-    "path": "/assets/photos/william-clift-seventh-east-tennessee.webp",
-    "width": 788,
-    "height": 1280,
-    "bytes": 142718,
-    "license": "Public domain",
+    "path": "/assets/photos/william-clift-seventh-east-tennessee-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 178066,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Oliver P. Temple, Notable Men of Tennessee, 1912",
-    "source": "https://archive.org/details/notablemenoftenn00temp",
-    "remote": "https://archive.org/download/notablemenoftenn00temp/page/n103.jpg",
-    "thumbnail": "https://archive.org/download/notablemenoftenn00temp/page/n103.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "knoxville-shakespeare": {
     "path": "/assets/photos/knoxville-shakespeare.webp",
@@ -16450,17 +16415,16 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "gazette": {
-    "path": "/assets/photos/gazette.webp",
-    "width": 1280,
-    "height": 625,
-    "bytes": 149090,
-    "license": "Public domain",
+    "path": "/assets/photos/gazette-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 249256,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "J. G. M. Ramsey, The Annals of Tennessee, 1853",
-    "source": "https://archive.org/details/annalsoftennesse00rams",
-    "remote": "https://archive.org/download/annalsoftennesse00rams/page/n708.jpg",
-    "thumbnail": "https://archive.org/download/annalsoftennesse00rams/page/n708.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "boomsday": {
     "path": "/assets/photos/boomsday.webp",
@@ -16749,17 +16713,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "upper-cumberland-burial-traditions": {
-    "path": "/assets/photos/upper-cumberland-burial-traditions.webp",
-    "width": 930,
-    "height": 1280,
-    "bytes": 234370,
-    "license": "Public domain",
+    "path": "/assets/photos/upper-cumberland-burial-traditions-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 216638,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "National Park Service (report by Tom Des Jean), 2012",
-    "source": "https://www.npshistory.com/publications/biso/burial-traditions.pdf",
-    "remote": "https://www.npshistory.com/publications/biso/burial-traditions.pdf",
-    "thumbnail": "https://www.npshistory.com/publications/biso/burial-traditions.pdf",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "brynyffynon": {
     "path": "/assets/photos/brynyffynon.webp",
@@ -17407,17 +17370,16 @@
     ]
   },
   "burlington": {
-    "path": "/assets/photos/burlington.webp",
-    "width": 1280,
-    "height": 880,
-    "bytes": 141044,
-    "license": "Public domain",
+    "path": "/assets/photos/burlington-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 137214,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2021",
-    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "peabody": {
     "path": "/assets/photos/peabody.webp",
@@ -17459,39 +17421,28 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "cumberland-creature": {
-    "path": "/assets/photos/cumberland-creature.webp",
-    "width": 1600,
-    "height": 929,
-    "bytes": 293344,
-    "license": "Public domain",
+    "path": "/assets/photos/cumberland-creature-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 279072,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Benjamin Tanner; published by Reid, Wayland & Smith; Boston Public Library",
-    "source": "https://commons.wikimedia.org/wiki/File:1795_A_map_of_the_Tennassee_Government_formerly_a_part_of_North_Carolina_from_the_latest_surveys,_by_Benjamin_Tanner_and_J._Reid,_L._Wayland_%26_C._Smith_(Firm),_from_the_Digital_Commonwealth_-_commonwealth_6w924q04b.jpg",
-    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/1795%20A%20map%20of%20the%20Tennassee%20Government%20formerly%20a%20part%20of%20North%20Carolina%20from%20the%20latest%20surveys%2C%20by%20Benjamin%20Tanner%20and%20J.%20Reid%2C%20L.%20Wayland%20%26%20C.%20Smith%20%28Firm%29%2C%20from%20the%20Digital%20Commonwealth%20-%20commonwealth%206w924q04b.jpg",
-    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/1795%20A%20map%20of%20the%20Tennassee%20Government%20formerly%20a%20part%20of%20North%20Carolina%20from%20the%20latest%20surveys%2C%20by%20Benjamin%20Tanner%20and%20J.%20Reid%2C%20L.%20Wayland%20%26%20C.%20Smith%20%28Firm%29%2C%20from%20the%20Digital%20Commonwealth%20-%20commonwealth%206w924q04b.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "marshal-carlos": {
-    "path": "/assets/photos/marshal-carlos.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 345336,
-    "license": "Public domain",
+    "path": "/assets/photos/marshal-carlos-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 156088,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/marshal-carlos-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 116008,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "snowball-riot": {
     "path": "/assets/photos/steamed-hoagies.webp",
@@ -17521,17 +17472,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "western-plaza-lore": {
-    "path": "/assets/photos/western-plaza-lore.webp",
-    "width": 833,
-    "height": 728,
-    "bytes": 75244,
-    "license": "Public domain",
+    "path": "/assets/photos/western-plaza-lore-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 148078,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program",
-    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
-    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
-    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "pizza-palace": {
     "path": "/assets/photos/pizza-palace.webp",
@@ -17613,18 +17563,16 @@
     "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
   },
   "giffin-pool": {
-    "path": "/assets/photos/will-lenoir.webp",
-    "width": 1280,
-    "height": 684,
-    "bytes": 116896,
-    "license": "Public domain",
+    "path": "/assets/photos/giffin-pool-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 93570,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "Sanborn Map Company, 1950",
-    "source": "https://www.loc.gov/item/sanborn08331_008/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0223/pct:0,31,100,45/pct:100/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0223/pct:0,31,100,45/pct:100/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "reuse_of": "will-lenoir"
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "mountain-dew": {
     "path": "/assets/photos/mountain-dew.webp",
@@ -19733,17 +19681,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "cavetts": {
-    "path": "/assets/photos/usgs-bearden-quad-1953-mars-hill.webp",
-    "width": 1280,
+    "path": "/assets/photos/cavetts-art.webp",
+    "width": 1200,
     "height": 800,
-    "bytes": 163822,
-    "license": "Public domain",
+    "bytes": 267104,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority, 1953",
-    "source": "https://ngmdb.usgs.gov/topoview/",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Bearden_143701_1953_24000_geo.tif",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Bearden_143701_1953_24000_geo.tif",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "KnoxLore",
+    "source": "",
+    "illustration": true,
+    "modifications": "Generated with an AI image tool from the story's details; retouched and encoded as WebP."
   },
   "theotis": {
     "path": "/assets/photos/ayres-hall.webp",
@@ -35448,6 +35395,369 @@
     "source": "https://commons.wikimedia.org/wiki/File:Watts_Bar_Dam_(9258202492).jpg",
     "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Watts_Bar_Dam_%289258202492%29.jpg",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Watts_Bar_Dam_%289258202492%29.jpg/960px-Watts_Bar_Dam_%289258202492%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "gazette-map": {
+    "path": "/assets/photos/gazette.webp",
+    "width": 1280,
+    "height": 625,
+    "bytes": 149090,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "J. G. M. Ramsey, The Annals of Tennessee, 1853",
+    "source": "https://archive.org/details/annalsoftennesse00rams",
+    "remote": "https://archive.org/download/annalsoftennesse00rams/page/n708.jpg",
+    "thumbnail": "https://archive.org/download/annalsoftennesse00rams/page/n708.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "cavetts-map": {
+    "path": "/assets/photos/usgs-bearden-quad-1953-mars-hill.webp",
+    "width": 1280,
+    "height": 800,
+    "bytes": 163822,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority, 1953",
+    "source": "https://ngmdb.usgs.gov/topoview/",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Bearden_143701_1953_24000_geo.tif",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Bearden_143701_1953_24000_geo.tif",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "spearfinger-map": {
+    "path": "/assets/photos/spearfinger.webp",
+    "width": 930,
+    "height": 1280,
+    "bytes": 85944,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "James Mooney, Bureau of American Ethnology",
+    "source": "https://archive.org/details/mythsofcherokee00moon",
+    "remote": "https://archive.org/download/mythsofcherokee00moon/page/n268_w1600.jpg",
+    "thumbnail": "https://archive.org/download/mythsofcherokee00moon/page/n268_w1600.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "conjure-map": {
+    "path": "/assets/photos/conjure.webp",
+    "width": 1280,
+    "height": 1280,
+    "bytes": 129132,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Co., 1917",
+    "source": "https://www.loc.gov/item/sanborn08331_004/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0021/full/pct:100/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0021/full/pct:100/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "mcclung-survey-map": {
+    "path": "/assets/photos/mcclung-survey.webp",
+    "width": 990,
+    "height": 1280,
+    "bytes": 126444,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "William Rule, ed., Standard History of Knoxville, 1900",
+    "source": "https://archive.org/details/standardhistoryo00rule",
+    "remote": "https://archive.org/download/standardhistoryo00rule/page/n78.jpg",
+    "thumbnail": "https://archive.org/download/standardhistoryo00rule/page/n78.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "burlington-map": {
+    "path": "/assets/photos/burlington.webp",
+    "width": 1280,
+    "height": 880,
+    "bytes": 141044,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2021",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "speedway-map": {
+    "path": "/assets/photos/speedway.webp",
+    "width": 1280,
+    "height": 880,
+    "bytes": 181132,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2021",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9337316.948212838%2C4300208.088481139%2C-9336451.70986667%2C4300802.93984413&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "staubs-map": {
+    "path": "/assets/photos/staubs.webp",
+    "width": 313,
+    "height": 251,
+    "bytes": 19048,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "H. Wellge (drawing); Beck & Pauli (lithograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:Staub-theatre-knoxville-1886-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Staub-theatre-knoxville-1886-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Staub-theatre-knoxville-1886-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "wnox-auditorium-map": {
+    "path": "/assets/photos/wnox-auditorium.webp",
+    "width": 1000,
+    "height": 750,
+    "bytes": 44710,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2014",
+    "source": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip/items/tn_m_3608357_se_17_1_20140427_20140710",
+    "remote": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.91955519900564,36.014387711103126,-83.91711190810504,36.01586992454186/1000x750.jpg?collection=naip&item=tn_m_3608357_se_17_1_20140427_20140710&assets=image&asset_bidx=image%7C1%2C2%2C3",
+    "thumbnail": "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/-83.91955519900564,36.014387711103126,-83.91711190810504,36.01586992454186/1000x750.jpg?collection=naip&item=tn_m_3608357_se_17_1_20140427_20140710&assets=image&asset_bidx=image%7C1%2C2%2C3",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "early-knoxville-baseball-map": {
+    "path": "/assets/photos/early-knoxville-baseball.webp",
+    "width": 1280,
+    "height": 807,
+    "bytes": 346840,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Bird's eye view of the city of Knoxville, 1871 (Merchants Lithographing Co.)",
+    "source": "https://www.loc.gov/item/73694529/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396:g3964:g3964k:pm008990/full/pct:50/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396:g3964:g3964k:pm008990/full/pct:50/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "caswell-baseball-map": {
+    "path": "/assets/photos/caswell-baseball.webp",
+    "width": 1280,
+    "height": 880,
+    "bytes": 102738,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey, Knoxville quadrangle, 1966",
+    "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147956_1966_24000_geo.tif",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147956_1966_24000_geo.tif",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147956_1966_24000_geo.tif",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "bearden-airfield-map": {
+    "path": "/assets/photos/bearden-airfield.webp",
+    "width": 1280,
+    "height": 853,
+    "bytes": 233168,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USGS and Tennessee Valley Authority, 1936",
+    "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Knoxville_147952_1936_24000_geo.pdf",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Knoxville_147952_1936_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Knoxville_147952_1936_24000_geo.pdf",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "cumberland-creature-map": {
+    "path": "/assets/photos/cumberland-creature.webp",
+    "width": 1600,
+    "height": 929,
+    "bytes": 293344,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Benjamin Tanner; published by Reid, Wayland & Smith; Boston Public Library",
+    "source": "https://commons.wikimedia.org/wiki/File:1795_A_map_of_the_Tennassee_Government_formerly_a_part_of_North_Carolina_from_the_latest_surveys,_by_Benjamin_Tanner_and_J._Reid,_L._Wayland_%26_C._Smith_(Firm),_from_the_Digital_Commonwealth_-_commonwealth_6w924q04b.jpg",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/1795%20A%20map%20of%20the%20Tennassee%20Government%20formerly%20a%20part%20of%20North%20Carolina%20from%20the%20latest%20surveys%2C%20by%20Benjamin%20Tanner%20and%20J.%20Reid%2C%20L.%20Wayland%20%26%20C.%20Smith%20%28Firm%29%2C%20from%20the%20Digital%20Commonwealth%20-%20commonwealth%206w924q04b.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/1795%20A%20map%20of%20the%20Tennassee%20Government%20formerly%20a%20part%20of%20North%20Carolina%20from%20the%20latest%20surveys%2C%20by%20Benjamin%20Tanner%20and%20J.%20Reid%2C%20L.%20Wayland%20%26%20C.%20Smith%20%28Firm%29%2C%20from%20the%20Digital%20Commonwealth%20-%20commonwealth%206w924q04b.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "marshal-carlos-map": {
+    "path": "/assets/photos/marshal-carlos.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 345336,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/marshal-carlos-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 116008,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "western-plaza-lore-map": {
+    "path": "/assets/photos/western-plaza-lore.webp",
+    "width": 833,
+    "height": 728,
+    "bytes": 75244,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-83.9820,35.9409,-83.9760,35.9440&bboxSR=4326&imageSR=3857&size=1600,1000&format=jpg&f=image",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "knoxville-general-hospital-map": {
+    "path": "/assets/photos/knoxville-general-hospital.webp",
+    "width": 1280,
+    "height": 881,
+    "bytes": 73326,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Company, 1917",
+    "source": "https://www.loc.gov/item/sanborn08331_004/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0060/full/pct:100/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0060/full/pct:100/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "neubert-springs-map": {
+    "path": "/assets/photos/neubert-springs.webp",
+    "width": 1280,
+    "height": 738,
+    "bytes": 281064,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority, 1940",
+    "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153133_1940_24000_geo.pdf",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153133_1940_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Shooks%20Gap_153133_1940_24000_geo.pdf",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "ut-creamery-map": {
+    "path": "/assets/photos/ut-creamery.webp",
+    "width": 1280,
+    "height": 977,
+    "bytes": 251860,
+    "license": "Public domain (published 1922)",
+    "license_url": "",
+    "artist": "The Volunteer, University of Tennessee yearbook, 1922",
+    "source": "https://archive.org/details/volunteer1922univ/page/n39",
+    "remote": "https://archive.org/download/volunteer1922univ/page/n39_w1800.jpg",
+    "thumbnail": "https://archive.org/download/volunteer1922univ/page/n39_w1800.jpg",
+    "modifications": "Rotated, Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-creamery-640.webp",
+        "width": 640,
+        "height": 488,
+        "bytes": 47812,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ],
+    "full": {
+      "path": "/assets/photos/full/ut-creamery.webp",
+      "width": 1600,
+      "height": 1221,
+      "bytes": 514978,
+      "modifications": "Resized to at most 1600 px wide and encoded as WebP from the source file; no historical content added."
+    }
+  },
+  "first-breweries-map": {
+    "path": "/assets/photos/first-breweries.webp",
+    "width": 1158,
+    "height": 1280,
+    "bytes": 105374,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn-Perris Map Co., 1890",
+    "source": "https://www.loc.gov/item/sanborn08331_002/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311890:08331_1890-0021/full/pct:100/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311890:08331_1890-0021/full/pct:100/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "downtown-bowling-alleys-map": {
+    "path": "/assets/photos/downtown-bowling-alleys.webp",
+    "width": 1280,
+    "height": 676,
+    "bytes": 96512,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Company, 1903",
+    "source": "https://www.loc.gov/item/sanborn08331_003/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311903:08331_1903-0009/full/pct:100/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311903:08331_1903-0009/full/pct:100/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "fairmont-emoriland-map": {
+    "path": "/assets/photos/fairmont-emoriland.webp",
+    "width": 1280,
+    "height": 880,
+    "bytes": 261034,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program, 2021",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9342694.251602279%2C4301229.433417331%2C-9341458.065937998%2C4302079.311061524&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9342694.251602279%2C4301229.433417331%2C-9341458.065937998%2C4302079.311061524&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-9342694.251602279%2C4301229.433417331%2C-9341458.065937998%2C4302079.311061524&bboxSR=3857&imageSR=3857&size=1600%2C1100&format=jpg&f=image",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "scenic-drive-blows-ferry-map": {
+    "path": "/assets/photos/scenic-drive-blows-ferry.webp",
+    "width": 1280,
+    "height": 880,
+    "bytes": 166256,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey, Knoxville quadrangle, 1936",
+    "source": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147952_1936_24000_geo.tif",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147952_1936_24000_geo.tif",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/TN/TN_Knoxville_147952_1936_24000_geo.tif",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "upper-cumberland-burial-traditions-map": {
+    "path": "/assets/photos/upper-cumberland-burial-traditions.webp",
+    "width": 930,
+    "height": 1280,
+    "bytes": 234370,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "National Park Service (report by Tom Des Jean), 2012",
+    "source": "https://www.npshistory.com/publications/biso/burial-traditions.pdf",
+    "remote": "https://www.npshistory.com/publications/biso/burial-traditions.pdf",
+    "thumbnail": "https://www.npshistory.com/publications/biso/burial-traditions.pdf",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "william-clift-seventh-east-tennessee-map": {
+    "path": "/assets/photos/william-clift-seventh-east-tennessee.webp",
+    "width": 788,
+    "height": 1280,
+    "bytes": 142718,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Oliver P. Temple, Notable Men of Tennessee, 1912",
+    "source": "https://archive.org/details/notablemenoftenn00temp",
+    "remote": "https://archive.org/download/notablemenoftenn00temp/page/n103.jpg",
+    "thumbnail": "https://archive.org/download/notablemenoftenn00temp/page/n103.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "murderers-hollow-kingston-road-map": {
+    "path": "/assets/photos/murderers-hollow-kingston-road-photo.webp",
+    "width": 1239,
+    "height": 826,
+    "bytes": 96816,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a3f82e4b00f54eb3ebace",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Bearden_143698_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Bearden_143698_1935_24000_geo.pdf",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
+  },
+  "courthouse-spirit-map": {
+    "path": "/assets/photos/courthouse-spirit.webp",
+    "width": 461,
+    "height": 320,
+    "bytes": 29608,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "A. Ruger (drawing), Merchants Lithography Company (lithograph)",
+    "source": "https://commons.wikimedia.org/wiki/File:Knox-county-courthouse-1871-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Knox-county-courthouse-1871-tn1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Knox-county-courthouse-1871-tn1.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
   }
 }

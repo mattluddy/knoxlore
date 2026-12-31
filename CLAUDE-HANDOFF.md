@@ -34,6 +34,12 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 ```
 `node qa/dev_server.mjs` serves the site with the real security headers and a fake mail and database service, so forms can be tested safely. `FAIL=1 node qa/dev_server.mjs 8789` shows the error state.
 
+## Status, December 31, 2026
+
+27 stories now lead with a labeled drawing instead of a map (1,288 of 1,515 lead with something other than a map or page). Part 48 and these drawings were published with Matt's OK.
+
+Drawings still to make, when the Canva image allowance resets (it stopped at "credit usage is cooling down" after 28): about 75 history and legend scenes, plus redos of dante-saucer-1957 (figures looked like soldiers), blizzard-1993 (looked like a photo), charlies-pie-shop (blank faces) and jacob-building-rock (the story says the dances were segregated; the drawing did not clearly show that). Canva design DAHfRu2Abe4 is the holding file used to export full-size copies. Matt asked for a second improvement pass on finished work.
+
 ## Status, December 30, 2026
 - Part 48 is on branch `photos-pins-dec30`, **not published**. Matt said (Dec 30) not to take anything live until he says.
 - After part 48: 1,261 of 1,515 stories lead with something other than a map or page; 554 of 687 place stories have a pin.
@@ -44,7 +50,7 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 - Current through changelog part 47 (part 46 was published Dec 28 with Matt's OK; part 47, Dec 29, is live once it is on `main`): 1,515 stories, 1,510 finished, so the 1,500 goal is met. 8,123 tracked files of 10,000.
 - Every story has a real picture and two or more sources; 5 stay under 850 words.
 - Now being worked: stories that lead with a map or printed page (948 of 1,515 lead with something else) and map pins (550 of 687, live; the rest are explained in `docs/overnight/PIN_SKIPS.md`). Matt asked for both on Dec 28. Leads and source notes: the Dec 28 section of `docs/photo-sourcing-handoff.md`.
-- No invented or generated "historical" pictures. A story with no real photo keeps its real map.
+- Never pass off a made-up picture as historical. Since December 31, 2026 Matt has asked for drawings where a story has no usable photo: they are AI-made, captioned "AI-made illustration for KnoxLore, not a historical picture", flagged `"illustration": true` in editorial/local-images.json, and the old map stays lower on the page. No drawings for crime or missing-person cases, specific real people, or specific buildings. Otherwise a story keeps its real map.
 - The file count is a limit, not a goal; the all-projects dashboard no longer scores it.
 - Matt asked for everything to go live on Dec 27 (parts 29 to 32). That was for that work only. Publishes are kept to a minimum; ask before the next one.
 - Matt's goal (Dec 26): 1,500 fleshed-out stories (850 words or more), with the whole project kept under 10,000 tracked files. Met. No padding to reach the length.
