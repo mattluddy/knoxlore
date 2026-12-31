@@ -2,6 +2,13 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2026-12-30 (part 48): 132 real photos and one map pin (branch photos-pins-dec30, not published)
+
+- 132 stories that led with a map or printed page now lead with a real photo (948 to 1,080 of 1,515). Old maps moved to `<slug>-map` gallery entries, so none were lost. Sources are all Wikimedia Commons (mostly Brian Stansberry); licenses are CC BY, CC BY-SA or public domain.
+- Deery Inn pinned (554 of 687) from the National Park Service NRHP map service, which answers again. The other 133 unpinned places all have a reason in `docs/overnight/PIN_SKIPS.md`.
+- Validators and SEO audit passed. Form tests and the JS check did not run (no Node on the Mac); no script or form changed. One story page was looked at in a browser.
+- On the Mac: `build.py` needs Python 3.12 (system 3.9 fails). `sips` cannot write WebP; photos were encoded in a browser canvas, thumbnails too.
+
 ## 2026-12-29 (part 47): real photos for the Mountain City story and five Pikeville stories
 
 - butler-house-mountain-city, pikeville-south-main-street, bledsoe-county-jail-pikeville, dr-james-ross-house-pikeville, pikeville-chapel-ame-zion-church and lincoln-school-pikeville now lead with a real photo (Brian Stansberry, Wikimedia Commons, CC BY 3.0); each old map stays lower on the page. Non-map leads: 942 to 948 of 1,515. 8,123 files.

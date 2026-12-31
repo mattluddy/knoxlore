@@ -34,6 +34,12 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 ```
 `node qa/dev_server.mjs` serves the site with the real security headers and a fake mail and database service, so forms can be tested safely. `FAIL=1 node qa/dev_server.mjs 8789` shows the error state.
 
+## Status, December 30, 2026
+- Part 48 is on branch `photos-pins-dec30`, **not published**. Matt said (Dec 30) not to take anything live until he says.
+- After part 48: 1,080 of 1,515 stories lead with something other than a map or page; 554 of 687 place stories have a pin.
+- Matt asked for a small chart after each round of work showing how much got done.
+- Both gaps are near what free sources allow. Commons was searched by name for all 472 remaining map-led stories; the leftovers there were mostly wrong-subject matches.
+
 ## Status, December 28, 2026
 - Current through changelog part 47 (part 46 was published Dec 28 with Matt's OK; part 47, Dec 29, is live once it is on `main`): 1,515 stories, 1,510 finished, so the 1,500 goal is met. 8,123 tracked files of 10,000.
 - Every story has a real picture and two or more sources; 5 stay under 850 words.

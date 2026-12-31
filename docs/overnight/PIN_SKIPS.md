@@ -134,7 +134,6 @@ ut-international-house|no-single-place|Several successive houses
 walter-cureton-house-newport|private-home|Private house
 watkins-witt-house-arrowhill|private-home|Single dwelling
 where-is-cedar-bluff|no-sound-location|old quarry pit between driveways near Cedar Bluff Office Park; no source gives a position
-william-deery-inn-blountville|held-back|nomination says private residence; county ownership not confirmed
 wonder-cave-monteagle|cave|former show cave, closed and off limits; manager residence on site
 yanceys-tavern-island-road|held-back|privately owned, open by appointment; residence not ruled out
 ```
