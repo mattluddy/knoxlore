@@ -42,6 +42,8 @@ Later the same day more batches got through (6 to 8 at a time, with pauses of ho
 
 **Afternoon of December 31 (published December 31 and seen live):** 14 drawings gave way to real pictures, so 28 drawings still lead. Wikimedia Commons and Openverse answered 429 and Tennessee Virtual Archive 403, so those searches are still undone. Build with Python 3.12 or newer: `build.py` does not run on the Mac's 3.9 (`~/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3.12` worked).
 
+**Evening of December 31 (on branch `finish-pass-dec31`, not live):** 30 stories that led with a map or old printed page now lead with a real picture, so 1,319 of 1,515 lead with something else. Each old map stays on its page, except the postcard on lester-mcclain, which is already on the Neyland Stadium story. The caption says so when a picture shows the place or a related person rather than the event. Commons category and article-image lookups are now done for all the map-led stories; file-name searches got through 100 of 440 before Commons asked for a pause. The validators, SEO audit, form tests and script check passed.
+
 ## Status, December 30, 2026
 - Part 48 is on branch `photos-pins-dec30`, **not published**. Matt said (Dec 30) not to take anything live until he says.
 - After part 48: 1,261 of 1,515 stories lead with something other than a map or page; 554 of 687 place stories have a pin.
