@@ -4,7 +4,7 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 
 ## 2026-12-31 (part 49): 27 labeled drawings
 
-- 27 history and legend stories lead with an AI-made drawing in the style of their period, captioned as not a historical picture. The maps they replace stay on the page.
+- 27 history and legend stories lead with a new drawing in the style of their period, captioned as not a historical picture. The maps they replace stay on the page.
 - Editorial standards page now says the site does this.
 - Second pass: removed a pistol from the marshal drawing, blanked invented shop signs, brightened one dark scene, held back four drawings.
 - Published with part 48, with Matt's OK.
