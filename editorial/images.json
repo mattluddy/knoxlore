@@ -1302,9 +1302,9 @@
     0
   ],
   "watts-bar-dam": [
-    "Watts Bar Dam (9258202492).jpg",
-    "Aerial view of Watts Bar Dam with water rushing through its open spillway gates and a highway bridge running along the dam",
-    "CC BY 2.0 · TVA Web Team",
+    "Watts_Bar_Dam.jpg",
+    "Watts Bar Dam on the Tennessee River",
+    "Public domain · Tennessee Valley Authority",
     0
   ],
   "clingmans-dome": [
@@ -2262,9 +2262,9 @@
     0
   ],
   "neyland-stadium": [
-    "BPL bz60d0858",
-    "Knoxville from the air on a mid-century postcard. The stadium is at lower left, beside the river",
-    "No known restrictions · Tichnor Brothers, publisher; Boston Public Library",
+    "LOC-2021756699.jpg",
+    "An entrance to Neyland Stadium, photographed in November 2021",
+    "Public domain · Carol M. Highsmith",
     0
   ],
   "magnolia-avenue": [
@@ -5088,9 +5088,9 @@
     0
   ],
   "chilhowee-park-wrestling": [
-    "Sanborn Chilhowee Park 1950.jpg",
-    "Chilhowee Park’s open-air theatre and main exhibit building on a fire-insurance map corrected to 1950",
-    "Public domain · Sanborn Map Co., 1950",
+    "Chilhowee-park-entrance-tn1.jpg",
+    "An entrance to Chilhowee Park in Knoxville",
+    "CC BY 3.0 · Brian Stansberry",
     0
   ],
   "rankin-restaurant": [
@@ -5100,9 +5100,9 @@
     0
   ],
   "white-lily-factory": [
-    "white-lily-j-allen-smith-mill-sanborn-1917.jpg",
-    "The J. Allen Smith Co. flour and corn mill at North Central and Depot, later home of White Lily flour, on a 1917 fire-insurance map",
-    "Public domain · Sanborn Map Company, 1917",
+    "White_Lily,_Knoxville.jpg",
+    "The former White Lily flour building in Knoxville",
+    "CC BY-SA 4.0 · Ɱ",
     0
   ],
   "knoxville-general-hospital": [
@@ -5898,9 +5898,9 @@
     0
   ],
   "riviera-opening-1920": [
-    "riviera-theatre-gay-street-sanborn.jpg",
-    "The \"Riviera\" motion picture theatre at 510-512 Gay Street, on a fire insurance map corrected to 1950",
-    "Public domain · Sanborn Map Co.",
+    "LOC-2016803197.jpg",
+    "Gay Street in Knoxville about 1903",
+    "Public domain · Detroit Publishing Co.",
     0
   ],
   "knoxville-confederate-exiles": [
@@ -12255,6 +12255,36 @@
     "christmas-1920.webp",
     "Downtown Knoxville from the air in 1919, the year before the Christmas of the glookum and the 1,200 presents",
     "Public domain · Thompson Bros., in Knox County in the World War, 1917-1918-1919 (Knoxville, 1919)",
+    0
+  ],
+  "riviera-opening-1920-map": [
+    "riviera-opening-1920.webp",
+    "The \"Riviera\" motion picture theatre at 510-512 Gay Street, on a fire insurance map corrected to 1950",
+    "Public domain · Sanborn Map Co.",
+    0
+  ],
+  "neyland-stadium-map": [
+    "neyland-stadium.webp",
+    "Knoxville from the air on a mid-century postcard. The stadium is at lower left, beside the river",
+    "No known restrictions · Tichnor Brothers, publisher; Boston Public Library",
+    0
+  ],
+  "white-lily-factory-map": [
+    "white-lily-factory.webp",
+    "The J. Allen Smith Co. flour and corn mill at North Central and Depot, later home of White Lily flour, on a 1917 fire-insurance map",
+    "Public domain · Sanborn Map Company, 1917",
+    0
+  ],
+  "chilhowee-park-wrestling-map": [
+    "chilhowee-park-wrestling.webp",
+    "Chilhowee Park’s open-air theatre and main exhibit building on a fire-insurance map corrected to 1950",
+    "Public domain · Sanborn Map Co., 1950",
+    0
+  ],
+  "watts-bar-dam-map": [
+    "watts-bar-dam.webp",
+    "Aerial view of Watts Bar Dam with water rushing through its open spillway gates and a highway bridge running along the dam",
+    "CC BY 2.0 · TVA Web Team",
     0
   ]
 }

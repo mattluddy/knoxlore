@@ -36,9 +36,9 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 
 ## Status, December 30, 2026
 - Part 48 is on branch `photos-pins-dec30`, **not published**. Matt said (Dec 30) not to take anything live until he says.
-- After part 48: 1,228 of 1,515 stories lead with something other than a map or page; 554 of 687 place stories have a pin.
+- After part 48: 1,261 of 1,515 stories lead with something other than a map or page; 554 of 687 place stories have a pin.
 - Matt asked for a small chart after each round of work showing how much got done.
-- Commons has been searched by name and by National Register number. The Commons search by subject name (Dec 31) stopped early because Commons search was too busy: worth rerunning on the rest. Other possible sources: Library of Congress HABS/HAER, state archive and library photos with clear rights, and other Commons categories for places with no register number.
+- Commons has been searched by name and by National Register number. On Dec 31 the free sources were worked through (article pictures, Commons categories, file names, register numbers, Library of Congress). Commons full search by subject name stayed too busy, so most of those queries never ran; it could be retried. The rest likely needs new photos or permissions from archives or owners.
 
 ## Status, December 28, 2026
 - Current through changelog part 47 (part 46 was published Dec 28 with Matt's OK; part 47, Dec 29, is live once it is on `main`): 1,515 stories, 1,510 finished, so the 1,500 goal is met. 8,123 tracked files of 10,000.

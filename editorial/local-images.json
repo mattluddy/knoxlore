@@ -2892,16 +2892,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "watts-bar-dam": {
-    "path": "/assets/photos/watts-bar-dam.webp",
+    "path": "/assets/photos/watts-bar-dam-photo.webp",
     "width": 960,
-    "height": 638,
-    "bytes": 146094,
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "TVA Web Team",
-    "source": "https://commons.wikimedia.org/wiki/File:Watts_Bar_Dam_(9258202492).jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Watts_Bar_Dam_%289258202492%29.jpg",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Watts_Bar_Dam_%289258202492%29.jpg/960px-Watts_Bar_Dam_%289258202492%29.jpg",
+    "height": 617,
+    "bytes": 116092,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:Watts_Bar_Dam.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Watts_Bar_Dam.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Watts_Bar_Dam.jpg/960px-Watts_Bar_Dam.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "clingmans-dome": {
@@ -5780,26 +5780,17 @@
     ]
   },
   "neyland-stadium": {
-    "path": "/assets/photos/neyland-stadium.webp",
-    "width": 1280,
-    "height": 820,
-    "bytes": 306086,
-    "license": "No known restrictions",
-    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858",
-    "artist": "Tichnor Brothers, publisher; Boston Public Library",
-    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858",
-    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d086j/full/1400,/0/default.jpg",
-    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d086j/full/1400,/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/neyland-stadium-640.webp",
-        "width": 640,
-        "height": 410,
-        "bytes": 67962,
-        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/neyland-stadium-photo.webp",
+    "width": 640,
+    "height": 427,
+    "bytes": 67284,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Carol M. Highsmith",
+    "source": "https://www.loc.gov/pictures/item/2021756699/",
+    "remote": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68478r.jpg",
+    "thumbnail": "https://tile.loc.gov/storage-services/service/pnp/highsm/68400/68478r.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "magnolia-avenue": {
     "path": "/assets/photos/magnolia-avenue.webp",
@@ -13054,7 +13045,7 @@
     "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Watts_Bar_Dam_%289258202492%29.jpg",
     "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Watts_Bar_Dam_%289258202492%29.jpg/960px-Watts_Bar_Dam_%289258202492%29.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added.",
-    "reuse_of": "watts-bar-dam"
+    "reuse_of": "watts-bar-dam-map"
   },
   "james-brown-arrest-knoxville-1972": {
     "path": "/assets/photos/civic-coliseum.webp",
@@ -15440,17 +15431,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "chilhowee-park-wrestling": {
-    "path": "/assets/photos/chilhowee-park-wrestling.webp",
-    "width": 1280,
-    "height": 1199,
-    "bytes": 107618,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Sanborn Map Co., 1950",
-    "source": "https://www.loc.gov/item/sanborn08331_008/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0212/pct:36,21,50,39/pct:100/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0212/pct:36,21,50,39/pct:100/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "path": "/assets/photos/chilhowee-park-wrestling-photo.webp",
+    "width": 960,
+    "height": 673,
+    "bytes": 212138,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Chilhowee-park-entrance-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/04/Chilhowee-park-entrance-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Chilhowee-park-entrance-tn1.jpg/960px-Chilhowee-park-entrance-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "rankin-restaurant": {
     "path": "/assets/photos/rankin-restaurant.webp",
@@ -15466,17 +15457,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "white-lily-factory": {
-    "path": "/assets/photos/white-lily-factory.webp",
-    "width": 1280,
-    "height": 551,
-    "bytes": 93476,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Sanborn Map Company, 1917",
-    "source": "https://www.loc.gov/item/sanborn08331_004/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0035/full/pct:100/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0035/full/pct:100/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "path": "/assets/photos/white-lily-factory-photo.webp",
+    "width": 960,
+    "height": 636,
+    "bytes": 89050,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ɱ",
+    "source": "https://commons.wikimedia.org/wiki/File:White_Lily,_Knoxville.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/bc/White_Lily%2C_Knoxville.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/White_Lily%2C_Knoxville.jpg/960px-White_Lily%2C_Knoxville.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "knoxville-general-hospital": {
     "path": "/assets/photos/knoxville-general-hospital.webp",
@@ -16821,7 +16812,7 @@
     "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0212/pct:36,21,50,39/pct:100/0/default.jpg",
     "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0212/pct:36,21,50,39/pct:100/0/default.jpg",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "reuse_of": "chilhowee-park-wrestling"
+    "reuse_of": "chilhowee-park-wrestling-map"
   },
   "sit-ins": {
     "path": "/assets/photos/richs-store-of-tomorrow.webp",
@@ -17206,17 +17197,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "riviera-opening-1920": {
-    "path": "/assets/photos/riviera-opening-1920.webp",
-    "width": 925,
-    "height": 425,
-    "bytes": 47282,
+    "path": "/assets/photos/riviera-opening-1920-photo.webp",
+    "width": 640,
+    "height": 502,
+    "bytes": 64156,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Sanborn Map Co.",
-    "source": "https://www.loc.gov/item/sanborn08331_006/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195001:08331_01_1950-0012/880,1300,1850,850/pct:50/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195001:08331_01_1950-0012/880,1300,1850,850/pct:50/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/pictures/item/2016803197/",
+    "remote": "https://cdn.loc.gov/service/pnp/det/4a10000/4a10000/4a10800/4a10872r.jpg",
+    "thumbnail": "https://cdn.loc.gov/service/pnp/det/4a10000/4a10000/4a10800/4a10872r.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "knoxville-confederate-exiles": {
     "path": "/assets/photos/knoxville-confederate-exiles.webp",
@@ -17256,7 +17247,7 @@
     "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195001:08331_01_1950-0012/880,1300,1850,850/pct:50/0/default.jpg",
     "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195001:08331_01_1950-0012/880,1300,1850,850/pct:50/0/default.jpg",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "reuse_of": "riviera-opening-1920"
+    "reuse_of": "riviera-opening-1920-map"
   },
   "tunnels": {
     "path": "/assets/photos/tunnels.webp",
@@ -17851,7 +17842,7 @@
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ],
-    "reuse_of": "neyland-stadium"
+    "reuse_of": "neyland-stadium-map"
   },
   "william-b-scott": {
     "path": "/assets/photos/william-b-scott.webp",
@@ -18667,7 +18658,7 @@
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ],
-    "reuse_of": "neyland-stadium"
+    "reuse_of": "neyland-stadium-map"
   },
   "ray-mears": {
     "path": "/assets/photos/ray-mears.webp",
@@ -19228,7 +19219,7 @@
         "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
       }
     ],
-    "reuse_of": "neyland-stadium"
+    "reuse_of": "neyland-stadium-map"
   },
   "hodgson-brothers-old-gray": {
     "path": "/assets/photos/hodgson-brothers-old-gray.webp",
@@ -19635,7 +19626,7 @@
     "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0035/full/pct:100/0/default.jpg",
     "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0035/full/pct:100/0/default.jpg",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "reuse_of": "white-lily-factory"
+    "reuse_of": "white-lily-factory-map"
   },
   "todd-helton": {
     "path": "/assets/photos/todd-helton.webp",
@@ -35384,5 +35375,79 @@
     "remote": "https://archive.org/download/knoxcountyinworl00knox/page/n452_w1600.jpg",
     "thumbnail": "https://archive.org/download/knoxcountyinworl00knox/page/n452_w1600.jpg",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "riviera-opening-1920-map": {
+    "path": "/assets/photos/riviera-opening-1920.webp",
+    "width": 925,
+    "height": 425,
+    "bytes": 47282,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Co.",
+    "source": "https://www.loc.gov/item/sanborn08331_006/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195001:08331_01_1950-0012/880,1300,1850,850/pct:50/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195001:08331_01_1950-0012/880,1300,1850,850/pct:50/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "neyland-stadium-map": {
+    "path": "/assets/photos/neyland-stadium.webp",
+    "width": 1280,
+    "height": 820,
+    "bytes": 306086,
+    "license": "No known restrictions",
+    "license_url": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858",
+    "artist": "Tichnor Brothers, publisher; Boston Public Library",
+    "source": "https://www.digitalcommonwealth.org/search/commonwealth:bz60d0858",
+    "remote": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d086j/full/1400,/0/default.jpg",
+    "thumbnail": "https://iiif.digitalcommonwealth.org/iiif/2/commonwealth:bz60d086j/full/1400,/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/neyland-stadium-640.webp",
+        "width": 640,
+        "height": 410,
+        "bytes": 67962,
+        "modifications": "Downscaled from the 1280px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "white-lily-factory-map": {
+    "path": "/assets/photos/white-lily-factory.webp",
+    "width": 1280,
+    "height": 551,
+    "bytes": 93476,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Company, 1917",
+    "source": "https://www.loc.gov/item/sanborn08331_004/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0035/full/pct:100/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0035/full/pct:100/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "chilhowee-park-wrestling-map": {
+    "path": "/assets/photos/chilhowee-park-wrestling.webp",
+    "width": 1280,
+    "height": 1199,
+    "bytes": 107618,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Co., 1950",
+    "source": "https://www.loc.gov/item/sanborn08331_008/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0212/pct:36,21,50,39/pct:100/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331195002:08331_02_1950-0212/pct:36,21,50,39/pct:100/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "watts-bar-dam-map": {
+    "path": "/assets/photos/watts-bar-dam.webp",
+    "width": 960,
+    "height": 638,
+    "bytes": 146094,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "TVA Web Team",
+    "source": "https://commons.wikimedia.org/wiki/File:Watts_Bar_Dam_(9258202492).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Watts_Bar_Dam_%289258202492%29.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Watts_Bar_Dam_%289258202492%29.jpg/960px-Watts_Bar_Dam_%289258202492%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   }
 }
