@@ -2766,9 +2766,9 @@
     0
   ],
   "knabe-philharmonic-society": [
-    "Staub-theatre-knoxville-1886-tn1.jpg",
-    "Staub's Theatre on an 1886 bird's-eye map",
-    "U.S. public domain · H. Wellge / Library of Congress",
+    "knabe-philharmonic-society-art.webp",
+    "Illustration for KnoxLore, not a historical picture: a conductor leading a large choir and small orchestra in a gaslit hall",
+    "Illustration · KnoxLore",
     0
   ],
   "knoxville-railroad-convention-1836": [
@@ -5484,9 +5484,9 @@
     0
   ],
   "knoxville-reds-1879": [
-    "Eben Alexander 1911.jpg",
-    "Eben Alexander, the classics professor who was president of the Reds, in a portrait printed in 1911, long after the team",
-    "Public domain · Yackety Yack, 1911",
+    "knoxville-reds-1879-art.webp",
+    "Illustration for KnoxLore, not a historical picture: an 1870s ball team boarding a train as supporters cheer",
+    "Illustration · KnoxLore",
     0
   ],
   "matilda-1856-hysterectomy": [
@@ -5550,9 +5550,9 @@
     0
   ],
   "october-carnival": [
-    "southern-railway-fares-knoxville-carnival-1899.jpg",
-    "A Southern Railway notice offering one-fare excursion tickets to Knoxville for the Free Street Fair and Trade Carnival of October 1899, as printed in a Middlesboro, Kentucky, newspaper",
-    "Public domain · The Middlesborough News, September 30, 1899",
+    "october-carnival-art.webp",
+    "Illustration for KnoxLore, not a historical picture: a masked Veiled Prophet riding a float in an autumn night parade",
+    "Illustration · KnoxLore",
     0
   ],
   "gazette": [
@@ -5700,9 +5700,9 @@
     0
   ],
   "brynyffynon": [
-    "samuel-roberts-llanbrynmair-portrait-1906.jpg",
-    "Samuel Roberts of Llanbrynmair, founder of the Brynyffynon colony, in a portrait printed in a 1906 Welsh edition of his work",
-    "Public domain · Gwaith Samuel Roberts (Ab Owen), 1906",
+    "brynyffynon-art.webp",
+    "Illustration for KnoxLore, not a historical picture: Confederate riders coming up a creek valley to a log settlement",
+    "Illustration · KnoxLore",
     0
   ],
   "hawkins-county-marble": [
@@ -5778,9 +5778,9 @@
     0
   ],
   "first-concrete-highway": [
-    "lee-highway-riceville-mcminn-county-1935.jpg",
-    "The Lee Highway running northeast from Riceville, between Calhoun and Athens, on a 1935 topographic map of McMinn County",
-    "Public domain · U.S. Geological Survey and Tennessee Valley Authority, 1935",
+    "first-concrete-highway-art.webp",
+    "Illustration for KnoxLore, not a historical picture: a road crew laying a concrete highway through farm fields in the early 1920s",
+    "Illustration · KnoxLore",
     0
   ],
   "orange-and-white-daily-beacon": [
@@ -6720,9 +6720,9 @@
     0
   ],
   "dante-saucer-1957": [
-    "usgs-fountain-city-quad-1953-dante.jpg",
-    "Dante, where Everett Clark reported the saucer, on a government map of 1953, four years before the report",
-    "Public domain · U.S. Geological Survey and Tennessee Valley Authority, 1953",
+    "dante-saucer-1957-art.webp",
+    "Illustration for KnoxLore, not a historical picture: a long silver object in a cow pasture, with two men, two women and neighborhood dogs, as reported in 1957",
+    "Illustration · KnoxLore",
     0
   ],
   "bennett-jared-1915": [
@@ -7212,9 +7212,9 @@
     0
   ],
   "walnut-loo-laundry-greenlees": [
-    "chinese-laundry-clinch-avenue-sanborn-1890.jpg",
-    "An earlier Knoxville laundry, not Mr. Loo’s: a \"Chinese Laundry\" at 32 Clinch Avenue on a fire insurance map of March 1890",
-    "Public domain · Sanborn-Perris Map Co., 1890",
+    "walnut-loo-laundry-greenlees-art.webp",
+    "Illustration for KnoxLore, not a historical picture: a hand laundry and a bicycle shop on a 1930s city street, with a policeman and a dog",
+    "Illustration · KnoxLore",
     0
   ],
   "earl-terrell": [
@@ -12441,6 +12441,30 @@
     "courthouse-spirit.webp",
     "Old courthouse on the 1871 bird's-eye map",
     "U.S. public domain · A. Ruger / Library of Congress",
+    0
+  ],
+  "dante-saucer-1957-map": [
+    "usgs-fountain-city-quad-1953-dante.webp",
+    "Dante, where Everett Clark reported the saucer, on a government map of 1953, four years before the report",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority, 1953",
+    0
+  ],
+  "brynyffynon-map": [
+    "brynyffynon.webp",
+    "Samuel Roberts of Llanbrynmair, founder of the Brynyffynon colony, in a portrait printed in a 1906 Welsh edition of his work",
+    "Public domain · Gwaith Samuel Roberts (Ab Owen), 1906",
+    0
+  ],
+  "first-concrete-highway-map": [
+    "first-concrete-highway.webp",
+    "The Lee Highway running northeast from Riceville, between Calhoun and Athens, on a 1935 topographic map of McMinn County",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority, 1935",
+    0
+  ],
+  "october-carnival-map": [
+    "october-carnival.webp",
+    "A Southern Railway notice offering one-fare excursion tickets to Knoxville for the Free Street Fair and Trade Carnival of October 1899, as printed in a Middlesboro, Kentucky, newspaper",
+    "Public domain · The Middlesborough News, September 30, 1899",
     0
   ]
 }

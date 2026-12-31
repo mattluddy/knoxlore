@@ -38,7 +38,7 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 
 27 stories now lead with a labeled drawing instead of a map (1,288 of 1,515 lead with something other than a map or page). Part 48 and these drawings were published with Matt's OK.
 
-Drawings still to make, when the Canva image allowance resets (it stopped at "credit usage is cooling down" after 28): about 75 history and legend scenes, plus redos of dante-saucer-1957 (figures looked like soldiers), blizzard-1993 (looked like a photo), charlies-pie-shop (blank faces) and jacob-building-rock (the story says the dances were segregated; the drawing did not clearly show that). Canva design DAHfRu2Abe4 is the holding file used to export full-size copies. Matt asked for a second improvement pass on finished work.
+Later the same day the allowance reset once and allowed 7 more (dante saucer redone and cropped so it shows no child or witness, brynyffynon, walnut laundry, 1879 Reds, Knabe society, first concrete highway, October carnival), for 34 drawings and 1,295 of 1,515. It then paused again. Still to make: about 68 history and legend scenes (scratchpad lists are temporary, so rebuild the list from stories that still lead with a map) plus redos of blizzard-1993 (looked like a photo), charlies-pie-shop (blank faces) and jacob-building-rock (did not clearly show the segregated dance). The allowance has been about 7 to 28 images at a time. Canva design DAHfRu2Abe4 is the holding file used to export full-size copies. Matt asked for a second improvement pass on finished work.
 
 ## Status, December 30, 2026
 - Part 48 is on branch `photos-pins-dec30`, **not published**. Matt said (Dec 30) not to take anything live until he says.
