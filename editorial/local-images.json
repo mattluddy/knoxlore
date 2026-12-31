@@ -3733,16 +3733,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "campbells-station-battle": {
-    "path": "/assets/photos/campbells-station-battle.webp",
+    "path": "/assets/photos/campbells-station-battle-photo.webp",
     "width": 960,
-    "height": 737,
-    "bytes": 255088,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "American Battlefield Protection Program",
-    "source": "https://commons.wikimedia.org/wiki/File:Campbell's_Station_Battlefield_Tennessee.jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/54/Campbell%27s_Station_Battlefield_Tennessee.jpg",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Campbell%27s_Station_Battlefield_Tennessee.jpg/960px-Campbell%27s_Station_Battlefield_Tennessee.jpg",
+    "height": 540,
+    "bytes": 168096,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Avery-russell-house-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Avery-russell-house-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Avery-russell-house-tn1.jpg/960px-Avery-russell-house-tn1.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "cades-cove-churches": {
@@ -11655,26 +11655,17 @@
     ]
   },
   "ut-medical-center-knoxville": {
-    "path": "/assets/photos/ut-medical-center-knoxville.webp",
+    "path": "/assets/photos/ut-medical-center-knoxville-photo.webp",
     "width": 960,
-    "height": 720,
-    "bytes": 143748,
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "artist": "Harrison Keely",
-    "source": "https://commons.wikimedia.org/wiki/File:The_University_of_Tennessee_Medical_Center_in_Knoxville,_Tennessee,_and_U.S._Route_129.jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/37/The_University_of_Tennessee_Medical_Center_in_Knoxville%2C_Tennessee%2C_and_U.S._Route_129.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_University_of_Tennessee_Medical_Center_in_Knoxville%2C_Tennessee%2C_and_U.S._Route_129.jpg/960px-The_University_of_Tennessee_Medical_Center_in_Knoxville%2C_Tennessee%2C_and_U.S._Route_129.jpg",
-    "modifications": "Resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/ut-medical-center-knoxville-640.webp",
-        "width": 640,
-        "height": 480,
-        "bytes": 57014,
-        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "height": 456,
+    "bytes": 58632,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Nightryder84",
+    "source": "https://commons.wikimedia.org/wiki/File:UTK_Medical_CTR1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b9/UTK_Medical_CTR1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/UTK_Medical_CTR1.jpg/960px-UTK_Medical_CTR1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "knoxville-city-flag": {
     "path": "/assets/photos/knoxville-city-flag.webp",
@@ -12068,26 +12059,17 @@
     ]
   },
   "ut-homecoming-origins": {
-    "path": "/assets/photos/ut-homecoming-origins.webp",
-    "width": 893,
-    "height": 507,
-    "bytes": 182336,
+    "path": "/assets/photos/ut-homecoming-origins-photo.webp",
+    "width": 640,
+    "height": 502,
+    "bytes": 36850,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Standard Souvenirs & Novelties, Knoxville",
-    "source": "https://commons.wikimedia.org/wiki/File:Shields-Watkins_Stadium,_University_of_Tennessee,_Knoxville,_Tenn_(81279).jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Shields-Watkins_Stadium%2C_University_of_Tennessee%2C_Knoxville%2C_Tenn_%2881279%29.jpg",
-    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Shields-Watkins_Stadium%2C_University_of_Tennessee%2C_Knoxville%2C_Tenn_%2881279%29.jpg/960px-Shields-Watkins_Stadium%2C_University_of_Tennessee%2C_Knoxville%2C_Tenn_%2881279%29.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/ut-homecoming-origins-640.webp",
-        "width": 640,
-        "height": 363,
-        "bytes": 78770,
-        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Detroit Publishing Co.",
+    "source": "https://www.loc.gov/pictures/item/2016794749/",
+    "remote": "https://cdn.loc.gov/service/pnp/det/4a10000/4a10000/4a10800/4a10881r.jpg",
+    "thumbnail": "https://cdn.loc.gov/service/pnp/det/4a10000/4a10000/4a10800/4a10881r.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "mabry-apparition": {
     "path": "/assets/photos/mabry-house.webp",
@@ -15210,39 +15192,30 @@
     ]
   },
   "treaty": {
-    "path": "/assets/photos/treaty.webp",
-    "width": 936,
-    "height": 847,
-    "bytes": 209472,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Royce, C. C.",
-    "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_former_territorial_limits_of_the_Cherokee_%22Nation_of%22_Indians_;_Map_showing_the_territory_originally_assigned_Cherokee_%22Nation_of%22_Indians._LOC_99446145.jpg",
-    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Map_of_the_former_territorial_limits_of_the_Cherokee_%22Nation_of%22_Indians_%3B_Map_showing_the_territory_originally_assigned_Cherokee_%22Nation_of%22_Indians._LOC_99446145.jpg",
-    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Map_of_the_former_territorial_limits_of_the_Cherokee_%22Nation_of%22_Indians_%3B_Map_showing_the_territory_originally_assigned_Cherokee_%22Nation_of%22_Indians._LOC_99446145.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/treaty-640.webp",
-        "width": 640,
-        "height": 579,
-        "bytes": 90804,
-        "modifications": "Downscaled from the 936px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/treaty-photo.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 161656,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Nfutvol",
+    "source": "https://commons.wikimedia.org/wiki/File:Holstontreaty.JPG",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/64/Holstontreaty.JPG",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Holstontreaty.JPG/960px-Holstontreaty.JPG",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "wampus": {
-    "path": "/assets/photos/wampus-photo.webp",
-    "width": 1280,
-    "height": 854,
-    "bytes": 277800,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://www.sciencebase.gov/catalog/item/5a8a40d5e4b00f54eb3ee012",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Fountain%20City_149842_1935_24000_geo.pdf",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Fountain%20City_149842_1935_24000_geo.pdf",
-    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
+    "path": "/assets/photos/wampus-view.webp",
+    "width": 960,
+    "height": 916,
+    "bytes": 156704,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "U458625",
+    "source": "https://commons.wikimedia.org/wiki/File:Wampus_cat_20160530_123904_(cropped).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Wampus_cat_20160530_123904_%28cropped%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Wampus_cat_20160530_123904_%28cropped%29.jpg/960px-Wampus_cat_20160530_123904_%28cropped%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "uktena-ulunsuti": {
     "path": "/assets/photos/uktena-ulunsuti.webp",
@@ -17882,16 +17855,16 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "sut-lovingood-harris": {
-    "path": "/assets/photos/sut-lovingood-harris.webp",
-    "width": 943,
-    "height": 1600,
-    "bytes": 77202,
+    "path": "/assets/photos/sut-lovingood-harris-photo.webp",
+    "width": 142,
+    "height": 170,
+    "bytes": 4260,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Dick & Fitzgerald (publisher)",
-    "source": "https://archive.org/details/sutlovingoodyarn00harr",
-    "remote": "https://archive.org/download/sutlovingoodyarn00harr/page/n8_w1600.jpg",
-    "thumbnail": "https://archive.org/download/sutlovingoodyarn00harr/page/n8_w1600.jpg",
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:George-washington-harris.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a1/George-washington-harris.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/a1/George-washington-harris.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "street-photographers": {
@@ -20014,17 +19987,17 @@
     "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
   },
   "albert-miller-lea": {
-    "path": "/assets/photos/albert-miller-lea-photo.webp",
-    "width": 1280,
-    "height": 853,
-    "bytes": 371758,
+    "path": "/assets/photos/albert-miller-lea-view.webp",
+    "width": 138,
+    "height": 224,
+    "bytes": 3858,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey",
-    "source": "https://www.sciencebase.gov/catalog/item/5a8a4ebde4b00f54eb406647",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/MN/62500/MN_Albert%20Lea_804393_1954_62500_geo.pdf",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/MN/62500/MN_Albert%20Lea_804393_1954_62500_geo.pdf",
-    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
+    "artist": "Unknown photographer",
+    "source": "https://commons.wikimedia.org/wiki/File:Albert_Lea.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Albert_Lea.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Albert_Lea.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "wayland-stereographs": {
     "path": "/assets/photos/oliver-king-cockfight-1899.webp",
@@ -20993,17 +20966,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "cloudland-hotel-roan-mountain": {
-    "path": "/assets/photos/cloudland-hotel-roan-mountain.webp",
-    "width": 1280,
-    "height": 800,
-    "bytes": 267440,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program",
-    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-82.13700,36.10146,-82.12500,36.10754&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
-    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-82.13700,36.10146,-82.12500,36.10754&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
-    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-82.13700,36.10146,-82.12500,36.10754&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
-    "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
+    "path": "/assets/photos/cloudland-hotel-roan-mountain-photo.webp",
+    "width": 638,
+    "height": 477,
+    "bytes": 37444,
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Grassy-bald-roan-mountain.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/90/Grassy-bald-roan-mountain.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/90/Grassy-bald-roan-mountain.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "b-29-crash-clingmans-dome-1946": {
     "path": "/assets/photos/b-29-crash-clingmans-dome-1946.webp",
@@ -21125,17 +21098,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "battle-of-blue-springs-1863": {
-    "path": "/assets/photos/battle-of-blue-springs-1863-photo.webp",
-    "width": 1280,
-    "height": 847,
-    "bytes": 153006,
+    "path": "/assets/photos/battle-of-blue-springs-1863-view.webp",
+    "width": 640,
+    "height": 516,
+    "bytes": 50834,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://www.sciencebase.gov/catalog/item/5a8a4202e4b00f54eb3f03d3",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Mosheim_150128_1935_24000_geo.pdf",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Mosheim_150128_1935_24000_geo.pdf",
-    "modifications": "Cropped from the map sheet and encoded as WebP; no historical content added."
+    "artist": "Library of Congress",
+    "source": "https://www.loc.gov/pictures/item/2012649801/",
+    "remote": "https://cdn.loc.gov/service/pnp/ppmsca/33200/33294r.jpg",
+    "thumbnail": "https://cdn.loc.gov/service/pnp/ppmsca/33200/33294r.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "buffalo-bill-knoxville-shows": {
     "path": "/assets/photos/buffalo-bill-knoxville-shows-photo.webp",
@@ -21242,17 +21215,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "ocoee-no-2-flume": {
-    "path": "/assets/photos/ocoee-no-2-flume-photo.webp",
-    "width": 1280,
-    "height": 1163,
-    "bytes": 368366,
+    "path": "/assets/photos/ocoee-no-2-flume-view.webp",
+    "width": 405,
+    "height": 181,
+    "bytes": 17746,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey",
-    "source": "https://www.sciencebase.gov/catalog/item/5a8a2b3ce4b00f54eb3c9d6c",
-    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/62500/TN_Ducktown_147973_1943_62500_geo.pdf",
-    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/62500/TN_Ducktown_147973_1943_62500_geo.pdf",
-    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+    "artist": "Tennessee Valley Authority",
+    "source": "https://commons.wikimedia.org/wiki/File:Ocoee-dam-2-tva1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ocoee-dam-2-tva1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ocoee-dam-2-tva1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "hales-bar-dam": {
     "path": "/assets/photos/hales-bar-dam-view.webp",
@@ -21490,16 +21463,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "kiffin-rockwell": {
-    "path": "/assets/photos/kiffin-rockwell.webp",
-    "width": 770,
-    "height": 1280,
-    "bytes": 331538,
+    "path": "/assets/photos/kiffin-rockwell-photo.webp",
+    "width": 326,
+    "height": 619,
+    "bytes": 12204,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Unknown photographer; from James R. McConnell, Flying for France (1918 printing)",
-    "source": "https://archive.org/details/flyingforfrancew00mcco",
-    "remote": "https://archive.org/download/flyingforfrancew00mcco/page/n126_w1280.jpg",
-    "thumbnail": "https://archive.org/download/flyingforfrancew00mcco/page/n126_w1280.jpg",
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiffin_Rockwell,_1916.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Kiffin_Rockwell%2C_1916.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Kiffin_Rockwell%2C_1916.jpg",
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "old-tassel-1788": {
@@ -22318,26 +22291,17 @@
     "reuse_of": "caves"
   },
   "english-mountain-fire-tower": {
-    "path": "/assets/photos/english-mountain-fire-tower.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 261416,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_h3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_h3/o35083h3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h3/o35083h3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/english-mountain-fire-tower-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 97960,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/english-mountain-fire-tower-photo.webp",
+    "width": 960,
+    "height": 564,
+    "bytes": 61900,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Newport-tennessee-english-mountain.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Newport-tennessee-english-mountain.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Newport-tennessee-english-mountain.jpg/960px-Newport-tennessee-english-mountain.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "indiana-avenue-maryville": {
     "path": "/assets/photos/indiana-avenue-maryville-photo.webp",
@@ -22572,26 +22536,17 @@
     ]
   },
   "ut-arboretum-oak-ridge": {
-    "path": "/assets/photos/ut-arboretum-oak-ridge.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 241678,
+    "path": "/assets/photos/ut-arboretum-oak-ridge-photo.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 213434,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36084_a2",
-    "remote": "https://archive.org/download/usgs_drg_tn_36084_a2/o36084a2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36084_a2/o36084a2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/ut-arboretum-oak-ridge-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 93590,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Daderot",
+    "source": "https://commons.wikimedia.org/wiki/File:University_of_Tennessee_Arboretum_-_towards_conifers.JPG",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/14/University_of_Tennessee_Arboretum_-_towards_conifers.JPG",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/University_of_Tennessee_Arboretum_-_towards_conifers.JPG/960px-University_of_Tennessee_Arboretum_-_towards_conifers.JPG",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "forest-hills-boulevard": {
     "path": "/assets/photos/forest-hills-boulevard-photo.webp",
@@ -22986,26 +22941,17 @@
     ]
   },
   "bentons-country-hams": {
-    "path": "/assets/photos/bentons-country-hams.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 183100,
+    "path": "/assets/photos/bentons-country-hams-photo.webp",
+    "width": 960,
+    "height": 718,
+    "bytes": 144764,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35084_e3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35084_e3/o35084e3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_e3/o35084e3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/bentons-country-hams-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 78588,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Smokymountaineer",
+    "source": "https://commons.wikimedia.org/wiki/File:Allan_Benton.JPG",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Allan_Benton.JPG",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Allan_Benton.JPG/960px-Allan_Benton.JPG",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "elda-anderson": {
     "path": "/assets/photos/x-10-graphite-reactor.webp",
@@ -23108,18 +23054,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "james-herman-robinson": {
-    "path": "/assets/photos/urb-renewal.webp",
-    "width": 1280,
-    "height": 1189,
-    "bytes": 243826,
+    "path": "/assets/photos/james-herman-robinson-photo.webp",
+    "width": 392,
+    "height": 599,
+    "bytes": 29074,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Sanborn Map Company, 1917",
-    "source": "https://www.loc.gov/item/sanborn08331_004/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0023/400,200,5600,5200/pct:45/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0023/400,200,5600,5200/pct:45/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "reuse_of": "urb-renewal"
+    "artist": "Jewish Daily Forward",
+    "source": "https://commons.wikimedia.org/wiki/File:James_Herman_Robinson_1953_Edit.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f6/James_Herman_Robinson_1953_Edit.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f6/James_Herman_Robinson_1953_Edit.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "beth-salem-church": {
     "path": "/assets/photos/beth-salem-church-photo.webp",
@@ -25840,26 +25785,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "cherokee-caverns": {
-    "path": "/assets/photos/cherokee-caverns.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 218188,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35084_h2",
-    "remote": "https://archive.org/download/usgs_drg_tn_35084_h2/o35084h2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_h2/o35084h2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/cherokee-caverns-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 91216,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/cherokee-caverns-photo.webp",
+    "width": 960,
+    "height": 625,
+    "bytes": 141252,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kingsmasher678",
+    "source": "https://commons.wikimedia.org/wiki/File:Historicpostcard_Cherokee_Caverns2.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Historicpostcard_Cherokee_Caverns2.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Historicpostcard_Cherokee_Caverns2.jpg/960px-Historicpostcard_Cherokee_Caverns2.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "smokies-peregrine-falcons": {
     "path": "/assets/photos/smokies-peregrine-falcons-photo.webp",
@@ -25884,26 +25820,17 @@
     ]
   },
   "smokies-brook-trout": {
-    "path": "/assets/photos/smokies-brook-trout.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 212590,
+    "path": "/assets/photos/smokies-brook-trout-photo.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 66768,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_f6",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_f6/o35083f6.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_f6/o35083f6.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/smokies-brook-trout-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 85802,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Jay Fleming (US Nat'l Park Svc)",
+    "source": "https://commons.wikimedia.org/wiki/File:Brook_trout_in_water.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Brook_trout_in_water.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Brook_trout_in_water.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "tennessee-bald-eagle-hacking": {
     "path": "/assets/photos/tennessee-bald-eagle-hacking-photo.webp",
@@ -25928,92 +25855,56 @@
     ]
   },
   "booker-t-washington-state-park": {
-    "path": "/assets/photos/booker-t-washington-state-park.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 282570,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a2",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a2/o35085a2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a2/o35085a2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/booker-t-washington-state-park-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 99614,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/booker-t-washington-state-park-photo.webp",
+    "width": 755,
+    "height": 558,
+    "bytes": 53406,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Ichabod",
+    "source": "https://commons.wikimedia.org/wiki/File:Lodge_booker_t_washington_state_park_tennessee.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/be/Lodge_booker_t_washington_state_park_tennessee.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/be/Lodge_booker_t_washington_state_park_tennessee.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "sammy-strang-chattanooga": {
-    "path": "/assets/photos/sammy-strang-chattanooga.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 349950,
+    "path": "/assets/photos/sammy-strang-chattanooga-photo.webp",
+    "width": 140,
+    "height": 249,
+    "bytes": 4626,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/sammy-strang-chattanooga-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 111440,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Breisch Williams",
+    "source": "https://commons.wikimedia.org/wiki/File:Sammy_Strang_(1903_baseball_card).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sammy_Strang_%281903_baseball_card%29.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Sammy_Strang_%281903_baseball_card%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "dale-alexander-greeneville-batting-title": {
-    "path": "/assets/photos/dale-alexander-greeneville-batting-title.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 354022,
+    "path": "/assets/photos/dale-alexander-greeneville-batting-title-photo.webp",
+    "width": 244,
+    "height": 183,
+    "bytes": 4626,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_b7",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_b7/o36082b7.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_b7/o36082b7.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/dale-alexander-greeneville-batting-title-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 111212,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Dale_Alexander_1929.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Dale_Alexander_1929.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Dale_Alexander_1929.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "tillie-walker-limestone-slugger": {
-    "path": "/assets/photos/tillie-walker-limestone-slugger.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 181410,
+    "path": "/assets/photos/tillie-walker-limestone-slugger-photo.webp",
+    "width": 759,
+    "height": 981,
+    "bytes": 19790,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_b6",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_b6/o36082b6.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_b6/o36082b6.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/tillie-walker-limestone-slugger-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 75038,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:1916_Tilly_Walker.jpeg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/47/1916_Tilly_Walker.jpeg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/47/1916_Tilly_Walker.jpeg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "ed-bailey-strawberry-plains-catcher": {
     "path": "/assets/photos/ed-bailey-strawberry-plains-catcher.webp",
@@ -26038,70 +25929,43 @@
     ]
   },
   "clyde-shoun-mountain-city-no-hitter": {
-    "path": "/assets/photos/clyde-shoun-mountain-city-no-hitter.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 198062,
+    "path": "/assets/photos/clyde-shoun-mountain-city-no-hitter-photo.webp",
+    "width": 312,
+    "height": 386,
+    "bytes": 12746,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36081_d7",
-    "remote": "https://archive.org/download/usgs_drg_tn_36081_d7/o36081d7.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36081_d7/o36081d7.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/clyde-shoun-mountain-city-no-hitter-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 83842,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "St. Louis Cardinals - 1941 Team Issue",
+    "source": "https://commons.wikimedia.org/wiki/File:Clyde_Shoun_Cardinals.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Clyde_Shoun_Cardinals.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Clyde_Shoun_Cardinals.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "phil-douglas-sequatchie-banned-pitcher": {
-    "path": "/assets/photos/phil-douglas-sequatchie-banned-pitcher.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 166236,
+    "path": "/assets/photos/phil-douglas-sequatchie-banned-pitcher-photo.webp",
+    "width": 400,
+    "height": 578,
+    "bytes": 17396,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a5",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a5/o35085a5.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a5/o35085a5.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/phil-douglas-sequatchie-banned-pitcher-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 68220,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown photographer",
+    "source": "https://commons.wikimedia.org/wiki/File:Phil-douglas.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Phil-douglas.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Phil-douglas.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "james-county-lost-county": {
-    "path": "/assets/photos/james-county-lost-county.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 219754,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a1",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a1/o35085a1.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a1/o35085a1.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/james-county-lost-county-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 85814,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/james-county-lost-county-photo.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 101852,
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Lexiwexi78",
+    "source": "https://commons.wikimedia.org/wiki/File:James_County_Courthouse_3.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/16/James_County_Courthouse_3.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/James_County_Courthouse_3.jpg/960px-James_County_Courthouse_3.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "paul-huff-cleveland-paratrooper": {
     "path": "/assets/photos/paul-huff-cleveland-paratrooper.webp",
@@ -26139,26 +26003,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "charles-coolidge-signal-mountain": {
-    "path": "/assets/photos/charles-coolidge-signal-mountain.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 335140,
+    "path": "/assets/photos/charles-coolidge-signal-mountain-photo.webp",
+    "width": 960,
+    "height": 1200,
+    "bytes": 67000,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/charles-coolidge-signal-mountain-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 112350,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_H._Coolidge.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Charles_H._Coolidge.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Charles_H._Coolidge.jpg/960px-Charles_H._Coolidge.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "mildred-haun-cocke-county": {
     "path": "/assets/photos/mildred-haun-cocke-county.webp",
@@ -26227,26 +26082,17 @@
     ]
   },
   "cecil-sharp-flag-pond-1916": {
-    "path": "/assets/photos/cecil-sharp-flag-pond-1916.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 250172,
+    "path": "/assets/photos/cecil-sharp-flag-pond-1916-photo.webp",
+    "width": 960,
+    "height": 1458,
+    "bytes": 18874,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_a5",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_a5/o36082a5.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_a5/o36082a5.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/cecil-sharp-flag-pond-1916-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 100988,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Cecil_James_Sharp_(1916,_full).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/51/Cecil_James_Sharp_%281916%2C_full%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Cecil_James_Sharp_%281916%2C_full%29.jpg/960px-Cecil_James_Sharp_%281916%2C_full%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "shuttle-crafters-russellville": {
     "path": "/assets/photos/shuttle-crafters-russellville.webp",
@@ -26328,26 +26174,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "little-debbie-mckee-bakery": {
-    "path": "/assets/photos/little-debbie-mckee-bakery.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 240914,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a1",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a1/o35085a1.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a1/o35085a1.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/little-debbie-mckee-bakery-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 93532,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/little-debbie-mckee-bakery-photo.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 175310,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Harrison Keely",
+    "source": "https://commons.wikimedia.org/wiki/File:McKee_Foods_Corporation_headquarters_and_plant_in_Collegedale,_Tennessee_01.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e5/McKee_Foods_Corporation_headquarters_and_plant_in_Collegedale%2C_Tennessee_01.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/McKee_Foods_Corporation_headquarters_and_plant_in_Collegedale%2C_Tennessee_01.jpg/960px-McKee_Foods_Corporation_headquarters_and_plant_in_Collegedale%2C_Tennessee_01.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "krystal-chattanooga-1932": {
     "path": "/assets/photos/krystal-chattanooga-1932.webp",
@@ -26372,26 +26209,17 @@
     ]
   },
   "moonpie-chattanooga-bakery": {
-    "path": "/assets/photos/moonpie-chattanooga-bakery.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 340082,
+    "path": "/assets/photos/moonpie-chattanooga-bakery-photo.webp",
+    "width": 960,
+    "height": 372,
+    "bytes": 39700,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/moonpie-chattanooga-bakery-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 112048,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Moon-Pie-Single.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/88/Moon-Pie-Single.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Moon-Pie-Single.jpg/960px-Moon-Pie-Single.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "joseph-lodge-blacklock-foundry": {
     "path": "/assets/photos/joseph-lodge-blacklock-foundry.webp",
@@ -26438,26 +26266,17 @@
     ]
   },
   "wine-of-cardui-chattanooga-medicine": {
-    "path": "/assets/photos/wine-of-cardui-chattanooga-medicine.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 327528,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/wine-of-cardui-chattanooga-medicine-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 113906,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/wine-of-cardui-chattanooga-medicine-photo.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 86568,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Harrison Keely",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Chattem_headquarters_in_Chattanooga,_Tennessee.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/34/The_Chattem_headquarters_in_Chattanooga%2C_Tennessee.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/The_Chattem_headquarters_in_Chattanooga%2C_Tennessee.jpg/960px-The_Chattem_headquarters_in_Chattanooga%2C_Tennessee.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "brock-candy-chattanooga": {
     "path": "/assets/photos/brock-candy-chattanooga.webp",
@@ -26504,48 +26323,30 @@
     ]
   },
   "samuel-p-carter-admiral-general": {
-    "path": "/assets/photos/samuel-p-carter-admiral-general.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 316480,
+    "path": "/assets/photos/samuel-p-carter-admiral-general-photo.webp",
+    "width": 235,
+    "height": 347,
+    "bytes": 7452,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_c2",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_c2/o36082c2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_c2/o36082c2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/samuel-p-carter-admiral-general-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 103880,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:SPCarter.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/3c/SPCarter.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/3c/SPCarter.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "emma-bell-miles-waldens-ridge": {
-    "path": "/assets/photos/emma-bell-miles-waldens-ridge.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 259744,
+    "path": "/assets/photos/emma-bell-miles-waldens-ridge-photo.webp",
+    "width": 665,
+    "height": 443,
+    "bytes": 40802,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_b3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_b3/o35085b3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_b3/o35085b3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/emma-bell-miles-waldens-ridge-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 91114,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Emma_Bell_Miles_Writing.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/55/Emma_Bell_Miles_Writing.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/55/Emma_Bell_Miles_Writing.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "emma-wheeler-walden-hospital": {
     "path": "/assets/photos/emma-wheeler-walden-hospital.webp",
@@ -26632,48 +26433,30 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "howard-high-sit-ins-1960": {
-    "path": "/assets/photos/howard-high-sit-ins-1960.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 318250,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/howard-high-sit-ins-1960-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 110482,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/howard-high-sit-ins-1960-photo.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 149298,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Harrison Keely",
+    "source": "https://commons.wikimedia.org/wiki/File:Howard_School_of_Academics_and_Technology_in_Chattanooga,_Tennessee_01.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/98/Howard_School_of_Academics_and_Technology_in_Chattanooga%2C_Tennessee_01.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Howard_School_of_Academics_and_Technology_in_Chattanooga%2C_Tennessee_01.jpg/960px-Howard_School_of_Academics_and_Technology_in_Chattanooga%2C_Tennessee_01.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "ed-johnson-noah-parden-1906": {
-    "path": "/assets/photos/ed-johnson-noah-parden-1906.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 318250,
+    "path": "/assets/photos/ed-johnson-noah-parden-1906-photo.webp",
+    "width": 423,
+    "height": 600,
+    "bytes": 27030,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/ed-johnson-noah-parden-1906-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 110482,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "White, J. Bliss",
+    "source": "https://commons.wikimedia.org/wiki/File:Noah_Parden_portrait.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Noah_Parden_portrait.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Noah_Parden_portrait.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "rockwood-mine-explosion-1926": {
     "path": "/assets/photos/rockwood-mine-explosion-1926.webp",
@@ -26720,48 +26503,30 @@
     ]
   },
   "roland-hayes-chattanooga-tenor": {
-    "path": "/assets/photos/roland-hayes-chattanooga-tenor.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 316496,
+    "path": "/assets/photos/roland-hayes-chattanooga-tenor-photo.webp",
+    "width": 657,
+    "height": 944,
+    "bytes": 60298,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/roland-hayes-chattanooga-tenor-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 109610,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Carl Van Vechten",
+    "source": "https://commons.wikimedia.org/wiki/File:Roland_Hayes_by_Van_Vechten.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/92/Roland_Hayes_by_Van_Vechten.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/9/92/Roland_Hayes_by_Van_Vechten.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "bays-mountain-reservoir-park": {
-    "path": "/assets/photos/bays-mountain-reservoir-park.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 327294,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_e5",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/bays-mountain-reservoir-park-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 115840,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/bays-mountain-reservoir-park-photo.webp",
+    "width": 960,
+    "height": 640,
+    "bytes": 192892,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "niemand und nichts",
+    "source": "https://commons.wikimedia.org/wiki/File:Bays_Mountain_Park_(30426766162).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/7/76/Bays_Mountain_Park_%2830426766162%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Bays_Mountain_Park_%2830426766162%29.jpg/960px-Bays_Mountain_Park_%2830426766162%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "herman-hickman-johnson-city-guard": {
     "path": "/assets/photos/herman-hickman-johnson-city-guard.webp",
@@ -26786,26 +26551,17 @@
     ]
   },
   "talley-ward-october-1918": {
-    "path": "/assets/photos/talley-ward-october-1918.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 184342,
+    "path": "/assets/photos/talley-ward-october-1918-photo.webp",
+    "width": 678,
+    "height": 998,
+    "bytes": 21412,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36083_c2",
-    "remote": "https://archive.org/download/usgs_drg_tn_36083_c2/o36083c2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_c2/o36083c2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/talley-ward-october-1918-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 77760,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "United States Army",
+    "source": "https://commons.wikimedia.org/wiki/File:Edward_R._Talley_-_WWI_Medal_of_Honor_recipient.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/82/Edward_R._Talley_-_WWI_Medal_of_Honor_recipient.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/82/Edward_R._Talley_-_WWI_Medal_of_Honor_recipient.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "lew-oehmig-lookout-mountain-golfer": {
     "path": "/assets/photos/lew-oehmig-lookout-mountain-golfer.webp",
@@ -26830,26 +26586,17 @@
     ]
   },
   "bobby-dodd-kingsport-quarterback": {
-    "path": "/assets/photos/bobby-dodd-kingsport-quarterback.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 358566,
+    "path": "/assets/photos/bobby-dodd-kingsport-quarterback-photo.webp",
+    "width": 592,
+    "height": 673,
+    "bytes": 127268,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_e5",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/bobby-dodd-kingsport-quarterback-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 112462,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Bobby_Dodd_1962.png",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bobby_Dodd_1962.png",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Bobby_Dodd_1962.png",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "albert-lenoir-house-loudon": {
     "path": "/assets/photos/albert-lenoir-house-loudon-photo.webp",
@@ -26944,26 +26691,17 @@
     ]
   },
   "massengill-elixir-sulfanilamide-1937": {
-    "path": "/assets/photos/massengill-elixir-sulfanilamide-1937.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 408672,
+    "path": "/assets/photos/massengill-elixir-sulfanilamide-1937-photo.webp",
+    "width": 344,
+    "height": 466,
+    "bytes": 9142,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_e2",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_e2/o36082e2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e2/o36082e2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/massengill-elixir-sulfanilamide-1937-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 116572,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Elixir_Sulfanilamide.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/40/Elixir_Sulfanilamide.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/40/Elixir_Sulfanilamide.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "clinton-pearl-rush": {
     "path": "/assets/photos/clinton-pearl-rush.webp",
@@ -27067,26 +26805,17 @@
     ]
   },
   "waldo-cohn-oak-ridge-symphony": {
-    "path": "/assets/photos/waldo-cohn-oak-ridge-symphony.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 248684,
+    "path": "/assets/photos/waldo-cohn-oak-ridge-symphony-photo.webp",
+    "width": 960,
+    "height": 1239,
+    "bytes": 36458,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36084_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_36084_a3/o36084a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36084_a3/o36084a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/waldo-cohn-oak-ridge-symphony-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 101114,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "doe-oakridge",
+    "source": "https://commons.wikimedia.org/wiki/File:Dr._Waldo_Cohn_Biochemist-Conductor_Oak_Ridge_(8122779691).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Dr._Waldo_Cohn_Biochemist-Conductor_Oak_Ridge_%288122779691%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Dr._Waldo_Cohn_Biochemist-Conductor_Oak_Ridge_%288122779691%29.jpg/960px-Dr._Waldo_Cohn_Biochemist-Conductor_Oak_Ridge_%288122779691%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "rhea-county-spartans": {
     "path": "/assets/photos/rhea-county-spartans.webp",
@@ -27225,26 +26954,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "herbert-walters-mr-hub-morristown": {
-    "path": "/assets/photos/herbert-walters-mr-hub-morristown.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 386742,
+    "path": "/assets/photos/herbert-walters-mr-hub-morristown-photo.webp",
+    "width": 960,
+    "height": 1196,
+    "bytes": 56096,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36083_b3",
-    "remote": "https://archive.org/download/usgs_drg_tn_36083_b3/o36083b3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_b3/o36083b3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/herbert-walters-mr-hub-morristown-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 118846,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Associated Press",
+    "source": "https://commons.wikimedia.org/wiki/File:Herbert_Walters.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Herbert_Walters.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Herbert_Walters.jpg/960px-Herbert_Walters.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "leonora-whitaker-christy-del-rio": {
     "path": "/assets/photos/leonora-whitaker-christy-del-rio.webp",
@@ -27269,48 +26989,30 @@
     ]
   },
   "william-cocke-county-namesake": {
-    "path": "/assets/photos/william-cocke-county-namesake.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 285060,
+    "path": "/assets/photos/william-cocke-county-namesake-photo.webp",
+    "width": 151,
+    "height": 216,
+    "bytes": 5512,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_h2",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_h2/o35083h2.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h2/o35083h2.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/william-cocke-county-namesake-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 98904,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:William_Cocke,_US_Senator.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/0/0e/William_Cocke%2C_US_Senator.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/0e/William_Cocke%2C_US_Senator.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "gray-fossil-site-discovery": {
-    "path": "/assets/photos/gray-fossil-site-discovery.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 217404,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_d4",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_d4/o36082d4.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_d4/o36082d4.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/gray-fossil-site-discovery-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 87852,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/gray-fossil-site-discovery-photo.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 147372,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Zilantophis",
+    "source": "https://commons.wikimedia.org/wiki/File:Gray_Fossil_Site_%26_Museum_Exhibits.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Gray_Fossil_Site_%26_Museum_Exhibits.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Gray_Fossil_Site_%26_Museum_Exhibits.jpg/960px-Gray_Fossil_Site_%26_Museum_Exhibits.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "flood-of-may-1901-watauga-nolichucky": {
     "path": "/assets/photos/flood-of-may-1901-watauga-nolichucky.webp",
@@ -27537,48 +27239,30 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "willow-grove-dale-hollow": {
-    "path": "/assets/photos/willow-grove-dale-hollow.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 273036,
+    "path": "/assets/photos/willow-grove-dale-hollow-photo.webp",
+    "width": 960,
+    "height": 639,
+    "bytes": 69298,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36085_e3",
-    "remote": "https://archive.org/download/usgs_drg_tn_36085_e3/o36085e3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36085_e3/o36085e3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/willow-grove-dale-hollow-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 96780,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "George Green, U.S. Army Corps of Engineers",
+    "source": "https://commons.wikimedia.org/wiki/File:USACE_Dale_Hollow_Dam.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d7/USACE_Dale_Hollow_Dam.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/USACE_Dale_Hollow_Dam.jpg/960px-USACE_Dale_Hollow_Dam.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "south-pittsburg-christmas-shootout-1927": {
-    "path": "/assets/photos/south-pittsburg-christmas-shootout-1927.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 222700,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a6",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a6/o35085a6.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a6/o35085a6.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/south-pittsburg-christmas-shootout-1927-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 81254,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/south-pittsburg-christmas-shootout-1927-photo.webp",
+    "width": 960,
+    "height": 696,
+    "bytes": 189066,
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:South-Pittsburg-City-Hall-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/5f/South-Pittsburg-City-Hall-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/South-Pittsburg-City-Hall-tn1.jpg/960px-South-Pittsburg-City-Hall-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "rolley-hole-marbles-standing-stone": {
     "path": "/assets/photos/rolley-hole-marbles-standing-stone.webp",
@@ -27889,48 +27573,30 @@
     ]
   },
   "dr-enuf-johnson-city": {
-    "path": "/assets/photos/dr-enuf-johnson-city.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 377450,
-    "license": "Public domain",
+    "path": "/assets/photos/dr-enuf-johnson-city-photo.webp",
+    "width": 960,
+    "height": 1092,
+    "bytes": 95768,
+    "license": "CC0",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_c3",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_c3/o36082c3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_c3/o36082c3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/dr-enuf-johnson-city-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 112896,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "OldManSensabaugh",
+    "source": "https://commons.wikimedia.org/wiki/File:Stubby_bottle_10_fluid_ounce_Dr._Enuf_6-pack_in_store_02.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/22/Stubby_bottle_10_fluid_ounce_Dr._Enuf_6-pack_in_store_02.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Stubby_bottle_10_fluid_ounce_Dr._Enuf_6-pack_in_store_02.jpg/960px-Stubby_bottle_10_fluid_ounce_Dr._Enuf_6-pack_in_store_02.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "pals-sudden-service-kingsport": {
-    "path": "/assets/photos/pals-sudden-service-kingsport.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 358566,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_e5",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/pals-sudden-service-kingsport-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 112462,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/pals-sudden-service-kingsport-photo.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 172938,
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AppalachianCentrist",
+    "source": "https://commons.wikimedia.org/wiki/File:Pal%E2%80%99s,_Revere_Street,_Kingsport,_TN.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/9/95/Pal%E2%80%99s%2C_Revere_Street%2C_Kingsport%2C_TN.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Pal%E2%80%99s%2C_Revere_Street%2C_Kingsport%2C_TN.jpg/960px-Pal%E2%80%99s%2C_Revere_Street%2C_Kingsport%2C_TN.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "free-service-tire-johnson-city": {
     "path": "/assets/photos/free-service-tire-johnson-city.webp",
@@ -28166,26 +27832,17 @@
     ]
   },
   "bessie-smith-chattanooga-childhood": {
-    "path": "/assets/photos/bessie-smith-chattanooga-childhood.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 332228,
+    "path": "/assets/photos/bessie-smith-chattanooga-childhood-photo.webp",
+    "width": 960,
+    "height": 1227,
+    "bytes": 163872,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/bessie-smith-chattanooga-childhood-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 110360,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Carl Van Vechten , restored by Adam Cuerden",
+    "source": "https://commons.wikimedia.org/wiki/File:Bessie_Smith_(1936)_by_Carl_Van_Vechten.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Bessie_Smith_%281936%29_by_Carl_Van_Vechten.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Bessie_Smith_%281936%29_by_Carl_Van_Vechten.jpg/960px-Bessie_Smith_%281936%29_by_Carl_Van_Vechten.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "chattanooga-yellow-fever-1878": {
     "path": "/assets/photos/chattanooga-yellow-fever-1878.webp",
@@ -28254,26 +27911,17 @@
     ]
   },
   "valaida-snow-chattanooga-trumpet": {
-    "path": "/assets/photos/valaida-snow-chattanooga-trumpet.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 316496,
+    "path": "/assets/photos/valaida-snow-chattanooga-trumpet-photo.webp",
+    "width": 305,
+    "height": 350,
+    "bytes": 10800,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/valaida-snow-chattanooga-trumpet-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 109610,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Valaida_Snow_Billboard.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/6/67/Valaida_Snow_Billboard.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/67/Valaida_Snow_Billboard.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "lovie-austin-chattanooga-blues-pianist": {
     "path": "/assets/photos/lovie-austin-chattanooga-blues-pianist.webp",
@@ -28320,26 +27968,17 @@
     ]
   },
   "clyde-stubblefield-chattanooga-drummer": {
-    "path": "/assets/photos/clyde-stubblefield-chattanooga-drummer.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 316496,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/clyde-stubblefield-chattanooga-drummer-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 109610,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/clyde-stubblefield-chattanooga-drummer-photo.webp",
+    "width": 960,
+    "height": 930,
+    "bytes": 99356,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Paul VanDerWerf",
+    "source": "https://commons.wikimedia.org/wiki/File:Clyde-Stubblefield-june-24-2005.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Clyde-Stubblefield-june-24-2005.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Clyde-Stubblefield-june-24-2005.jpg/960px-Clyde-Stubblefield-june-24-2005.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "nolichucky-dam-greene-county": {
     "path": "/assets/photos/nolichucky-dam-greene-county.webp",
@@ -28407,48 +28046,30 @@
     "reuse_of": "roane-courthouse-habs"
   },
   "kid-elberfeld-chattanooga-lookouts": {
-    "path": "/assets/photos/kid-elberfeld-chattanooga-lookouts.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 316496,
+    "path": "/assets/photos/kid-elberfeld-chattanooga-lookouts-photo.webp",
+    "width": 513,
+    "height": 640,
+    "bytes": 75186,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/kid-elberfeld-chattanooga-lookouts-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 109610,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown photographer",
+    "source": "https://commons.wikimedia.org/wiki/File:Kid_Elberfeld_Baseball_Card.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Kid_Elberfeld_Baseball_Card.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Kid_Elberfeld_Baseball_Card.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "jackie-mitchell-strikes-out-ruth-gehrig": {
-    "path": "/assets/photos/jackie-mitchell-strikes-out-ruth-gehrig.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 346100,
+    "path": "/assets/photos/jackie-mitchell-strikes-out-ruth-gehrig-photo.webp",
+    "width": 320,
+    "height": 398,
+    "bytes": 25082,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/jackie-mitchell-strikes-out-ruth-gehrig-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 112810,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "New York World-Telegram and the Sun Newspaper",
+    "source": "https://commons.wikimedia.org/wiki/File:Jackie_Mitchell,_full-length_portrait,_facing_left,_in_baseball_uniform,_with_left_arm_raised_to_throw_ball-3c19162_150px.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Jackie_Mitchell%2C_full-length_portrait%2C_facing_left%2C_in_baseball_uniform%2C_with_left_arm_raised_to_throw_ball-3c19162_150px.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Jackie_Mitchell%2C_full-length_portrait%2C_facing_left%2C_in_baseball_uniform%2C_with_left_arm_raised_to_throw_ball-3c19162_150px.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "zarzours-cafe-chattanooga": {
     "path": "/assets/photos/zarzours-cafe-chattanooga.webp",
@@ -28473,26 +28094,17 @@
     ]
   },
   "coker-creek-gold": {
-    "path": "/assets/photos/coker-creek-gold.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 162036,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35084_c3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35084_c3/o35084c3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_c3/o35084c3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/coker-creek-gold-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 70854,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/coker-creek-gold-photo.webp",
+    "width": 960,
+    "height": 647,
+    "bytes": 109678,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Brian Stansberry",
+    "source": "https://commons.wikimedia.org/wiki/File:Coker-Creek-carriage-tn1.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/2/27/Coker-Creek-carriage-tn1.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Coker-Creek-carriage-tn1.jpg/960px-Coker-Creek-carriage-tn1.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "mitchell-stout-khe-gio": {
     "path": "/assets/photos/mitchell-stout-khe-gio.webp",
@@ -28517,26 +28129,17 @@
     ]
   },
   "bruce-holloway-flying-tiger": {
-    "path": "/assets/photos/bruce-holloway-flying-tiger.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 346480,
+    "path": "/assets/photos/bruce-holloway-flying-tiger-photo.webp",
+    "width": 960,
+    "height": 1222,
+    "bytes": 35914,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/bruce-holloway-flying-tiger-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 117786,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "United States Air Force (courtesy of USAFHSO)",
+    "source": "https://commons.wikimedia.org/wiki/File:GEN_Holloway,_Bruce_Keener_(1).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/df/GEN_Holloway%2C_Bruce_Keener_%281%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/GEN_Holloway%2C_Bruce_Keener_%281%29.jpg/960px-GEN_Holloway%2C_Bruce_Keener_%281%29.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "alexander-mcmillan-house": {
     "path": "/assets/photos/alexander-mcmillan-house-photo.webp",
@@ -28587,26 +28190,17 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "henry-morgan-green": {
-    "path": "/assets/photos/henry-morgan-green.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 340634,
+    "path": "/assets/photos/henry-morgan-green-photo.webp",
+    "width": 960,
+    "height": 1224,
+    "bytes": 87132,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/henry-morgan-green-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 115820,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Henry_Morgan_Green.png",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Henry_Morgan_Green.png",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Henry_Morgan_Green.png/960px-Henry_Morgan_Green.png",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "may-justus": {
     "path": "/assets/photos/may-justus.webp",
@@ -28889,26 +28483,17 @@
     ]
   },
   "clarence-tom-ashley-medicine-shows": {
-    "path": "/assets/photos/clarence-tom-ashley-medicine-shows.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 198674,
+    "path": "/assets/photos/clarence-tom-ashley-medicine-shows-photo.webp",
+    "width": 91,
+    "height": 161,
+    "bytes": 2490,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36081_d7",
-    "remote": "https://archive.org/download/usgs_drg_tn_36081_d7/o36081d7.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36081_d7/o36081d7.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/clarence-tom-ashley-medicine-shows-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 84186,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Johnson Brown",
+    "source": "https://commons.wikimedia.org/wiki/File:ClarenceAshley.png",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/4/49/ClarenceAshley.png",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/4/49/ClarenceAshley.png",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "g-b-grayson-blind-fiddler": {
     "path": "/assets/photos/g-b-grayson-blind-fiddler.webp",
@@ -29094,26 +28679,17 @@
     ]
   },
   "walter-marr-buick-signal-mountain": {
-    "path": "/assets/photos/walter-marr-buick-signal-mountain.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 337194,
+    "path": "/assets/photos/walter-marr-buick-signal-mountain-photo.webp",
+    "width": 600,
+    "height": 507,
+    "bytes": 65546,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/walter-marr-buick-signal-mountain-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 112230,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Marr_and_Tom_Buick.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Marr_and_Tom_Buick.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Marr_and_Tom_Buick.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "read-house-chattanooga": {
     "path": "/assets/photos/read-house-chattanooga-photo.webp",
@@ -29288,48 +28864,30 @@
     ]
   },
   "wauhatchie-night-battle-1863": {
-    "path": "/assets/photos/wauhatchie-night-battle-1863.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 323420,
+    "path": "/assets/photos/wauhatchie-night-battle-1863-photo.webp",
+    "width": 640,
+    "height": 496,
+    "bytes": 85446,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/wauhatchie-night-battle-1863-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 112738,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Library of Congress",
+    "source": "https://www.loc.gov/pictures/item/2012649847/",
+    "remote": "https://cdn.loc.gov/service/pnp/ppmsca/33300/33388r.jpg",
+    "thumbnail": "https://cdn.loc.gov/service/pnp/ppmsca/33300/33388r.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "medals-missionary-ridge-1863": {
-    "path": "/assets/photos/medals-missionary-ridge-1863.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 395406,
+    "path": "/assets/photos/medals-missionary-ridge-1863-photo.webp",
+    "width": 640,
+    "height": 458,
+    "bytes": 46416,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
-    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/medals-missionary-ridge-1863-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 115096,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Cosack & Co.",
+    "source": "https://www.loc.gov/pictures/item/96502868/",
+    "remote": "https://cdn.loc.gov/service/pnp/pga/00500/00539r.jpg",
+    "thumbnail": "https://cdn.loc.gov/service/pnp/pga/00500/00539r.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "wonder-cave-monteagle": {
     "path": "/assets/photos/wonder-cave-monteagle.webp",
@@ -34301,6 +33859,1188 @@
         "width": 640,
         "height": 442,
         "bytes": 76920,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "treaty-map": {
+    "path": "/assets/photos/treaty.webp",
+    "width": 936,
+    "height": 847,
+    "bytes": 209472,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Royce, C. C.",
+    "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_former_territorial_limits_of_the_Cherokee_%22Nation_of%22_Indians_;_Map_showing_the_territory_originally_assigned_Cherokee_%22Nation_of%22_Indians._LOC_99446145.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Map_of_the_former_territorial_limits_of_the_Cherokee_%22Nation_of%22_Indians_%3B_Map_showing_the_territory_originally_assigned_Cherokee_%22Nation_of%22_Indians._LOC_99446145.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Map_of_the_former_territorial_limits_of_the_Cherokee_%22Nation_of%22_Indians_%3B_Map_showing_the_territory_originally_assigned_Cherokee_%22Nation_of%22_Indians._LOC_99446145.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/treaty-640.webp",
+        "width": 640,
+        "height": 579,
+        "bytes": 90804,
+        "modifications": "Downscaled from the 936px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "wampus-map": {
+    "path": "/assets/photos/wampus-photo.webp",
+    "width": 1280,
+    "height": 854,
+    "bytes": 277800,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a40d5e4b00f54eb3ee012",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Fountain%20City_149842_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Fountain%20City_149842_1935_24000_geo.pdf",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
+  },
+  "campbells-station-battle-map": {
+    "path": "/assets/photos/campbells-station-battle.webp",
+    "width": 960,
+    "height": 737,
+    "bytes": 255088,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "American Battlefield Protection Program",
+    "source": "https://commons.wikimedia.org/wiki/File:Campbell's_Station_Battlefield_Tennessee.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/5/54/Campbell%27s_Station_Battlefield_Tennessee.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Campbell%27s_Station_Battlefield_Tennessee.jpg/960px-Campbell%27s_Station_Battlefield_Tennessee.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "sut-lovingood-harris-map": {
+    "path": "/assets/photos/sut-lovingood-harris.webp",
+    "width": 943,
+    "height": 1600,
+    "bytes": 77202,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Dick & Fitzgerald (publisher)",
+    "source": "https://archive.org/details/sutlovingoodyarn00harr",
+    "remote": "https://archive.org/download/sutlovingoodyarn00harr/page/n8_w1600.jpg",
+    "thumbnail": "https://archive.org/download/sutlovingoodyarn00harr/page/n8_w1600.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "albert-miller-lea-map": {
+    "path": "/assets/photos/albert-miller-lea-photo.webp",
+    "width": 1280,
+    "height": 853,
+    "bytes": 371758,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a4ebde4b00f54eb406647",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/MN/62500/MN_Albert%20Lea_804393_1954_62500_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/MN/62500/MN_Albert%20Lea_804393_1954_62500_geo.pdf",
+    "modifications": "Cropped where needed, resized and encoded as WebP; no historical content added."
+  },
+  "ut-medical-center-knoxville-map": {
+    "path": "/assets/photos/ut-medical-center-knoxville.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 143748,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Harrison Keely",
+    "source": "https://commons.wikimedia.org/wiki/File:The_University_of_Tennessee_Medical_Center_in_Knoxville,_Tennessee,_and_U.S._Route_129.jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/3/37/The_University_of_Tennessee_Medical_Center_in_Knoxville%2C_Tennessee%2C_and_U.S._Route_129.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_University_of_Tennessee_Medical_Center_in_Knoxville%2C_Tennessee%2C_and_U.S._Route_129.jpg/960px-The_University_of_Tennessee_Medical_Center_in_Knoxville%2C_Tennessee%2C_and_U.S._Route_129.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-medical-center-knoxville-640.webp",
+        "width": 640,
+        "height": 480,
+        "bytes": 57014,
+        "modifications": "Downscaled from the 960px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ocoee-no-2-flume-map": {
+    "path": "/assets/photos/ocoee-no-2-flume-photo.webp",
+    "width": 1280,
+    "height": 1163,
+    "bytes": 368366,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a2b3ce4b00f54eb3c9d6c",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/62500/TN_Ducktown_147973_1943_62500_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/62500/TN_Ducktown_147973_1943_62500_geo.pdf",
+    "modifications": "Cropped or resized from the source image and encoded as WebP; no historical content added."
+  },
+  "bentons-country-hams-map": {
+    "path": "/assets/photos/bentons-country-hams.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 183100,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_e3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_e3/o35084e3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_e3/o35084e3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bentons-country-hams-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 78588,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "henry-morgan-green-map": {
+    "path": "/assets/photos/henry-morgan-green.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 340634,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/henry-morgan-green-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 115820,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "kiffin-rockwell-map": {
+    "path": "/assets/photos/kiffin-rockwell.webp",
+    "width": 770,
+    "height": 1280,
+    "bytes": 331538,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Unknown photographer; from James R. McConnell, Flying for France (1918 printing)",
+    "source": "https://archive.org/details/flyingforfrancew00mcco",
+    "remote": "https://archive.org/download/flyingforfrancew00mcco/page/n126_w1280.jpg",
+    "thumbnail": "https://archive.org/download/flyingforfrancew00mcco/page/n126_w1280.jpg",
+    "modifications": "Resized and encoded as WebP; no historical content added."
+  },
+  "ut-arboretum-oak-ridge-map": {
+    "path": "/assets/photos/ut-arboretum-oak-ridge.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 241678,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36084_a2",
+    "remote": "https://archive.org/download/usgs_drg_tn_36084_a2/o36084a2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36084_a2/o36084a2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-arboretum-oak-ridge-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 93590,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "english-mountain-fire-tower-map": {
+    "path": "/assets/photos/english-mountain-fire-tower.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 261416,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h3/o35083h3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h3/o35083h3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/english-mountain-fire-tower-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 97960,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "samuel-p-carter-admiral-general-map": {
+    "path": "/assets/photos/samuel-p-carter-admiral-general.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 316480,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_c2",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_c2/o36082c2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_c2/o36082c2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/samuel-p-carter-admiral-general-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 103880,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "emma-bell-miles-waldens-ridge-map": {
+    "path": "/assets/photos/emma-bell-miles-waldens-ridge.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 259744,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_b3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_b3/o35085b3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_b3/o35085b3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/emma-bell-miles-waldens-ridge-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 91114,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "cecil-sharp-flag-pond-1916-map": {
+    "path": "/assets/photos/cecil-sharp-flag-pond-1916.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 250172,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_a5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_a5/o36082a5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_a5/o36082a5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/cecil-sharp-flag-pond-1916-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 100988,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "little-debbie-mckee-bakery-map": {
+    "path": "/assets/photos/little-debbie-mckee-bakery.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 240914,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a1",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a1/o35085a1.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a1/o35085a1.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/little-debbie-mckee-bakery-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 93532,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "wine-of-cardui-chattanooga-medicine-map": {
+    "path": "/assets/photos/wine-of-cardui-chattanooga-medicine.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 327528,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/wine-of-cardui-chattanooga-medicine-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 113906,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "charles-coolidge-signal-mountain-map": {
+    "path": "/assets/photos/charles-coolidge-signal-mountain.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 335140,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/charles-coolidge-signal-mountain-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 112350,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "cherokee-caverns-map": {
+    "path": "/assets/photos/cherokee-caverns.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 218188,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_h2",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_h2/o35084h2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_h2/o35084h2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/cherokee-caverns-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 91216,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "smokies-brook-trout-map": {
+    "path": "/assets/photos/smokies-brook-trout.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 212590,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_f6",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_f6/o35083f6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_f6/o35083f6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/smokies-brook-trout-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 85802,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "booker-t-washington-state-park-map": {
+    "path": "/assets/photos/booker-t-washington-state-park.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 282570,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a2",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a2/o35085a2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a2/o35085a2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/booker-t-washington-state-park-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 99614,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "sammy-strang-chattanooga-map": {
+    "path": "/assets/photos/sammy-strang-chattanooga.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 349950,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/sammy-strang-chattanooga-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 111440,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "dale-alexander-greeneville-batting-title-map": {
+    "path": "/assets/photos/dale-alexander-greeneville-batting-title.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 354022,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_b7",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_b7/o36082b7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_b7/o36082b7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/dale-alexander-greeneville-batting-title-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 111212,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "tillie-walker-limestone-slugger-map": {
+    "path": "/assets/photos/tillie-walker-limestone-slugger.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 181410,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_b6",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_b6/o36082b6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_b6/o36082b6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tillie-walker-limestone-slugger-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 75038,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "clyde-shoun-mountain-city-no-hitter-map": {
+    "path": "/assets/photos/clyde-shoun-mountain-city-no-hitter.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 198062,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36081_d7",
+    "remote": "https://archive.org/download/usgs_drg_tn_36081_d7/o36081d7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36081_d7/o36081d7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/clyde-shoun-mountain-city-no-hitter-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 83842,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "phil-douglas-sequatchie-banned-pitcher-map": {
+    "path": "/assets/photos/phil-douglas-sequatchie-banned-pitcher.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 166236,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a5",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a5/o35085a5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a5/o35085a5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/phil-douglas-sequatchie-banned-pitcher-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 68220,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "james-county-lost-county-map": {
+    "path": "/assets/photos/james-county-lost-county.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 219754,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a1",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a1/o35085a1.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a1/o35085a1.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/james-county-lost-county-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 85814,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "howard-high-sit-ins-1960-map": {
+    "path": "/assets/photos/howard-high-sit-ins-1960.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 318250,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/howard-high-sit-ins-1960-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 110482,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ed-johnson-noah-parden-1906-map": {
+    "path": "/assets/photos/ed-johnson-noah-parden-1906.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 318250,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ed-johnson-noah-parden-1906-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 110482,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bays-mountain-reservoir-park-map": {
+    "path": "/assets/photos/bays-mountain-reservoir-park.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 327294,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_e5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bays-mountain-reservoir-park-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 115840,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "roland-hayes-chattanooga-tenor-map": {
+    "path": "/assets/photos/roland-hayes-chattanooga-tenor.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 316496,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/roland-hayes-chattanooga-tenor-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 109610,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "talley-ward-october-1918-map": {
+    "path": "/assets/photos/talley-ward-october-1918.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 184342,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36083_c2",
+    "remote": "https://archive.org/download/usgs_drg_tn_36083_c2/o36083c2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_c2/o36083c2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/talley-ward-october-1918-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 77760,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bobby-dodd-kingsport-quarterback-map": {
+    "path": "/assets/photos/bobby-dodd-kingsport-quarterback.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 358566,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_e5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bobby-dodd-kingsport-quarterback-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 112462,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "waldo-cohn-oak-ridge-symphony-map": {
+    "path": "/assets/photos/waldo-cohn-oak-ridge-symphony.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 248684,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36084_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36084_a3/o36084a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36084_a3/o36084a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/waldo-cohn-oak-ridge-symphony-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 101114,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "herbert-walters-mr-hub-morristown-map": {
+    "path": "/assets/photos/herbert-walters-mr-hub-morristown.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 386742,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36083_b3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36083_b3/o36083b3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36083_b3/o36083b3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/herbert-walters-mr-hub-morristown-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 118846,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "william-cocke-county-namesake-map": {
+    "path": "/assets/photos/william-cocke-county-namesake.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 285060,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h2",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h2/o35083h2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h2/o35083h2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/william-cocke-county-namesake-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 98904,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "willow-grove-dale-hollow-map": {
+    "path": "/assets/photos/willow-grove-dale-hollow.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 273036,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36085_e3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36085_e3/o36085e3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36085_e3/o36085e3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/willow-grove-dale-hollow-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 96780,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "south-pittsburg-christmas-shootout-1927-map": {
+    "path": "/assets/photos/south-pittsburg-christmas-shootout-1927.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 222700,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a6",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a6/o35085a6.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a6/o35085a6.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/south-pittsburg-christmas-shootout-1927-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 81254,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "massengill-elixir-sulfanilamide-1937-map": {
+    "path": "/assets/photos/massengill-elixir-sulfanilamide-1937.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 408672,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_e2",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_e2/o36082e2.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e2/o36082e2.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/massengill-elixir-sulfanilamide-1937-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 116572,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "gray-fossil-site-discovery-map": {
+    "path": "/assets/photos/gray-fossil-site-discovery.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 217404,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_d4",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_d4/o36082d4.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_d4/o36082d4.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/gray-fossil-site-discovery-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 87852,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bessie-smith-chattanooga-childhood-map": {
+    "path": "/assets/photos/bessie-smith-chattanooga-childhood.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 332228,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bessie-smith-chattanooga-childhood-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 110360,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "dr-enuf-johnson-city-map": {
+    "path": "/assets/photos/dr-enuf-johnson-city.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 377450,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_c3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_c3/o36082c3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_c3/o36082c3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/dr-enuf-johnson-city-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 112896,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "pals-sudden-service-kingsport-map": {
+    "path": "/assets/photos/pals-sudden-service-kingsport.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 358566,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_e5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/pals-sudden-service-kingsport-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 112462,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "valaida-snow-chattanooga-trumpet-map": {
+    "path": "/assets/photos/valaida-snow-chattanooga-trumpet.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 316496,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/valaida-snow-chattanooga-trumpet-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 109610,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "clyde-stubblefield-chattanooga-drummer-map": {
+    "path": "/assets/photos/clyde-stubblefield-chattanooga-drummer.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 316496,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/clyde-stubblefield-chattanooga-drummer-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 109610,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "coker-creek-gold-map": {
+    "path": "/assets/photos/coker-creek-gold.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 162036,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35084_c3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35084_c3/o35084c3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35084_c3/o35084c3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/coker-creek-gold-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 70854,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "kid-elberfeld-chattanooga-lookouts-map": {
+    "path": "/assets/photos/kid-elberfeld-chattanooga-lookouts.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 316496,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/kid-elberfeld-chattanooga-lookouts-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 109610,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "jackie-mitchell-strikes-out-ruth-gehrig-map": {
+    "path": "/assets/photos/jackie-mitchell-strikes-out-ruth-gehrig.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 346100,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/jackie-mitchell-strikes-out-ruth-gehrig-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 112810,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "bruce-holloway-flying-tiger-map": {
+    "path": "/assets/photos/bruce-holloway-flying-tiger.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 346480,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/bruce-holloway-flying-tiger-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 117786,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "clarence-tom-ashley-medicine-shows-map": {
+    "path": "/assets/photos/clarence-tom-ashley-medicine-shows.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 198674,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36081_d7",
+    "remote": "https://archive.org/download/usgs_drg_tn_36081_d7/o36081d7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36081_d7/o36081d7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/clarence-tom-ashley-medicine-shows-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 84186,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "walter-marr-buick-signal-mountain-map": {
+    "path": "/assets/photos/walter-marr-buick-signal-mountain.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 337194,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/walter-marr-buick-signal-mountain-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 112230,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "moonpie-chattanooga-bakery-map": {
+    "path": "/assets/photos/moonpie-chattanooga-bakery.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 340082,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/moonpie-chattanooga-bakery-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 112048,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "cloudland-hotel-roan-mountain-map": {
+    "path": "/assets/photos/cloudland-hotel-roan-mountain.webp",
+    "width": 1280,
+    "height": 800,
+    "bytes": 267440,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "USDA Farm Production and Conservation Business Center, National Agriculture Imagery Program",
+    "source": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-82.13700,36.10146,-82.12500,36.10754&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "remote": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-82.13700,36.10146,-82.12500,36.10754&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "thumbnail": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-82.13700,36.10146,-82.12500,36.10754&bboxSR=4326&imageSR=3857&size=1280,800&format=jpg&f=image",
+    "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
+  },
+  "ut-homecoming-origins-map": {
+    "path": "/assets/photos/ut-homecoming-origins.webp",
+    "width": 893,
+    "height": 507,
+    "bytes": 182336,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Standard Souvenirs & Novelties, Knoxville",
+    "source": "https://commons.wikimedia.org/wiki/File:Shields-Watkins_Stadium,_University_of_Tennessee,_Knoxville,_Tenn_(81279).jpg",
+    "remote": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Shields-Watkins_Stadium%2C_University_of_Tennessee%2C_Knoxville%2C_Tenn_%2881279%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Shields-Watkins_Stadium%2C_University_of_Tennessee%2C_Knoxville%2C_Tenn_%2881279%29.jpg/960px-Shields-Watkins_Stadium%2C_University_of_Tennessee%2C_Knoxville%2C_Tenn_%2881279%29.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ut-homecoming-origins-640.webp",
+        "width": 640,
+        "height": 363,
+        "bytes": 78770,
+        "modifications": "Downscaled from the 893px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "medals-missionary-ridge-1863-map": {
+    "path": "/assets/photos/medals-missionary-ridge-1863.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 395406,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/medals-missionary-ridge-1863-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 115096,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "battle-of-blue-springs-1863-map": {
+    "path": "/assets/photos/battle-of-blue-springs-1863-photo.webp",
+    "width": 1280,
+    "height": 847,
+    "bytes": 153006,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://www.sciencebase.gov/catalog/item/5a8a4202e4b00f54eb3f03d3",
+    "remote": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Mosheim_150128_1935_24000_geo.pdf",
+    "thumbnail": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/TN/24000/TN_Mosheim_150128_1935_24000_geo.pdf",
+    "modifications": "Cropped from the map sheet and encoded as WebP; no historical content added."
+  },
+  "wauhatchie-night-battle-1863-map": {
+    "path": "/assets/photos/wauhatchie-night-battle-1863.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 323420,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35085_a3",
+    "remote": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35085_a3/o35085a3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/wauhatchie-night-battle-1863-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 112738,
         "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
       }
     ]
