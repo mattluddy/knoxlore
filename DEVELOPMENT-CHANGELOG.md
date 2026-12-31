@@ -2,7 +2,7 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2026-12-31 (part 50): 30 real pictures in place of maps (on a branch, not published)
+## 2026-12-31 (part 50): 30 real pictures in place of maps (published December 31)
 
 - 30 more stories lead with a real picture (1,319 of 1,515 now lead with something other than a map or page). All are Wikimedia Commons files, public domain or CC BY / CC BY-SA, with the license read from each file's page.
 - When an old lead is a shared USGS sheet, its `-map` entry must use the story's own local file name, not the sheet's, or the validator reports duplicates. When the old lead was borrowed (`reuse_of`), drop it instead of moving it.
