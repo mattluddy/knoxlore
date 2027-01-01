@@ -5616,9 +5616,9 @@
     0
   ],
   "standard-knitting-mill": [
-    "standard-knitting-mills-sanborn-1917.jpg",
-    "Standard Knitting Mills on Washington Avenue, with its spinning, knitting and finishing rooms marked, on a 1917 fire-insurance map",
-    "Public domain · Sanborn Map Company, 1917",
+    "standard-knitting-mill-photo.webp",
+    "Workers at the Knoxville Knitting Mills, another Knoxville knit-goods maker, photographed by Lewis Hine in December 1910",
+    "No known restrictions · Lewis Hine, U.S. National Archives",
     0
   ],
   "forest-avenue-lonsdale-christian-churches": [
@@ -6426,9 +6426,9 @@
     0
   ],
   "camp-crossville": [
-    "Major POW camps across the United States as of June, 1944.png",
-    "An Army map of the main prisoner-of-war camps in the United States in June 1944, when Camp Crossville was open",
-    "Public domain · U.S. Army, 1944",
+    "camp-crossville-photo.webp",
+    "Archbishop Amleto Cicognani saying Mass for Italian prisoners of war at the Crossville camp",
+    "Public domain · National Museum of the U.S. Navy",
     0
   ],
   "dragging-canoe": [
@@ -8106,9 +8106,9 @@
     0
   ],
   "piney-flats": [
-    "o36082d3.jpg",
-    "Piney Flats, at lower left, on a 20th-century federal topographic map",
-    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    "piney-flats-photo.webp",
+    "The Piney Flats Community Center under snow",
+    "CC BY-SA 2.0 · White93",
     0
   ],
   "abston-garage-oliver-springs": [
@@ -9120,9 +9120,9 @@
     0
   ],
   "gay-street-fire-1826": [
-    "o35083h8.jpg",
-    "Gay Street and downtown Knoxville on a 20th-century federal topographic map",
-    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    "gay-street-fire-1826-art.webp",
+    "Illustration for KnoxLore, not a historical picture: townspeople working a hand-pumped engine and passing buckets at a house fire on a freezing night",
+    "Illustration · KnoxLore",
     0
   ],
   "first-baptist-church-knoxville": [
@@ -9516,9 +9516,9 @@
     0
   ],
   "tennessee-eastman-watchman-plant": [
-    "o36082e5.jpg",
-    "Kingsport on a 20th-century federal topographic map",
-    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    "tennessee-eastman-watchman-plant-photo.webp",
+    "The Tennessee Eastman works at Kingsport from the air, on a postcard printed well after the events told here",
+    "Public domain · Asheville Post Card Co.",
     0
   ],
   "samuel-p-carter-admiral-general": [
@@ -9954,9 +9954,9 @@
     0
   ],
   "ridgewood-barbecue-bluff-city": [
-    "o36082d3.jpg",
-    "Near Bluff City on a 20th-century federal topographic map",
-    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    "ridgewood-barbecue-bluff-city-photo.webp",
+    "The Ridgewood Barbecue sign at Bluff City in February 2009",
+    "CC BY 2.0 · Amy C. Evans, Southern Foodways Alliance",
     0
   ],
   "march-1933-tornado-pruden-kingsport": [
@@ -9984,9 +9984,9 @@
     0
   ],
   "appalachian-bear-rescue-townsend": [
-    "o35083f7.jpg",
-    "Townsend, near the Great Smoky Mountains on a 20th-century federal topographic map",
-    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    "appalachian-bear-rescue-townsend-photo.webp",
+    "A wild black bear cub beside the Abrams Falls Trail in the Great Smoky Mountains, not one of the rescue center’s bears",
+    "CC BY 2.0 · John Buie",
     0
   ],
   "ridgedale-methodist-church": [
@@ -12602,6 +12602,48 @@
   "mildred-haun-cocke-county-map": [
     "mildred-haun-cocke-county.webp",
     "Cocke County on a 20th-century federal topographic map",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    0
+  ],
+  "gay-street-fire-1826-map": [
+    "o35083h8.jpg",
+    "Gay Street and downtown Knoxville on a 20th-century federal topographic map",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    0
+  ],
+  "standard-knitting-mill-map": [
+    "standard-knitting-mills-sanborn-1917.jpg",
+    "Standard Knitting Mills on Washington Avenue, with its spinning, knitting and finishing rooms marked, on a 1917 fire-insurance map",
+    "Public domain · Sanborn Map Company, 1917",
+    0
+  ],
+  "camp-crossville-map": [
+    "Major POW camps across the United States as of June, 1944.png",
+    "An Army map of the main prisoner-of-war camps in the United States in June 1944, when Camp Crossville was open",
+    "Public domain · U.S. Army, 1944",
+    0
+  ],
+  "tennessee-eastman-watchman-plant-map": [
+    "o36082e5.jpg",
+    "Kingsport on a 20th-century federal topographic map",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    0
+  ],
+  "ridgewood-barbecue-bluff-city-map": [
+    "ridgewood-barbecue-bluff-city.webp",
+    "Near Bluff City on a 20th-century federal topographic map",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    0
+  ],
+  "piney-flats-map": [
+    "piney-flats.webp",
+    "Piney Flats, at lower left, on a 20th-century federal topographic map",
+    "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
+    0
+  ],
+  "appalachian-bear-rescue-townsend-map": [
+    "o35083f7.jpg",
+    "Townsend, near the Great Smoky Mountains on a 20th-century federal topographic map",
     "Public domain · U.S. Geological Survey and Tennessee Valley Authority",
     0
   ]

@@ -1623,8 +1623,8 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 2276 | /dark-history/ |
 | 2439 | /guides/live-music/ |
 | 2475 | /guides/smokies-communities/ |
-| 2550 | /guides/smokies-conservation/ |
 | 2557 | /short-history/ |
+| 2558 | /guides/smokies-conservation/ |
 | 2622 | /guides/indigenous-homelands/ |
 | 2659 | /guides/recorded-music/ |
 | 2785 | /guides/folklore/ |
@@ -1642,7 +1642,7 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 3414 | /guides/downtown-buildings/ |
 | 3454 | /guides/nostalgia/ |
 | 3603 | /neighborhoods/ |
-| 3620 | /guides/city-events/ |
+| 3622 | /guides/city-events/ |
 | 3664 | /streets/ |
 | 4010 | /lost-knoxville/ |
 | 4041 | /decades/1930s/ |
@@ -1653,11 +1653,11 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 5062 | /guides/civil-war-memory/ |
 | 5090 | /guides/transportation/ |
 | 5118 | /decades/1910s/ |
-| 5277 | /guides/east-tennessee-travel/ |
+| 5273 | /guides/east-tennessee-travel/ |
 | 5433 | /decades/1900s/ |
-| 5617 | /guides/difficult-history/ |
+| 5614 | /guides/difficult-history/ |
 | 5643 | /decades/1920s/ |
-| 6122 | /guides/industry/ |
+| 6131 | /guides/industry/ |
 | 6451 | /guides/civic-institutions/ |
 | 7602 | /guides/historic-architecture/ |
 | 8247 | /map/ |
@@ -1671,6 +1671,6 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 48242 | /timeline/ |
 | 58491 | /archive/ |
 | 58501 | /discovery/ |
-| 67487 | /gallery/ |
-| 69022 | /museum/ |
-| 82447 | /sources/ |
+| 67722 | /gallery/ |
+| 69289 | /museum/ |
+| 82676 | /sources/ |

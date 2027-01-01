@@ -16562,17 +16562,17 @@
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   },
   "standard-knitting-mill": {
-    "path": "/assets/photos/standard-knitting-mill.webp",
-    "width": 1067,
-    "height": 1280,
-    "bytes": 200492,
-    "license": "Public domain",
+    "path": "/assets/photos/standard-knitting-mill-photo.webp",
+    "width": 1023,
+    "height": 731,
+    "bytes": 122854,
+    "license": "No known restrictions",
     "license_url": "",
-    "artist": "Sanborn Map Company, 1917",
-    "source": "https://www.loc.gov/item/sanborn08331_004/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0064/full/pct:100/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0064/full/pct:100/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "Lewis Hine, U.S. National Archives",
+    "source": "https://www.flickr.com/photos/35740357@N03/7496278222/",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "remote": "https://live.staticflickr.com/8005/7496278222_51e22e904a_b.jpg",
+    "thumbnail": "https://live.staticflickr.com/8005/7496278222_51e22e904a_b.jpg"
   },
   "forest-avenue-lonsdale-christian-churches": {
     "path": "/assets/photos/forest-avenue-lonsdale-christian-churches.webp",
@@ -18435,17 +18435,17 @@
     "modifications": "Saved from the federal image service at screen size and encoded as WebP; no historical content added."
   },
   "camp-crossville": {
-    "path": "/assets/photos/camp-crossville.webp",
-    "width": 996,
-    "height": 698,
-    "bytes": 43450,
+    "path": "/assets/photos/camp-crossville-photo.webp",
+    "width": 1024,
+    "height": 622,
+    "bytes": 121092,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Army, 1944",
-    "source": "https://commons.wikimedia.org/wiki/File:Major_POW_camps_across_the_United_States_as_of_June,_1944.png",
-    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Major_POW_camps_across_the_United_States_as_of_June,_1944.png",
-    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Major_POW_camps_across_the_United_States_as_of_June,_1944.png",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "artist": "National Museum of the U.S. Navy",
+    "source": "https://www.flickr.com/photos/127906254@N06/24317370991/",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "remote": "https://live.staticflickr.com/1707/24317370991_e05140f07a_b.jpg",
+    "thumbnail": "https://live.staticflickr.com/1707/24317370991_e05140f07a_b.jpg"
   },
   "dragging-canoe": {
     "path": "/assets/photos/dragging-canoe.webp",
@@ -22567,26 +22567,17 @@
     ]
   },
   "piney-flats": {
-    "path": "/assets/photos/piney-flats.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 197722,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_d3",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_d3/o36082d3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_d3/o36082d3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/piney-flats-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 81014,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/piney-flats-photo.webp",
+    "width": 1024,
+    "height": 768,
+    "bytes": 54440,
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "artist": "White93",
+    "source": "https://www.flickr.com/photos/40704746@N04/4248759655/",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "remote": "https://live.staticflickr.com/4005/4248759655_c97866ef75_b.jpg",
+    "thumbnail": "https://live.staticflickr.com/4005/4248759655_c97866ef75_b.jpg"
   },
   "abston-garage-oliver-springs": {
     "path": "/assets/photos/abston-garage-oliver-springs-photo.webp",
@@ -25059,26 +25050,16 @@
     "modifications": "Resized and encoded as WebP; no historical content added."
   },
   "gay-street-fire-1826": {
-    "path": "/assets/photos/gay-street-fire-1826.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 345682,
-    "license": "Public domain",
+    "path": "/assets/photos/gay-street-fire-1826-art.webp",
+    "width": 1200,
+    "height": 800,
+    "bytes": 187390,
+    "license": "Illustration",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/gay-street-fire-1826-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 117146,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "KnoxLore",
+    "source": "",
+    "modifications": "Made for KnoxLore from the story's details; retouched and encoded as WebP.",
+    "illustration": true
   },
   "first-baptist-church-knoxville": {
     "path": "/assets/photos/first-baptist-church-knoxville-photo.webp",
@@ -26062,26 +26043,17 @@
     ]
   },
   "tennessee-eastman-watchman-plant": {
-    "path": "/assets/photos/tennessee-eastman-watchman-plant.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 305338,
+    "path": "/assets/photos/tennessee-eastman-watchman-plant-photo.webp",
+    "width": 1024,
+    "height": 671,
+    "bytes": 173956,
     "license": "Public domain",
     "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_e5",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/tennessee-eastman-watchman-plant-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 106658,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "artist": "Asheville Post Card Co.",
+    "source": "https://www.flickr.com/photos/202769590@N03/55025975710/",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "remote": "https://live.staticflickr.com/65535/55025975710_1df0f1eba7_b.jpg",
+    "thumbnail": "https://live.staticflickr.com/65535/55025975710_1df0f1eba7_b.jpg"
   },
   "samuel-p-carter-admiral-general": {
     "path": "/assets/photos/samuel-p-carter-admiral-general-photo.webp",
@@ -27238,26 +27210,17 @@
     ]
   },
   "ridgewood-barbecue-bluff-city": {
-    "path": "/assets/photos/ridgewood-barbecue-bluff-city.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 245142,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_d3",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_d3/o36082d3.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_d3/o36082d3.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/ridgewood-barbecue-bluff-city-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 96760,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/ridgewood-barbecue-bluff-city-photo.webp",
+    "width": 1024,
+    "height": 681,
+    "bytes": 68786,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "Amy C. Evans, Southern Foodways Alliance",
+    "source": "https://www.flickr.com/photos/25257922@N07/3308641817/",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "remote": "https://live.staticflickr.com/3662/3308641817_fc71ac25fb_b.jpg",
+    "thumbnail": "https://live.staticflickr.com/3662/3308641817_fc71ac25fb_b.jpg"
   },
   "march-1933-tornado-pruden-kingsport": {
     "path": "/assets/photos/march-1933-tornado-pruden-kingsport.webp",
@@ -27330,26 +27293,17 @@
     ]
   },
   "appalachian-bear-rescue-townsend": {
-    "path": "/assets/photos/appalachian-bear-rescue-townsend.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 213874,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_35083_f7",
-    "remote": "https://archive.org/download/usgs_drg_tn_35083_f7/o35083f7.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_f7/o35083f7.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/appalachian-bear-rescue-townsend-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 85822,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
+    "path": "/assets/photos/appalachian-bear-rescue-townsend-photo.webp",
+    "width": 1024,
+    "height": 681,
+    "bytes": 137100,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "John Buie",
+    "source": "https://www.flickr.com/photos/61025241@N00/6745998047/",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "remote": "https://live.staticflickr.com/7006/6745998047_7ef3aa1a45_b.jpg",
+    "thumbnail": "https://live.staticflickr.com/7006/6745998047_7ef3aa1a45_b.jpg"
   },
   "ridgedale-methodist-church": {
     "path": "/assets/photos/ridgedale-methodist-church-photo.webp",
@@ -36092,6 +36046,142 @@
         "width": 640,
         "height": 442,
         "bytes": 98904,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "gay-street-fire-1826-map": {
+    "path": "/assets/photos/gay-street-fire-1826.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 345682,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_h8",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_h8/o35083h8.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/gay-street-fire-1826-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 117146,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "standard-knitting-mill-map": {
+    "path": "/assets/photos/standard-knitting-mill.webp",
+    "width": 1067,
+    "height": 1280,
+    "bytes": 200492,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn Map Company, 1917",
+    "source": "https://www.loc.gov/item/sanborn08331_004/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0064/full/pct:100/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g08331191701:08331_01_1917-0064/full/pct:100/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "camp-crossville-map": {
+    "path": "/assets/photos/camp-crossville.webp",
+    "width": 996,
+    "height": 698,
+    "bytes": 43450,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Army, 1944",
+    "source": "https://commons.wikimedia.org/wiki/File:Major_POW_camps_across_the_United_States_as_of_June,_1944.png",
+    "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Major_POW_camps_across_the_United_States_as_of_June,_1944.png",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Major_POW_camps_across_the_United_States_as_of_June,_1944.png",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+  },
+  "tennessee-eastman-watchman-plant-map": {
+    "path": "/assets/photos/tennessee-eastman-watchman-plant.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 305338,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_e5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tennessee-eastman-watchman-plant-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 106658,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "ridgewood-barbecue-bluff-city-map": {
+    "path": "/assets/photos/ridgewood-barbecue-bluff-city.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 245142,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_d3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_d3/o36082d3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_d3/o36082d3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/ridgewood-barbecue-bluff-city-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 96760,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "piney-flats-map": {
+    "path": "/assets/photos/piney-flats.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 197722,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_d3",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_d3/o36082d3.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_d3/o36082d3.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/piney-flats-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 81014,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
+  },
+  "appalachian-bear-rescue-townsend-map": {
+    "path": "/assets/photos/appalachian-bear-rescue-townsend.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 213874,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_35083_f7",
+    "remote": "https://archive.org/download/usgs_drg_tn_35083_f7/o35083f7.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_35083_f7/o35083f7.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/appalachian-bear-rescue-townsend-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 85822,
         "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
       }
     ]
