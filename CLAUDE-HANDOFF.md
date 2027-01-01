@@ -34,6 +34,14 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 ```
 `node qa/dev_server.mjs` serves the site with the real security headers and a fake mail and database service, so forms can be tested safely. `FAIL=1 node qa/dev_server.mjs 8789` shows the error state.
 
+## Status, January 1, 2027 (branch `fill-content-jan1`, not published)
+
+- Drawings: none added. Canva's image tool made one picture, then refused the rest with "credit usage is cooling down" (a second try later was refused too). The one picture (people pearl-hunting on the Clinch, Canva media MAHfa-4t0iU, page 48 of the holding file) was not used: clinton-pearl-rush already leads with a real photo.
+- The December 31 list of 63 is out of date, because 30 real pictures went in that evening. Of those 63, these 29 still lead with a map and could use a drawing (skip any that turn out to be about a specific person or building): blue-circle-hamburgers, camp-crossville, april-1974-tornadoes, gay-street-fire-1826, browns-mill-may-day, johnsons-mill-barren-creek-flood, stop-tennessee-steel-seneker, missionary-ridge-railroad-tunnel, lone-rock-stockade-tracy-city, shuttle-crafters-russellville, tazewell-1862, rhea-county-spartans, dayton-coal-and-iron-nelson-mine, hiwassee-island-excavation, holston-ordnance-works-powder-plant, battle-of-kingsport-1864, ragan-pilot-nolichucky, march-1933-tornado-pruden-kingsport, chattanooga-yellow-fever-1878, wonder-cave-monteagle, free-service-tire-johnson-city, brock-candy-chattanooga, appalachian-bear-rescue-townsend, maxwell-kirby-house-springs, moore-family-farm-hawkins, captain-james-newman-house, nick-grindstaff-hermit-iron-mountain, smallpox-camp-east-knoxville, bluff-furnace-chattanooga.
+- Four short stories got a further source: neutrons-at-the-graphite-reactor, hales-bar-dam, cherokee-national-forest and cove-lake-park, all now over 850 words.
+- Map pins: nothing added. Every unpinned story has a reason in `docs/overnight/PIN_SKIPS.md`, and no new location source turned up.
+- tnstateparks.com, hmdb.org and tva.com answered 403 today and were left alone.
+
 ## Status, December 31, 2026
 
 27 stories now lead with a labeled drawing instead of a map (1,288 of 1,515 lead with something other than a map or page). Part 48 and these drawings were published with Matt's OK.

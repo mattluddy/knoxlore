@@ -4,7 +4,7 @@ The Graphite Reactor at Oak Ridge was built to make plutonium. It was the pilot 
 
 Scientists already had a way to map the inside of a crystal. They shone X-rays through it and studied the pattern that scattered out. Neutrons also behave like waves, with a wavelength close to the spacing between atoms, so in theory they could do the same job. Experiments in 1936 had shown as much in a crude way. The trouble was that nobody had a source of neutrons nearly strong enough. A nuclear reactor changed that.
 
-Wollan had studied X-ray scattering under Arthur Compton at the University of Chicago. He had been at the Oak Ridge laboratory since it was formed during the war. The reactor there was then often called the Clinton Pile.
+Wollan had studied X-ray scattering under Arthur Compton at the University of Chicago. He had been present in Chicago in 1942 for the first self-sustaining nuclear chain reaction, and he reached the Oak Ridge laboratory in time to see the Graphite Reactor start up. In 1944 he wrote to Richard Doan, the laboratory's research director, asking for funding to try neutron diffraction with single crystals, and he pointed to an opening in the reactor where the work could be done. The proposal was accepted. The reactor there was then often called the Clinton Pile.
 
 ## Turned by hand
 
@@ -29,6 +29,8 @@ Ice was a good test. X-rays had shown how the oxygen atoms in ice were arranged,
 In 1949 a second instrument went in beside the first, this one designed for neutrons from the start. Shull later called it the first prototype of the neutron spectrometers used today. They also tried catching neutrons on photographic film, with a sheet of indium against it. Their first picture of this kind showed stripes, left by the Scotch tape that held the indium strips together. Shull pointed out that they had made the first neutron radiograph by accident.
 
 ## The prize
+
+By 1955 Wollan and Shull had measured scattering patterns from more than 100 elements and 60 isotopes, according to a history of the work by Jeremy Rumsey of Oak Ridge National Laboratory. Rumsey also credits the pair with the first direct evidence of antiferromagnetism, a kind of magnetic order in which neighboring atoms point in opposite directions. When a newer and much more intense research reactor began operating at Oak Ridge in 1958, the programs that had used the Graphite Reactor moved over to it.
 
 Neutron scattering grew into a tool used around the world to study everything from superconductors and plastics to the structure of viruses. In 1994, nearly half a century after he arrived in Oak Ridge, Clifford Shull shared the Nobel Prize in Physics with Bertram Brockhouse of Canada. Brockhouse had worked at the Chalk River reactor on how neutrons lose or gain energy when they scatter.
 

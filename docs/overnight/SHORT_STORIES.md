@@ -1,6 +1,6 @@
 # Stories still under 850 words
 
-As of December 27, 2026: 109 stories. A story stays short when no further sourced fact was found; none should be padded to reach the number.
+As of December 27, 2026: 109 stories (105 after four more were lengthened on January 1, 2027). A story stays short when no further sourced fact was found; none should be padded to reach the number.
 
 The reasons are the writing agents' own notes. "Blocked" sites refused automated requests on the day and may open in a browser.
 
@@ -83,7 +83,6 @@ The reasons are the writing agents' own notes. "Blocked" sites refused automated
 | 802 | campbells-station-battle | one new sourced fact; more battle detail from Woodbury would be bulk, and the encyclopedia site would not load |
 | 803 | western-plaza-lore | Planning report added; main source (KHP) is blocked |
 | 804 | old-city-saloon-era | The second check cut material as padding or unsupported. |
-| 805 | neutrons-at-the-graphite-reactor | reason not recorded |
 | 805 | walnut-loo-laundry-greenlees | The second check cut material as padding or unsupported. |
 | 806 | howell-nurseries | garden history and survey have no more on the site |
 | 807 | strong-hall-ghost | The second check cut material as padding or unsupported. |
@@ -103,7 +102,6 @@ The reasons are the writing agents' own notes. "Blocked" sites refused automated
 | 826 | town-of-west-knoxville | The second check cut material as padding or unsupported. |
 | 828 | groundhog-day-knoxville | The second check cut material as padding or unsupported. |
 | 830 | city-stables-and-hack-cabs | The second check cut material as padding or unsupported. |
-| 830 | hales-bar-dam | Times Free Press shows sign-in wall, Corps history PDF gave a bot check |
 | 834 | dolly-parton-knoxville | The second check cut material as padding or unsupported. |
 | 834 | swans-bakery | easttnhistory.org served a bot check |
 | 838 | christenberry-house | The second check cut material as padding or unsupported. |
@@ -112,6 +110,4 @@ The reasons are the writing agents' own notes. "Blocked" sites refused automated
 | 840 | knoxville-department-stores | The second check cut material as padding or unsupported. |
 | 845 | east-tennessee-historical-society | The second check cut material as padding or unsupported. |
 | 845 | johnsons-south-side-racetrack | Unchanged: no new on-subject fact in openable sources |
-| 847 | cove-lake-park | tn.gov PDF returned 403 |
 | 847 | matilda-1856-hysterectomy | The second check cut material as padding or unsupported. |
-| 849 | cherokee-national-forest | The second check cut material as padding or unsupported. |
