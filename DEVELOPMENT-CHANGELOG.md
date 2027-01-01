@@ -2,9 +2,9 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
-## 2027-01-01: further sources for four short stories (branch `fill-content-jan1`, not published)
+## 2027-01-01: further sources for five short stories (branch `fill-content-jan1`, not published)
 
-- neutrons-at-the-graphite-reactor (Neutron News history by ORNL's Jeremy Rumsey), hales-bar-dam (Marion County history site), cherokee-national-forest (NRCCC summary) and cove-lake-park (Living New Deal). All four are now over 850 words.
+- neutrons-at-the-graphite-reactor (Neutron News history by ORNL's Jeremy Rumsey), hales-bar-dam (Marion County history site), cherokee-national-forest (NRCCC summary) and cove-lake-park (Living New Deal). campbells-station-battle (History of War) also got one. All five are now over 850 words.
 - No drawings added: Canva's image allowance was cooling down.
 
 ## 2026-12-31 (part 50): 30 real pictures in place of maps (published December 31)

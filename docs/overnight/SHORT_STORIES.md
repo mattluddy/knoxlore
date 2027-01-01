@@ -1,6 +1,6 @@
 # Stories still under 850 words
 
-As of December 27, 2026: 109 stories (105 after four more were lengthened on January 1, 2027). A story stays short when no further sourced fact was found; none should be padded to reach the number.
+As of December 27, 2026: 109 stories (104 after five more were lengthened on January 1, 2027). A story stays short when no further sourced fact was found; none should be padded to reach the number.
 
 The reasons are the writing agents' own notes. "Blocked" sites refused automated requests on the day and may open in a browser.
 
@@ -80,7 +80,6 @@ The reasons are the writing agents' own notes. "Blocked" sites refused automated
 | 799 | lindbergh-forest | The second check cut material as padding or unsupported. |
 | 800 | christmas-1918 | only source is KHP, blocked today |
 | 801 | buddys-barbq | no further solid facts in company, TV or legislative sources |
-| 802 | campbells-station-battle | one new sourced fact; more battle detail from Woodbury would be bulk, and the encyclopedia site would not load |
 | 803 | western-plaza-lore | Planning report added; main source (KHP) is blocked |
 | 804 | old-city-saloon-era | The second check cut material as padding or unsupported. |
 | 805 | walnut-loo-laundry-greenlees | The second check cut material as padding or unsupported. |
