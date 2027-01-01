@@ -1,6 +1,13 @@
 # KnoxLore handoff (current status)
 Updated December 28, 2026. Read this first, then `docs/history/PICKUP-2026-12-23.md` and the newest entry in DEVELOPMENT-CHANGELOG.md. Work from the latest GitHub `main`; Cloudflare Pages deploys `site/` from `main`. Never overwrite newer work with an old ZIP.
 
+## Published January 1, 2027
+
+All of branch `fill-content-jan1` was merged into `main` on the owner's yes, the Cloudflare build passed and a change was seen on the live site. Notes below that call this work unpublished are out of date.
+
+- Counts: 1,326 stories lead with something other than a map or page; 1,481 count as finished (a drawing is not a real picture); 29 lead with a drawing.
+- Canva and the Library of Congress asked for a pause today; try again another day.
+
 ## Rules
 - Edit `editorial/` and the generator scripts, never the HTML in `site/`. Hand-maintained assets: `site/assets/style-v11.css`, `app-v11.js`, `explore-v10.js`, `story-map.js`, `almanac.js`.
 - Commit to a branch. Matt reviews before merging to `main`, and merging deploys to production.
