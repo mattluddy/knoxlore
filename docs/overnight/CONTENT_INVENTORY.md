@@ -1617,7 +1617,7 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 1938 | /guides/case-records/ |
 | 1967 | /guides/coal-country/ |
 | 2006 | /guides/public-landscapes/ |
-| 2102 | /guides/hidden-city/ |
+| 2090 | /guides/hidden-city/ |
 | 2158 | /questions/ |
 | 2164 | /guides/media/ |
 | 2276 | /dark-history/ |
@@ -1671,6 +1671,6 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 48242 | /timeline/ |
 | 58491 | /archive/ |
 | 58501 | /discovery/ |
-| 67722 | /gallery/ |
-| 69289 | /museum/ |
-| 82676 | /sources/ |
+| 67749 | /gallery/ |
+| 69314 | /museum/ |
+| 82702 | /sources/ |

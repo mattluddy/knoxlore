@@ -17109,17 +17109,17 @@
     "reuse_of": "street-name-etymology"
   },
   "knoxville-asian-history": {
-    "path": "/assets/photos/knoxville-asian-history.webp",
-    "width": 950,
-    "height": 575,
-    "bytes": 75576,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "Sanborn-Perris Map Co., 1890",
-    "source": "https://www.loc.gov/item/sanborn08331_002/",
-    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311890:08331_1890-0005/2500,2500,1900,1150/pct:50/0/default.jpg",
-    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311890:08331_1890-0005/2500,2500,1900,1150/pct:50/0/default.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
+    "path": "/assets/photos/knoxville-asian-history-photo.webp",
+    "width": 1023,
+    "height": 676,
+    "bytes": 132412,
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "Michael Miller",
+    "source": "https://www.flickr.com/photos/87533346@N00/15123228738/",
+    "modifications": "Resized and encoded as WebP; no historical content added.",
+    "remote": "https://live.staticflickr.com/5568/15123228738_d1e5534395_b.jpg",
+    "thumbnail": "https://live.staticflickr.com/5568/15123228738_d1e5534395_b.jpg"
   },
   "christmas-1924": {
     "path": "/assets/photos/christmas-1924.webp",
@@ -36185,5 +36185,18 @@
         "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
       }
     ]
+  },
+  "knoxville-asian-history-map": {
+    "path": "/assets/photos/knoxville-asian-history.webp",
+    "width": 950,
+    "height": 575,
+    "bytes": 75576,
+    "license": "Public domain",
+    "license_url": "",
+    "artist": "Sanborn-Perris Map Co., 1890",
+    "source": "https://www.loc.gov/item/sanborn08331_002/",
+    "remote": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311890:08331_1890-0005/2500,2500,1900,1150/pct:50/0/default.jpg",
+    "thumbnail": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd396m:g3964m:g3964km:g3964km_g083311890:08331_1890-0005/2500,2500,1900,1150/pct:50/0/default.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added."
   }
 }
