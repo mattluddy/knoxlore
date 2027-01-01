@@ -26043,17 +26043,26 @@
     ]
   },
   "tennessee-eastman-watchman-plant": {
-    "path": "/assets/photos/tennessee-eastman-watchman-plant-photo.webp",
-    "width": 1024,
-    "height": 671,
-    "bytes": 173956,
+    "path": "/assets/photos/tennessee-eastman-watchman-plant.webp",
+    "width": 1100,
+    "height": 760,
+    "bytes": 305338,
     "license": "Public domain",
     "license_url": "",
-    "artist": "Asheville Post Card Co.",
-    "source": "https://www.flickr.com/photos/202769590@N03/55025975710/",
-    "modifications": "Resized and encoded as WebP; no historical content added.",
-    "remote": "https://live.staticflickr.com/65535/55025975710_1df0f1eba7_b.jpg",
-    "thumbnail": "https://live.staticflickr.com/65535/55025975710_1df0f1eba7_b.jpg"
+    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
+    "source": "https://archive.org/details/usgs_drg_tn_36082_e5",
+    "remote": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
+    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
+    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
+    "variants": [
+      {
+        "path": "/assets/photos/tennessee-eastman-watchman-plant-640.webp",
+        "width": 640,
+        "height": 442,
+        "bytes": 106658,
+        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
+      }
+    ]
   },
   "samuel-p-carter-admiral-general": {
     "path": "/assets/photos/samuel-p-carter-admiral-general-photo.webp",
@@ -36097,28 +36106,6 @@
     "remote": "https://commons.wikimedia.org/wiki/Special:FilePath/Major_POW_camps_across_the_United_States_as_of_June,_1944.png",
     "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Major_POW_camps_across_the_United_States_as_of_June,_1944.png",
     "modifications": "Cropped, resized and encoded as WebP; no historical content added."
-  },
-  "tennessee-eastman-watchman-plant-map": {
-    "path": "/assets/photos/tennessee-eastman-watchman-plant.webp",
-    "width": 1100,
-    "height": 760,
-    "bytes": 305338,
-    "license": "Public domain",
-    "license_url": "",
-    "artist": "U.S. Geological Survey and Tennessee Valley Authority",
-    "source": "https://archive.org/details/usgs_drg_tn_36082_e5",
-    "remote": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
-    "thumbnail": "https://archive.org/download/usgs_drg_tn_36082_e5/o36082e5.jpg",
-    "modifications": "Cropped, resized and encoded as WebP; no historical content added.",
-    "variants": [
-      {
-        "path": "/assets/photos/tennessee-eastman-watchman-plant-640.webp",
-        "width": 640,
-        "height": 442,
-        "bytes": 106658,
-        "modifications": "Downscaled from the 1100px local WebP for small screens (srcset); no historical content added."
-      }
-    ]
   },
   "ridgewood-barbecue-bluff-city-map": {
     "path": "/assets/photos/ridgewood-barbecue-bluff-city.webp",

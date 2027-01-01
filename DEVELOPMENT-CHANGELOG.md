@@ -5,7 +5,7 @@ Newest entries first. Written so any assistant (Claude, ChatGPT) or developer ca
 ## 2027-01-01: further sources for five short stories (branch `fill-content-jan1`, not published)
 
 - neutrons-at-the-graphite-reactor (Neutron News history by ORNL's Jeremy Rumsey), hales-bar-dam (Marion County history site), cherokee-national-forest (NRCCC summary) and cove-lake-park (Living New Deal). campbells-station-battle (History of War) also got one. All five are now over 850 words.
-- Second round: one labeled drawing (gay-street-fire-1826) and seven real pictures (Flickr free licences and U.S. National Archives) now lead map-led stories.
+- Second round: one labeled drawing (gay-street-fire-1826) and six real pictures (Flickr free licences and U.S. National Archives) now lead map-led stories.
 
 ## 2026-12-31 (part 50): 30 real pictures in place of maps (published December 31)
 

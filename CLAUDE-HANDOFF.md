@@ -42,10 +42,11 @@ node qa/test_submit.mjs; node --check site/assets/app-v11.js
 - Map pins: nothing added. Every unpinned story has a reason in `docs/overnight/PIN_SKIPS.md`, and no new location source turned up.
 - tnstateparks.com, hmdb.org and tva.com answered 403 today and were left alone.
 
-Second round (same day): seven map-led stories now lead with a real free picture (standard-knitting-mill, camp-crossville, tennessee-eastman-watchman-plant, ridgewood-barbecue-bluff-city, piney-flats, appalachian-bear-rescue-townsend, knoxville-asian-history) and one with the drawing above. The old maps stay on each page.
+Second round (same day): six map-led stories now lead with a real free picture (standard-knitting-mill, camp-crossville, ridgewood-barbecue-bluff-city, piney-flats, appalachian-bear-rescue-townsend, knoxville-asian-history) and one with the drawing above. The old maps stay on each page.
 
 - Sources: Flickr search with `license=4,5,7,8,9,10,11,12` worked (1 to 3 and 6 are non-commercial or no-derivatives: do not use). The U.S. National Archives account there holds Lewis Hine's 1910 and 1933 photos.
 - loc.gov answered a few queries and then 429; Openverse 429 on the first. Both left alone. To try later: LoC HAER tn0196 (Holston Army Ammunition Plant) for holston-ordnance-works-powder-plant, and LoC 2017645779 ("Which side are you on?") after reading its rights line.
+- Removed: an Asheville Post Card view of Tennessee Eastman (Flickr 55025975710) for tennessee-eastman-watchman-plant; its public-domain mark rests only on the Flickr uploader.
 - Seen and not used: 1933 farm views near Bulls Gap and in Sevier County (too loose for the Moore and Trotter-McMahan farms); Warren LeMay's Market Street, Johnson City, set (check the address before using it for free-service-tire-johnson-city).
 
 ## Status, December 31, 2026

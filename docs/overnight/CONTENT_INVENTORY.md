@@ -1657,7 +1657,7 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 5433 | /decades/1900s/ |
 | 5614 | /guides/difficult-history/ |
 | 5643 | /decades/1920s/ |
-| 6131 | /guides/industry/ |
+| 6122 | /guides/industry/ |
 | 6451 | /guides/civic-institutions/ |
 | 7602 | /guides/historic-architecture/ |
 | 8247 | /map/ |
@@ -1671,6 +1671,6 @@ Words include generated lists of stories. Utility pages are short on purpose.
 | 48242 | /timeline/ |
 | 58491 | /archive/ |
 | 58501 | /discovery/ |
-| 67749 | /gallery/ |
-| 69314 | /museum/ |
-| 82702 | /sources/ |
+| 67713 | /gallery/ |
+| 69275 | /museum/ |
+| 82666 | /sources/ |
