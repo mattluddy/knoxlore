@@ -2,6 +2,14 @@
 
 Newest entries first. Written so any assistant (Claude, ChatGPT) or developer can resume. Read CLAUDE-HANDOFF.md for the standing priorities. Never claim a test that was not run.
 
+## 2027-01-02 (part 51): county timelines for all 33 East Tennessee counties (published January 2)
+
+- New `counties.py`, run by `build.py` after `regions.py`, builds `/timelines/` and one page per county at `/timelines/<name>-county/` (33 pages, 1,187 dated lines; Knox has 567, Hancock and Meigs 3 each). Matt asked on January 2 for work on the 2.0 goals and for it to go live.
+- A story is filed under one county, scored from its map pin's place name, its title, summary and text (the words "X County" and a list of towns per county). Towns outside East Tennessee (Monteagle, Tracy City, Allardt, Fontana, Cataloochee and others) compete too, so those stories stay off. `COUNTY_OVERRIDES` in `counties.py` fixes the misfiled few by hand; set a slug to `None` to keep a region-wide story off every county. 211 stories fit no single county and are left off.
+- Each line is the first sentence in the story that states the story's own filed year (the `year` column, whole years only), preferring one that names its subject and uses the year as a date. No date appears that the story does not give. Stories with a decade or no year are left off.
+- Linked from the East Tennessee page (intro, and each county-named section), the Knoxville timeline, the Experiences menu and the footer. Pages are in the sitemap through `page()`.
+- 35 new files, counting `counties.py` (8,885 to 8,920). Validators, SEO audit, inventory, form tests and the JS check passed. Not looked at in a browser.
+
 ## 2027-01-01: further sources for five short stories (branch `fill-content-jan1`, not published)
 
 - neutrons-at-the-graphite-reactor (Neutron News history by ORNL's Jeremy Rumsey), hales-bar-dam (Marion County history site), cherokee-national-forest (NRCCC summary) and cove-lake-park (Living New Deal). campbells-station-battle (History of War) also got one. All five are now over 850 words.

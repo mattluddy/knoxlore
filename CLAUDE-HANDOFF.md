@@ -22,6 +22,7 @@ All of branch `fill-content-jan1` was merged into `main` on the owner's yes, the
 | Reading guides (each story in exactly one) | `editorial/reading-guides.tsv` |
 | Feature pages such as Unsolved, Neighborhoods, Vintage | `editorial/feature-pages.txt`, intros in `explore.py` |
 | East Tennessee page, reading lists | `regions.py`, `lists.py` |
+| County timelines (`/timelines/`): county town lists and hand fixes | `counties.py` (`python3 counties.py` prints counts per county) |
 | Short history, common questions | `editorial/pages/*.txt`, `pages.py` |
 | Links added inside story text | `editorial/autolinks.tsv` |
 | Other names search should understand | `editorial/search-aliases.tsv` |
